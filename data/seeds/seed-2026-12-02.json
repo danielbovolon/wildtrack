@@ -1,0 +1,269 @@
+{
+ "key": "2026-12-02",
+ "label": "Wed 2 Dec 2026",
+ "range": "30 November – 2 December 2026",
+ "generated": "2026-12-02T00:59:24+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "photo",
+  "text": "A waterfall in kutani Taunsa",
+  "note": "#Nature # photography #kutani # waterfall #punjabpakistan",
+  "photo": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/A_waterfall_in_kutani_Taunsa.jpg/1920px-A_waterfall_in_kutani_Taunsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:A_waterfall_in_kutani_Taunsa.jpg",
+   "title": "A waterfall in kutani Taunsa",
+   "alt": "#Nature # photography #kutani # waterfall #punjabpakistan",
+   "credit": "Abdul5885",
+   "licence": "CC BY 4.0",
+   "category": "Waterfalls"
+  },
+  "quoted": true,
+  "source": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:A_waterfall_in_kutani_Taunsa.jpg"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/A_waterfall_in_kutani_Taunsa.jpg/1920px-A_waterfall_in_kutani_Taunsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:A_waterfall_in_kutani_Taunsa.jpg",
+  "title": "A waterfall in kutani Taunsa",
+  "alt": "#Nature # photography #kutani # waterfall #punjabpakistan",
+  "credit": "Abdul5885",
+  "licence": "CC BY 4.0",
+  "category": "Waterfalls"
+ },
+ "listen": {
+  "artist": "Karlheinz Stockhausen",
+  "work": "Mikrophonie",
+  "why": "Mikrophonie is the title given by Karlheinz Stockhausen to two of his compositions, written in 1964 and 1965, in which \"normally inaudible vibrations ... are made audible by an active process of sound detection ; the microphone is used actively as a musical instrument, in contrast to its former passive function of reproducing sounds as faithfully as possible\".",
+  "url": "https://en.wikipedia.org/wiki/Mikrophonie_(Stockhausen)",
+  "quoted": true
+ },
+ "crossover": {
+  "field": "Theatre",
+  "title": "The thunder sheet",
+  "body": "A thunder sheet is a thin sheet of metal used to produce sound effects for musical or dramatic events. The device may be shaken, causing it to vibrate, or struck with a mallet. It is also known as a thunder machine, though this can also refer to a large drum used for a similar sound effect.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Thunder_sheet",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "21 new stories from 11 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 6 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Let the sun shine: touring the wonders of Sól in the free Supermassive reverb",
+   "take": "Valhalla DSP's free Supermassive reverb/delay is the gift that keeps on giving. This year's edition just added a lush new Sól mode; it's inspired by 80s digital halls, but stretches those to their limits and non-repeating and organic.",
+   "source": "CDM",
+   "url": "https://cdm.link/free-supermassive-6/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Bob Moog Foundation Offers Three Eurorack Systems In 2026 Trifecta Raffle",
+   "take": "The Bob Moog Foundation’s 2026 Trifecta Eurorack Raffle offers three modular systems valued at more than $10,000 each, with proceeds supporting its educational, archival and museum programs.… Read More Bob Moog Foundation Offers Three Eurorack Systems In 2026 Trifecta Raffle",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/01/bob-moog-foundation-offers-three-eurorack-systems-in-2026-trifecta-raffle/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Headwind Lab PP-1: an OP-1 inspired groovebox for iOS and macOS",
+   "take": "Headwind Lab PP-1 is a new groovebox for iOS and macOS, heavily inspired by the concept and workflow of the Teenage Engineering OP-1. Many Synthesizer plugins are modeled after legendary vintage classics from manufacturers such [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/headwind-lab-pp-1-an-op-1-inspired-groovebox-for-ios-and-macos.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Is McDSP APB Worth It? Every Analogue Plugin Explained",
+   "take": "McDSP might be known for their decades in perfecting their plugin prowess, however APB is something entirely different. Offering multiple channels of true recallable analogue processing in one box, here we run through the available flavours and discover what you get for the ultimate in analogue…",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/is-mcdsp-apb-worth-it-every-analogue-plugin-explained"
+  },
+  {
+   "cat": "stage",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "“Cuban Funk” Is A Myth. “Beat & Fantasia” Has the Receipts.",
+   "take": "A new compilation honors Cuba's musical rebels of the ’70s and ’80s, and the oft-overlooked movement they wrought. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/features/cuban-beat-and-fantasia-feature"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Sinnah 2.0 brings VST3 and native Apple Silicon support to NUSofting’s FREE synth",
+   "take": "A resonant delay network takes the place of a conventional resonant filter in Sinnah, NUSofting’s free hybrid synthesizer. Version 2.0 brings VST3 support for Windows and native AU and VST3 versions for Apple Silicon and Intel Macs.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/01/sinnah-2-0/",
+   "free": true
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Grand Theft Auto VI soundtrack hits number one on the Billboard top 100, a game industry first",
+   "take": "Full of new songs from popular artists, the soundtrack achieves something no other video game album before has done.",
+   "source": "Game Developer",
+   "url": "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "SUPERBOOTH 27: Ticket Presales Are Live Now!",
+   "take": "Superbooth 27 is back at the FEZ Berlin from May 6-8, 2027. All the news, rumours, announcements and videos about the synth festival in one place.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/superbooth-rolling-report-news-synthesizer/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "US Air Traffic Control Is Finally Phasing Out The Floppy",
+   "take": "It’s 2026, and somewhere in an American air traffic facility, someone is grabbing a 1.44 MB floppy disk, and slapping it into a drive to hear that familiar mechanical whirring …read more",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/01/us-air-traffic-control-is-finally-phasing-out-the-floppy/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Sony BURANO Firmware 4.0 Coming in 2027 – X-OCN ST, Multi Camera System Control, and OpenTrackIO",
+   "take": "Sony has added firmware version 4.0 to the BURANO roadmap, and it targets the high end of production. According to Sony, the update arrives “from May 2027 or later” and brings X-OCN ST recording, control of the camera inside Sony’s Multi Camera System (MCS) through the MSU and the CNA-2, and…",
+   "source": "CineD",
+   "url": "https://www.cined.com/sony-burano-firmware-4-0-coming-2027-x-ocn-st-multi-camera-system-opentrackio/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "What the Western Music Press has got wrong about Afrobeats",
+   "take": "Mary Chiney talks us through a dramatic year for a genre which is doing better than ever domestically, while being declared dead and buried in the Western press Somewhere around May, the obituaries started.",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/opinion-and-essays/black-sky-thinking/afrobeats-2026/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "PP-1 Turns Your iPhone Into A Teenage Engineering OP-1 Inspired Pocket Studio",
+   "take": "Headwind Lab has introduced PP-1, a pocket music-making app that combines a synthesizer, drum machine and four-track tape recorder, with an interface \"heavily inspired\" by the Teenage Engineering OP-1. … Read More PP-1 Turns Your iPhone Into A Teenage Engineering OP-1 Inspired Pocket Studio",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/01/pp-1-turns-your-iphone-into-a-teenage-engineering-op-1-inspired-pocket-studio/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Uwyn LinnStrument brings Roger Linn’s expressive MIDI controller to iOS and macOS",
+   "take": "Uwyn LinnStrument is a new app that brings Roger Linn’s expressive MIDI controller to iOS and macOS. Synthesizers and virtual instruments are typically played on keyboards with black and white keys. Over the past decade, [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/uwyn-linnstrument-brings-roger-linn-s-expressive-midi-controller-to-ios-and-macos.html"
+  },
+  {
+   "cat": "field",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Anton Anishchanka, “IMŠARA”",
+   "take": "The Minsk-based sound artist weaves together experimental jazz, field recordings, and ethnography to explore the social significance of the Belarusian wetlands. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/album-of-the-day/anton-anishchanka-imsara-review"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "BEADSCAPE CORE brings Mutable Instruments Beads to your DAW as a FREE granular effect",
+   "take": "Mutable Instruments’ Beads granular engine has made its way into a free DAW effect with BEADSCAPE CORE from Push and Groove. The plugin adapts the Eurorack module’s open-source DSP code to process incoming audio or a built-in wave oscillator.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/01/beadscape-core-free/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "How NoiseWorks Complete Bundle Rescues Vocals Or Dialogue",
+   "take": "NoiseWorks Audio has brought its four plugins together in a single one-time purchase called the Complete Bundle. It combines VoiceAssist Advanced with GainAim, TranSplit and Enshape. In this article, Paul Maunder takes a look at what this bundle has to offer.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/how-noiseworks-complete-bundle-rescues-vocals-or-dialogue"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Guitar Journal: Ghost Frequency, $78 TONE3000 Pedal, & All Black Neural DSP",
+   "take": "Hungry Robot Ghost Frequency lo-fi pedal, TONE3000 $78 DIY Pedal, and limited All Black Neural DSP Quad Cortex and Nano Cortex",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/guitar-journal-ghost-frequency-78-tone3000-pedal-all-black-neural-dsp/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Defying Gravity: Asia Menor Interviewed",
+   "take": "Before the Chilean post-hardcore outliers fly, they have an awful lot to share with Cal Cashin. Band portraits by Nicolas Molina Vaho by Asia Menor “It’s just one battle after another,” Asia Menor frontman Jorge Scheuermann says, his deep voice accompanied by the din of the departure gate at…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/interviews/asia-minor-interview/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Riemann Synth Is A Free Open-Source Instrument Inspired By Prime Numbers",
+   "take": "Riemann Synth is a free, open-source instrument that uses zeros of the Riemann zeta function to tune supersaw voices, with prime numbers also shaping parts of its sound engine.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/01/riemann-synth-is-a-free-open-source-instrument-inspired-by-prime-numbers/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Sonicware ELZ_1 play 3.0: major free firmware update for the multi-engine synth",
+   "take": "Sonicware ELZ_1 play: major free firmware update 3.0 brings a redesigned preset browser, better menus, and more to the multi-engine synth. Update: If you haven’t heard yet, firmware version 3 has been available for download [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/sonicware-elz_1-play-3-0-major-firmware-update-for-the-multi-engine-synth.html",
+   "free": true
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Algoriddim djay Pro 6: Track Sense Breaks Songs Into Sections – And it’s Blisteringly Fast",
+   "take": "Version 6 of Algoriddim’s djay Pro arrives with a new feature called Track Sense, which analyzes and displays your music in sections.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/algoriddim-djay-pro-dj/"
+  }
+ ]
+}
