@@ -1,0 +1,290 @@
+{
+ "key": "2026-12-03",
+ "label": "Thu 3 Dec 2026",
+ "range": "1 December – 3 December 2026",
+ "generated": "2026-12-03T06:11:05+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "concept",
+  "text": "Glitch",
+  "note": "Glitch is a genre of experimental electronic music that emerged in the 1990s, distinguished by the deliberate use of glitches in audio media and other sonic artifacts. The genre takes its sounds from malfunctions in recording equipment and digital electronics, and its practitioners work from a philosophical position that treats errors and failures as compositional material rather than problems to be corrected. In Computer Music Journal, composer and writer Kim Cascone classified glitch as a subgenre of electronica and used the term post-digital to describe the glitch aesthetic.",
+  "quoted": true,
+  "source": {
+   "label": "Wikipedia: Glitch (music)",
+   "url": "https://en.wikipedia.org/wiki/Glitch_(music)"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/165_Museu_de_la_M%C3%BAsica%2C_gamelan.jpg/1920px-165_Museu_de_la_M%C3%BAsica%2C_gamelan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:165_Museu_de_la_M%C3%BAsica,_gamelan.jpg",
+  "title": "165 Museu de la Música, gamelan",
+  "alt": "Fotografies fetes durant el Backstage pass al Museu de la Música de Barcelona, el 21-11-2013",
+  "credit": "Enfo",
+  "licence": "CC BY-SA 3.0",
+  "category": "Gamelan"
+ },
+ "listen": {
+  "artist": "Conlon Nancarrow",
+  "work": "Studies for Player Piano",
+  "why": "The Studies for Player Piano is a series of 49 études for player piano by American composer Conlon Nancarrow. Often exploring complex rhythmic variations beyond the ability of a human pianist, these compositions are some of the best-known and celebrated compositions by Nancarrow, even though they are generally not considered a set of compositions, but rather individual compositions that were given the same title and status. The dates of composition are unknown, but approximate ranges have been given according to best evidence.",
+  "url": "https://en.wikipedia.org/wiki/Studies_for_Player_Piano_(Nancarrow)",
+  "quoted": true
+ },
+ "crossover": {
+  "field": "Bioacoustics",
+  "title": "Bioacoustics",
+  "body": "Bioacoustics is a cross-disciplinary science that combines biology and acoustics. Usually, it refers to the investigation of sound production, dispersion and reception in animals. This involves neurophysiological and anatomical basis of sound production and detection, and relation of acoustic signals to the medium they disperse through. The findings provide clues about the evolution of acoustic mechanisms, and from that, the evolution of animals that employ them.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bioacoustics",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "24 new stories from 12 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 7 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "games",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Arcade Dreams documents 100 years of machines and culture; streaming now",
+   "take": "From the earliest, fascinating mechanical delights of the early 1900s to the legends of pinball and video game cabinets to the latest technology and culture, Arcade Dreams is the ambitious history of the world gaming needs right now.",
+   "source": "CDM",
+   "url": "https://cdm.link/arcade-dreams-documentary/"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Sinevibes Malfunction v3: a filter plugin that circuit bends your sounds",
+   "take": "Sinevibes Malfunction v3 is a new experimental filter plugin for macOS, Linux, and Windows that sonically circuit-bends your sounds. Many electronic musicians enjoy circuit bending old digital keyboards, children’s toys, and other electronic devices. This [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/sinevibes-malfunction-v3-a-filter-plugin-that-circuit-bends-your-sounds.html"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Sequential Take 5 Review: An Underrated Analog Polysynth?",
+   "take": "NTCK revisits Sequential’s Take 5, explaining why creating original sounds won them over after the factory presets failed to impress. The video explores the synth’s oscillators, filter, effects, sequencing and modulation.… Read More Sequential Take 5 Review: An Underrated Analog Polysynth?",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/02/sequential-take-5-review-an-underrated-analog-polysynth/"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Godlike Loops releases Loft Piano, a FREE upright piano plugin for macOS and Windows",
+   "take": "Developer Godlike Loops has released Loft Piano, a free upright piano plugin for macOS and Windows. We’ve been on a good run with free pianos over the last couple of months. In October, The Crow Hill Company gave us 100 Year Old Piano as part of the free Vaults series.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/02/godlike-loops-loft-piano/",
+   "free": true
+  },
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "The Tape Label Report, November 2026",
+   "take": "5 tape labels to know and love from November. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/tape-label-report/the-tape-label-report-november-2026"
+  },
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Assigning A Track To More Than One Output In Pro Tools",
+   "take": "You don't need a send to feed one track to two places in Pro Tools. With a simple modifier key shortcut, a track can be routed to any number of outputs or buses simultaneously. In this article we look at how this works plus when you might opt to use a send instead.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/assigning-a-track-to-more-than-one-output-in-pro-tools"
+  },
+  {
+   "cat": "stage",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "MIDI Glove Makes Gestures Into Music",
+   "take": "Musical instruments come in all shapes and sizes but [sneak-thief]’s Sneaky Gestures V2 has got to be one of the most unobtrusive, least imposing and– dare we say it?– sneakiest …read more",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/02/midi-glove-makes-gestures-into-music/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "‘You Can Shut Your Eyes, but You Can’t Shut Your Ears’: Watch Our Sound Roundtable Break Down the Best Audio Storytelling of 2026",
+   "take": "Artists from movies of every size sat down to discuss an art form that can make or break a film.",
+   "source": "IndieWire (craft)",
+   "url": "https://www.indiewire.com/features/craft/indiewire-craft-roundtables-sound-panel-watch-1235232616/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Undead Labs links up with Star Wars: Galactic Racer publisher Secret Mode to release State of Decay 3",
+   "take": "State of Decay 3, the former Xbox Game Studios title, will now be published by Secret Mode with an Early Access launch in March.",
+   "source": "Game Developer",
+   "url": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Analog Modeling Plugins: Hardware Sound with Software Flexibility",
+   "take": "Analog modeling plugins are easily the most popular type of audio plugins you will find today, with recreated circuit behavior and classic interfaces.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/analog-modeling-plugins-studio/"
+  },
+  {
+   "cat": "field",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "DaVinci Resolve 21.2.1 Released – Blackmagic Ambisonic Microphone Support, 2,048 Audio Buses and Panasonic V-Log for RW2",
+   "take": "Blackmagic Design has released DaVinci Resolve 21.2.1, a point update that prepares the software for the Blackmagic Ambisonic Microphone. Both editions now handle up to 2,048 audio bus channels and read Panasonic V-Gamut and V-Log in RW2 raw stills.",
+   "source": "CineD",
+   "url": "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Lael Neale – As Killers Do",
+   "take": "Lael Neale As Killers Do The American musician's latest keeps the sound light, even when the vibe is dark As Killers Do by Lael Neale It feels like Lael Neale is trying to throw us off the trail from the outset of As Killers Do.",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/quietus-reviews/lael-neale-as-killers-do-review/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Roostbox Is A Free iOS Groovebox That Plays Like A Retro Arcade Game",
+   "take": "Roostbox is a free iPhone and iPad groovebox that turns touch gestures into looping performances. It includes two kits, Euclidean and Turing sequencers, motion recording, effects and a free AUv3 plugin.… Read More Roostbox Is A Free iOS Groovebox That Plays Like A Retro Arcade Game",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/02/roostbox-is-a-free-ios-groovebox-that-plays-like-a-retro-arcade-game/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Xfer Records Shrub: little Serum for FM-1 now has a drum synth, supports 16 voices, USB host, and more",
+   "take": "Xfer Records Shrub is a stripped-down version of Serum v1 for the M-VAVE FM-1: recent firmware updates added support a drum synth, up to 16 voices, USB host, and more. Firmware 1.56: it now also [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/xfer-records-shrub-serum-for-m-vave-fm-1-before-gta-6.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "OD Examer is a FREE plugin and hardware analyzer for Windows, macOS, and Linux",
+   "take": "OD Examer lets you see what your audio plugins are doing and compare two of them in the same graph. It’s from Ohlhorst Digital and is a free standalone analysis app for Windows, macOS, and Linux, available via newsletter signup.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/02/od-examer/",
+   "free": true
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Various Artists, “Sound City Joburg: South Africa’s Township Soul 1969-1981”",
+   "take": "Analog Africa celebrates the shape-shifting grooves—and indomitable spirit—of Johannesburg's townships under apartheid. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/album-of-the-day/various-artists-sound-city-joburg-south-africas-township-soul-1969-1981-review"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Budget Synth Build Simplifies Sound Theory",
+   "take": "Many a hacker has picked up a musical instrument, and the crossover between Music and Geekdom is well known. Still, a Peek or a Poke into music theory has the …read more",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Carter Burwell Scored ‘Wild Horse Nine’ Like a Modern-Day Western",
+   "take": "The composer tells IndieWire about reuniting with Martin McDonough to explore surprisingly innocent CIA assassins and Easter Island.",
+   "source": "IndieWire (craft)",
+   "url": "https://www.indiewire.com/features/craft/carter-burwell-scoring-wild-horse-nine-1235230821/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Synergy for ASYX and A6, Plus Something for the Weeknd – Sounds and Presets",
+   "take": "This week we've got sounds for rejuvenated analogue classics with sounds for ASYX and A6, plus digital classics by Roland and more!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/synergy-for-asyx-a6-sounds-presets/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Sample Uses AI-Powered Search To Find Sounds In Your Sample Library",
+   "take": "Sample is a Mac and Windows app that searches your sample library using plain-English descriptions and audio similarity. It analyzes files locally, finds complementary sounds and sends results straight to your DAW.… Read More Sample Uses AI-Powered Search To Find Sounds In Your Sample Library",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/02/sample-uses-ai-powered-search-to-find-sounds-in-your-sample-library/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Get 2B Played Music’s SlimVerb 2 reverb plugin FREE with code SLIM2FREE",
+   "take": "The original SlimVerb was already free in the past, and now SlimVerb 2, 2B Played Music’s updated stereo reverb, is free with the code SLIM2FREE. Its regular price is €59.99.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/02/slimverb-2-free/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "u-he Tyrell Pro: the popular free synth plugin Tyrell N6 gets a big brother",
+   "take": "u-he Tyrell Pro will be the big brother of the popular free Synthesizer plugin Tyrell N6; beta testing is starting soon. One of the most popular free Synthesizer plugins is the u-he Tyrell N6, which [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html",
+   "free": true
+  },
+  {
+   "cat": "stage",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Acoustic Guitar Amps: Which One Is Right For You?",
+   "take": "The best acoustic guitar amps will make you sound great, whether it's while busking, at home, or on stage. Let's check out our picks!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-acoustic-guitar-amps-guitar-1/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "How ‘La Bola Negra’ Crafts a Love (and a Sadness) That Lives Across Time",
+   "take": "Watch composer Raül Refree, casting directors Eva Leira and Yolanda Serrano, hair designer Pablo Morillas, and makeup designer Mariló Osuna of 'La Bola Negra' tell IndieWire about carrying an epic love story across timelines and beyond imagination.",
+   "source": "IndieWire (craft)",
+   "url": "https://www.indiewire.com/craft-considerations/la-bola-negra-craft-considerations-score-casting-makeup-1235231826/"
+  }
+ ]
+}
