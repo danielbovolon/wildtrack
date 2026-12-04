@@ -1,0 +1,261 @@
+{
+ "key": "2026-12-04",
+ "label": "Fri 4 Dec 2026",
+ "range": "2 December – 4 December 2026",
+ "generated": "2026-12-04T07:02:33+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "word",
+  "text": "susurro",
+  "lang": "Spanish",
+  "note": "Spanish noun. Wiktionary gives: (1) whisper , murmur",
+  "quoted": true,
+  "source": {
+   "label": "Wiktionary: susurro",
+   "url": "https://en.wiktionary.org/wiki/susurro#Spanish"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2015-08-08_10-31-16_reconst-histo.jpg/1920px-2015-08-08_10-31-16_reconst-histo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:2015-08-08_10-31-16_reconst-histo.jpg",
+  "title": "2015-08-08 10-31-16 reconst-histo",
+  "alt": "This file was uploaded with Commonist . Reconstitution historique : les lieux de cantonnements pendant la première guerre mondiale : gramophone.",
+  "credit": "Thomas Bresson",
+  "licence": "CC BY 3.0",
+  "category": "Gramophones"
+ },
+ "listen": {
+  "artist": "Brian Eno",
+  "work": "Ambient 1: Music for Airports",
+  "why": "Ambient 1: Music for Airports is the sixth studio album by the English musician Brian Eno. It was released in February 1979 through E.G. Records and Polydor Records.",
+  "url": "https://en.wikipedia.org/wiki/Ambient_1%3A_Music_for_Airports",
+  "quoted": true,
+  "year": "1978"
+ },
+ "crossover": {
+  "field": "Architecture",
+  "title": "The Elbphilharmonie",
+  "body": "The Elbphilharmonie, popularly nicknamed Elphi, is a concert hall in the HafenCity quarter of Hamburg, Germany, on the Grasbrook peninsula of the Elbe River.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Elbphilharmonie",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "21 new stories from 9 sources over the last 48 hours, including A Sound Effect, Production Expert, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 4 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "LAST CHANCE to save up to 90% on 1000s of sound libraries, plugins & instruments (+ get free sounds with ANY order!)",
+   "take": "Land excellent deals on sound libraries, plugins and instruments here - while you have the chance!",
+   "source": "A Sound Effect",
+   "url": "https://www.asoundeffect.com/sale/",
+   "free": true
+  },
+  {
+   "cat": "nature",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+   "take": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
+   "source": "ScienceDaily (acoustics)",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm"
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "AudioKit Pro Super C80 review: a Yamaha CS-80 emulation for iOS musicians",
+   "take": "AudioKit Pro Super C80 is the first Yamaha CS-80 emulation for iOS; it fits in your trouser pocket and works on macOS. Last week, the new series Blade Runner 2099 premiered on Amazon Prime, with [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/audiokit-pro-super-c80-review-a-yamaha-cs-80-emulation-for-ios-musicians.html"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Unsoniq Adds A New Editor, Librarian And Multitimbral Controller For The Ensoniq ESQ-1",
+   "take": "Unsoniq is an editor, librarian and multitimbral controller for the Ensoniq ESQ-1, with Mac and iPad versions. It adds graphical patch editing, bank management, nine-part setups and a shareable program-tag format.… Read More Unsoniq Adds A New Editor, Librarian And Multitimbral Controller For The…",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/03/unsoniq-adds-a-new-editor-librarian-and-multitimbral-controller-for-the-ensoniq-esq-1/"
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Can Acon Restoration Suite 3 Build Your Audio Repair Chain?",
+   "take": "Acon Digital's Restoration Suite 3 can listen to a few seconds of your audio, work out what's wrong with it and build the repair chain for you. Paul Maunder takes a look at what's in the bundle, what each module does, and why it’s such an indispensable tool.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/can-acon-restoration-suite-3-build-your-audio-repair-chain"
+  },
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "The Noisy New Era of Chilango Rock",
+   "take": "From suburban emo to politically charged art-punk, Mexico City’s rock underground is thriving in the face of mounting adversity. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/scene-report/mexico-city-rock-scene-report"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Veles Audio’s FREE Feedback Emulator guitar plugin now supports macOS",
+   "take": "Mac users can now try Feedback Emulator, Veles Audio’s free guitar feedback plugin, which was Windows-only when we first covered it. The macOS version comes in AU and VST3 formats for Intel and Apple Silicon Macs.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/03/veles-audios-feedback-emulator/",
+   "free": true
+  },
+  {
+   "cat": "calls",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Crys Cole – Testing The Waters",
+   "take": "Crys Cole Testing The Waters Originally conceived as a 2023 radio commission from Germany’s WDR 3, the new album from the Berlin-based Canadian sound artist rewards deep engagement from its listeners Testing the Waters by crys cole Crys Cole has always had an instinct for fashioning intricate…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/quietus-reviews/crys-cole-testing-the-waters-review/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Isla Electronics VANIX: The AN1x Returns!",
+   "take": "Hot on the heels of ASYX comes VANIX, a software emulation of Yamaha's first Virtual Analog synthesizer, the AN1x. Does it hit the spot?",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/isla-electronics-vanix-the-an1x-returns/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "VirSyn AddStation: morphing additive synth (iOS/macOS) gets free 2.0 update",
+   "take": "VirSyn AddStation 2.0: the morphing sequenceable additive Synthesizer for iOS and macOS just got a free 2.0 update. Six years ago, Harry Gohs of VirSyn released AddStation, a Synthesizer that took his previous additive synthesis [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/virsyn-addstation-futuristic-additive-synthesizer-with-morph-sequencing-for-ios.html",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Reverie Turns Your Mobile Phone Into A TP-7-Inspired Music Player",
+   "take": "Reverie is a music player for iOS and Android with a tactile, TP-7-inspired wheel for scrubbing tracks and adjusting tempo, pitch and reverb. Recent updates add playlists, folder importing and Navidrome streaming.… Read More Reverie Turns Your Mobile Phone Into A TP-7-Inspired Music Player",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/03/reverie-turns-your-mobile-phone-into-a-tp-7-inspired-music-player/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Damon Locks & D-Composed, “Dawning”",
+   "take": "Damon Locks and D-Composed dismantle the traditional relationship between strings and samples, building something exhilarating in its place. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/album-of-the-day/damon-locks-d-composed-dawning-review"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "BOROZ is a FREE parallel saturation and compression plugin from fedDSP",
+   "take": "I already have too many saturators to justify adding another one to my arsenal. That said, I really like the simplicity of BOROZ, fedDSP’s new free saturation, compression, and tone-shaping plugin for macOS and Windows.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/03/boroz-feddsp/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Who Asked For Stem Separation And Who Is Using It? Take Our Poll",
+   "take": "Stem separation now ships in most DAWs, but who actually asked for it? Take our poll, tell us if you'd miss it, and see how other engineers really use it.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/who-asked-for-stem-separation-and-who-is-using-it-take-our-poll"
+  },
+  {
+   "cat": "stage",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "How to Read a Dance Floor: 6 Tips to Keep The Crowd Engaged",
+   "take": "One of the most difficult DJ skills to learn is how to read a dance floor. Here are six tips to make sure you never clear out the club.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/how-to-read-a-dance-floor-dj-1/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "PISS – You made me / Skin on linen",
+   "take": "PISS You made me / Skin on linen Like sonic alchemists, Vancouver hardcore band transmute pain into noise you made me / skin on linen by PISS On their debut, the Vancouver hardcore band put sexual violence front and centre, with vocalist Taylor Zantingh’s testimony set against fifteen tracks of…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/quietus-reviews/piss-you-made-me-skin-on-linen-review/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Isla Electronics VANIX: the first Yamaha AN1X Synthesizer emulation is available now",
+   "take": "Isla Electronics VANIX is a new and the first emulation of the popular 1997 digital keyboard Synthesizer, the Yamaha AN1X. The Yamaha AN1X, a digital synthesizer released in 1997, remains popular today. As one of [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/isla-electronics-vanix.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "MARS Lets You Check Your Mix On A Phone Speaker In Real Time",
+   "take": "MARS is a free app that routes audio from a Mac DAW to an iPhone, iPad or Android device over USB, letting you check how a mix sounds through the phone’s built-in speaker without exporting files.… Read More MARS Lets You Check Your Mix On A Phone Speaker In Real Time",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/03/mars-lets-you-check-your-mix-on-a-phone-speaker-in-real-time/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Warsaw Wave updates Revolt Patchable Synth to v1.1 ($59 now)",
+   "take": "Warsaw Wave has released version 1.1 of Revolt Patchable Synth, its configurable synthesizer for macOS, Windows, and Linux, with a Black Friday price of $59 until December 10. Revolt Patchable Synth combines analog-style and wavetable oscillators with a patchable modulation system.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/03/warsaw-wave-revolt/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "IKEA KULTURELL: A Bluetooth Speaker with Wavy Flowing Curves",
+   "take": "The IKEA KULTURELL is a compact speaker designed to punctuate your living space with its unique shape and, of course, your music of choice.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/ikea-kulturell-tech/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Divide And Dissolve Details New Classical Album, ‘For When I Forget To Breathe’",
+   "take": "The 10-track record will be released in March Photo by Abbey Raymonde Divide And Dissolve, the project of Takiaya Reed, will release a classical music-focused album next spring. Spanning 10 tracks, For When I Forget To Breathe marks Reed's sixth full-length release via the project.",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/news/divide-and-dissolve-details-new-classical-album-for-when-i-forget-to-breathe/"
+  }
+ ]
+}
