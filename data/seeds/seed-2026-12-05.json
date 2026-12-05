@@ -1,0 +1,300 @@
+{
+ "key": "2026-12-05",
+ "label": "Sat 5 Dec 2026",
+ "range": "3 December – 5 December 2026",
+ "generated": "2026-12-05T15:27:58+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "photo",
+  "text": "Anechoic chamber blue-1",
+  "note": "Detail of anechoic chamber.",
+  "photo": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Anechoic_chamber_blue-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Anechoic_chamber_blue-1.jpg",
+   "title": "Anechoic chamber blue-1",
+   "alt": "Detail of anechoic chamber.",
+   "credit": "Tom Marvel",
+   "licence": "CC BY 2.0",
+   "category": "Anechoic chambers"
+  },
+  "quoted": true,
+  "source": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Anechoic_chamber_blue-1.jpg"
+  }
+ },
+ "photo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Anechoic_chamber_blue-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Anechoic_chamber_blue-1.jpg",
+  "title": "Anechoic chamber blue-1",
+  "alt": "Detail of anechoic chamber.",
+  "credit": "Tom Marvel",
+  "licence": "CC BY 2.0",
+  "category": "Anechoic chambers"
+ },
+ "listen": {
+  "artist": "Tōru Takemitsu",
+  "work": "November Steps",
+  "why": "November Steps  is a musical composition by Tōru Takemitsu, for the traditional Japanese musical instruments, shakuhachi and biwa, and western orchestra. The work was commissioned by the New York Philharmonic on the occasion of its 125th anniversary, and premiered in November 1967 by the orchestra under the direction of Seiji Ozawa.",
+  "url": "https://en.wikipedia.org/wiki/November_Steps",
+  "quoted": true,
+  "year": "1967"
+ },
+ "crossover": {
+  "field": "Astronomy",
+  "title": "Musica universalis",
+  "body": "The musica universalis, also called music of the spheres or harmony of the spheres, is a philosophical concept that regards proportions in the movements of celestial bodies—the Sun, Moon, and planets—as a form of music. The theory, originating in ancient Greece, was a tenet of Pythagoreanism, and was later developed by 16th-century astronomer Johannes Kepler. Kepler did not believe this \"music\" to be audible, but felt that it could nevertheless be heard by the soul. The idea continued to appeal to scholars until the end of the Renaissance, influencing many schools of thought, including humanism.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Musica_universalis",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "24 new stories from 12 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 7 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "These extensions add extra digging and playback features to Bandcamp",
+   "take": "It's the last Bandcamp Friday of the year -- and every day is a good day to support artists and independent labels directly. Own, don't stream.",
+   "source": "CDM",
+   "url": "https://cdm.link/bandcamp-extensions/"
+  },
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "ASM Hydrasynth Deluxe Oxygène Edition: celebrating 50 years of a groundbreaking album",
+   "take": "ASM (Ashun Sound Machines) celebrates the 50th anniversary of Jean-Michel Jarre’s Oxygène album with a special edition of the Hydrasynth Deluxe Synthesizer. When Jean-Michel Jarre released the album Oxygène in 1976, few believed it would [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/asm-hydrasynth-deluxe-oxygene-edition.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "DBridge is a FREE diode-bridge compressor from Analog Obsession",
+   "take": "You can now download DBridge, Analog Obsession’s new diode-bridge compressor for macOS and Windows, for free from their Patreon. The download links are in the public Patreon post, including a Mac installer and a choice of an installer or ZIP for Windows.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Atmospheres 2 From Zak Sound - Free Reverb Plugin Using Text Prompts",
+   "take": "Zak Sound has released an interesting free reverb plugin where you imagine a space, describe it in a text prompt, and it generates a reverb based on your description. We explore what it does and try it out.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/atmospheres-2-from-zak-sound-free-reverb-plugin-using-text-prompts",
+   "free": true
+  },
+  {
+   "cat": "space",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "On “All Ages,” Lorenzo Senni Relives His Punk-Rock Past",
+   "take": "Inspired by the punk and hardcore of his youth, the \"pointilistic trance\" architect is rebelling against his own framework. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/features/lorenzo-senni-persona-interview"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Super C80 Brings CS-80-Inspired Polyphonic Synthesis To iPhone, iPad And Mac",
+   "take": "AudioKit Pro’s Super C80 is a CS-80-inspired virtual instrument for iPhone, iPad and Mac, with two-layer synthesis, expressive aftertouch, MPE, microtonal tuning, effects and built-in sequencing.… Read More Super C80 Brings CS-80-Inspired Polyphonic Synthesis To iPhone, iPad And Mac",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/04/super-c80-brings-cs-80-inspired-polyphonic-synthesis-to-iphone-ipad-and-mac/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Under the Paving Stones, The Beat! May ’68 on Vinyl",
+   "take": "To celebrate the release of his new book, BARRICADE SOUNDS: Music and May ‘68, author Josh MacPhee gives us a rundown of ten records that provided a soundtrack to the événements on the streets of Paris When most people think about the raucous events of May and June 1968 in France, they don’t think…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/culture/books/josh-macphee-barricade-sounds-playlist/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "A Better Spice",
+   "take": "The daddy of all circuit analysis software is SPICE, which has its origins in research performed at the University of California, Berkeley, in the early 1970s. If you’re old enough …read more",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/04/a-better-spice/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "ASM Hydrasynth Deluxe Oxygène 50th Anniversary Edition: Breathe it in",
+   "take": "Celebrate half a century of Jean-Michele Jarre’s groundbreaking album with the Hydrasynth Deluxe Oxygène 50th Anniversary Edition featuring original sounds recreated from the album.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/asm-hydrasynth-deluxe-oxygene-synth/"
+  },
+  {
+   "cat": "radio",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "A New Podcast Explores the Growing Crisis of AI Music in Movies",
+   "take": "Mark Henry Phillips, creator of the \"Light Box\" podcast, tells IndieWire how AI is impacting composers now that services like Suno have struck studio deals.",
+   "source": "IndieWire (craft)",
+   "url": "https://www.indiewire.com/features/craft/light-box-podcast-suno-ai-music-1235228494/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "How “Primetime” Was Shot – ALEXA 35 at ISO 6400, a 16mm Print, DV Hidden Cameras and a 1982 Tube Camera",
+   "take": "A24’s “Primetime” has earned about $59 million worldwide, and its look is a big part of the conversation. DP David Bolen shot most of the film on the ARRI ALEXA 35 at ISO 6400, printed it to 16mm Kodak 50D at Cinelab London and mixed in Panasonic DVX100 hidden cameras, a 1982 Sony Plumbicon tube…",
+   "source": "CineD",
+   "url": "https://www.cined.com/how-primetime-was-shot-alexa-35-at-iso-6400-a-16mm-print-dv-hidden-cameras-and-a-1982-tube-camera/"
+  },
+  {
+   "cat": "nature",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+   "take": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators.",
+   "source": "ScienceDaily (animals)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
+  },
+  {
+   "cat": "stage",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "On “the chemo sessions,” Samir Ghobril chronicles relapse at its most raw",
+   "take": "Music production is often glossy, hyper-edited, a display of technique. But \"the chemo sessions\" captures something different -- pure emotion in the moment, facing challenges that test our ability to find musical inspiration. The results feel restorative.",
+   "source": "CDM",
+   "url": "https://cdm.link/the-chemo-sessions-samir-ghobril/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "RemoteFM1: play M-VAVE FM-1 firmwares on your iOS and macOS (standalone and plugin)",
+   "take": "RemoteFM1 by M.P. Jones is a new free app that lets you run M-VAVE FM-1 firmware on your iPhone, iPad, or macOS (standalone and AUv3 plugin). Countless alternative firmwares are available for the M-VAVE FM-1, [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/remotefm1-play-m-vave-fm-1-firmwares-on-your-ios-and-macos-standalone-and-plugin.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "3 Ways To Control Vocal Vibrato In AutoTune Advanced",
+   "take": "Created in the image of an industry titan of tuning, Antares’ AutoTune Advanced features a raft of functions to help vocal producers. Following on from our exploration of advanced earlier this year, here we revisit the plugin to explore its brand new functionality for all-things vibrato-based.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/3-ways-to-control-vocal-vibrato-in-autotune-advanced"
+  },
+  {
+   "cat": "space",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Riemann Dub Techno 5 sample pack is FREE for a limited time",
+   "take": "Riemann Dub Techno 5 gives you loops, one-shots, and MIDI for building dub techno tracks, and the €29.95 sample pack is currently free.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/04/riemann-dub-techno-5-free/",
+   "free": true
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Morphine, “Cocoon”",
+   "take": "Recorded in the late ’90s and later shelved, this \"lost\" album is a long-awaited denouement in the Boston band's career. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/album-of-the-day/morphine-cocoon-review"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "VirtBand Turns Chord Charts Into Browser-Based Backing Bands",
+   "take": "VirtBand is a free browser-based auto-arranger that turns chord charts into full backing arrangements, with song-form support, melody editing, external MIDI output and MIDI export.… Read More VirtBand Turns Chord Charts Into Browser-Based Backing Bands",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/03/virtband-turns-chord-charts-into-browser-based-backing-bands/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Motorola Synths: These Gorgeous Classic Synthesizers Are All Powered by the Same DSP Chips",
+   "take": "These are the Motorola synths - and some are still being made today.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/motorola-synths/"
+  },
+  {
+   "cat": "radio",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Nick Cave Reveals European Tour Dates for 2027",
+   "take": "The Australian artist will be joined by Radiohead bassist Colin Greenwood for the shows next August, September and October Photo by Sacha Lecca Nick Cave is heading out on a special tour of Europe next year, with the Australian artist set to play his music on a grand piano with accompaniment from…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/news/nick-cave-reveals-european-tour-dates-for-2027/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Tour Tips From Armand Hammer",
+   "take": "The rap duo share their strategies for surviving life on the road. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/features/tour-tips-from-armand-hammer"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Acustica Audio releases VISTA, a FREE plugin and hardware analyzer",
+   "take": "I’ve usually avoided Acustica Audio’s effects because they’ve always been too CPU-demanding for my use, even though they sound very good. The company’s new release, VISTA, is a different kind of tool, though.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/",
+   "free": true
+  },
+  {
+   "cat": "field",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Understanding Practical Decorrelation Workflows For The Immersive Mixer",
+   "take": "How far can copies of a sound drift apart before your ears stop fusing them into one? Drawing on decades of stereo and immersive work, Nicolas Lefevre looks at decorrelation: how it builds width and envelopment, where it breaks down on headphones and in binaural renders, and the practical workflows…",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/understanding-practical-decorrelation-workflows-for-the-immersive-mixer"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "The Usual Suspects release a free collection of Roland & BOSS effects emulators",
+   "take": "The Usual Suspects has released its first effects emulators for macOS, Linux, and Windows, including five vintage Roland hardware units and one from Boss. Since mid-September, it has been officially known that The Usual Suspects [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/the-usual-suspects-release-a-free-collection-of-roland-boss-effects-emulators.html",
+   "free": true
+  }
+ ]
+}
