@@ -1,0 +1,138 @@
+{
+ "key": "2026-12-06",
+ "label": "Sun 6 Dec 2026",
+ "range": "4 December – 6 December 2026",
+ "generated": "2026-12-06T15:29:33+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "concept",
+  "text": "Microtonal music",
+  "note": "Microtonality is the use in music of microtones — intervals smaller than a semitone, also called \"microintervals\". It may also be extended to include any music using intervals not found in the customary Western tuning of twelve equal intervals per octave. In other words, a microtone may be thought of as a note that falls \"between the keys\" of a piano tuned in equal temperament.",
+  "quoted": true,
+  "source": {
+   "label": "Wikipedia: Microtonality",
+   "url": "https://en.wikipedia.org/wiki/Microtonality"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/3105_-_Firenze_-_Palazzo_Pitti_-_Giulio_Parigi%2C_Pavimento_%281627%29_-_Foto_Giovanni_Dall%27Orto%2C_28-Oct-2007.jpg/1920px-3105_-_Firenze_-_Palazzo_Pitti_-_Giulio_Parigi%2C_Pavimento_%281627%29_-_Foto_Giovanni_Dall%27Orto%2C_28-Oct-2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:3105_-_Firenze_-_Palazzo_Pitti_-_Giulio_Parigi,_Pavimento_(1627)_-_Foto_Giovanni_Dall%27Orto,_28-Oct-2007.jpg",
+  "title": "3105 - Firenze - Palazzo Pitti - Giulio Parigi, Pavimento (1627) - Foto Giovanni Dall'Orto, 28-Oct-2007",
+  "alt": "Relics of the 1627 Montelupo Fiorentino maiolica floor designed in 1627 by Giulio Parigi for the \"stove room\" in Palazzo Pitti in Florence , Italy. They are on display in the \"Sala della Tazza\" (Hall of the Cup).",
+  "credit": "G.dallorto",
+  "licence": "Attribution",
+  "category": "Sirens"
+ },
+ "listen": {
+  "artist": "Brian Eno",
+  "work": "Discreet Music",
+  "why": "Discreet Music is the fourth studio album by Brian Eno, and the first released under his full name. It is a minimalist work, with the A-side consisting of one 30-minute piece featuring synthesiser and tape delay. The B-side features three variations on Canon in D Major by Johann Pachelbel, performed by the Cockpit Ensemble and conducted by Gavin Bryars.",
+  "url": "https://en.wikipedia.org/wiki/Discreet_Music",
+  "quoted": true,
+  "year": "1975"
+ },
+ "crossover": {
+  "field": "Navigation",
+  "title": "The foghorn",
+  "body": "A foghorn or fog signal is a device that uses sound to warn vehicles of navigational hazards such as rocky coastlines, or boats of the presence of other vessels, in foggy conditions. The term is most often used in relation to marine transport. When visual navigation aids such as lighthouses are obscured, foghorns provide an audible warning of rock outcrops, shoals, headlands, or other dangers to shipping.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Foghorn",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "9 new stories from 5 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Gearnews, Hackaday. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "As EU eases its rules, small shippers should worry more about USA (again)",
+   "take": "Despite initial worries, it's mostly good news now for dealing with packaging compliance in Europe. More on that -- but why a proposed Trump administration rule is more concerning, and how US readers may want to comment.",
+   "source": "CDM",
+   "url": "https://cdm.link/as-eu-eases-its-rules-small-shippers-should-worry-more-about-usa-again/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "Chisper Is A Free Wavetable Synth That Runs In Your Browser",
+   "take": "Chisper is a free browser-based wavetable synthesizer with two oscillators, extensive modulation, built-in effects, a piano roll and a wavetable editor. It runs without installation or registration.… Read More Chisper Is A Free Wavetable Synth That Runs In Your Browser",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/06/chisper-is-a-free-wavetable-synth-that-runs-in-your-browser/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "YouTube: Latest To End Payouts On AI-Generated Music - And Goes Further",
+   "take": "YouTube will stop paying out subscription money for tracks that are fully AI-generated and is adding an opt-in tool to detect cloned voices. In the past, the appeals process has often been the weak point.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/youtube-latest-to-take-aim-at-ai-generated-music"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "Mantra, Beadscape Core, Sinnah 2.0: Free Plugins of the Week",
+   "take": "Mantra is an LFO shaper and trance gate, Beadscape Core delivers Beads-style granular FX, and Sinnah 2.0 is a unique software synth: Free plugins of the week!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/mantra-free-plugins/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "That’s Not My Forearm, It’s My Trackpad",
+   "take": "As personal technology progresses, so too must user interfaces evolve. EpiPad is an example of how unusual and interesting the early steps in experimental new directions can be. EpiPad is …read more",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/"
+  },
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "ASM Announces Hydrasynth Deluxe Oxygène 50th Anniversary Edition",
+   "take": "ASM and Jean-Michel Jarre are marking the 50th anniversary of Oxygène with a gold-finished Hydrasynth Deluxe, featuring 47 patches recreated from the original album and 10 sounds inspired by Équinoxe.… Read More ASM Announces Hydrasynth Deluxe Oxygène 50th Anniversary Edition",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/05/asm-announces-hydrasynth-deluxe-oxygene-50th-anniversary-edition/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "FPGA Oscillators: The Speed of Sound",
+   "take": "Curious about how FPGA oscillators are different from other digital ones? Take a deep dive with us as we find out how speed affects sound.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/fpga-oscillators-synth/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Groove OS 3.0 Turns M-VAVE FM-1 Into A Standalone Groovebox, With Optional iPad Screen",
+   "take": "Groove OS 3.0 adds song mode and scene-based sequencing to the M-VAVE FM-1, alongside a free iPhone and iPad Studio app for mixing, effects and exporting songs.… Read More Groove OS 3.0 Turns M-VAVE FM-1 Into A Standalone Groovebox, With Optional iPad Screen",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/05/groove-os-3-0-turns-m-vave-fm-1-into-a-standalone-groovebox-with-optional-ipad-screen/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Winter Guitar Storage: 6 Ways to Keep Your Axe Gig Ready",
+   "take": "Winter guitar storage is vital for ensuring your instrument's playability and longevity. Stay tuned for how to avoid future fret buzz and heinous high action.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/winter-guitar-storage-6-ways-keep-your-axe-ready/"
+  }
+ ]
+}
