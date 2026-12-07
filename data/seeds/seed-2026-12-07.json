@@ -1,0 +1,253 @@
+{
+ "key": "2026-12-07",
+ "label": "Mon 7 Dec 2026",
+ "range": "4 December – 7 December 2026",
+ "generated": "2026-12-07T18:11:38+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "word",
+  "text": "grésillement",
+  "lang": "French",
+  "note": "French noun. Wiktionary gives: (1) sizzling (2) crackling (radio interference)",
+  "quoted": true,
+  "source": {
+   "label": "Wiktionary: grésillement",
+   "url": "https://en.wiktionary.org/wiki/gr%C3%A9sillement#French"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Alfred-University-Carillon.jpg/1920px-Alfred-University-Carillon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Alfred-University-Carillon.jpg",
+  "title": "Alfred-University-Carillon",
+  "alt": "This carillon is on the Alfred University campus in Alfred, New York, and is used by the university's music department to play bell music.",
+  "credit": "J. Passepartout",
+  "licence": "CC BY-SA 4.0",
+  "category": "Carillons"
+ },
+ "listen": {
+  "artist": "Gavin Bryars",
+  "work": "Jesus' Blood Never Failed Me Yet",
+  "why": "Jesus' Blood Never Failed Me Yet is a 1971 composition by Gavin Bryars based on a loop of an unknown homeless man singing a brief improvised stanza. Rich harmonies, comprising string and brass, are gradually overlaid over the stanza. The piece was first recorded for use in a documentary which chronicles street life in and around Elephant and Castle and Waterloo, in London.",
+  "url": "https://en.wikipedia.org/wiki/Jesus'_Blood_Never_Failed_Me_Yet",
+  "quoted": true
+ },
+ "crossover": {
+  "field": "Product/UX",
+  "title": "The earcon",
+  "body": "An earcon is a brief, distinctive sound that represents a specific event or conveys other information. Earcons are a common feature of computer operating systems and applications, ranging from a simple beep to indicate an error, to the customizable sound schemes of modern operating systems that indicate startup, shutdown, and other events.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Earcon",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "20 new stories from 9 sources over the last 72 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 4 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "female:pressure has a new website, one that has grown with the collective",
+   "take": "female:pressure has grown -- intersecting with issues beyond just being female, for one, and expanding in its reach and projects. Their website has been a resource of incalculable impact, so this ground-up rebuild is absolutely newsworthy. Here's what's new, and some music, too.",
+   "source": "CDM",
+   "url": "https://cdm.link/femalepressure-has-a-new-website/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "1010music Bento multi-track sampler: new plugin SDK for custom effects",
+   "take": "1010music Bento is a portable, battery-powered creative multi-track sampler with granular and more: a new plugin SDK allows custom effects. Over the past few months, the world of digital music instruments has shifted dramatically. Access [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/1010music-bento-flagship-multi-track-granular-sampler-and-groovebox.html"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Free First Circuit Sampler, Synth & Sequencer Now Available For Mac & Windows",
+   "take": "First Circuit is a free eight-track sampler, drum synth and step sequencer inspired by hardware beatmaking workflows. Version 0.18.8 adds Windows support and a redesigned, resizable interface.… Read More Free First Circuit Sampler, Synth & Sequencer Now Available For Mac & Windows",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/07/free-first-circuit-sampler-synth-sequencer-now-available-for-mac-windows/",
+   "free": true
+  },
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "The Best Albums of 2026",
+   "take": "Here are the most crucial albums of the past 12 months. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/best-of-2026/the-best-albums-of-2026"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "PitchNet 1.0 adds polyphonic editing to the FREE pitch correction plugin",
+   "take": "With version 1.0, PitchNet expands its pitch correction capabilities with polyphonic editing, which lets you change individual notes within recorded chords. The open-source pitch editor from Session Loops is available both as a standalone application and a plugin for Windows, macOS, and Linux.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/07/pitchnet-polyphonic-pitch-correction/",
+   "free": true
+  },
+  {
+   "cat": "visual",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Immersive Master Pro 1.5.1.0 Adds 4K Visualizer Export And Fixes 3.1.2 IAMF Export",
+   "take": "Immersive Machines has today announced Immersive Master Pro 1.5.1.0, a recommended update to its macOS app for batch processing and managing Dolby Atmos and Eclipsa Audio files. It follows version 1.5, which added IAMF and Eclipsa Audio authoring.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/immersive-master-pro-1510-adds-4k-visualizer-export-and-fixes-312-iamf-export"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Why do we still use Leveling Amplifiers in the Recording Process?",
+   "take": "We check out the different types, formats, and applications of leveling amplifiers and how they are used in the recording process.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/leveling-amplifiers-studio/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Hedge Canopy Released in Early Access – Find Footage by Describing the Shot, Even on Disconnected Drives",
+   "take": "Hedge has just released Canopy, a new footage finder for macOS and Windows. You describe the shot you remember, and Canopy searches your analyzed footage across HDDs, SSDs, NAS storage and LucidLink, even when the drive in question sits unplugged on a shelf.",
+   "source": "CineD",
+   "url": "https://www.cined.com/hedge-canopy-released-in-early-access-find-footage-by-describing-the-shot-even-on-disconnected-drives/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "Circumscribing a New Universe: Jean-Michel Jarre’s Oxygene at 50",
+   "take": "Derek Walmsley looks beyond broadcast ubiquity, massive concerts and millions of units shifted, to reacquaint himself with wild, untameable electronic sounds A kitchen in an apartment is crammed with analogue synthesizers.",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/opinion-and-essays/anniversary/jean-michel-jarre-oxygene-review/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "1010music blackbox 2: compact sampler workstation: plugin SDK for custom effects",
+   "take": "1010music blackbox 2 is available now: the next generation of the compact sampler workstation with twice the power, new hardware, and more – new plugin SDK for custom effects. As you know, the new 1010music [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/1010music-blackbox-2-compact-sampler-workstation.html"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "SynthMaker Filament Is A Browser-Based Modular Synthesizer With Real Circuit Simulation",
+   "take": "SynthMaker Filament is a browser-playable modular synthesizer with circuit-simulated modules, a self-playing Kestrel case and guided lessons that explore its hardware-inspired design.… Read More SynthMaker Filament Is A Browser-Based Modular Synthesizer With Real Circuit Simulation",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/07/synthmaker-filament-is-a-browser-based-modular-synthesizer-with-real-circuit-simulation/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "The full SynthMaster 2 synth plugin is FREE for Windows, macOS, and iPad",
+   "take": "The full version of SynthMaster 2, KV331 Audio’s hybrid synthesizer plugin for Windows and macOS, is now available for free instead of $49. The offer ends on December 14.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/07/synthmaster-free-december-14/",
+   "free": true
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Looking After Your Hearing: Why Your Daily Exposure Matters More Than Peak Volume",
+   "take": "Hearing damage builds from your total exposure across the day, not just the loud moments. We set out a daily noise budget based on guidance from Genelec's Thomas Lund and LimitEar's Stephen Wheatley.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/looking-after-your-hearing-why-your-daily-exposure-matters-more-than-peak-volume"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "KV331 Audio SynthMaster 2 is FREE for a Week!",
+   "take": "KV331 Audio is giving away SynthMaster 2 for free for a week! Grab the powerful hybrid software synth for Mac, Windows and iOS as an early Xmas present!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/kv331-audio-synthmaster-2-deal/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Canon EOS R6 Mark III, EOS R6 V and EOS R50 V Firmware Updates – Card Recording Fix and DM-E10D Microphone Support",
+   "take": "Canon has released firmware 1.1.2 for the EOS R6 Mark III and the EOS R6 V, plus firmware 1.2.1 for the EOS R50 V. For the two full-frame cameras, the update fixes an issue where image recording to the card may not complete, and all three cameras get improved compatibility with Canon’s new DM-E10D…",
+   "source": "CineD",
+   "url": "https://www.cined.com/canon-eos-r6-mark-iii-r6-v-r50-v-firmware-update-card-recording-fix-dm-e10d-microphone/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Synthmaster 2: KV331 Audio’s flagship synth plugin is FREE (desktop/iOS) for one week",
+   "take": "Download the full version of Synthmaster 2 for FREE for one week only: KV331 Audio’s former flagship multi-engine Synthesizer plugin. Two years ago, KV331 Audio replaced its popular multi-engine Synthesizer plugin Synthmaster 2 with Synthmaster [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/synthmaster-2-kv331-audio-s-flagship-synth-plugin-is-free-desktop-ios-for-one-week.html",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Free Polyphonic Pitch Editor, PitchNet 1.0, Now Available",
+   "take": "Session Loops’ free, open-source PitchNet 1.0 edits individual notes in chords and ensembles, alongside vocal tuning tools, neural resynthesis and a classic DSP engine.… Read More Free Polyphonic Pitch Editor, PitchNet 1.0, Now Available",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "Tom Wolfe’s Synth Vault Advent offers FREE presets for Omnisphere, Pigments, and Diva",
+   "take": "I love Tom Wolfe’s patches, and I’d easily rate them among the best around, alongside Luftrum’s. The great news is that his Synth Vault Advent calendar is back for 2026, with a free synth preset every day until Christmas and three complete soundbanks coming on Christmas Day.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/06/tom-wolfesynth-vault-advent-2026/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "KORG SQ-1 mkII: Back in Black With New Functionality",
+   "take": "KORG’s workhorse hardware sequencer returns as SQ-1 mkII, bolstered with transpose, custom scales, USB-C connectivity and MIDI in.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/korg-sq-1-mkii-synth/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "IronGlass RED P Limited Edition Grows to Six Soviet Lenses – Jupiter-3 50mm T1.6, Helios-40 85mm T1.6 and Tair-11 135mm T2.9",
+   "take": "IronGlass has expanded its RED P Limited Edition from three to six rehoused Soviet primes. The new JUPITER-3 50mm T1.6, HELIOS-40 85mm T1.6 and TAIR-11 135mm T2.9 join the MIR-1 37mm, HELIOS-44 58mm and JUPITER-9 85mm, all built around early coated glass from the 1950s and 1960s and housed in the…",
+   "source": "CineD",
+   "url": "https://www.cined.com/ironglass-red-p-limited-edition-jupiter-3-helios-40-tair-11-six-soviet-lenses/"
+  }
+ ]
+}
