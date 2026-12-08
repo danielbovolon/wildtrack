@@ -1,0 +1,298 @@
+{
+ "key": "2026-12-08",
+ "label": "Tue 8 Dec 2026",
+ "range": "6 December – 8 December 2026",
+ "generated": "2026-12-08T17:50:48+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "photo",
+  "text": "Hohner Headquarters and Manufacturing Facility in Trossingen, Germany",
+  "note": "The headquarters and manufacturing facility of Hohner Musikinstrumente GmbH, located at Andreas-Koch-Straße 9 in Trossingen, Baden-Württemberg, Germany.",
+  "photo": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen%2C_Germany.jpg/1920px-Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen%2C_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen,_Germany.jpg",
+   "title": "Hohner Headquarters and Manufacturing Facility in Trossingen, Germany",
+   "alt": "The headquarters and manufacturing facility of Hohner Musikinstrumente GmbH, located at Andreas-Koch-Straße 9 in Trossingen, Baden-Württemberg, Germany.",
+   "credit": "ReyDelNorte27",
+   "licence": "CC BY-SA 4.0",
+   "category": "Accordions"
+  },
+  "quoted": true,
+  "source": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen,_Germany.jpg"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen%2C_Germany.jpg/1920px-Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen%2C_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen,_Germany.jpg",
+  "title": "Hohner Headquarters and Manufacturing Facility in Trossingen, Germany",
+  "alt": "The headquarters and manufacturing facility of Hohner Musikinstrumente GmbH, located at Andreas-Koch-Straße 9 in Trossingen, Baden-Württemberg, Germany.",
+  "credit": "ReyDelNorte27",
+  "licence": "CC BY-SA 4.0",
+  "category": "Accordions"
+ },
+ "poem": {
+  "title": "To a Blackbird and His Mate Who Died in the Spring",
+  "author": "Joyce Kilmer",
+  "lang": "English",
+  "text": "(For Kenton)\n\nAn iron hand has stilled the throats\nThat throbbed with loud and rhythmic glee\nAnd dammed the flood of silver notes\nThat drenched the world in melody.\nThe blosmy apple boughs are yearning\nFor their wild choristers' returning,\nBut no swift wings flash through the tree.\nYe that were glad and fleet and strong,\nShall Silence take you in her net?\nAnd shall Death quell that radiant song\nWhose echo thrills the meadow yet?\nBurst the frail web about you clinging\nAnd charm Death's cruel heart with singing\nTill with strange tears his eyes are wet.\nThe scented morning of the year\nIs old and stale now ye are gone.\nNo friendly songs the children hear\nAmong the bushes on the lawn.\nWhen babies wander out a-Maying\nWill ye, their bards, afar be straying?\nUnhymned by you, what is the dawn?\nNay, since ye loved ye cannot die.\nAbove the stars is set your nest.\nThrough Heaven's fields ye sing and fly\nAnd in the trees of Heaven rest.\nAnd little children in their dreaming\nShall see your soft black plumage gleaming\nAnd smile, by your clear music blest.",
+  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
+  "source": {
+   "label": "PoetryDB",
+   "url": "https://poetrydb.org/title/To%20a%20Blackbird%20and%20His%20Mate%20Who%20Died%20in%20the%20Spring/author,title,lines"
+  }
+ },
+ "listen": {
+  "artist": "Koji Kondo",
+  "work": "Super Mario Bros. theme",
+  "why": "The Super Mario Bros. theme song, officially known as the \"Ground Theme\" or \"Ground BGM\", is a musical theme originally heard in World 1-1, the first stage of the 1985 Nintendo Entertainment System (NES) video game Super Mario Bros. It was one of six themes composed for the game by Nintendo sound designer Koji Kondo, who found it to be the most difficult track to compose for it.",
+  "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._theme",
+  "quoted": true,
+  "year": "1985"
+ },
+ "crossover": {
+  "field": "Museum and exhibition design",
+  "title": "The audio tour",
+  "body": "An audio tour or audio guide provides a recorded spoken commentary, normally through a handheld device, to a visitor attraction such as a museum or an exhibition. They are also available for self-guided tours of outdoor locations, or as a part of an organised tour. It provides background, context, and information on the things being viewed. Audio guides are often in multilingual versions and can be made available in different ways.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Audio_tour",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "23 new stories from 10 sources over the last 48 hours, including A Sound Effect, Production Expert, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 5 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "sounddesign",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "24 great new sound effects libraries: Combat cloth, thriller sounds, rally cars, glittering chimes & more",
+   "take": "Explore 24 new sound effects libraries, including combat cloth foley, thriller sounds, rally cars in an Australian forest, a stereo plugin, and more",
+   "source": "A Sound Effect",
+   "url": "https://www.asoundeffect.com/24-new-sound-effects-libraries-combat-cloth-rally-cars/"
+  },
+  {
+   "cat": "nature",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+   "take": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements.",
+   "source": "ScienceDaily (acoustics)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "AudioDeluxe offers six FREE gift choices when you spend $10 or more",
+   "take": "I often find deals at AudioDeluxe that I don’t see in other plugin stores, so it’s definitely worth checking once in a while. This month, they are letting customers pick one of six free instruments and effects with any purchase of $10 or more, until December 31, 2026.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/08/audiodeluxe-gifts-december/",
+   "free": true
+  },
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Scotch Rolex, “崩れた記録 Kuzureta Kiroku”",
+   "take": "A dramatic departure for the typically irreverent producer, the album finds menace and majesty in its spartan arrangements. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/album-of-the-day/scotch-rolex-kuzureta-kiroku-review"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Drumboy Pro Firmware 1.10 Adds 10 Synth Engines & Expanded Routing",
+   "take": "Randomwaves Drumboy Pro firmware 1.10 adds ten sample-or-synth layers, five drum and five melodic engines, expanded routing, new effects and deeper sequencing to the open-source DIY drum machine.… Read More Drumboy Pro Firmware 1.10 Adds 10 Synth Engines & Expanded Routing",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/08/drumboy-pro-firmware-1-10-adds-10-synth-engines-expanded-routing/"
+  },
+  {
+   "cat": "space",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Kraxton Labs Session Architect Organises Music Multitracks And Post AAFs Into Mix-Ready Sessions",
+   "take": "Kraxton Labs has announced Session Architect, a macOS and Windows application that prepares sessions for mixing in both music and post-production. For music, it turns a folder of multitracks, stems, and MIDI into a sorted, named, and coloured session with the tempo map, meter, and key detected.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/kraxton-labs-session-architect-organises-music-multitracks-and-post-aafs-into-mix-ready-sessions-1"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Warsaw Wave Revolt: a Synthesizer plugin that is fast, easy, and flexible to patch",
+   "take": "Warsaw Wave Revolt is a new patchable Synthesizer plugin for macOS, Linux, and Windows with a focus on ease of use, speed, and flexibility I’ve lost count of how many new modular-style synthesizer plugins have [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/warsaw-wave-revolt-a-synthesizer-plugin-that-is-quick-easy-and-flexible-to-patch.html"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Bitwig Studio 6.2 Enters Public Beta!",
+   "take": "Now in public beta, Bitwig Studio 6.2 adds some powerful new features like Event Modulators, Stem Separation, ARA 2 support, and workflow improvements.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/bitwig-studio-6-studio/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Deity Sidus TC Sync 1.9 Released – Overlapping Audio Tracks, 6K and 8K XML Presets, and Improved Timecode Reading",
+   "take": "Deity Microphones has pushed out version 1.9 of Sidus TC Sync, its free desktop app that syncs your footage by timecode and builds the timeline before you even open DaVinci Resolve, Premiere Pro, or Final Cut Pro.",
+   "source": "CineD",
+   "url": "https://www.cined.com/deity-sidus-tc-sync-1-9-released-overlapping-audio-tracks-6k-and-8k-xml-presets-and-improved-timecode-reading/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Columnus Metallicus: The Best Heavy Metal of 2026",
+   "take": "From the rebirth of sludge and symphonic black metal to the post-Chat Pile surge in metallic noise rock, it’s been an excellent year for heavy music, says Kez Whelan, as he rounds up the scene’s 20 best LPs of 2026 Neurosis, photo by Bobby Cochran 2026 has been a very good year for metal, not just…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/tq-charts/columns-of-the-year/best-heavy-metal-albums-2026-review/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "BEAT Advent Calendar 2026 offers over €7,000 in music gear prizes",
+   "take": "Our friends at Beat magazine are back with the BEAT Advent Calendar 2026, offering over €7,000 in music gear prizes alongside free sound packs and discounts. All 24 doors are already open, so you can browse everything now.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/08/beat-advent-calendar-2026/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Other Notable Albums of 2026",
+   "take": "Our 2026 coverage continues with 20 more releases worthy of your time and attention. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/best-of-2026/other-notable-albums-of-2026"
+  },
+  {
+   "cat": "visual",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "FM-1 Multiverse 1.0 Brings 12 New Audiovisual Instruments To M-VAVE FM-1",
+   "take": "Matias Gay’s free FM-1 Multiverse 1.0 combines 12 audiovisual instruments into two selectable firmware packages for the M-VAVE FM-1, with individual sounds, visuals, controls and GPL-licensed source code.… Read More FM-1 Multiverse 1.0 Brings 12 New Audiovisual Instruments To M-VAVE FM-1",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/08/fm-1-multiverse-1-0-brings-12-new-audiovisual-instruments-to-m-vave-fm-1/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Sound Devices 8-Series v12 Firmware Records Fader And Pan Moves So Production Mixes Can Be Revised",
+   "take": "Sound Devices has released 8-Series v12.00, a major firmware update for its 833, 888 and Scorpio mixer-recorders, headlined by Mix Automation. With it enabled, every fader movement and pan adjustment made during a take is stored as automation data in the recorded WAV file.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/sound-devices-8-series-v12-firmware-records-fader-and-pan-moves-so-production-mixes-can-be-revised"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Behringer Mini Pops 7 is ready for pre-order (EU & US): clone of the Korg analog rhythm box",
+   "take": "Behringer Mini Pops 7 is ready for pre-order: the clone of the Korg analog rhythm box of the same name in the same RD-78 format. After Sweetwater opened pre-orders for the Behringer Mini Pops 7 [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/is-behringer-working-on-an-oxygene-korg-mini-pops-7-clone.html"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Roland n/vision: New Momo Müller Software Editor for the Wavetable Synth",
+   "take": "Momo Müller has released one of his popular software editors for the Roland n/vision. Control the wavetable synth from the comfort of your DAW!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/roland-n-vision-review-synth/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Various Artists – TELLUS: The Audio Cassette Magazine, Vol. 1",
+   "take": "Various Artists TELLUS: The Audio Cassette Magazine, Vol. 1 A compilation gathering short tracks from a tape cassette 'magazine' from early 80s Downtown New York provides an essential document of a vital scene, featuring tracks by Sonic Youth, Remko Scha, James Tenney and more TELLUS: The Audio…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/quietus-reviews/various-artists-tellus-the-audio-cassette-magazine-vol-1-review/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "Motorola Signature 27 Camera and Video Features – Sony LYTIA L910 With LOFIC, 8K Recording, 200MP Periscope",
+   "take": "Motorola’s new flagship phone, the Signature 27, comes with a camera system that is clearly pitched at people who shoot, not only scroll.",
+   "source": "CineD",
+   "url": "https://www.cined.com/motorola-signature-27-camera-and-video-features-sony-lytia-l910-with-lofic-8k-recording-200mp-periscope/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "MPC 3 Beats upgrades Akai’s FREE beat-making DAW to 16 tracks",
+   "take": "I like MPC 3 Beats as a free beat-making DAW, and it’s cool that Akai upgraded the free version to support more tracks. You can now use up to 16 tracks, combining audio and MIDI. The original MPC Beats allowed eight MIDI tracks and two stereo audio tracks.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/08/mpc-3-beats/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Blue Lantern Intros Five New Modules For Euro & Moog Format That You Can Try Before You Buy",
+   "take": "Blue Lantern Modules has five new digital modules, spanning ambient synthesis, drums, speech, wavetables and techno. Each runs its own firmware that you can preview in a free browser demo.… Read More Blue Lantern Intros Five New Modules For Euro & Moog Format That You Can Try Before You Buy",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/08/blue-lantern-intros-five-new-modules-for-euro-moog-format-that-you-can-try-before-you-buy/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "zplane PEEL STEMS 2.1 Adds Individual Outputs For Each Separated Stem",
+   "take": "zplane has today announced PEEL STEMS 2.1, a free update to its real-time stem separation plugin that adds a separate audio output for each stem. Drums, Bass, Vocals and Other can now be routed to their own channels in DAWs that support multi-output effect plugins.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/zplane-peel-stems-21-adds-individual-outputs-for-each-separated-stem"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Behringer Polivoks is ready for pre-order: clone of the vintage Soviet duophonic analog synth",
+   "take": "Behringer Polivoks, a clone of the vintage Soviet duophonic analog synth, made in collaboration with Vladimir Kuzmin (RIP), is now available for pre-order. At the end of October, Sonicstate spotted Behringer’s Polivoks clone/replica at Music [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/behringer-polivoks-new-duophonic-analog-synth-in-collaboration-with-vladimir-kuzmin.html"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Neve Elements: A Complete Recallable Analog Ecosystem",
+   "take": "The new Neve Elements and 8424E form a comprehensive recallable mixing system with a 24-channel console and 8-channel outboard processors.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/neve-elements-studio/"
+  }
+ ]
+}
