@@ -1,0 +1,301 @@
+{
+ "key": "2026-12-09",
+ "label": "Wed 9 Dec 2026",
+ "range": "7 December – 9 December 2026",
+ "generated": "2026-12-09T20:04:16+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "concept",
+  "text": "Plunderphonics",
+  "note": "Plunderphonics is a music genre in which tracks are constructed by sampling recognizable musical works. The term was coined by composer John Oswald in 1985 in his essay \"Plunderphonics, or Audio Piracy as a Compositional Prerogative\", and eventually explicitly defined in the liner notes of his Grayfolded album. Plunderphonics is a form of sound collage. Oswald has described it as a referential and self-conscious practice which interrogates notions of originality and identity.",
+  "quoted": true,
+  "source": {
+   "label": "Wikipedia: Plunderphonics",
+   "url": "https://en.wikipedia.org/wiki/Plunderphonics"
+  }
+ },
+ "photo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Australia_Aboriginal_Culture_012_%285475959315%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Australia_Aboriginal_Culture_012_(5475959315).jpg",
+  "title": "Australia Aboriginal Culture 012 (5475959315)",
+  "alt": "The didgeridoo - an amazing musical instrument ! To hear free samples go to: www.freesound.org/tagsViewSingle.php?id=1169",
+  "credit": "Steve Evans from Citizen of the World",
+  "licence": "CC BY 2.0",
+  "category": "Didgeridoos"
+ },
+ "poem": {
+  "title": "Sonnet XXXV: What Means the Mist",
+  "author": "Robinson",
+  "lang": "English",
+  "text": "What means the mist opaque that veils these eyes;\nWhy does yon threat'ning tempest shroud the day?\nWhy does thy altar, Venus, fade away,\nAnd on my breast the dews of horror rise?\nPhaon is false! be dim ye orient Skies;\nAnd let black Erebus succeed your ray;\nLet clashing thunders roll, and lightning play;\nPhaon is false! and hopeless Sappho dies!\n\"Farewell! my Lesbian love, you might have said,\"\nSuch sweet remembrance had some pity prov'd,\n\"Or coldly this, farewell, Oh! Lesbian maid!\"\nNo task severe, for one so fondly lov'd!\nThe gentle thought had sooth'd my wand'ring shade,\nFrom life's dark valley, and its thorns remov'd!",
+  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
+  "source": {
+   "label": "PoetryDB",
+   "url": "https://poetrydb.org/title/Sonnet%20XXXV%3A%20What%20Means%20the%20Mist/author,title,lines"
+  }
+ },
+ "listen": {
+  "artist": "Terry Riley",
+  "work": "In C",
+  "why": "In C is a composition by Terry Riley from 1964. It is one of the most successful works by an American composer and a seminal example of minimalism. The score directs any number of musicians to repeat a series of 53 melodic fragments in a guided improvisation.",
+  "url": "https://en.wikipedia.org/wiki/In_C",
+  "quoted": true,
+  "year": "1964"
+ },
+ "crossover": {
+  "field": "Data science",
+  "title": "Sonification",
+  "body": "Sonification is the use of non-speech audio to convey information or perceptualize data. Auditory perception has advantages in temporal, spatial, amplitude, and frequency resolution that open possibilities as an alternative or complement to visualization techniques.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sonification",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "24 new stories from 11 sources over the last 48 hours, including A Sound Effect, Production Expert, CDM, Synthtopia, Synth Anatomy and 6 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Take a meditative trip with Pooja B’s solo debut — and listen to her on diversity",
+   "take": "There's something to be said for music for cats and cats on synthesizers. You know those moments when a cat walks in front of your computer or appears in your lap? Nur Ich Kann Mich Selbst Retten can do that for your mind.",
+   "source": "CDM",
+   "url": "https://cdm.link/pooja-b-solo-debut/"
+  },
+  {
+   "cat": "nature",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+   "take": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating.",
+   "source": "ScienceDaily (acoustics)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm"
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Behind The Odyssey’s Epic Sound:",
+   "take": "Go behind The Odyssey's epic film sound, with Craig Henighan, Gary A. Rizzo and Willie Burton:",
+   "source": "A Sound Effect",
+   "url": "https://www.asoundeffect.com/the-odyssey-film-sound/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Erica Synths Bullfrog Mix: four-channel performance mixer with built-in FXs",
+   "take": "Erica Synths Bullfrog Mix, previewed at the Chicago Electronic Music Conference, is a new 4-channel performance mixer with built-in FX. In mid-April, Erica Synths first showcased the Bullfrog Mix, a beginner-friendly performance mixer in their [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/erica-synths-bullfrog-mix-4-channel-performance-mixer-with-built-in-fxs.html"
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "StemStation First Look: Automated Stem Prints For Pro Tools",
+   "take": "With the promise of batch stem printing for Pro Tools on macOS, StemStation lets engineers group, queue, and print stems automatically so they can spend more time doing anything but. Here we put StemStation to work on our tracks to check out its hands-free print perfection.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/stemstation-first-look-automated-stem-prints-for-pro-tools"
+  },
+  {
+   "cat": "space",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Geco Makes Building VCV Rack 2 Plugins Visual",
+   "take": "Geco is a standalone application for creating plugins for VCV Rack 2, designed to make module development more accessible, while also speeding up routine work for experienced developers.… Read More Geco Makes Building VCV Rack 2 Plugins Visual",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/09/geco-makes-building-vcv-rack-2-plugins-visual/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "PENPALS, “PENP4LS”",
+   "take": "Dope bars, steady beats, kickback vibes: The New York hip-hop mainstays never miss. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/album-of-the-day/penpals-penp4ls-review"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Sound Dust’s naive Test Drive is a FREE tape-layered instrument for Kontakt",
+   "take": "naive Test Drive lets you play through layers of worn-out tape recordings with your keyboard’s velocity, and Sound Dust offers it as a free Kontakt instrument. Unfortunately, the free Kontakt Player will only run it in demo mode, so the full version of Kontakt 6 is necessary for this one.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/09/sound-dusts-naive-test-drive/",
+   "free": true
+  },
+  {
+   "cat": "sounddesign",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "What AI Debate? ‘Cliff Booth’ Brings the 1970s Back to Life with Old-School, Analog Sound Design",
+   "take": "David Fincher's longtime sound designer Ren Klyce talks about his handmade approach to the sonic landscape of \"The Further Mis-Adventures of Cliff Booth.\"",
+   "source": "IndieWire (craft)",
+   "url": "https://www.indiewire.com/features/craft/cliff-booth-sound-designer-ren-klyce-analog-approach-1970s-1235234204/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Forgotten Studio Effects That Deserve a Comeback",
+   "take": "We explore a selection of archaic, long-forgotten studio effects and discuss what makes them unique and how to recreate the sound affordably.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/forgotten-studio-effects/"
+  },
+  {
+   "cat": "stage",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Prime Cuts: Terry Butcher’s Favourite Albums",
+   "take": "From sharing a stage with Iron Maiden to hanging out with Steve Harley at Newmarket Races, the former hardman England captain takes Jeremy Allen through his life in music Photo via Alamy One-time England skipper Terry Butcher retired as a player in 1993, though Jurgen Klopp’s promise of “heavy…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/interviews/bakers-dozen/terry-butcher-music-interview-favourite-albums-interview/"
+  },
+  {
+   "cat": "sounddesign",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "18 great new sound effects libraries: Cozy gardening, South Sudan, sci-fi gongs, a Ford Mustang, & more",
+   "take": "Explore 18 new sound effects libraries, including South Sudan ambiences, sci-fi gongs, a Ford Mustang, sewing machines, cozy gardening, and more.",
+   "source": "A Sound Effect",
+   "url": "https://www.asoundeffect.com/18-new-sound-effects-libraries-south-sudan-sci-fi-gongs/"
+  },
+  {
+   "cat": "radio",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+   "take": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos.",
+   "source": "ScienceDaily (acoustics)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "MeldaProduction Version 18 Adds MReverbDesigner, MResonanceKiller And CLAP Support Across Its Plugins",
+   "take": "MeldaProduction has announced Version 18 of its entire plugin range, a free update for every MeldaProduction user, including those with only the free MFreeFXBundle.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/meldaproduction-version-18-adds-mreverbdesigner-mresonancekiller-and-clap-support-across-its-plugins"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Open-Field Adds Custom Features To Teenage Engineering OP-1 Field",
+   "take": "The open-field project adds a loader and community feature packs to Teenage Engineering's OP-1 Field, expanding tape tracks, effects, LFOs and sidechain options.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/09/open-field-custom-feature-packs-teenage-engineering-op-1-field/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Behringer BMX, the hybrid sampling drum machine is available now worldwide: again in Europe",
+   "take": "Behringer BMX is a hybrid sampling drum machine based on the legendary Oberheim DMX from 1980: it’s available now. In February, Behringer released the BMX. Thomann received the first batch in April, and it sold [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/behringer-bmx-a-hybrid-sampling-drum-machine-with-cloned-oberheim-dmx-core.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "ToneGrid packs NAM captures, pedals, and VST3 hosting into a FREE guitar rig",
+   "take": "ToneGrid lets you build a guitar rig from NAM amp captures, pedals, cabinets, and rack effects, or even bring in an external VST3 amp. It’s a free guitar app for Windows, macOS, and Linux, plus plugin versions for your DAW.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "VANIX at the Disco – Sounds and Presets",
+   "take": "Isla Electronics' VANIX is a love letter to the Yamaha AN1x and the early days of virtual analogue hardware. Thankfully, there are still plenty of sounds for it!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/vanix-at-the-disco-sounds-presets-synths/"
+  },
+  {
+   "cat": "space",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Abstract Concrete – Guilty Buildings",
+   "take": "Abstract Concrete Guilty Buildings Whether lurking in the hedgerows or wandering the streets with Iain Sinclair, Charles Hayward and co. are making strange and often beautiful music Guilty Buildings by Abstract Concrete Abstract Concrete’s Guilty Buildings is a curious beast.",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/quietus-reviews/abstract-concrete-guilty-buildings-review/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "The ‘Obsession’ Sound Team Played with Negative Space to Avoid Horror Movie Clichés",
+   "take": "Sound supervisor David Kitchens and supervising sound editor and re-recording mixer Ben Zarai tell IndieWire how they crafted the film's most frightening — and funny — moments.",
+   "source": "IndieWire (craft)",
+   "url": "https://www.indiewire.com/features/craft/obsession-sound-design-david-kitchens-ben-zarai-interview-1235234163/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "EDL2PTX: Free EDL to PTX Converter for Post Audio 2026",
+   "take": "With the free EDL2PTX tool, you can drop in an EDL and get a .ptx session file that you can open straight in Pro Tools. Or go the other way: drop in a .ptx session file and get an EDL back. We have the details.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/edl2ptx-free-edl-to-pro-tools-converter",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "LIVEnPERF Firmware Brings Live-Performance Features To M-VAVE FM-1 & SMK-37",
+   "take": "Developer Jimmhy Araya’s free, open-source LIVEnPERF 0.7 beta adds setlists, performance controls and MIDI integration for stage use on the M-VAVE FM-1 and SMK-37 keyboards.… Read More LIVEnPERF Firmware Brings Live-Performance Features To M-VAVE FM-1 & SMK-37",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/09/livenperf-firmware-brings-live-performance-features-to-m-vave-fm-1-smk-37/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Roland FANTOM-0 synth workstations: firmware 1.5 brings new features",
+   "take": "Roland FANTOM-0 are synth workstations based on a stripped-down feature set of their flagship FANTOM models: firmware 1.5 brings new features. In 2022, Roland released the FANTOM-0 series, a stripped-down version of their flagship FANTOM [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/roland-fantom-0-the-mighty-fantom-engine-in-a-portable-budget-format.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Sinevibes turns wind turbulence into a FREE effect with Drift v3",
+   "take": "Pitch wobble, filters, and stereo movement all become a part of a single chaotic system in Drift v3, Sinevibes’ newly released free modulation effect for macOS, Windows, and Linux. The developer calls Drift v3 a wind turbulence simulator, so I was expecting something that produces whoosh sounds.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/09/sinevibes-drift-free/",
+   "free": true
+  }
+ ]
+}
