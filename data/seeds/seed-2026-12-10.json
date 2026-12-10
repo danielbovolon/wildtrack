@@ -1,0 +1,282 @@
+{
+ "key": "2026-12-10",
+ "label": "Thu 10 Dec 2026",
+ "range": "8 December – 10 December 2026",
+ "generated": "2026-12-10T21:58:45+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "word",
+  "text": "gazouillis",
+  "lang": "French",
+  "note": "French noun. Wiktionary gives: (1) chirping of birds, tweeting (2) tweet",
+  "quoted": true,
+  "source": {
+   "label": "Wiktionary: gazouillis",
+   "url": "https://en.wiktionary.org/wiki/gazouillis#French"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/28._August_2011_an_der_Kirche_in_Eckweiler._Viel_bestaunt_wurde_die_uralte_Walzendrehorgel%2C_die_mit_einer_Bronzemedaille_der_zweiten_Weltausstellung_1867_auf_dem_Champ_de_Mars_in_Paris_ausgezeichnet_wurde_-_panoramio.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:28._August_2011_an_der_Kirche_in_Eckweiler._Viel_bestaunt_wurde_die_uralte_Walzendrehorgel,_die_mit_einer_Bronzemedaille_der_zweiten_Weltausstellung_1867_auf_dem_Champ_de_Mars_in_Paris_ausgezeichnet_wurde_-_panoramio.jpg",
+  "title": "28. August 2011 an der Kirche in Eckweiler. Viel bestaunt wurde die uralte Walzendrehorgel, die mit einer Bronzemedaille",
+  "alt": "28. August 2011 an der Kirche in Eckweiler.",
+  "credit": "giggel",
+  "licence": "CC BY 3.0",
+  "category": "Barrel organs"
+ },
+ "poem": {
+  "title": "Home",
+  "author": "Anne Bronte",
+  "lang": "English",
+  "text": "How brightly glistening in the sun\nThe woodland ivy plays!\nWhile yonder beeches from their barks\nReflect his silver rays.\nThat sun surveys a lovely scene\nFrom softly smiling skies;\nAnd wildly through unnumbered trees\nThe wind of winter sighs:\n\nNow loud, it thunders o'er my head,\nAnd now in distance dies.\nBut give me back my barren hills\nWhere colder breezes rise;\n\nWhere scarce the scattered, stunted trees\nCan yield an answering swell,\nBut where a wilderness of heath\nReturns the sound as well.\n\nFor yonder garden, fair and wide,\nWith groves of evergreen,\nLong winding walks, and borders trim,\nAnd velvet lawns between;\n\nRestore to me that little spot,\nWith grey walls compassed round,\nWhere knotted grass neglected lies,\nAnd weeds usurp the ground.\n\nThough all around this mansion high\nInvites the foot to roam,\nAnd though its halls are fair within --\nOh, give me back my HOME!",
+  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
+  "source": {
+   "label": "PoetryDB",
+   "url": "https://poetrydb.org/title/Home/author,title,lines"
+  }
+ },
+ "listen": {
+  "artist": "Edgard Varèse",
+  "work": "Ionisation",
+  "why": "Ionisation (1929–1931) is a musical composition by Edgard Varèse written for thirteen percussionists. It was among the first concert hall compositions for percussion ensemble alone, although Alexander Tcherepnin had composed an entire movement for percussion alone in his Symphony No. 1 from 1927.",
+  "url": "https://en.wikipedia.org/wiki/Ionisation_(Var%C3%A8se)",
+  "quoted": true
+ },
+ "crossover": {
+  "field": "Film editing",
+  "title": "The Kuleshov effect",
+  "body": "The Kuleshov effect is a film editing (montage) effect demonstrated by Russian filmmaker Lev Kuleshov in the 1910s and 1920s. It is a cognitive phenomenon by which viewers derive more meaning from the interaction of two sequential shots than from a single shot in isolation. Prior to the 1960s, the phenomenon was sometimes known as the Pudovkin effect and the Mozzhukhin experiment.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kuleshov_effect",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "22 new stories from 10 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 5 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "stage",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Remembering La Monte Young – Drone, Repetition, and Inner Being",
+   "take": "La Monte Young's death this week marks the loss of a musical imagination that moved so many in our wider music community, including students, collaborators, and friends. At any age, those people leave a void. Our hearts go out to you. Here's a remembrance to add to the many heartfelt memorials.",
+   "source": "CDM",
+   "url": "https://cdm.link/remembering-la-monte-young/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Waldorf Blofeld Gets Final Orange Edition As Production Ends",
+   "take": "Waldorf is ending Blofeld production with a limited orange edition of 600 desktop and keyboard instruments, featuring an inverted display and the Desktop model’s included Sample License.… Read More Waldorf Blofeld Gets Final Orange Edition As Production Ends",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/10/waldorf-blofeld-gets-final-orange-edition-as-production-ends/"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "NUGEN VisLM 3: Stems Mode, LDR and QC Reports Explained",
+   "take": "NUGEN Audio recently released VisLM 3, a major update to their highly popular loudness meter. VisLM 3 gains a number of new features including stem monitoring within a single instance of the plugin, channel support up to 9.1.6, Loudness to Dialog Ratio measurement, timestamped notes,QC report…",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/nugen-vislm-3-stems-mode-ldr-and-qc-reports-explained"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Drizzlet Hygrostat: create your own custom Beads texture synth module in your browser",
+   "take": "Drizzlet Hygrostat is a new web-based editor that lets you create a custom Mutable Instruments Beads texture synth right in your browser. This summer, Rubato Audio released Plaits Palette, a web-based editor that lets you [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/drizzlet-hygrostat-create-your-own-custom-beads-texture-synth-module-in-your-browser.html"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "DAWJunkie releases DSS-130SE, a FREE Yamaha PSS-130-inspired synth plugin",
+   "take": "From developer DAWJunkie comes DSS-130SE, a free Yamaha PSS-130-inspired synth plugin. It’s always nice when DAWJunkie drops a new release. Whether it’s Super Duper Basses, Jack Johnsynth, or Drumbo Jr, a DAWJunkie plugin is always fun, hassle-free, and ready to use right away.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/",
+   "free": true
+  },
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Shane Butler, “Heavy Debt”",
+   "take": "On his first solo outing, the ex-Quilt member adds ambient minimalism and meditative drones to his swirling folk-rock and psychedelia. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/album-of-the-day/shane-butler-heavy-debt-review"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Plugins for Software Synths: Supercharge Your Synth Plugins",
+   "take": "We explore a selection of plugins for software synths that can turn even basic stock synth plugins into sound creation powerhouses in your DAW.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/plugins-for-software-synths-studio/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "The ‘Disclosure Day’ Crafts Team Breaks Down Steven Spielberg’s Ending, from Alien Found Footage to a Newsroom Close Encounter",
+   "take": "Cinematographer Janusz Kaminski, visual effects supervisor Matt Butler, sound editor Andy Nelson, editor Sarah Broshar, and supervising sound editor, sound designer, and re-recording mixer Gary Rydstrom talk about crafting the revelatory final sequence of Spielberg's latest foray into the world of…",
+   "source": "IndieWire (craft)",
+   "url": "https://www.indiewire.com/features/craft/disclosure-day-team-breaks-down-ending-scene-vfx-1235234652/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Sony FX3 & FX6 Get Open Gate Via Hack | Nikon Z70 With 8K RAW | Camera Shipments to China Halve – Focus Check ep146",
+   "take": "Sony still doesn’t offer open gate on the FX3 – so the community did it themselves. Arcane Lantern, a hack that patches settings in the camera’s memory instead of flashing firmware, now unlocks 3:2 full-sensor recording on the a7 IV, FX3, FX30 and FX6, and a 5.7K mode at 24p on the a7 IV at up to…",
+   "source": "CineD",
+   "url": "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146/"
+  },
+  {
+   "cat": "radio",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Low Culture Podcast: 2026 in Review",
+   "take": "In this month’s Subscriber podcast, John and Luke look back over the past year in our favourite releases, artists and gigs In the final Low Culture Podcast of 2026, Luke and John cast their ears back over the music that has thrilled us during the past year.",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/subscriber-area/low-culture-podcast/low-culture-podcast-2026-in-review/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Otherworldly undulating winds in Sinevibes Drift plug-in — free",
+   "take": "The winds of the Lorenz attractors are blowing again. Drift is a gorgeous, evolving wind turbulence simulator made into a fine-tuned audio effect. And Sinevibes is giving it away for free on macOS, Windows, and Linux.",
+   "source": "CDM",
+   "url": "https://cdm.link/sinevibes-drift-plug-in-free/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Behringer MINI POPS 7 Brings Classic Oxygène Drum Machine Back",
+   "take": "Behringer’s MINI POPS 7 recreates the classic Korg rhythm machine with 13 analog drum voices, a 16-step sequencer, 32 patterns, nine independent outputs and built-in distortion.… Read More Behringer MINI POPS 7 Brings Classic Oxygène Drum Machine Back",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/10/behringer-mini-pops-7-brings-classic-oxygene-drum-machine-back/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "NoiseWorks VoiceAssist 2.0 Adds Editable Module Lanes And A Faster Clean",
+   "take": "NoiseWorks Audio has today announced VoiceAssist 2.0, the second major version of its vocal and dialogue editing plugin. The update is aimed at editors cleaning up voice recordings against the clock.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/noiseworks-voiceassist-20-adds-editable-module-lanes-and-a-faster-clean"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Waldorf Blofeld Orange: the final edition of a modern classic Synthesizer",
+   "take": "Blofeld Orange: Waldorf bids farewell to its digital Synthesizer—a modern classic—with a final edition for the desktop and keyboard versions. The 2000s were a decade in which virtual analog synthesizers were a major topic. Notable [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/waldorf-blofeld-orange-the-final-edition-of-a-modern-classic-synthesizer.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Keyspike is a FREE multiband drum gate and envelope shaper for Windows and macOS",
+   "take": "Keyspike, Kohina Audio’s first plugin, is a free multiband envelope shaper and gate for Windows and macOS that lets you draw how each part of a drum hit opens and fades away. To get it, select €0 on the product page and enter your email address.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "An Affordable Tube Synthesizer?! Plus Moog Trivia Cards, More: Synth Journal",
+   "take": "Eternal Engine’s Apparatus Mini may be the most affordable boutique tube synthesizer ever. That and much more in this week’s Synth Journal.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/an-affordable-tube-synthesizer-synth-journal/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "The ‘Michael’ Sound Mixer’s Months of Research Culminated in a Box of Microphones — Watch",
+   "take": "At IndieWire's Craft Roudntables, Ed Novick broke down his committed approach to ensuring period accurate audio.",
+   "source": "IndieWire (craft)",
+   "url": "https://www.indiewire.com/features/craft/michael-sound-mixer-craft-roundtables-1235234953/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Sound Pro Academy Releases BETTER, A Free One-Knob Mix Processor",
+   "take": "Sound Pro Academy’s BETTER is a free one-knob audio processor that dynamically rebalances mixes across 40 frequency bands, with VST3 and AU versions for Mac and Windows.… Read More Sound Pro Academy Releases BETTER, A Free One-Knob Mix Processor",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/10/sound-pro-academy-releases-better-a-free-one-knob-mix-processor/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Audiomodern Filterstep 2: free rhythmic filter plugin evolves into a multi-FX",
+   "take": "Audiomodern Filterstep 2 is the successor to its free rhythmic filter plugin (Mac, Windows, iOS), evolving into a deeper multi-FX processor. Update: Audiomodern Filterstep 2 is also now available for iPadOS on the Apple App [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/audiomodern-filterstep-2-0-free-rhythmic-filter-plugin-evolves-into-a-multi-fx.html",
+   "free": true
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "KRK Mesh Brings Wireless Grouping And EQ To V Series Five Monitors, But Not Measured Room Correction",
+   "take": "KRK has today announced it will spotlight KRK Mesh and the KRK Control app at the 2027 NAMM Show, on booth 14313. The patent-pending wireless platform launched in August with the V Series Five studio monitors.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/krk-mesh-brings-wireless-grouping-and-eq-to-v-series-five-monitors-but-not-measured-room-correction"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Instrument X gets four new solo strings in Dreamtonics’ $249 collection",
+   "take": "Dreamtonics is launching Orchestral Strings Collection 2, a set of four new solo string instruments for its Instrument X platform. The new collection includes Violin 2, Violin 3, Viola 2, and Cello 2, along with the Instrument X editor.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/10/instrument-x-gets-four-new-solo-strings-in-dreamtonics-249-collection/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "beyerdynamic DT-265 Thomann Edition: Affordable Over-Ear Headphones for Any Application",
+   "take": "The beyerdynamic DT-265 is a special budget-friendly version of the DT-270 headphones created exclusively for Thomann customers, and it's now in stock.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/beyerdynamic-dt-265-thomann-edition-studio/"
+  }
+ ]
+}
