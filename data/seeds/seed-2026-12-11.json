@@ -1,0 +1,290 @@
+{
+ "key": "2026-12-11",
+ "label": "Fri 11 Dec 2026",
+ "range": "9 December – 11 December 2026",
+ "generated": "2026-12-11T23:04:19+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "photo",
+  "text": "Antique phonographs exhibit, New Orleans October 2016 - 21",
+  "note": "Antique phonographs exhibit, New Orleans October 2016",
+  "photo": {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Antique_phonographs_exhibit%2C_New_Orleans_October_2016_-_21.jpg/1920px-Antique_phonographs_exhibit%2C_New_Orleans_October_2016_-_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Antique_phonographs_exhibit,_New_Orleans_October_2016_-_21.jpg",
+   "title": "Antique phonographs exhibit, New Orleans October 2016 - 21",
+   "alt": "Antique phonographs exhibit, New Orleans October 2016",
+   "credit": "Infrogmation",
+   "licence": "CC BY-SA 4.0",
+   "category": "Phonographs"
+  },
+  "quoted": true,
+  "source": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Antique_phonographs_exhibit,_New_Orleans_October_2016_-_21.jpg"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Antique_phonographs_exhibit%2C_New_Orleans_October_2016_-_21.jpg/1920px-Antique_phonographs_exhibit%2C_New_Orleans_October_2016_-_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Antique_phonographs_exhibit,_New_Orleans_October_2016_-_21.jpg",
+  "title": "Antique phonographs exhibit, New Orleans October 2016 - 21",
+  "alt": "Antique phonographs exhibit, New Orleans October 2016",
+  "credit": "Infrogmation",
+  "licence": "CC BY-SA 4.0",
+  "category": "Phonographs"
+ },
+ "poem": {
+  "title": "Love Cannot Die",
+  "author": "John Clare",
+  "lang": "English",
+  "text": "In crime and enmity they lie\nWho sin and tell us love can die,\nWho say to us in slander's breath\nThat love belongs to sin and death.\nFrom heaven it came on angel's wing\nTo bloom on earth, eternal spring;\nIn falsehood's enmity they lie\nWho sin and tell us love can die.\n\nTwas born upon an angel's breast.\nThe softest dreams, the sweetest rest,\nThe brightest sun, the bluest sky,\nAre love's own home and canopy.\nThe thought that cheers this heart of mine\nIs that of love; love so divine\nThey sin who say in slander's breath\nThat love belongs to sin and death.\n\nThe sweetest voice that lips contain,\nThe sweetest thought that leaves the brain,\nThe sweetest feeling of the heart--\nThere's pleasure in its very smart.\nThe scent of rose and cinnamon\nIs not like love remembered on;\nIn falsehood's enmity they lie\nWho sin and tell us love can die.",
+  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
+  "source": {
+   "label": "PoetryDB",
+   "url": "https://poetrydb.org/title/Love%20Cannot%20Die/author,title,lines"
+  }
+ },
+ "listen": {
+  "artist": "Karlheinz Stockhausen",
+  "work": "Hymnen",
+  "why": "Hymnen is an electronic and concrete work, with optional live performers, by Karlheinz Stockhausen, composed in 1966–67, and elaborated in 1969. In the composer's catalog of works, it is No. 22.",
+  "url": "https://en.wikipedia.org/wiki/Hymnen",
+  "quoted": true
+ },
+ "crossover": {
+  "field": "Museum and exhibition design",
+  "title": "Hornbostel–Sachs classification",
+  "body": "Hornbostel–Sachs or Sachs–Hornbostel is a system of musical instrument classification devised by Erich Moritz von Hornbostel and Curt Sachs. This system was first published in the Zeitschrift für Ethnologie in 1914. An English translation was published in the Galpin Society Journal in 1961, which is the most widely used system for classifying musical instruments by ethnomusicologists and organologists. The system was updated in 2011 as part of the work of the Musical Instrument Museums Online (MIMO) Project.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "22 new stories from 9 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 4 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "stage",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Unexpected joys of Euclidean rhythms and Pam’s Pro Workout, with Dots",
+   "take": "It's not always about the new hardware or the new plug-in or even the latest firmware update. It's also about finding techniques we can use to play. UK-based duo Dots have been creating some fascinating musical ideas with Euclidean rhythms -- call it a Pamela's Pro Workout technique master class.",
+   "source": "CDM",
+   "url": "https://cdm.link/dots-do-rhythms-with-pam/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "AudioThing Patchyard packs 15 years of DSP experience in a modular synth",
+   "take": "AudioThing Patchyard is a new modular Synthesizer for macOS, Linux, Windows, and iPadOS, featuring over 100 modules built on 15 years of DSP experience. Over the last few months, an almost absurd number of new modular [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/audiothing-patchyard-packs-15-years-of-dsp-experience-in-a-modular-synth.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Best Free Plugins of 2026: vote and win IK Multimedia iLoud Micro Monitor 2",
+   "take": "With December here, it’s time to look back at the best free plugins of 2026. I’ve gathered my picks below, and it’s time for you to decide which ones were your favorites. 2026 has been the busiest year for free plugins that I can remember.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/11/best-free-plugins-of-2026/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Big Rip Audio Launches The Big Rip, A Neural Time And Pitch AudioSuite Plugin For Pro Tools",
+   "take": "Big Rip Audio has announced The Big Rip, a neural time-stretch and pitch-shift AudioSuite plugin for Pro Tools on Apple silicon. It has four engines, each tuned for different material: Dialogue, Music, FX and Ambience.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/big-rip-audio-launches-the-big-rip-a-neural-time-and-pitch-audiosuite-plugin-for-pro-tools"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Free JP8k Browser Synth Takes Inspiration From Roland JP-8000",
+   "take": "Retrosynth’s free JP8k is a browser-based synthesizer inspired by the Roland JP-8000. It can be installed as a web app or downloaded as an HTML file for offline use, with an interface designed for multitouch screens.… Read More Free JP8k Browser Synth Takes Inspiration From Roland JP-8000",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/11/free-jp8k-browser-synth-takes-inspiration-from-roland-jp-8000/",
+   "free": true
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Justice, “Grand Theft Auto VI: Original Score”",
+   "take": "The GTA VI score’s most exciting moments find the French duo on the outer edges of their stylistic comfort zone. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Best New Synth Gifts Under $200",
+   "take": "Looking for an affordable but fun present for a loved one (or yourself)? These are the best new synth gifts - and all for under 200 bucks.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-new-synth-gifts-synth/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Filmstro PRO for Mac Released – Adaptive Music with Keyframes in a Native Desktop App",
+   "take": "Filmstro has released a native Mac app for its adaptive music library. You shape each track with Momentum, Depth and Power keyframes, in sync with your picture. Here is what it does, what it costs, and a 20% code for CineD readers.",
+   "source": "CineD",
+   "url": "https://www.cined.com/filmstro-pro-for-mac-desktop-app/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Tom Mudd – Cord Collisions",
+   "take": "Tom Mudd Cord Collisions The British computer music wizard recreates the guitar from scratch – as software PP-19: Cord Collisions by Tom Mudd A throughline in much of the AI slop I’ve encountered over the past few years is an obsession amongst evangelists over its perceived resemblance to ‘the real…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/quietus-reviews/tom-mudd-cord-collisions/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "LUME is a FREE visualizer for whatever your computer is playing",
+   "take": "Looking at LUME, I can’t help but remember my teenage years, back when Windows Media Player was still a thing. Imaginando’s new free visualizer brings that idea to whatever music your Mac or PC is playing.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/11/imaginando-lume/",
+   "free": true
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "LANDR Opens Fair Trade AI Licensing To Artists Distributed Elsewhere, With A $10 Advance Per Track",
+   "take": "LANDR has launched Fair Trade AI Access, which opens its opt-in AI licensing programme to independent artists whose music is distributed by other services.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/landr-opens-fair-trade-ai-licensing-to-artists-distributed-elsewhere-with-a-10-advance-per-track"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Free Ableton Instruments Capture The Sound Of The Rare Reverbophone",
+   "take": "Mike Longo of Expanding Sound has created two free Ableton Live instruments from recordings of a Reverbophone, a movable plate-reverb microphone that captures room sound with microphones mounted on its vibrating plate.… Read More Free Ableton Instruments Capture The Sound Of The Rare Reverbophone",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/11/free-ableton-instruments-capture-the-sound-of-the-rare-reverbophone/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "CRUX: a flagship multi-engine Synthesizer for iOS and macOS",
+   "take": "CRUX by Marek Dendes is a new flagship multi-engine synthesizer for iOS and macOS, with multiple synthesis engines, multi-samples, and more. Currently, the App Store review process feels like a lottery: an app can take [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/crux-a-flagship-multi-engine-synthesizer-for-ios-and-macos.html"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Marmite Guitars: 5 Fugly Guitars That Are Actually Good",
+   "take": "Marmite guitars: you either love them or you hate them. Here are 5 examples that look horrific, but offer rewardable playing characteristics.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/marmite-guitars-5-fugly-that-are-actually-good/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "YouTube Takes a Stand Against AI-Generated Music – No Subscription Payouts, Singing Voice Detection and AI Labels",
+   "take": "YouTube has become the latest platform to take a stand against AI-generated music. Fully AI-generated tracks no longer earn money from music subscriptions on YouTube, a new tool scans the platform for AI clones of participating artists’ singing voices, and recommendations now favor music made by…",
+   "source": "CineD",
+   "url": "https://www.cined.com/youtube-takes-a-stand-against-ai-generated-music-no-subscription-payouts-singing-voice-detection-and-ai-labels/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Rockfort! The Best French Music of 2026",
+   "take": "David McKenna wraps up 2026 in French records by examining the links between music and a year of protest and political tumult, and selects his 20 favourite albums Cocanha, photo by Amic Bedel 2026 has once again been a superlative year for French music, but it’s also been a tumultuous one.",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/tq-charts/columns-of-the-year/best-french-music-experimental-2026-review/"
+  },
+  {
+   "cat": "radio",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Echoes Celebrates 50 Years Of Jean-Michel Jarre’s Oxygène With New Documentary",
+   "take": "A new Echoes podcast documentary marks 50 years of Jean-Michel Jarre’s Oxygène, drawing on decades of interviews with Jarre and reflections from Suzanne Ciani, Steve Roach, Moby and other electronic musicians.… Read More Echoes Celebrates 50 Years Of Jean-Michel Jarre’s Oxygène With New Documentary",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/11/echoes-jean-michel-jarre-oxygene-50th-documentary/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "The Crow Hill Company releases Bell Drifts, a FREE Christmas-inspired addition to Vaults",
+   "take": "The Crow Hill Company has released Bell Drifts, a free Christmas-inspired addition to Vaults. The Vaults series has been around for a while now, and we have a fairly good idea of what to expect from any new release.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/",
+   "free": true
+  },
+  {
+   "cat": "space",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Laboratory Ø Carousel: a digital round-robin polysynth",
+   "take": "Laboratory Ø Carousel is an upcoming digital polyphonic Synthesizer built around a round-robin voice architecture. The round-robin concept is well known in the sample library world, such as Kontakt releases. For developers, it’s a simple [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/laboratory-o-carousel-a-digital-round-robin-polysynth.html"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Want To Save Money In Your Studio? Read This",
+   "take": "How Production Expert used Claude to replace small business subscriptions and save £400 a month. Check which of your recurring charges you could cancel too.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/want-to-save-money-in-your-studio-read-this"
+  },
+  {
+   "cat": "sounddesign",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Creating Drones: Atmospheric Sound Design",
+   "take": "We discuss creating drones and explore some interesting and exciting tools specifically designed for a more immersive approach to sound creation.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/creating-drones-synth/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Bruce Gilbert – London Orbital",
+   "take": "Bruce Gilbert London Orbital The Wire co-founder's soundtrack to Chris Petit's psychogeographical film from 2002 feels eerily prescient of our own boring future London Orbital by Bruce Gilbert Anyone who has been eagerly awaiting the release of Bruce Gilbert’s soundtrack to Chris Petit 2002’s film…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/quietus-reviews/bruce-gilbert-london-orbital-review/"
+  }
+ ]
+}
