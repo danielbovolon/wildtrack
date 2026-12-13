@@ -1,0 +1,149 @@
+{
+ "key": "2026-12-13",
+ "label": "Sun 13 Dec 2026",
+ "range": "11 December – 13 December 2026",
+ "generated": "2026-12-13T21:01:29+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "word",
+  "text": "cigolio",
+  "lang": "Italian",
+  "note": "Italian noun. Wiktionary gives: (1) creaking , squeaking (2) chatter",
+  "quoted": true,
+  "source": {
+   "label": "Wiktionary: cigolio",
+   "url": "https://en.wiktionary.org/wiki/cigolio#Italian"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Brno%2C_Invex%2C_repro.JPG/1920px-Brno%2C_Invex%2C_repro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Brno,_Invex,_repro.JPG",
+  "title": "Brno, Invex, repro",
+  "alt": "Brno, Invex exhibition - Výstava Invex v Brně",
+  "credit": "I would appreciate being notified if you use my work outside Wikimedia. More of my work can be found in my personal gall",
+  "licence": "CC BY-SA 3.0",
+  "category": "Loudspeakers"
+ },
+ "poem": {
+  "title": "Children",
+  "author": "Henry Wadsworth Longfellow",
+  "lang": "English",
+  "text": "Come to me, O ye children!\nFor I hear you at your play,\nAnd the questions that perplexed me\nHave vanished quite away.\n\nYe open the eastern windows,\nThat look towards the sun,\nWhere thoughts are singing swallows\nAnd the brooks of morning run.\n\nIn your hearts are the birds and the sunshine,\nIn your thoughts the brooklet's flow,\nBut in mine is the wind of Autumn\nAnd the first fall of the snow.\n\nAh! what would the world be to us\nIf the children were no more?\nWe should dread the desert behind us\nWorse than the dark before.\n\nWhat the leaves are to the forest,\nWith light and air for food,\nEre their sweet and tender juices\nHave been hardened into wood, --\n\nThat to the world are children;\nThrough them it feels the glow\nOf a brighter and sunnier climate\nThan reaches the trunks below.\n\nCome to me, O ye children!\nAnd whisper in my ear\nWhat the birds and the winds are singing\nIn your sunny atmosphere.\n\nFor what are all our contrivings,\nAnd the wisdom of our books,\nWhen compared with your caresses,\nAnd the gladness of your looks?\n\nYe are better than all the ballads\nThat ever were sung or said;\nFor ye are living poems,\nAnd all the rest are dead.",
+  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
+  "source": {
+   "label": "PoetryDB",
+   "url": "https://poetrydb.org/title/Children/author,title,lines"
+  }
+ },
+ "listen": {
+  "artist": "Luciano Berio",
+  "work": "Sinfonia",
+  "why": "Sinfonia is a 1968 work by the Italian composer Luciano Berio commissioned by the New York Philharmonic and dedicated to Leonard Bernstein. The \"singing voices\" are not incorporated classically but rather speak, whisper and shout excerpts from texts in order to paint in sound an abstract and distorted history of culture. They are usually amplified.",
+  "url": "https://en.wikipedia.org/wiki/Sinfonia_(Berio)",
+  "quoted": true
+ },
+ "crossover": {
+  "field": "Architecture",
+  "title": "Berlin's Philharmonie",
+  "body": "The Berliner Philharmonie is a concert hall in Berlin, Germany, and home to the Berlin Philharmonic Orchestra.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Berliner_Philharmonie",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "9 new stories from 5 sources over the last 48 hours, including Synthtopia, Bedroom Producers Blog, Gearnews, CineD, ScienceDaily (acoustics). This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "nature",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "Astronomers discover a record-breaking pair of supermassive black holes",
+   "take": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
+   "source": "ScienceDaily (acoustics)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "JoySynth Turns Your Game Controller Into A Music Workstation",
+   "take": "Eric Polley’s JoySynth 1.1.1 turns a game controller into a music workstation, adding customizable sound controls, expanded drum arranging, guided tutorials and two music-learning games.… Read More JoySynth Turns Your Game Controller Into A Music Workstation",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/13/joysynth-turns-your-game-controller-into-a-music-workstation/"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "Relic grows to 22 FREE effects with a new tape machine and leveling amp",
+   "take": "Tube saturation and echoes are the latest additions to Relic, RiverFlux Audio’s growing collection of free effects. Version 0.5.5 adds the RF-37 tape machine and RF-3A leveling amplifier, bringing the bundle to 22 plugins.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight",
+   "take": "A big price tag and brand don't always mean a synth is better. Sometimes, so-called toy synths have what it takes!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/5-vintage-toy-synths/"
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
+   "take": "OpenAI’s new flagship model, GPT-6.3 Astra, no longer needs a transcript or a pile of still frames to understand footage: it watches and listens to video and audio directly. OpenAI also says the model is substantially better at creating and editing video and follows storyboards more closely.",
+   "source": "CineD",
+   "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "Steve Reich’s Electric Counterpoint On M-VAVE FM-1",
+   "take": "Steve Reich’s Electric Counterpoint is performed on an M-VAVE FM-1 running Shrub firmware, with MIDI control from Cubase.… Read More Steve Reich’s Electric Counterpoint On M-VAVE FM-1",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/13/steve-reichs-electric-counterpoint-on-m-vave-fm-1/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "Universal Audio launches UA Universe public beta for LUNA",
+   "take": "Developer Universal Audio has launched the UA Universe public beta for LUNA. Universal Audio has launched the public beta of UA Universe, a new platform for creating, sharing, and discovering custom tools for LUNA.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/13/universal-audio-universe-luna/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "Keyspike, Amped Omni Free, DBridge: Free Plugins of the Week",
+   "take": "Keyspike is a secret weapon for drums, Amped Omni Free features 3 essential guitar amps, and DBridge models a diode bridge compressor: Free Plugins of the Week!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/keyspike-free-plugins/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "Noaidi Is An Open-Hardware 32-Voice FPGA Synthesizer (First Look)",
+   "take": "Noaidi is a 32-voice virtual-analog synthesizer built around an FPGA, with eight oscillator elements and dual filters per voice. Its hardware designs, firmware and sound engine are open.… Read More Noaidi Is An Open-Hardware 32-Voice FPGA Synthesizer (First Look)",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/13/noaidi-is-an-open-hardware-32-voice-fpga-synthesizer-first-look/"
+  }
+ ]
+}
