@@ -1,0 +1,271 @@
+{
+ "key": "2026-12-14",
+ "label": "Mon 14 Dec 2026",
+ "range": "11 December – 14 December 2026",
+ "generated": "2026-12-14T23:52:14+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "photo",
+  "text": "BCA catedral 7",
+  "note": "Baracoa : Catedral Nuestra Señora de la Asunción, 8 church bells",
+  "photo": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/BCA_catedral_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:BCA_catedral_7.jpg",
+   "title": "BCA catedral 7",
+   "alt": "Baracoa : Catedral Nuestra Señora de la Asunción, 8 church bells",
+   "credit": "Sarang",
+   "licence": "Public domain",
+   "category": "Church bells"
+  },
+  "quoted": true,
+  "source": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:BCA_catedral_7.jpg"
+  }
+ },
+ "photo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/BCA_catedral_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:BCA_catedral_7.jpg",
+  "title": "BCA catedral 7",
+  "alt": "Baracoa : Catedral Nuestra Señora de la Asunción, 8 church bells",
+  "credit": "Sarang",
+  "licence": "Public domain",
+  "category": "Church bells"
+ },
+ "poem": {
+  "title": "To --",
+  "author": "Percy Bysshe Shelley",
+  "lang": "English",
+  "text": "Yet look on me--take not thine eyes away,\nWhich feed upon the love within mine own,\nWhich is indeed but the reflected ray\nOf thine own beauty from my spirit thrown.\nYet speak to me--thy voice is as the tone\nOf my heart's echo, and I think I hear\nThat thou yet lovest me; yet thou alone\nLike one before a mirror, without care\nOf aught but thine own features, imaged there;\n\nAnd yet I wear out life in watching thee;\nA toil so sweet at times, and thou indeed\nArt kind when I am sick, and pity me...",
+  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
+  "source": {
+   "label": "PoetryDB",
+   "url": "https://poetrydb.org/title/To%20--/author,title,lines"
+  }
+ },
+ "listen": {
+  "artist": "Jon Hassell",
+  "work": "Fourth World, Vol. 1: Possible Musics",
+  "why": "Fourth World, Vol. 1: Possible Musics is an album by Jon Hassell and Brian Eno, released in 1980 by Editions EG, an imprint label of E.G. Records.",
+  "url": "https://en.wikipedia.org/wiki/Fourth_World%2C_Vol._1%3A_Possible_Musics",
+  "quoted": true,
+  "year": "1980"
+ },
+ "crossover": {
+  "field": "Writing",
+  "title": "Onomatopoeia",
+  "body": "Onomatopoeia is a type of word, or the process of creating a word, that phonetically imitates, resembles, or suggests a sound that it refers to. Common onomatopoeias in English include animal noises such as oink, meow, roar, and chirp, among various other noise-based verbs and nouns such as beep, simmer, or hiccup. Among the many words that likely began as onomatopoeias but whose original expressive iconicity goes unrecognized by modern speakers, examples include fanfare, pigeon, and cough.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Onomatopoeia",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "20 new stories from 9 sources over the last 72 hours, including Production Expert, Synthtopia, Synth Anatomy, Bedroom Producers Blog, Gearnews and 4 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "nature",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Diamonds aren’t forever at eight times the speed of sound",
+   "take": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact.",
+   "source": "ScienceDaily (acoustics)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm"
+  },
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Free Physically-Modeled Concert Piano, Resonant Grand, For Mac & Windows",
+   "take": "Resonant Grand is a free Windows and macOS virtual concert piano, using real-time physical modelling, 18 presets, adjustable microphones and detailed controls for shaping its response.… Read More Free Physically-Modeled Concert Piano, Resonant Grand, For Mac & Windows",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/14/free-physically-modeled-concert-piano-resonant-grand-for-mac-windows/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "AUM 1.5: Kymatica’s brilliant audio mixer app now supports MIDI clock receive",
+   "take": "Kymatica AUM 1.5: the new update of the brilliant audio mixer and plugin hub for iOS now supports MIDI clock receive. For many years, the iPad has been my hub for live performances. The iPad [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/kymatica-aum-1-5-kymatica-s-brilliant-audio-mixer-now-supports-midi-clock-receive.html"
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Sound Radix POWAIR 2 Review - Delta Duck, Mastering Grade Limiter, And More",
+   "take": "For those who know, Sound Radix’s dynamics toolkit has become nothing short of indispensable. With a number of new innovations and improvements, the company’s extensive mixing and mastering mecca promises even more to cement its modern classic status. We explore the new features.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/sound-radix-powair-2-review-delta-duck-mastering-grade-limiter-and-more"
+  },
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "The Best Punk Music of 2026",
+   "take": "Breaking down the most crucial punk albums and EPs released in 2026. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/best-of-2026/the-best-punk-music-of-2026"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Blend two guitar cabinets for FREE with fedDSP’s loadNgo",
+   "take": "loadNgo is fedDSP’s new free cabinet IR processor, with two slots for blending cabinet sounds. We’ve covered the developer’s SHI saturation pedal earlier this year. loadNgo covers more ground, though.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Supercritical Redshift 6: 2.0 Firmware Update Brings Delta Wave DCO Engine",
+   "take": "The Supercritical Redshift 6 gets a new update to 2.0, which introduces a new Delta Wave DCO Engine!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/supercritical-redshift-6-from-modular-to-desktop/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Sony FX5 X-OCN Recording Times – How Much 16-Bit RAW Fits on a 960GB Card in LT, C1 and C2",
+   "take": "Sony FX5 X-OCN recording times on a 960GB card: minutes of 16-bit RAW in LT, C1 and C2 for every imager mode from 24p to 59.94p.",
+   "source": "CineD",
+   "url": "https://www.cined.com/sony-fx5-x-ocn-recording-times-how-much-16-bit-raw-fits-on-a-960gb-card-in-lt-c1-and-c2/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "A Close Approach Shines Light on Nearby Asteroids",
+   "take": "Astronomers are currently tracking tens of thousands of near-Earth objects (NEOs), and while none of them pose a threat to the planet so far as we know, it’s still a …read more",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/13/a-close-approach-shines-light-on-nearby-asteroids/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Boberg 700 Brings Back Rare Buchla 700 As Software",
+   "take": "Boberg 700 recreates Don Buchla’s 1987 digital synthesizer as a macOS instrument for modern Macs, with FM synthesis, Chebyshev waveshaping, multitimbral controls and a complex sequencer system.… Read More Boberg 700 Brings Back Rare Buchla 700 As Software",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/14/boberg-700-brings-back-rare-buchla-700-as-software/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Roland Jupiter-08 review: Jupiter-8 in mini boutique format, but with drawbacks",
+   "take": "Review: The Roland Jupiter-08 brings the Jupiter-8 to the Boutique format, with more voices and capabilities—but also a fair share of drawbacks. In October 2015, Roland released the first three synthesizers in its Boutique series [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/roland-jupiter-08-review-jupiter-8-in-mini-boutique-format-but-with-drawbacks.html"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Dreamtonics Adds 4 New Solo Strings To Instrument X With Orchestral Strings Collection 2",
+   "take": "Dreamtonics has announced Orchestral Strings Collection 2, a set of four new solo string instruments for its Instrument X neural acoustic modelling platform.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/dreamtonics-adds-4-new-solo-strings-to-instrument-x-with-orchestral-strings-collection-2"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "The Best Jazz of 2026",
+   "take": "Our guide to the year’s crucial jazz LPs. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/best-of-2026/the-best-jazz-of-2026"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "VORLAN brings FM, wavetables, and granular sampling together in a FREE synth",
+   "take": "AdHd Audio Tools’ new hybrid synthesizer VORLAN is available as a free download, with optional donations. It combines classic oscillator waveforms with wavetable, granular, and six-operator FM synthesis.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Best Samplers, Grooveboxes and Drum Machines of 2026: Our Top 5",
+   "take": "With several fantastic new releases, 2026 was a great year for groove machines! We check out the best samplers, grooveboxes, and drum machines of the year.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-samplers-grooveboxes-drum-machines-2026/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "DWGS-8000 Turns the M-VAVE FM-1 Into A DW-8000-Style Synth",
+   "take": "Conte Audio Lab’s free DWGS-8000 firmware transforms the M-VAVE FM-1 into an eight-voice digital-waveform synth, with 512 programs, an arpeggiator, Euclidean sequencing and a browser-based editor.… Read More DWGS-8000 Turns the M-VAVE FM-1 Into A DW-8000-Style Synth",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/14/dwgs-8000-turns-the-m-vave-fm-1-into-a-dw-8000-style-synth/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Supercritical Redshift 6: desktop analog polysynth gets Delta Wave DCO engine in firmware 2.0",
+   "take": "Supercritical Redshift 6: the innovative Delta Wave DCO engine in firmware 2.0 takes the polysynth into an all-new dimension of analog synthesis. When Supercritical Synthesizers announced the Redshift 6 in 2024, the synth community was [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/supercritical-redshift-6-desktop-analog-poly-synth-with-demon-core-and-mpe.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Level Mirror Level-Matches Before And After Any Plugin Chain, Free Until 10 January",
+   "take": "Tokyomeltdown announced Level Mirror today, a pair of plugins that lets engineers compare the sound before and after a plugin or chain at the same level. It deals with a familiar mixing trap: a plugin that adds a decibel or two tends to sound better simply because it's louder.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/level-mirror-level-matches-before-and-after-any-plugin-chain-free-until-10-january",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Bogren Digital adds a FREE edition of Eloy Drums with two playable kits",
+   "take": "Two acoustic drum kits and more than 25 grooves are included in Eloy Drums Free, the new free edition of Bogren Digital’s signature drum plugin. You get selections from both CasaGrande and CasaGroove, and the current plugin runs without Kontakt.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "How to Use Outboard Gear for Beginners: Hardware Made Easy",
+   "take": "Using hardware with your DAW can be confusing at first. Outboard gear for beginners covers important aspects of working with outboard gear.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/how-to-use-outboard-gear-for-beginners/"
+  }
+ ]
+}
