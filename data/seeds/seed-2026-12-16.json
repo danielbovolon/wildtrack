@@ -1,0 +1,285 @@
+{
+ "key": "2026-12-16",
+ "label": "Wed 16 Dec 2026",
+ "range": "14 December – 16 December 2026",
+ "generated": "2026-12-16T02:19:45+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "word",
+  "text": "susurrus",
+  "lang": "English",
+  "note": "English noun. Wiktionary gives: (1) A whispering or rustling sound; a murmur .",
+  "quoted": true,
+  "source": {
+   "label": "Wiktionary: susurrus",
+   "url": "https://en.wiktionary.org/wiki/susurrus#English"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Dashboard_of_Nanjing_Hexi_Trams.jpg/1920px-Dashboard_of_Nanjing_Hexi_Trams.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Dashboard_of_Nanjing_Hexi_Trams.jpg",
+  "title": "Dashboard of Nanjing Hexi Trams",
+  "alt": "The dashboard of Nanjing Hexi Trams train",
+  "credit": "Luoxingyang000",
+  "licence": "CC BY-SA 4.0",
+  "category": "Microphones"
+ },
+ "poem": {
+  "title": "Away, Away, Ye Notes of Woe!",
+  "author": "George Gordon, Lord Byron",
+  "lang": "English",
+  "text": "Away, away, ye notes of Woe!\n  Be silent, thou once soothing Strain,\nOr I must flee from hence--for, oh!\n  I dare not trust those sounds again.\nTo me they speak of brighter days--\n  But lull the chords, for now, alas!\nI must not think, I may not gaze,\n  On what I _am_--on what I _was_.\n\nThe voice that made those sounds more sweet\n  Is hushed, and all their charms are fled;\nAnd now their softest notes repeat\n  A dirge, an anthem o'er the dead!\nYes, Thyrza! yes, they breathe of thee,\n  Belovéd dust! since dust thou art;\nAnd all that once was Harmony\n  Is worse than discord to my heart!\n\n'Tis silent all!--but on my ear\n  The well remembered Echoes thrill;\nI hear a voice I would not hear,\n  A voice that now might well be still:\nYet oft my doubting Soul 'twill shake;\n  Ev'n Slumber owns its gentle tone,\nTill Consciousness will vainly wake\n  To listen, though the dream be flown.\n\nSweet Thyrza! waking as in sleep,\n  Thou art but now a lovely dream;\nA Star that trembled o'er the deep,\n  Then turned from earth its tender beam.\nBut he who through Life's dreary way\n  Must pass, when Heaven is veiled in wrath,\nWill long lament the vanished ray\n  That scattered gladness o'er his path.",
+  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
+  "source": {
+   "label": "PoetryDB",
+   "url": "https://poetrydb.org/title/Away%2C%20Away%2C%20Ye%20Notes%20of%20Woe%21/author,title,lines"
+  }
+ },
+ "listen": {
+  "artist": "Gavin Bryars",
+  "work": "The Sinking of the Titanic",
+  "why": "RMS Titanic sank in the North Atlantic Ocean on 15 April 1912. The largest ocean liner in service at the time, Titanic was four days into her maiden voyage from Southampton, England, to New York City, United States, with over 2,200 people on board when she struck an iceberg at 23:40 on 14 April. She sank two hours and forty minutes later at 02:20 ship's time on 15 April, resulting in the deaths of around 1,500 people, making it one of the deadliest peacetime maritime disasters in history.",
+  "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+  "quoted": true
+ },
+ "crossover": {
+  "field": "Theatre",
+  "title": "The wind machine",
+  "body": "The wind machine is a friction idiophone used to produce the sound of wind for orchestral compositions and musical theater productions.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Wind_machine",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "22 new stories from 9 sources over the last 48 hours, including Production Expert, Synthtopia, Synth Anatomy, Bedroom Producers Blog, Gearnews and 4 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "RedSynth Pad Turns Photos Into A Synthesizer For iPhone, iPad And Mac",
+   "take": "RedSynth Pad turns photos into playable synthesizers on iPhone, iPad and Mac, with MIDI and AUv3 support, 3D sound spaces, sculpting tools and built-in loops, drums and sampling.… Read More RedSynth Pad Turns Photos Into A Synthesizer For iPhone, iPad And Mac",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/15/redsynth-pad-turns-photos-into-a-synthesizer-for-iphone-ipad-and-mac/"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "mwedmark fm1-d50: a Roland D-50 firmware for the M-VAVE FM-1",
+   "take": "mwedmark has released the fm1-d50, a new custom firmware that brings the Roland D-50 to the M-VAVE FM-1 Synthesizer. The FM-1 has been the talk of the year. Over the last three. months, hundreds of [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/mwedmark-fm1-d50-a-roland-d-50-firmware-for-the-m-vave-fm-1.html"
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "How To Get The Right Drum Part Using Toontrack Superior Drummer 3",
+   "take": "Toontrack’s virtual drummer might have astonishing sounds that convince, but even these cannot succeed without the right the right part. Here we show how to get exactly the right performance to fire into Toontrack’s superior drum experience.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/how-to-get-the-right-drum-part-using-toontrack-superior-drummer-3"
+  },
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "The Best Ambient Music of 2026",
+   "take": "Our guide to the year’s crucial ambient LPs. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/best-of-2026/the-best-ambient-music-of-2026"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "The 11 most unusual FREE VST plugins of 2026",
+   "take": "There are way too many plugins out there these days, but most of them do something we’ve already seen done a dozen, if not hundreds, of times. So, let’s make things more interesting and take a look at some of the best weird, unusual, and experimental plugins released this year.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "AKAI MPC 3.11: Convert Audio to MIDI in Real Time and Loads More",
+   "take": "Another MPC update already?! AKAI MPC 3.11 converts audio to MIDI - even live, turns loops into drum kits automatically, and loads more.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/akai-mpc-3-synth/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Watch ‘The Odyssey’ Producing Sound Mixer Recall the Wind, Rain, and Seasickness That Went Into the Epic",
+   "take": "At IndieWire's recent Craft Roundtables, Willie Burton illustrated how nothing worth doing is ever easy.",
+   "source": "IndieWire (craft)",
+   "url": "https://www.indiewire.com/features/craft/the-odyssey-sound-mixing-craft-roundtables-1235236729/"
+  },
+  {
+   "cat": "nature",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+   "take": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved.",
+   "source": "ScienceDaily (animals)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Pharaoh Overlord – 7",
+   "take": "Pharaoh Overlord 7 Beneath the prog pyrotechnics and Italo synths, there's a deep seam of melancholy running through the latest collaboration between Circle's Jussi Lehtisalo and Tomi Leppänen with guest vocals by Aaron Tuner and Richard Dawson 7 by Pharaoh Overlord Initially a splinter group from…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/quietus-reviews/pharaoh-overlord-7-review/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Acustica Audio Releases VISTA, A Free Audio Measurement Laboratory",
+   "take": "Acustica Audio’s free VISTA application measures and compares plugins and hardware processors, with automated analysis, detailed visualizations, scripted workflows and exportable results for developers and producers.… Read More Acustica Audio Releases VISTA, A Free Audio Measurement Laboratory",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/15/acustica-audio-releases-vista-a-free-audio-measurement-laboratory/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Soundforce SFC-5 V3: a MIDI controller for Prophet-5 plugins",
+   "take": "Soundforce SFC-5 V3 is the third version of its MIDI controller, bringing the hands-on Prophet-5 experience to Synthesizer plugins. For many years, the Dutch one-man boutique manufacturer Soundforce has offered MIDI controllers designed to operate [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/soundforce-sfc-5-v3-a-midi-controller-for-prophet-5-plugins.html"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "The Best Country Music of 2026",
+   "take": "The most crucial folk, bluegrass, Americana, and all-around country-ish albums of 2025. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/best-of-2026/the-best-country-music-of-2026"
+  },
+  {
+   "cat": "visual",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Acon Digital Releases Mix & Mastering Suite 2, Equalize 3 And Free Acoustica 8.1 Update",
+   "take": "Acon Digital has announced Mix & Mastering Suite 2, the first product built on its new Analogue Precision processing technology, alongside Equalize 3 and a free Acoustica 8.1 update. The three releases cover the stretch from mix bus to finished master.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/acon-digital-releases-mix-mastering-suite-2-equalize-3-and-free-acoustica-81-update",
+   "free": true
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Nefoxya releases Resonant Grand, a FREE physically modeled piano for macOS and Windows",
+   "take": "From Nefoxya comes Resonant Grand, a free physically modelled piano for macOS and Windows. Resonant Grand is a physically modelled concert grand piano with 18 presets, adjustable microphones, mechanical controls, and a built-in recorder.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/15/nefoxya-resonant-grand/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "ISE 2027: Get Your Free Tickets for the Tech Show Today!",
+   "take": "Integrated Systems Europe (ISE) in Barcelona is one of the largest tech shows for the AV industry. You can already register for ISE 2027 for free!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/ise-2027-register/",
+   "free": true
+  },
+  {
+   "cat": "sounddesign",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "How ‘Project Hail Mary’ Found Rocky’s ‘Sonic Soul’ — Watch",
+   "take": "At our Craft Roundtables, sound designer and supervising sound editor Erik Aadahl explained how he used music to create the voice for one of 2026's most iconic characters.",
+   "source": "IndieWire (craft)",
+   "url": "https://www.indiewire.com/features/craft/project-hail-mary-sound-craft-roundtables-1235236516/"
+  },
+  {
+   "cat": "nature",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Ocean Swift Releases Tyrian Temple and Free Jingle Jazmine Instruments",
+   "take": "Ocean Swift has released Tyrian Temple, a hybrid wavetable and granular instrument, alongside Jingle Jazmine, a free collection of modeled Christmas bells for its DevOcean Player.… Read More Ocean Swift Releases Tyrian Temple and Free Jingle Jazmine Instruments",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/15/ocean-swift-releases-tyrian-temple-and-free-jingle-jazmine-instruments/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "u-he Tyrell Pro is now in public beta: the popular free synth plugin Tyrell N6 gets a big brother",
+   "take": "u-he Tyrell Pro is now in public beta: the big brother of the popular free Synthesizer plugin Tyrell N6 with new features. In early December, u-he announced a successor to its free Synthesizer, the TyrellN6. [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Soniccouture brings back Hammersmith FREE, its sampled Steinway Model D for Kontakt Player",
+   "take": "Soniccouture’s Hammersmith Free is back, and you have until January 4, 2027, to grab this sampled Steinway Model D grand piano for the free Kontakt Player. We first covered Hammersmith Free in December 2020. This time around, Soniccouture has updated the library, too.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/15/soniccouture-hammersmith-free/",
+   "free": true
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Experts Share Their Money-No-Object Wishlists For Christmas 2026",
+   "take": "As many engineers shift their attention from spending time in the studio to buying presents for their loved ones, the question remains: if money were no object, what would your loved ones buy for you? Or come to think of it, what would we buy for ourselves?",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/experts-share-their-money-no-object-wishlists-for-christmas-2026"
+  },
+  {
+   "cat": "visual",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Arturia Mix VOCALS: Streamlined Low-Latency Vocal Production",
+   "take": "The new Arturia Mix VOCALS packs a wide range of processing modules into an intuitive workflow, so even beginners can get a pro vocal sound.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/arturia-mix-vocals-studio/"
+  },
+  {
+   "cat": "sounddesign",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "How ‘Tuner’ Used Sound Design to Give Viewers the Experience of Hyperacusis — Watch",
+   "take": "At IndieWire's Craft Roundtables, Johnnie Burn explained how the film introduced its protagonist's condition as a \"superpower\" before gradually revealing the toll it takes on him.",
+   "source": "IndieWire (craft)",
+   "url": "https://www.indiewire.com/features/craft/tuner-sound-design-craft-roundtables-1235236498/"
+  }
+ ]
+}
