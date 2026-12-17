@@ -1,0 +1,309 @@
+{
+ "key": "2026-12-17",
+ "label": "Thu 17 Dec 2026",
+ "range": "15 December – 17 December 2026",
+ "generated": "2026-12-17T12:45:09+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "photo",
+  "text": "Bloodshot Bill at Acadia Recording Company",
+  "note": "Al Hawkes sits in on a recording session with Bloodshot Bill and friends for the vinyl 7\" \"Going to the Shake-up/ Shake It Up\" at Acadia Recording Company. The session used all of the old analogue gear that was originally part of Event Records.",
+  "photo": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Bloodshot_Bill_at_Acadia_Recording_Company.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Bloodshot_Bill_at_Acadia_Recording_Company.jpg",
+   "title": "Bloodshot Bill at Acadia Recording Company",
+   "alt": "Al Hawkes sits in on a recording session with Bloodshot Bill and friends for the vinyl 7\" \"Going to the Shake-up/ Shake It Up\" at Acadia Recording Company. The session used all of the old analogue gear that was originally part of Event Records.",
+   "credit": "Acanderson1990",
+   "licence": "CC BY-SA 4.0",
+   "category": "Recording studios"
+  },
+  "quoted": true,
+  "source": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Bloodshot_Bill_at_Acadia_Recording_Company.jpg"
+  }
+ },
+ "photo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Bloodshot_Bill_at_Acadia_Recording_Company.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Bloodshot_Bill_at_Acadia_Recording_Company.jpg",
+  "title": "Bloodshot Bill at Acadia Recording Company",
+  "alt": "Al Hawkes sits in on a recording session with Bloodshot Bill and friends for the vinyl 7\" \"Going to the Shake-up/ Shake It Up\" at Acadia Recording Company. The session used all of the old analogue gear that was originally part of Event Records.",
+  "credit": "Acanderson1990",
+  "licence": "CC BY-SA 4.0",
+  "category": "Recording studios"
+ },
+ "poem": {
+  "title": "Sonnet XLV: Muses, Which Sadly Sit",
+  "author": "Michael Drayton",
+  "lang": "English",
+  "text": "Muses, which sadly sit about my chair,\nDrown'd in the tears extorted by my lines,\nWith heavy sighs whilst thus I break the air,\nPainting my passions in these sad designs,\nSince she disdains to bless my happy verse,\nThe strong-built trophies to her living fame,\nEver henceforth my bosom be your hearse,\nWherein the world shall now entomb her name.\nEnclose my music, you poor senseless walls,\nSince she is deaf and will not hear my moans,\nSoften yourselves with every tear that falls,\nWhilst I, like Orpheus, sing to trees and stones,\nWhich with my plaint seem yet with pity mov'd,\nKinder than she whom I so long have lov'd.",
+  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
+  "source": {
+   "label": "PoetryDB",
+   "url": "https://poetrydb.org/title/Sonnet%20XLV%3A%20Muses%2C%20Which%20Sadly%20Sit/author,title,lines"
+  }
+ },
+ "listen": {
+  "artist": "Luciano Berio",
+  "work": "Thema (Omaggio a Joyce)",
+  "why": "Thema (Omaggio a Joyce) is an electroacoustic composition by Luciano Berio, for voice and tape. Composed in 1958 and 1959, it is based on the interpretative reading of the poem \"Sirens\" from chapter 11 of the novel Ulysses by James Joyce by Cathy Berberian and on the elaboration of her recorded voice by technological means.",
+  "url": "https://en.wikipedia.org/wiki/Thema_(Omaggio_a_Joyce)",
+  "quoted": true
+ },
+ "crossover": {
+  "field": "Linguistics",
+  "title": "Whistled languages",
+  "body": "Whistled speech is a form of speech surrogacy in which whistling is used to mimic speech. Speakers of more than 80 languages have been found to practice various degrees of whistled speech, most of them in rugged topography or dense forests, where movement to carry messages is challenging, and whistling expands the distance of communication. The practice is generally threatened by increased modernization and faster roads, but successful conservation efforts are recorded.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Whistled_language",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "24 new stories from 11 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 6 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "The most ridiculous Reason effects just came back from the dead, for free",
+   "take": "You'd think all effects are basically the same. They're not. Take the work of Airraid Audio, like Mutagen, a kamikaze cocktail of layered multiband distortion and modulation capable of destroying sounds and lives. Airraid's unique gems inexplicably disappeared from the shop for years.",
+   "source": "CDM",
+   "url": "https://cdm.link/airraid-for-free/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Do Audio Professionals Care About Stem Separators? The Poll Results",
+   "take": "Four in five readers use stem separation, but only one in five uses it weekly. Check what they use it for and whether they'd miss it if their DAW dropped it.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/do-audio-professionals-care-about-stem-separators-the-poll-results"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "iceGear Mochizuki 2.0 Expands To Six Oscillators With Wavetable And Rompler Engines",
+   "take": "iceGear Mochizuki 2.0 adds two oscillator slots, wavetable and rompler engines, per-oscillator envelopes and new arpeggiator modes to the multi-engine AUv3 synthesizer for iOS and Apple Silicon Mac.… Read More iceGear Mochizuki 2.0 Expands To Six Oscillators With Wavetable And Rompler Engines",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/16/icegear-mochizuki-2-0-expands-to-six-oscillators-with-wavetable-and-rompler-engines/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Nyström HUM 2: multi-timbral multi-engine sensory synth is available now",
+   "take": "Nyström HUM 2, announced at SB 2026, is a multi-timbral, multi-engine, sensory, polyphonic Synthesizer: it’s available now It’s available At Superbooth 2026, Albert Florén of Nyström Instruments introduced HUM 2, the successor to the HUM [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/nystrom-hum-2-multi-timbral-synthesizer-combines-generative-sequencing-with-sensory.html"
+  },
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Underground Medicine #10 – Best of 2026",
+   "take": "A supersized stack of 7-inches, 12-inches, cassettes, digital downloads, and CDs—yes, CDs—that made 2026 a banner year for underground music. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/underground-medicine/underground-medicine-10-best-of-2026"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "SampleScience releases FREE Kaleodoscopic Sounds virtual instrument",
+   "take": "SampleScience makes some really cool stuff, mostly inspired by lo-fi recordings, vintage synths, and old gear. If you’re into that sort of sound, definitely check out his new free synth, Kaleodoscopic Sounds.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/16/kaleodoscopic-sounds/",
+   "free": true
+  },
+  {
+   "cat": "field",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "NikNak – Azul",
+   "take": "NikNak Azul Sci-fi narratives and underwater field recordings keep the sounds flowing on the second album from the the Leeds-based DJ and producer Azul by NikNak Nicole Raymond aka NikNak’s previous record, Ireti, left us with an open end, a cautionary note about a decaying future whose outlines…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/quietus-reviews/niknak-azul/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Polyend Drums: Now Shipping and in Stock at Thomann!",
+   "take": "Polyend Drums has everything: analog and digital synthesis, samples and a state-of-the-art sequencer. A worthy competitor to the mighty TR-1000?",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/polyend-drums-drum-machine/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
+   "take": "Meta has just released Muse Video 2, its new AI video model that plans several shots from one prompt, generates clips of up to 30 seconds with synced audio, and edits or extends existing footage with plain-language instructions.",
+   "source": "CineD",
+   "url": "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "The Best Paper For Toner Transfer",
+   "take": "We’ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the …read more",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/"
+  },
+  {
+   "cat": "sounddesign",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "How ‘Behemoth!’ Used Sound Design to Make Its Audiences Lean Forward — Watch",
+   "take": "At IndieWire's Craft Roundtables, ADR supervisor and supervising sound editor Margit Pfeiffer also explained how the film's integration of music reversed the traditional post-production process.",
+   "source": "IndieWire (craft)",
+   "url": "https://www.indiewire.com/features/craft/behemoth-sound-mixing-craft-roundtables-1235237298/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "DroloFX Kanopi: a dual stereo granular looper pedal with Butterfly Effects",
+   "take": "DroloFX Kanopi is a new creative dual-stereo granular looper pedal with built-in effects, made in collaboration with Butterfly Effects. In most cases, music tech products—whether it’s a Synthesizer, an effect, or a plugin—are developed by [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/drolofx-kanopi-a-dual-stereo-granular-looper-pedal-with-butterfly-effects.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Native Instruments Opens Maschine+ to Custom VSTs, Scripting & AI Control",
+   "take": "Native Instruments’ Maschine+ 2.4.0 update adds third-party Linux VST support, custom Lua scripts and interfaces, an MCP server for AI control, and SSH root access for developers.… Read More Native Instruments Opens Maschine+ to Custom VSTs, Scripting & AI Control",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/16/native-instruments-maschine-plus-2-4-custom-vst-scripting-ai-control/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Plugin Station - The Latest Update And What UAD Users Need To Know",
+   "take": "If you’ve ever felt like your system is drowning in plugin clutter that you never use, or that it’s impossible to update -anything without breaking something, Plugin Station is for you.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/plugin-station-the-latest-update-and-what-uad-users-need-to-know"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "The Best Hip-Hop of 2026",
+   "take": "Our guide to the year’s best rap records. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/best-of-2026/the-best-hip-hop-of-2026"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "The 9 best FREE guitar plugins of 2026",
+   "take": "My guitar playing (if you can call it that) is pretty much limited to the occasional riff and a very basic solo. However, I absolutely love using virtual guitar effects for sound design.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/16/guitar-plugins-2026/",
+   "free": true
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Junk Shop Classical on Steve Reich: Music Stories Told £1 LP by £1 LP",
+   "take": "Steve Reich never expected \"freak piece\" Four Organs to endure, but it has achieved curious immortality via a 1973 scandal and a recent performance in Rome’s Pantheon, says Phil Hebblethwaite In May 1970, the critic Alan Rich entered what he described as the “cramped and airless” auditorium of…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/opinion-and-essays/black-sky-thinking/steve-reich-four-organs-review/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "SSL 360 V2.2.12: Mixer-Like Control for Your Audio Interface",
+   "take": "In its latest update, SSL 360 adds integration for the SSL 12 and SSL 18 audio interfaces, covering a wide range of functions on the UF8 and UF1.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/ssl-360-studio/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Ultrasound-Based Continuous Heart-Rate Monitoring on a Wrist-Worn Device",
+   "take": "Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe using ultrasound for this purpose instead. …read more",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Kling 4.5 Preview Released – 45-Second Generations, 480p Draft Mode, and 18 New Dialogue Languages",
+   "take": "Kling AI has just released Kling 4.5 Preview, and the headline number is 45 seconds of video with sound in a single generation. The update also brings a cheaper 480p Draft Mode for testing ideas, prompts of up to 16,000 tokens, steadier complex camera moves, and dialogue in 18 additional languages.",
+   "source": "CineD",
+   "url": "https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Polyend Drums: hybrid analog digital drum machine is available now",
+   "take": "Polyend Drums, announced at Superbooth 2026, is a new hybrid drum machine with analog and digital drum engines, including samples; it’s available now! Good news from Polyend just in time for the holidays: the new [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/polyend-drums-a-hybrid-drum-machine-a-la-tr-1000-from-poland.html"
+  },
+  {
+   "cat": "nature",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Elektron Introduces Limited Urskog Editions of Digitakt II and Digitone II",
+   "take": "Elektron has released limited Urskog Editions of the Digitakt II and Digitone II, with forest-inspired finishes, numbered instruments and bundled accessories. Only 400 of each will be made.… Read More Elektron Introduces Limited Urskog Editions of Digitakt II and Digitone II",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/16/elektron-introduces-limited-urskog-editions-of-digitakt-ii-and-digitone-ii/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Avid Pro Tools Dock Rotary Encoder Part Numbers To Aid DIY Repairs",
+   "take": "Got a dodgy rotary encoder on your Avid Dock, and it's out of warranty or under an Avid annual support contract? Then you might want to consider a DIY repair. We have the appropriate part numbers to help you track down replacements for around $10.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/avid-pro-tools-rotary-encoder-part-numbers-to-aid-diy-repairs"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "u-he’s Tyrell Pro synth is now FREE to try in public beta",
+   "take": "If you have a bunch of old TyrellN6 patches, they will still load in Tyrell Pro, u-he’s new virtual analog synth, which is now free to try during the beta testing phase. We covered the early announcement earlier this month, and u-he released the public beta on December 15.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/16/tyrell-pro-beta-release/",
+   "free": true
+  }
+ ]
+}
