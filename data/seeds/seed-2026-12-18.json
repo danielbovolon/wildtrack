@@ -1,0 +1,279 @@
+{
+ "key": "2026-12-18",
+ "label": "Fri 18 Dec 2026",
+ "range": "16 December – 18 December 2026",
+ "generated": "2026-12-18T12:26:18+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "concept",
+  "text": "Acoustic ecology",
+  "note": "Acoustic ecology, sometimes called ecoacoustics or soundscape studies, is a discipline studying the relationship, mediated through sound, between human beings and their environment. Acoustic ecology studies started in the late 1960s with R. Murray Schafer a musician, composer and former professor of communication studies at Simon Fraser University with the help of his team there as part of the World Soundscape Project. The original WSP team included Barry Truax, Hildegard Westerkamp, Bruce Davies and Peter Huse, among others.",
+  "quoted": true,
+  "source": {
+   "label": "Wikipedia: Acoustic ecology",
+   "url": "https://en.wikipedia.org/wiki/Acoustic_ecology"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/At_Museo_de_Artesania_Iberoamerica_2023_017.jpg/1920px-At_Museo_de_Artesania_Iberoamerica_2023_017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:At_Museo_de_Artesania_Iberoamerica_2023_017.jpg",
+  "title": "At Museo de Artesania Iberoamerica 2023 017",
+  "alt": "At Museo de Artesania Iberoamerica 2023 017",
+  "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
+  "licence": "CC BY-SA 4.0",
+  "category": "Harps"
+ },
+ "poem": {
+  "title": "The Night Dance",
+  "author": "Thomas Moore",
+  "lang": "English",
+  "text": "Strike the gay harp! see the moon is on high,\nAnd, as true to her beam as the tides of the ocean,\nYoung hearts, when they feel the soft light of her eye,\nObey the mute call, and heave into motion.\nThen, sound notes -- the gayest, the lightest,\nThat ever took wing, when heaven look'd brightest\nAgain! Again!\nOh! could such heart-stirring music be heard\nIn that City of Statues described by romancers,\nSo wakening its spell, even stone would be stirr'd,\nAnd statues themselves all start into dancers!\n\nWhy then delay, with such sounds in our ears,\nAnd the flower of Beauty's own garden before us --\nWhile stars overhead leave the song of their spheres,\nAnd, listening to ours, hang wondering o'er us?\nAgain, that strain! -- to hear it thus sounding\nMight set even Death's cold pulses bounding --\nAgain! Again!\nOh, what delight when the youthful and gay\nEach with eye like a sunbeam and foot like a feather,\nThus dance, like the Hours to the music of May,\nAnd mingle sweet song and sunshine together.",
+  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
+  "source": {
+   "label": "PoetryDB",
+   "url": "https://poetrydb.org/title/The%20Night%20Dance/author,title,lines"
+  }
+ },
+ "listen": {
+  "artist": "William Basinski",
+  "work": "The Disintegration Loops",
+  "why": "The Disintegration Loops is a series of four albums by the American ambient musician William Basinski, released in 2002 to 2003 on Basinski's label 2062. Made from looping magnetic tapes that sampled earlier recordings, each track's loop decays, creating an ambient and drone soundscape.",
+  "url": "https://en.wikipedia.org/wiki/The_Disintegration_Loops",
+  "quoted": true
+ },
+ "crossover": {
+  "field": "Horology",
+  "title": "The Westminster Quarters",
+  "body": "The Westminster Quarters, from its use at the Palace of Westminster, is a melody used by a set of four quarter bells to mark each quarter-hour. It is also known as the Westminster Chimes, Cambridge Quarters, or Cambridge Chimes, from its place of origin, the Church of St Mary the Great, Cambridge.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Westminster_Quarters",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "22 new stories from 10 sources over the last 48 hours, including A Sound Effect, Production Expert, CDM, Synthtopia, Synth Anatomy and 5 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "sounddesign",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "29 great new sound effects libraries: Electric zaps, dry thunder, underwater soundscapes & much more",
+   "take": "Explore 29 new sound effects libraries, including electric zaps, dry thunder at five distances, guillotines, creature vocals, an army voice plugin, and more:",
+   "source": "A Sound Effect",
+   "url": "https://www.asoundeffect.com/29-new-sound-effects-libraries-electric-zaps-dry-thunder/"
+  },
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "On FBK’s new release, the techno sound of endurance",
+   "take": "Resistance is a funny thing in music. For whatever politics and substance we wrap around the tracks with text or context or the larger act of being, the riddle in the production is how to encode the message in the sound. FBK's latest techno outing simply exudes resistance, defiance, and survival.",
+   "source": "CDM",
+   "url": "https://cdm.link/fbk-defiance/"
+  },
+  {
+   "cat": "stage",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Harmony Hands Lets Kids Make Music With Hand Gestures",
+   "take": "Harmony Hands turns an iPhone, iPad or computer camera into a gesture-controlled musical instrument for children, with six sounds, beat loops, recording tools and on-device hand tracking.… Read More Harmony Hands Lets Kids Make Music With Hand Gestures",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/17/harmony-hands-lets-kids-make-music-with-hand-gestures/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Fingerlab Phynth: an FM synth for iOS/macOS with a physics and Aphex Twin twist",
+   "take": "Fingerlab Phynth is a new playful FM Synthesizer app and AUv3 plugin for iOS and macOS with a physics and Aphex Twin twist. The French developer Fingerlab has a fondness for physics. With Musycs2, they [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/fingerlab-phynth-an-fm-synth-for-ios-macos-with-a-physics-and-aphex-twin-twist.html"
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Avid Pro Tools Import Audio Issue With Latest macOS Updates",
+   "take": "Avid has posted an urgent announcement confirming an issue importing audio in Pro Tools when running the latest macOS updates: macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, and macOS Golden Gate 27.3. We have the details.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/avid-pro-tools-import-audio-issue-with-latest-macos-updates"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "The best paid plugins that became FREE in 2026",
+   "take": "I bought bx_console N a couple of years ago during one of Plugin Alliance’s sales, and I’ve used it quite a bit since then. The same goes for PolyMax by UAD. One more thing they have in common, besides being one of my all-time favorite plugin purchases, is that they’re now 100% free.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/17/plugins-that-went-free-2026/",
+   "free": true
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Google Flow Agent Makes 60-Second Multi-Shot Videos, Lyria 4 Adds Song Editing",
+   "take": "Google has rebuilt the agent inside Google Flow, and it now plans, generates, scores and edits multi-shot videos up to 60 seconds in a single chat thread.",
+   "source": "CineD",
+   "url": "https://www.cined.com/google-flow-agent-makes-60-second-multi-shot-videos-lyria-4-adds-song-editing/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Hyperspecific: The Best Electronic Music of 2026",
+   "take": "Jaša Bužinel surveys the highs, lows, discourse battles and lack thereof in the last 12 months of electronic music, and presents his top 10 records of 2026 Marina Herlop, photo by Silvio Deiaco, Danilo Gambara and Christian Kondić Year-end list preps are as thrilling as they are nerve-racking, even…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/tq-charts/columns-of-the-year/hyperspecific-the-best-electronic-music-of-2026/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Colorful Tracking Gear: Adding Character In The Recording Phase",
+   "take": "We explore a selection of colorful tracking gear that can add harmonic texture and detail to your vocals, guitars, synths, and drums while recording.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/colorful-tracking-gear-studio/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "How ‘Digger’ Used Sound to Separate Its Two Worlds — Watch",
+   "take": "At IndieWire's recent Craft Roundtables, supervising sound editor Richard King explained the imaginary line between the play-within-a-film and the tactile world that surrounded it.",
+   "source": "IndieWire (craft)",
+   "url": "https://www.indiewire.com/features/craft/digger-sound-editor-craft-roundtables-1235237653/"
+  },
+  {
+   "cat": "space",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Is The Korg ARP 2600FS Worth The Premium Over The ARP 2600M?",
+   "take": "A detailed video comparison examines the Korg ARP 2600FS and ARP 2600M section by section, comparing their analog architecture, sound, keyboard arrangements, size and practical differences.… Read More Is The Korg ARP 2600FS Worth The Premium Over The ARP 2600M?",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/17/is-the-korg-arp-2600fs-worth-the-premium-over-the-arp-2600m/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "ProChase Locks External Video Playback To Any DAW That Sends MIDI Time Code",
+   "take": "Palma Studio has announced ProChase, an external video player for Windows and macOS. It reads MIDI Time Code (MTC) from your DAW and plays picture locked to the session. It's designed for sound-for-picture work in DAWs that don't have their own video track.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/prochase-locks-external-video-playback-to-any-daw-that-sends-midi-time-code"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Virsyn Tera Pro: update 3.4 brings a sample oscillator to the modular synth for iOS/macOS",
+   "take": "Virsyn Tera Pro: Update 3.4 brings a powerful sample oscillator with built-in sampling to the modular synth for iOS and macOS. In November, VirSyn released a major free update for the Tera Pro modular Synthesizer [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/virsyn-tera-pro-modular-polyphonic-synthesizer-for-ipad-with-auv3.html"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Native Instruments’ Skanner XT synth is down to $5 at Plugin Boutique",
+   "take": "Native Instruments’ Skanner XT is a cool sound design instrument that uses two oscillators to scan back and forth through a sample. The synth normally costs $49, but you can get it for $5 at Plugin Boutique until January 4th. Well, this was quite a blast from the past for me.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/17/native-instruments-skanner-xt-deal/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "The Best DJ Gear of 2026: 5 of the Top Turntables, Controllers and Mixers",
+   "take": "Whether you’re a seasoned pro or just getting started, you want the best you can get. This is the best DJ gear of 2026.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/the-best-dj-gear-of-2026-dj/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Inner Ear: The Best Central and Eastern European Music of 2026",
+   "take": "Jakub Knera reflects on his year at the heart of Central and Eastern Europe's tightly interconnected scenes, and selects the region's 20 best records of the year Juli Deák performs at Ment in Ljubljana, photo by Saša Krajnc Although I’ve never been particularly good at attending music showcases,…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "SpaceKidLabs Releases ALIAS Synth And FAX Audio Effect As Free Open-Source Plugins",
+   "take": "SpaceKidLabs’ free ALIAS synth turns intentional harmonic aliasing into a playable sound source, while FAX converts audio into a simulated 1-bit fax image and back.… Read More SpaceKidLabs Releases ALIAS Synth And FAX Audio Effect As Free Open-Source Plugins",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/17/spacekidlabs-releases-alias-synth-and-fax-audio-effect-as-free-open-source-plugins/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "GS-Music bree6: the Four Octaves Edition of the analog polysynth is available now",
+   "take": "GS-Music Bree6 Four Octave Edition, announced at Superbooth 2026, is the 4-octave version of its analog polyphonic Synthesizer – it’s available now. At Superbooth 2026, the Argentine developer company GS-Music unveiled the 4-octave version of [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/gs-music-bree6-the-analog-polysynth-gets-a-four-octaves-edition.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Eventide H90 and H9 Gen 2 USB Audio Update: What Does It Change?",
+   "take": "If you've got an H90 or H9 Gen 2 on your pedalboard, version 2 raises an obvious question: can the pedal work inside your DAW over USB, with no extra conversion and no spare channels taken up on your main interface? James Richmond finds out…",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/eventide-h90-and-h9-gen-2-usb-audio-update-what-does-it-change"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Cocon Lets You Run Old 32-Bit VST Plugins In Your 64-Bit DAW For FREE",
+   "take": "It’s wild how time flies. A developer who was making free VST plugins way back in 2005 (while BPB launched in 2009) is now helping us use them again in modern DAWs.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/17/cocon-32-bit-converter/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Movement MCS-II Lives Again, Plus 5 More Fresh & Exciting Music Tech Finds – Synth Journal",
+   "take": "The Movement MCS-II is one of the world's rarest drum machines. Now available as software, we take a look at it and much more!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/movement-mcs-ii-lives-again-synth-journal-synths/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Organic Intelligence LXIII: Bone-Chilling Folk Carols for Christmas",
+   "take": "In this month’s antidote to the algorithm, Jude Rogers braces herself for some of the bleakest seasonal songs in the folk canon, featuring Johnny Cash, Shirley Collins’ The New Tradition and more The bleakest season sometimes requires music to match it, away from shopping centre strip lights,…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/subscriber-area/organic-intelligence/organic-intelligence-lxiii-bone-chilling-folk-carols-for-christmas/"
+  }
+ ]
+}
