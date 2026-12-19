@@ -1,0 +1,263 @@
+{
+ "key": "2026-12-19",
+ "label": "Sat 19 Dec 2026",
+ "range": "17 December – 19 December 2026",
+ "generated": "2026-12-19T11:51:00+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "word",
+  "text": "scampanio",
+  "lang": "Italian",
+  "note": "Italian noun. Wiktionary gives: (1) prolonged , insistent peal / pealing",
+  "quoted": true,
+  "source": {
+   "label": "Wiktionary: scampanio",
+   "url": "https://en.wiktionary.org/wiki/scampanio#Italian"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%27Marvel_Jazz_Outfit%27_portable_percussion_at_Two_Temple_Place%2C_Astor_House.jpg/1920px-%27Marvel_Jazz_Outfit%27_portable_percussion_at_Two_Temple_Place%2C_Astor_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:%27Marvel_Jazz_Outfit%27_portable_percussion_at_Two_Temple_Place,_Astor_House.jpg",
+  "title": "'Marvel Jazz Outfit' portable percussion at Two Temple Place, Astor House",
+  "alt": "The 'Marvel Jazz Outfit', a vintage portable case of percussion instruments, part of a jazz history exhibition at 2 Temple Place , aka Astor House, now an art exhibition space on Victoria Embankment , beside the River Thames in the City of Westminster , London, England.",
+  "credit": "Acabashi",
+  "licence": "CC BY-SA 4.0",
+  "category": "Cowbells"
+ },
+ "poem": {
+  "title": "In Memoriam A.H.H.: 121. Sad Hesper o'er the buried sun",
+  "author": "Lord Alfred Tennyson",
+  "lang": "English",
+  "text": "Sad Hesper o'er the buried sun\nAnd ready, thou, to die with him,\nThou watchest all things ever dim\nAnd dimmer, and a glory done:\nThe team is loosen'd from the wain,\nThe boat is drawn upon the shore;\nThou listenest to the closing door,\nAnd life is darken'd in the brain.\nBright Phosphor, fresher for the night,\nBy thee the world's great work is heard\nBeginning, and the wakeful bird;\nBehind thee comes the greater light:\n\nThe market boat is on the stream,\nAnd voices hail it from the brink;\nThou hear'st the village hammer clink,\nAnd see'st the moving of the team.\n\nSweet Hesper-Phosphor, double name\nFor what is one, the first, the last,\nThou, like my present and my past,\nThy place is changed; thou art the same.",
+  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
+  "source": {
+   "label": "PoetryDB",
+   "url": "https://poetrydb.org/title/In%20Memoriam%20A.H.H.%3A%20121.%20Sad%20Hesper%20o%27er%20the%20buried%20sun/author,title,lines"
+  }
+ },
+ "listen": {
+  "artist": "Karlheinz Stockhausen",
+  "work": "Kontakte",
+  "why": "Kontakte is an electronic music work by Karlheinz Stockhausen, realized in 1958–60 at the Westdeutscher Rundfunk (WDR) electronic-music studio in Cologne with the assistance of Gottfried Michael Koenig. The score is Nr. 12 in the composer's catalogue of works, and is dedicated to Otto Tomek.",
+  "url": "https://en.wikipedia.org/wiki/Kontakte",
+  "quoted": true
+ },
+ "crossover": {
+  "field": "Linguistics",
+  "title": "Tone in language",
+  "body": "In linguistics, tone is a language's use of pitch, pitch contour, pitch register, or a combination of these to distinguish words' meanings. A particular tone is a pitch and its movement: whether held steady, or sliding upwards or downwards, or any complex combination of these. Simply worded, in certain languages, the tone of a given word or syllable is used to differentiate or inflect words. Some scholars also classify phonation, or changes in vocal cord vibrations, under the umbrella of tone.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tone_(linguistics)",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "20 new stories from 9 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 4 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Baby Audio made an open grid for connecting their DSP, and it’s free now",
+   "take": "BA-Connect is an \"open-world\" playground for combining pattern makers, sound sources, drums, synths, granular sources, modulation, and a deep collection of Baby Audio's effects.",
+   "source": "CDM",
+   "url": "https://cdm.link/baby-audio-made-an-open-grid-for-connecting-their-dsp-and-its-free-now/",
+   "free": true
+  },
+  {
+   "cat": "nature",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Engineers create revolutionary new sound technology that could transform music",
+   "take": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier in music production and performance.",
+   "source": "ScienceDaily (acoustics)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "6 Free PSP Plugins for 2026: EQ, Reverb, Delay, Metering",
+   "take": "This week, from our free plugins page, we are profiling 6 free plugins from PSPaudioware: a classic British EQ, chamber reverb, piano reverb, step delay, 31-band spectrum analyser, and stereo XY analyser.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/6-free-psp-plugins-for-2026-eq-reverb-delay-metering",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "It’s mono, yo! Converts Sample Packs To Mono For Hardware Samplers",
+   "take": "It's mono, yo! is an open-source Mac utility that batch-converts WAV and AIFF samples to mono, preserving folder structures and offering control over format, bit depth and sample rate.… Read More It’s mono, yo! Converts Sample Packs To Mono For Hardware Samplers",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/18/its-mono-yo-converts-sample-packs-to-mono-for-hardware-samplers/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Klevgrand OneShot2: drum sampler plugin taken to the next level with motion – now for iPadOS",
+   "take": "Klevgrand OneShot2 is the next generation of its drum sampler plugin for macOS and Windows, featuring an all-new motion engine and more. Update: Klevgrand OneShot2 is now available for iPadOS for $19,99 on the Apple [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/klevgrand-oneshot2-drum-sampler-plugin.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Get Universal Audio’s $99 Topline Vocal Tune for FREE through December 31",
+   "take": "You can get Topline Vocal Tune, Universal Audio’s $99 real-time pitch-correction plugin, for free through December 31. It’s that time of year when we’ve come to expect deals like this one.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/18/universal-audio-topline-vocal-tune/",
+   "free": true
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "The Best Latin Music of 2026",
+   "take": "These are the best latin music records of the year. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/best-of-2026/the-best-latin-music-of-2026"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Native Instruments Massive XL Update Brings MPE to the Bass Monster – And Now Half Price!",
+   "take": "Native Instruments updates Massive XL with MPE, a faster preset generator and more. Plus it’s 55% off right now.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/native-instruments-massive-xl-synth/"
+  },
+  {
+   "cat": "nature",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+   "take": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state.",
+   "source": "ScienceDaily (animals)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Mewlure Is A Free One-Knob Ambient Reverb Plug-In",
+   "take": "Cat Psychedelia’s free Mewlure ambient reverb uses one DIVE control to shape space, decay and pitch movement, with 36 presets, fine-tuning controls, and AU and VST3 support for macOS and Windows.… Read More Mewlure Is A Free One-Knob Ambient Reverb Plug-In",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/18/mewlure-is-a-free-one-knob-ambient-reverb-plug-in/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Unfiltered Audio Haze: a creative FX plugin for multimodal sonic explorations – now for iOS",
+   "take": "Unfiltered Audio Haze is a creative FX plugin for macOS and Win, featuring tape, granular, and spectral modes for deep sonic exploration Update: Haze is now available for iOS on the Apple App Store at [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/unfiltered-audio-haze-a-creative-fx-plugin-for-multimodal-sonic-explorations.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "IK Multimedia’s $99.99 LO-FI Punch plugin is FREE with a newsletter signup",
+   "take": "Sign up for IK Multimedia’s newsletter, and you can get LO-FI Punch, the company’s lo-fi multi-effect plugin, for free. If you go straight to the LO-FI Punch product page, you’ll see the regular $99.99 price.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/18/ik-multimedias-lofi-punch/",
+   "free": true
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Prog Is a State of Mind #5",
+   "take": "Looking back at the year in prog, whatever it may be. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/best-of-2026/prog-is-a-state-of-mind-5"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Braus From Forte: AI Workers That Handle The Session Admin Inside Your DAW",
+   "take": "Forte is known for their automated mix prep and stem delivery. With Braus, they're going one step further by providing AI workers that can run Pro Tools, Logic Pro, Ableton Live and Fender Studio Pro (formerly Studio One) on your Mac with a simple set of instructions.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/braus-from-forte-ai-workers-that-handle-the-session-admin-inside-your-daw"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Best Software Synths of 2026",
+   "take": "Vibe coding hasn’t killed the plugin industry yet. These are the best software synths of 2026 - and boy do they sound amazing.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-software-synths-of-2026-synth/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Numerical Audio DAWless: a clip launcher groovebox for iPadOS",
+   "take": "Numerical Audio DAWless is not a DAW but a clip launcher groovebox for iPadOS with built-in instruments and effects plus AUv3 plugin hosting. A veritable flood of new releases has hit the App Store over [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/numerical-audio-dawless-a-clip-launcher-groovebox-for-ipados.html"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "JamesOS 1.0 Turns The M-VAVE FM-1 Into A Plaits-Powered Groovebox",
+   "take": "JamesOS turns the M-VAVE FM-1 into a free, Plaits-powered groovebox, adding polyphonic synth tracks, drums, sequencing and song arranging, with a Public Test Realm for trying new features.… Read More JamesOS 1.0 Turns The M-VAVE FM-1 Into A Plaits-Powered Groovebox",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/18/jamesos-1-0-turns-the-m-vave-fm-1-into-a-plaits-powered-groovebox/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "The Best Electronic Music of 2026",
+   "take": "Our guide to the year’s crucial electronic music. Read full story on the Bandcamp Daily .",
+   "source": "Bandcamp Daily",
+   "url": "https://daily.bandcamp.com/best-of-2026/the-best-electronic-music-of-2026"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Get W.A. Production’s Bass House Burst sample pack FREE with a coupon",
+   "take": "W.A. Production’s Bass House Burst sample pack comes with 60 MIDI loops, so you can play the riffs with your favorite synth. Use the coupon code BHB100 to get the $29.90 pack for free. A big thank you to BPB reader javieremanuelg for sharing the coupon code with our community.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/18/wa-bass-house-burst/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Best Christmas Guitar Songs: 5 Riffs to Jingle Your Bells",
+   "take": "The best Christmas guitar songs are subjective to your own tastes. However, here are 5 picks that are undeniably great fun to play on guitar.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-christmas-guitar-songs-5-riffs/"
+  }
+ ]
+}
