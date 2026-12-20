@@ -1,0 +1,150 @@
+{
+ "key": "2026-12-20",
+ "label": "Sun 20 Dec 2026",
+ "range": "18 December – 20 December 2026",
+ "generated": "2026-12-20T11:54:48+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "photo",
+  "text": "Edo gong",
+  "note": "Gong, Edo peoples, Benin Kingdom, Nigeria, Mid 16th-late 19th century, Copper alloy, iron This bird was originally cast atop a cylindrical handle forming a gong. Benin Kingdom chiefs strike the beak of bird gongs as a reminder that a divine oba succeeds where others fail.",
+  "photo": {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Edo_gong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Edo_gong.jpg",
+   "title": "Edo gong",
+   "alt": "Gong, Edo peoples, Benin Kingdom, Nigeria, Mid 16th-late 19th century, Copper alloy, iron This bird was originally cast atop a cylindrical handle forming a gong. Benin Kingdom chiefs strike the beak of bird gongs as a reminder that a divine oba succeeds where others fail.",
+   "credit": "cliff1066",
+   "licence": "CC BY 2.0",
+   "category": "Gongs"
+  },
+  "quoted": true,
+  "source": {
+   "label": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Edo_gong.jpg"
+  }
+ },
+ "photo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Edo_gong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Edo_gong.jpg",
+  "title": "Edo gong",
+  "alt": "Gong, Edo peoples, Benin Kingdom, Nigeria, Mid 16th-late 19th century, Copper alloy, iron This bird was originally cast atop a cylindrical handle forming a gong. Benin Kingdom chiefs strike the beak of bird gongs as a reminder that a divine oba succeeds where others fail.",
+  "credit": "cliff1066",
+  "licence": "CC BY 2.0",
+  "category": "Gongs"
+ },
+ "listen": {
+  "artist": "Harry Partch",
+  "work": "Delusion of the Fury",
+  "why": "Delusion of the Fury is a stage play by the American composer Harry Partch that is based on a Japanese Noh drama.",
+  "url": "https://en.wikipedia.org/wiki/Delusion_of_the_Fury",
+  "quoted": true
+ },
+ "crossover": {
+  "field": "Ritual",
+  "title": "The adhan",
+  "body": "The adhan is the Islamic call to prayer, usually recited by a muezzin, traditionally from the minaret of a mosque, shortly before each of the five obligatory daily prayers.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Adhan",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "9 new stories from 3 sources over the last 48 hours, including Synthtopia, Bedroom Producers Blog, Gearnews. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "MICROWAVE//SAMPLER Brings Beatmaking And Scratching To iPhone And iPad",
+   "take": "MICROWAVE//SAMPLER is an iPhone and iPad beatmaking app combining sample chopping, stem separation, performance effects and touch-controlled scratching, with recorded gestures integrated into its arrangement timeline.… Read More MICROWAVE//SAMPLER Brings Beatmaking And Scratching To iPhone And iPad",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/19/microwave-sampler-brings-beatmaking-and-scratching-to-iphone-and-ipad/"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "The 8 best FREE reverb plugins of 2026",
+   "take": "2026 was an unusually busy year for plugins overall, but I think we’re especially spoiled when it comes to free reverb plugins.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/19/free-reverbs-2026/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-20",
+   "title": "STIMMVERK, VORLAN, loadNgo: Free Plugins of the Week",
+   "take": "STIMMVERK brings Kraftwerk's robot voices to your DAW, VORLAN is a multi-engine synth, and loadNgo lets you mix and match IRs: Free Plugins of the Week!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/stimmverk-free-plugins/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Chroma Audio Announces Free Chroma Pocket Groovebox And Plugin Collection",
+   "take": "Chroma Audio has announced Chroma Pocket, a free eight-track browser and mobile groovebox, alongside a Windows collection of plugins and additional free audio effects for music production.… Read More Chroma Audio Announces Free Chroma Pocket Groovebox And Plugin Collection",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/19/chroma-audio-announces-free-chroma-pocket-groovebox-and-plugin-collection/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Mad Filter 2 adds a step sequencer and goes FREE for Christmas",
+   "take": "The new step sequencer in Mad Filter 2 lets you turn a sustained chord into a rhythmic pattern with different types of filter modulation. Rast Sound is giving away the full version of the filter plugin (regularly €79) for three weeks as a Christmas gift.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "What is the Future of Guitar?",
+   "take": "This week I discuss some of my thoughts on the future of the guitar. Could it become even better?",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/what-is-the-future-of-guitar/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Steinberg Cubasis 3.9 Adds Stem Separation, Tape Saturation And A New Arpeggiator",
+   "take": "Steinberg Cubasis 3.9 adds up-to-six-part stem separation, AUv3 MIDI Learn, a tape saturation effect and a new Arpeggiator, alongside MediaBay improvements and support for iOS 27 and iPhone Duo.… Read More Steinberg Cubasis 3.9 Adds Stem Separation, Tape Saturation And A New Arpeggiator",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/19/steinberg-cubasis-3-9-adds-stem-separation-tape-saturation-and-a-new-arpeggiator/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Noiz Audio’s FREE Micrograph plugin stretches audio up to 32x in real time",
+   "take": "I use time stretching a lot for sound design. I tried Noiz Audio’s new free plugin, Micrograph, and it’s very handy for getting time-stretching effects instantly in your DAW. Unfortunately, it’s currently Windows-only.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/18/noiz-audio-micrograph/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Steinberg Cubasis 3.9: A Free Update Brings Stem Separation, Tape Saturation, and More",
+   "take": "Now in version 3.9, Steinberg Cubasis introduces a range of useful creative enhancements, workflow features, and iPhone Duo compatibility.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/steinberg-cubasis-studio/",
+   "free": true
+  }
+ ]
+}
