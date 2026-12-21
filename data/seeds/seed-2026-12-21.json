@@ -1,0 +1,221 @@
+{
+ "key": "2026-12-21",
+ "label": "Mon 21 Dec 2026",
+ "range": "18 December – 21 December 2026",
+ "generated": "2026-12-21T14:10:23+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "concept",
+  "text": "Indeterminacy",
+  "note": "Indeterminacy is a composing approach in which some aspects of a musical work are left open to chance or to the interpreter's free choice. John Cage, a pioneer of indeterminacy, defined it as \"the ability of a piece to be performed in substantially different ways\".",
+  "quoted": true,
+  "source": {
+   "label": "Wikipedia: Indeterminacy (music)",
+   "url": "https://en.wikipedia.org/wiki/Indeterminacy_(music)"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Adjusting_the_hydrophone_array_cables_with_robotic_arms_%2813465850265%29.jpg/1920px-Adjusting_the_hydrophone_array_cables_with_robotic_arms_%2813465850265%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Adjusting_the_hydrophone_array_cables_with_robotic_arms_(13465850265).jpg",
+  "title": "Adjusting the hydrophone array cables with robotic arms (13465850265)",
+  "alt": "Adjusting the hydrophone array cables with robotic arms",
+  "credit": "The Official CTBTO Photostream",
+  "licence": "CC BY 2.0",
+  "category": "Hydrophones"
+ },
+ "listen": {
+  "artist": "Ron Grainer and Delia Derbyshire",
+  "work": "Doctor Who theme",
+  "why": "The Doctor Who theme music is the theme song of the science fiction programme Doctor Who. It was written by the Australian composer Ron Grainer and realised by Delia Derbyshire at the BBC Radiophonic Workshop in 1963, and was the first electronic music signature tune for television. It has been adapted and covered many times.",
+  "url": "https://en.wikipedia.org/wiki/Doctor_Who_theme_music",
+  "quoted": true,
+  "year": "1963"
+ },
+ "crossover": {
+  "field": "Choreography",
+  "title": "Labanotation",
+  "body": "Labanotation is a system for analyzing and recording human movement, invented by Austro-Hungarian choreographer and dancer Rudolf von Laban, who developed his notation on movements in the 1920s.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Labanotation",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "17 new stories from 9 sources over the last 72 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 4 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Watch an exploration of Push 3’s hidden sensing — and tech overwhelm",
+   "take": "What do investigations of the Push 3's sensors, reflections on nourishing creativity versus the latest tech, and The X-Files have in common? Watch this video essay to find out.",
+   "source": "CDM",
+   "url": "https://cdm.link/push-3-the-truth-is-out-there/"
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "An Audio Mixer For Final Cut Pro, And It's Free",
+   "take": "FCP Mixer Pro puts faders, VCAs, automation and sidechain ducking inside Final Cut Pro, free. See how the ducking works and what Mac you need to run it.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/i-built-a-mixer-for-final-cut-pro-and-its-free",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Portable Synth Turns Android Phones Into A Four-Engine Pocket Studio",
+   "take": "Unfire Audio’s Portable Synth combines Analog, FM, Glass and Sample sound engines with a step sequencer and six-track recorder in an Android music-making app that works offline and exports WAV files.… Read More Portable Synth Turns Android Phones Into A Four-Engine Pocket Studio",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/20/portable-synth-turns-android-phones-into-a-four-engine-pocket-studio/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Audiothingies MicroMonsta 2 digital synth: firmware 3.1 brings more wavetables, two delays and more",
+   "take": "Audiothingies MicroMonsta 2: the popular French bi-timbral digital 3-oscillator Synthesizer just got another update: firmware 3.1 adds more + custom wavetables, two delays, and more. In early November, Audiothingies released firmware 3.0 for the MicroMonsta [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/audiothingies-micromonsta-2-desktop-dual-poly-digital-synthesizer.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-20",
+   "title": "Another chance to get Mastering The Mix’s £59 BASSROOM EQ for FREE",
+   "take": "Mastering The Mix’s £59 low-end EQ plugin, BASSROOM, is free again. To claim the plugin during the October giveaway, you had to trigger a pop-up on the REFERENCE product page. This time around, there’s a signup form right on the SEIDS giveaway page linked below.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/20/mastering-the-mix-bassroom-free-2/",
+   "free": true
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Frame.io Upload Links Introduced – Freelancers and Clients Send Files Without an Account",
+   "take": "Frame.io has just added Upload Links, a way to collect footage, audio and documents from people who are not on your account. You create a link from a folder, send it out, and whatever the other side uploads lands right in that folder, with the folder structure intact.",
+   "source": "CineD",
+   "url": "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Sharing Your Music With the World Silently",
+   "take": "We get it. You like your music. You want everyone to hear how awesome it is. But walking around with your boombox blaring on a train or in an airport …read more",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Templo Devices 4 Track: The Portastudio Reborn?",
+   "take": "The Templo Devices 4 Track is a portable multitrack recorder and looper inspired by the home recording revolution of the late 1970s and early 1980s.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/templo-devices-4-track-studio/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Kali Malone – Burning Song",
+   "take": "Kali Malone Burning Song Accompanied by Lucy Railton and Stephen O’Malley, Kali Malone settles into the organ loft at Bach's own church in Leipzig Burning Song by KALI MALONE A vast, swarming bellow of a thing out at sea, ‘Grieving Figure’ has all the hallmarks of a Kali Malone piece four times its…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/quietus-reviews/kali-malone-burning-song/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "KeySolutions Sounds Adds MPE To Traveler Synth And Releases Free KeyView Metering Plug-In",
+   "take": "KeySolutions Sounds Traveler 1.3 adds per-note MPE control, new presets and effects, while KeyView brings oscilloscope, loudness, stereo and VU metering tools to the company’s customers.… Read More KeySolutions Sounds Adds MPE To Traveler Synth And Releases Free KeyView Metering Plug-In",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/20/keysolutions-sounds-adds-mpe-to-traveler-synth-and-releases-free-keyview-metering-plug-in/",
+   "free": true
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-20",
+   "title": "Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders",
+   "take": "Templo Devices 4 Track is a new battery-powered multitrack recorder and looper inspired by the legendary vintage Portastudio devices. Even though we have all sorts of modern, high-resolution recording options available today, vintage recording equipment [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Digital Digger is a FREE sampling app that splits songs into six stems",
+   "take": "With Digital Digger, you can isolate the vocals or an instrument in a song (whether it’s an audio file or a YouTube link), loop the section you want to sample, and save just that bit to your sample library. It’s a new free standalone sampling app for macOS and Windows that honestly blew me away.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/18/digital-digger-free/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Mac Classic Spends Two Years on a Hot Canadian Roof",
+   "take": "[John] over at CelGenStudios wanted to test just how well a vintage Macintosh could withstand the elements. So he put one on his roof for two years. The early Compact …read more",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-20",
+   "title": "The Black Hole Sun Guitar Tone: How to Sound like Chris Cornell",
+   "take": "The Black Hole Sun guitar tone can be achieved with plugins, on a budget with gear, and by going all in. We'll show you how!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/the-black-hole-sun-guitar-tone-1/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Modular Fiasco Is a Node-Based Modular DAW & Plug-In (Sneak Preview)",
+   "take": "Modular Fiasco is a node-based modular audio environment that runs standalone or as a plug-in, combining sound sources, samplers, sequencers, effects and extensive modulation tools.… Read More Modular Fiasco Is a Node-Based Modular DAW & Plug-In (Sneak Preview)",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/20/modular-fiasco-node-based-modular-daw-plugin/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-20",
+   "title": "1010music Bento multi-track sampler: firmware 1.7.7 adds per-track audio and MIDI FX and more",
+   "take": "1010music Bento is a portable, battery-powered creative multi-track sampler with granular and more: a new plugin SDK allows custom effects. In early December, 1010music released a beta version of its plugin SDK, which lets users [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/1010music-bento-flagship-multi-track-granular-sampler-and-groovebox.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Mercurial Tones Blink audio-to-MIDI plugin is FREE through December 25",
+   "take": "If all you have left of an old project is a stereo mix, Blink can help you get some parts of it back as MIDI. Mercurial Tones is giving away its new audio-to-MIDI plugin through December 25th. After that, Blink will cost €49, but if you get it now, it’s yours to keep.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/18/mercurial-tones-blink-free/",
+   "free": true
+  }
+ ]
+}
