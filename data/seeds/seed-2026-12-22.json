@@ -1,0 +1,271 @@
+{
+ "key": "2026-12-22",
+ "label": "Tue 22 Dec 2026",
+ "range": "20 December – 22 December 2026",
+ "generated": "2026-12-22T13:47:26+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "word",
+  "text": "euphony",
+  "lang": "English",
+  "note": "English noun. Wiktionary gives: (1) A pronunciation of letters and syllables which is pleasing to the ear. (2) The tendency to make phonetic change for ease of pronunciation.",
+  "quoted": true,
+  "source": {
+   "label": "Wiktionary: euphony",
+   "url": "https://en.wiktionary.org/wiki/euphony#English"
+  }
+ },
+ "photo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/A_concert_hall_-_Flickr_-_odako1_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:A_concert_hall_-_Flickr_-_odako1_(1).jpg",
+  "title": "A concert hall - Flickr - odako1 (1)",
+  "alt": "w/ Nikon 1 V1 +11-27.5mm",
+  "credit": "Koichi Oda",
+  "licence": "CC BY-SA 2.0",
+  "category": "Concert halls"
+ },
+ "listen": {
+  "artist": "Iannis Xenakis",
+  "work": "Metastaseis",
+  "why": "Metastasis is the spread of a pathogenic agent from an initial or primary site to a different or secondary site within the host's body; the term is typically used when referring to metastasis by a cancerous tumor. The newly pathological sites, then, are metastases (mets). It is generally distinguished from cancer invasion, which is the direct extension and penetration by cancer cells into neighboring tissues.",
+  "url": "https://en.wikipedia.org/wiki/Metastasis",
+  "quoted": true
+ },
+ "crossover": {
+  "field": "Product/UX",
+  "title": "The Macintosh startup chime",
+  "body": "The startup sequence for Apple's Macintosh computers includes hardware tests and diagnostics which can trigger the startup chimes, or other instances of success or failure or both of the startup routines.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Macintosh_startup",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "22 new stories from 10 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 5 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Free BLEASS Spectral Gate on Mac, Windows, Linux, and iOS",
+   "take": "The beautifully designed lineup from BLEASS, across desktop and mobile, continues to blossom. Today, you can grab a free spectral gate -- band-by-band transformation of an input signal. It's out now as a VST3, AU, and AAX plug-in, with iOS on its way soon (nudge, nudge, Apple App Store).",
+   "source": "CDM",
+   "url": "https://cdm.link/free-bleass-spectral-gate/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Low Hiss Systems eSPi Mini: an open SP-1200 clone for under $1000",
+   "take": "Low Hiss Systems from France is previewing the eSPi Mini, a battery-powered open SP-1200 clone for under $1000. The SP-1200 has returned big to the spotlight in the music tech world this year. Behringer announced [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/low-hiss-systems-espi-mini-an-open-sp-1200-clone-for-under-1000.html"
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Audio Pros' Products Of 2026: Monitors, Reverb, Immersive FX",
+   "take": "Naming their standout audio products from 2026, the Experts’ perfect picks once again present an enormous range of audio items.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/audio-pros-products-of-2026-monitors-reverb-immersive-fx"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "CLOCKstep:MULTI 2.0 Adds Assisted Beat Matching For MIDI And Eurorack",
+   "take": "JMK Music Pedals’ CLOCKstep:MULTI is a hardware hub for synchronizing DAWs, MIDI instruments and Eurorack gear. Version 2.0 adds Tempo Match and improved tools for following live drummers.… Read More CLOCKstep:MULTI 2.0 Adds Assisted Beat Matching For MIDI And Eurorack",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/21/clockstepmulti-2-0-adds-assisted-beat-matching-for-midi-and-eurorack/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Build a guitar rig around your NAM captures with Aurora DSP DriveThru FREE",
+   "take": "DriveThru FREE is Aurora DSP’s new modular guitar and bass rig. Don’t let the price at the top of the product page confuse you. That’s the price for DriveThru PRO, but it took me a few moments to realize there’s a fully functional version at the bottom of the same page.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/21/aurora-drivethru-free/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "SplitRig 1.1.13 Released – Better Bluetooth Mic Sound for the Free iPhone Dual Camera App",
+   "take": "SplitRig, the free app that records the front and rear iPhone cameras into one video, has just been updated to version 1.1.13.",
+   "source": "CineD",
+   "url": "https://www.cined.com/splitrig-1-1-13-released-better-bluetooth-mic-sound-for-the-free-iphone-dual-camera-app/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "1010music bento – New Beta Firmware Brings Further Enhancements",
+   "take": "The bento just keeps on growing as a new beta firmware adds more features to make this already powerful unit even more so!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/1010music-bento-synths/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Radical Traditional: Folk Music for Winter, by Patrick Clarke",
+   "take": "Our columnist marks the winter solstice by wondering how long the new wave of folk music will remain in vogue, and rounds up ten of his favourite new records Milkweed, photo by Hannah Murrell Amid the fading of the daylight, consumed by end-of-year burnout, I've been thinking about how 'scenes',…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/quietus-reviews/folk-music-reviews/new-experimental-folk-music-review-tanz-mein-herz-tresque-milkweed/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "3D Printing the FDM Version of Wax Audio Cylinders",
+   "take": "Before the era of flat disc shellac and vinyl records, the go-to format for audio recording and playback involved phonograph cylinders, as invented by [Thomas Edison] in the late 19th …read more",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/"
+  },
+  {
+   "cat": "nature",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+   "take": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
+   "source": "ScienceDaily (animals)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Fovea Acoustics Releases Free LensVox Vocal Effects Plugin",
+   "take": "LensVox combines reverb, tempo-synced delay and stereo ambience in a free vocal plugin. Its three effects automatically duck while a singer performs and rise in the gaps between phrases.… Read More Fovea Acoustics Releases Free LensVox Vocal Effects Plugin",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/21/fovea-acoustics-releases-free-lensvox-vocal-effects-plugin/",
+   "free": true
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Sound Radix MuteØmatic Studio: Talkback And Cue Mix Routing In Your DAW",
+   "take": "Offering a complete studio communication system for your DAW, MuteØmatic Studio sets out to turbo-boost talkback for smoother sessions. Here we load it into our session to explore what exactly what it can do for better communication for everyone in the studio.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/sound-radix-mutematic-studio-talkback-and-cue-mix-routing-in-your-daw"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Magnetic Matter is the FREE saturation plugin RiverFlux Audio",
+   "take": "A few weeks ago, RiverFlux Audio showed off some of the plugins they’d developed but never released. Many viewers asked for Magnetic Matter, so RiverFlux decided to release the saturation plugin for free.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/21/magnetic-matter-riverflux/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "E-MU Audity: will Dave Rossum’s analog polysynth finally arrive at NAMM 2027?",
+   "take": "Rossum Electro-Music is teasing a new product for NAMM 2027, possibly the E-MU Audity polyphonic analog Synthesizer as a product. In a little over a month, NAMM 2027 will kick off in Anaheim (LA). New [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/e-mu-audity-will-dave-rossums-analog-polysynth-finally-arrive-at-namm-2027.html"
+  },
+  {
+   "cat": "stage",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Qasu – Serpent Of The Invisible",
+   "take": "Qasu Serpent Of The Invisible Following up their tQ Album of the Week from earlier in the year, black metal trio Qasu burrow even deeper into the experimental edges of the form Serpent of the Invisible by Qasu Metal occupies an odd spot in today’s musical order.",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/quietus-reviews/qasu-serpent-of-the-invisible/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Acustica Audio BOY-8: Eight Huge Voices of Pinstripe Power",
+   "take": "Acustica Audio is back with another software synthesizer emulation, this time taking on the big Oberheim polys with BOY-8.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/acustica-audio-boy-8-synth/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Rigbox Web App Launched – Wiring Plans That Check Every Connection",
+   "take": "There is quite a bit to work out before a multicamera shoot, particularly when cameras, monitors, switchers, and audio equipment from different manufacturers are involved.",
+   "source": "CineD",
+   "url": "https://www.cined.com/rigbox-web-app-launched-wiring-plans-that-check-every-connection/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Pedal Lets AI Agents Rebuild Audio Plugin Signal Paths Inside Your DAW",
+   "take": "Pedal Synth and Pedal FX are plugin instruments built around an open signal graph that AI coding agents can reconfigure through MCP, letting users build custom synthesizers and effects within a DAW session.… Read More Pedal Lets AI Agents Rebuild Audio Plugin Signal Paths Inside Your DAW",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/21/pedal-lets-ai-agents-rebuild-audio-plugin-signal-paths-inside-your-daw/"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Hookpad 3 brings Hooktheory’s chord and melody editor to your DAW",
+   "take": "Hooktheory has released Hookpad 3, the first version of its browser-based songwriting software to include a DAW plugin. In Hookpad, you can write an entire chord progression using the number keys on your computer keyboard.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/21/hookpad-3-hooktheory/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-20",
+   "title": "Behringer Polivoks is ready for pre-order: clone of the vintage Soviet duophonic analog synth",
+   "take": "Behringer Polivoks, a clone of the vintage Soviet duophonic analog synth, made in collaboration with Vladimir Kuzmin (RIP), is now available for pre-order. At the end of October, Sonicstate spotted Behringer’s Polivoks clone/replica at Music [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/behringer-polivoks-new-duophonic-analog-synth-in-collaboration-with-vladimir-kuzmin.html"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "5 Ways to Spot Bad NAM Captures Before You Download",
+   "take": "NAM Captures - there are so many! Almost 1 million at TONE3000! How do you tell good ones from bad ones? We've got a few tips!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/5-ways-to-spot-bad-nam-captures-before-you-download/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "An-Ting & Ian Gallagher Head Beneath the Waves for Underwater",
+   "take": "Tour and album of collaboration inspired by under-sea life coming in 2027 Dr An-Ting Chang, composer, musician, and research fellow at Norwich University of the Arts, is to release an album and perform a UK tour with physicist and \"creative technologist\" Ian Gallagher in 2027, including a date at…",
+   "source": "The Quietus",
+   "url": "https://thequietus.com/news/an-ting-ian-gallagher-heave-beneath-the-waves-for-underwater/"
+  }
+ ]
+}
