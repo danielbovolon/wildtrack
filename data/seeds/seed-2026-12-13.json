@@ -1,149 +1,265 @@
 {
- "key": "2026-12-13",
- "label": "Sun 13 Dec 2026",
- "range": "11 December – 13 December 2026",
- "generated": "2026-12-13T21:01:29+01:00",
- "auto": true,
- "seed": {
-  "kind": "word",
-  "text": "cigolio",
-  "lang": "Italian",
-  "note": "Italian noun. Wiktionary gives: (1) creaking , squeaking (2) chatter",
-  "quoted": true,
-  "source": {
-   "label": "Wiktionary: cigolio",
-   "url": "https://en.wiktionary.org/wiki/cigolio#Italian"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Brno%2C_Invex%2C_repro.JPG/1920px-Brno%2C_Invex%2C_repro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Brno,_Invex,_repro.JPG",
-  "title": "Brno, Invex, repro",
-  "alt": "Brno, Invex exhibition - Výstava Invex v Brně",
-  "credit": "I would appreciate being notified if you use my work outside Wikimedia. More of my work can be found in my personal gall",
-  "licence": "CC BY-SA 3.0",
-  "category": "Loudspeakers"
- },
- "poem": {
-  "title": "Children",
-  "author": "Henry Wadsworth Longfellow",
-  "lang": "English",
-  "text": "Come to me, O ye children!\nFor I hear you at your play,\nAnd the questions that perplexed me\nHave vanished quite away.\n\nYe open the eastern windows,\nThat look towards the sun,\nWhere thoughts are singing swallows\nAnd the brooks of morning run.\n\nIn your hearts are the birds and the sunshine,\nIn your thoughts the brooklet's flow,\nBut in mine is the wind of Autumn\nAnd the first fall of the snow.\n\nAh! what would the world be to us\nIf the children were no more?\nWe should dread the desert behind us\nWorse than the dark before.\n\nWhat the leaves are to the forest,\nWith light and air for food,\nEre their sweet and tender juices\nHave been hardened into wood, --\n\nThat to the world are children;\nThrough them it feels the glow\nOf a brighter and sunnier climate\nThan reaches the trunks below.\n\nCome to me, O ye children!\nAnd whisper in my ear\nWhat the birds and the winds are singing\nIn your sunny atmosphere.\n\nFor what are all our contrivings,\nAnd the wisdom of our books,\nWhen compared with your caresses,\nAnd the gladness of your looks?\n\nYe are better than all the ballads\nThat ever were sung or said;\nFor ye are living poems,\nAnd all the rest are dead.",
-  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
-  "source": {
-   "label": "PoetryDB",
-   "url": "https://poetrydb.org/title/Children/author,title,lines"
-  }
- },
- "listen": {
-  "artist": "Luciano Berio",
-  "work": "Sinfonia",
-  "why": "Sinfonia is a 1968 work by the Italian composer Luciano Berio commissioned by the New York Philharmonic and dedicated to Leonard Bernstein. The \"singing voices\" are not incorporated classically but rather speak, whisper and shout excerpts from texts in order to paint in sound an abstract and distorted history of culture. They are usually amplified.",
-  "url": "https://en.wikipedia.org/wiki/Sinfonia_(Berio)",
-  "quoted": true
- },
  "crossover": {
-  "field": "Architecture",
-  "title": "Berlin's Philharmonie",
-  "body": "The Berliner Philharmonie is a concert hall in Berlin, Germany, and home to the Berlin Philharmonic Orchestra.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Berliner_Philharmonie",
-  "quoted": true
+  "body": "Glaciologist Erin Pettit of the University of Alaska Fairbanks led a study with the University of Washington, the University of Texas at Austin and the US Geological Survey that put hydrophones in three fjords where glaciers meet the sea: Icy Bay and Yakutat Bay in Alaska and Andvord Bay in Antarctica. Published in Geophysical Research Letters in March 2015, it found that average noise between 300 and 20,000 Hz was louder there than in nearly all other measured ocean environments. The main source is not calving but melting: air trapped in glacier ice escapes as bubbles that pop as they leave the ice. The team proposed listening as a way to follow melt at the ice-ocean edge.",
+  "field": "Glaciology",
+  "source": "University of Alaska Fairbanks",
+  "title": "Glacier fjords, the noisiest places in the sea",
+  "url": "https://uaf.edu/news/archives/news-archives-2010-2021/glaciers-sound-off.php"
  },
- "headline": "New across the crafts",
- "lead": "9 new stories from 5 sources over the last 48 hours, including Synthtopia, Bedroom Producers Blog, Gearnews, CineD, ScienceDaily (acoustics). This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-12-13T06:50:00+01:00",
+ "headline": "La Monte Young and the held tone",
  "items": [
   {
-   "cat": "nature",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "Astronomers discover a record-breaking pair of supermassive black holes",
-   "take": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
-   "source": "ScienceDaily (acoustics)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "JoySynth Turns Your Game Controller Into A Music Workstation",
-   "take": "Eric Polley’s JoySynth 1.1.1 turns a game controller into a music workstation, adding customizable sound controls, expanded drum arranging, guided tutorials and two music-learning games.… Read More JoySynth Turns Your Game Controller Into A Music Workstation",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/13/joysynth-turns-your-game-controller-into-a-music-workstation/"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "Relic grows to 22 FREE effects with a new tape machine and leveling amp",
-   "take": "Tube saturation and echoes are the latest additions to Relic, RiverFlux Audio’s growing collection of free effects. Version 0.5.5 adds the RF-37 tape machine and RF-3A leveling amplifier, bringing the bundle to 22 plugins.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight",
-   "take": "A big price tag and brand don't always mean a synth is better. Sometimes, so-called toy synths have what it takes!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/5-vintage-toy-synths/"
+   "cat": "music",
+   "date": "2026-12-10",
+   "deep": "The piece is partly a memoir: the author heard the La Monte Young and Marian Zazeela ensemble in a replica Dream House at the Whitney in 2009, and his friend, the composer Michael Vincent Waller, studied with Young. Waller describes a teacher who pushed extreme focus on detail and stripping a composition down to its essential elements.\n\nYoung's ideas are close to everyday tools of sound work today: a single held interval as a complete piece, tuning chosen by ratio rather than by the tempered scale, and a room filled with continuous sine tones and light for months or years. The links in the article give a direct way in, from a two-note instruction score of 1960 to the six-hour Well-Tuned Piano.",
+   "free": true,
+   "signal": 3,
+   "source": "CDM",
+   "take": "CDM published a remembrance of La Monte Young, who has died aged 91. It covers his early minimalist works, his use of just intonation, the Dream House he made with Marian Zazeela, and his influence through John Cale on the Velvet Underground. It links Composition 1960 #7 and the full Well-Tuned Piano on UbuWeb.",
+   "title": "Remembering La Monte Young (1935–2026)",
+   "url": "https://cdm.link/remembering-la-monte-young/"
   },
   {
    "cat": "film",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
-   "take": "OpenAI’s new flagship model, GPT-6.3 Astra, no longer needs a transcript or a pile of still frames to understand footage: it watches and listens to video and audio directly. OpenAI also says the model is substantially better at creating and editing video and follows storyboards more closely.",
-   "source": "CineD",
-   "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/"
+   "date": "2026-12-09",
+   "deep": "Klyce says the aim was an Altman-like, documentary feel, with the microphone where the camera is, so voices change with camera distance. For the shootout, Fincher wanted ELO's Tightrope to sound as if it came from the room's speakers; the track was distorted and rebroadcast through radios, while Trent Reznor and Atticus Ross wrote a cue in the same tempo, with choir and crackle, underneath it.\n\nThis is worldizing in its classic sense: playing material back into a real space or device and recording the result. It needs only a small transmitter, an old radio and a microphone, and gives artefacts that are hard to model. The article was republished on Yahoo News UK.",
+   "free": true,
+   "signal": 3,
+   "source": "IndieWire",
+   "take": "In IndieWire, Ren Klyce, Fincher's sound designer since the 1980s, describes the sound of The Further Mis-Adventures of Cliff Booth. The opening film-within-a-film plays in mono through the centre speakers with crackle and EQ, then opens into the surrounds when the cinema audience appears. Music was run through an AM radio transmitter and re-recorded on a boom box mic, with no plug-ins used to fake the effect.",
+   "title": "Ren Klyce's analog sound for Fincher's Cliff Booth film",
+   "url": "https://www.indiewire.com/features/craft/cliff-booth-sound-designer-ren-klyce-analog-approach-1970s-1235234204/"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-09",
+   "deep": "For a memorial scene performed live in a large, church-like hall, Morrow played a sweep tone so the room's impulse response could be measured and the reverb matched in post. Pfeiffer added room detail such as a reverberant creaking chair, and loop group voices filled out a room of about 60 people. In a nightclub scene the team recorded bass leaking from outside as well as the beat inside, and placed instruments in front of and behind the audience in the Atmos mix.\n\nThe film draws on nine composers, including Michael Giacchino and James Newton Howard. For location recordists, the useful lesson is capturing a room's response on the day, so post can place later recordings in the same acoustic.",
+   "free": true,
+   "signal": 3,
+   "source": "The Credits (Motion Picture Association)",
+   "take": "For Tony Gilroy's Behemoth!, with Pedro Pascal as a cellist, the musicians seen on screen were the same players who recorded the score. Sound mixer Steven A. Morrow's crew arrived before dawn to connect them to the scoring stages' own microphones and recorded those feeds alongside dialogue. Supervising sound editors Margit Pfeiffer and David Acord describe the work to The Credits.",
+   "title": "Behemoth!: recording the scoring musicians on camera",
+   "url": "https://www.motionpictures.org/2026/12/the-behemoth-sound-team-on-recreating-the-real-sound-of-los-angeles-film-scoring-community/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-11",
+   "deep": "Because the computer could not run long effect chains, Guentner built melodies by pitching single fragments and bounced tracks to audio between effect stages, which shaped the album's layered sound. Soon after release a drive crash destroyed the original projects and stems, so the Reworks were made by resampling the finished tracks, again in Acid. He tried stem separation and found it more of a problem than a help for this kind of material.\n\nA Japanese CD with three extra tracks from the original period follows on 18 December with Plancha, and a new album is due on Affin in 2027. It is a clear case of technical limits becoming an aesthetic.",
+   "free": true,
+   "signal": 3,
+   "source": "CDM",
+   "take": "Markus Guentner recorded his Kompakt debut In Moll between 1997 and 2000 almost entirely from samples, mostly piano notes and short string sounds from classical recordings, on a slow PC with Sound Forge and Acid. He had no synths or MIDI keyboard. The album has been remastered by Rafael Anton Irisarri for his label Black Knoll, with a companion album, In Moll Reworks.",
+   "title": "Markus Guentner on In Moll and making ambient on a slow PC",
+   "url": "https://cdm.link/markus-guentner-on-memory-moll-reworks-and-slow-computers/"
   },
   {
    "cat": "tools",
+   "date": "2026-12-10",
+   "free": true,
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "Steve Reich’s Electric Counterpoint On M-VAVE FM-1",
-   "take": "Steve Reich’s Electric Counterpoint is performed on an M-VAVE FM-1 running Shrub firmware, with MIDI control from Cubase.… Read More Steve Reich’s Electric Counterpoint On M-VAVE FM-1",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/13/steve-reichs-electric-counterpoint-on-m-vave-fm-1/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "Universal Audio launches UA Universe public beta for LUNA",
-   "take": "Developer Universal Audio has launched the UA Universe public beta for LUNA. Universal Audio has launched the public beta of UA Universe, a new platform for creating, sharing, and discovering custom tools for LUNA.",
    "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/13/universal-audio-universe-luna/"
+   "take": "tonfall's HIEKKA lets audio excite a virtual steel plate covered in sand. The plate rings in the Live set's key and scale, clicking it gives a tuned hit, and Ring swells the resonance into chords. Decay runs from a bright 1.5 s to a dark 16 s, and the Sand control adds tones two octaves up. Free via Gumroad with an email address; needs Live Suite or Standard with Max for Live.",
+   "title": "HIEKKA: a free sand-covered plate reverb for Max for Live",
+   "url": "https://bedroomproducersblog.com/2026/12/10/hiekka-ableton-reverb/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "Keyspike, Amped Omni Free, DBridge: Free Plugins of the Week",
-   "take": "Keyspike is a secret weapon for drums, Amped Omni Free features 3 essential guitar amps, and DBridge models a diode bridge compressor: Free Plugins of the Week!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/keyspike-free-plugins/",
-   "free": true
+   "date": "2026-12-09",
+   "free": true,
+   "signal": 2,
+   "source": "CDM",
+   "take": "Drift uses a three-dimensional Lorenz chaos system, the kind used to model fluid flow and weather, to modulate pitch, filter, flanger, level and pan, with lag filters to keep changes smooth. It runs mono, mono-to-stereo or stereo, as AU, VST3 and AAX on macOS, Windows and Linux. CDM does not say whether the free offer is permanent.",
+   "title": "Sinevibes Drift, a wind-turbulence effect, now free",
+   "url": "https://cdm.link/sinevibes-drift-plug-in-free/"
   },
   {
    "cat": "synthesis",
+   "date": "2026-12-10",
+   "free": true,
+   "signal": 2,
+   "source": "Synth Anatomy",
+   "take": "Insolentconstruct's web editor rebuilds the firmware of the Mutable Instruments Beads granular module, which went open source in October. You can remap functions to the panel, add pages for input attenuation, delay feedback or attack sensitivity, and even add Rings or Plaits engines, preview the result on a virtual module and send the firmware to the hardware as a WAV file. Use is at your own risk.",
+   "title": "Hygrostat: design your own Beads firmware in a browser",
+   "url": "https://synthanatomy.com/2026/12/drizzlet-hygrostat-create-your-own-custom-beads-texture-synth-module-in-your-browser.html"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-11",
+   "free": true,
+   "signal": 2,
+   "source": "CDM",
+   "take": "The UK duo Dots made a set of video studies on the ALM/Busy Circuits Pamela's Pro Workout module: Euclidean triggers mixed with randomisation, clock division as the hub of a patch's form, and sequences of different lengths that drift against each other. The ideas apply to any modular or software sequencer; Pam's also exists for VCV Rack at US$20.",
+   "title": "Euclidean rhythms and clock division with Pamela's Pro Workout",
+   "url": "https://cdm.link/dots-do-rhythms-with-pam/"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-09",
+   "free": true,
+   "signal": 2,
+   "source": "Mix",
+   "take": "Mix posted a free video panel with supervising sound editor Richard King, re-recording mixers Ron Bartlett and Doug Hemphill, production sound mixer Gareth John and supervising music editor Clint Bennett, moderated by Tonebenders' Timothy Muirhead. They discuss going back to the start of the trilogy to build the finale's palette, including new sand textures, ornithopters and sandworms.",
+   "title": "Mix awards-season panel: the sound of Dune: Part Three",
+   "url": "https://www.mixonline.com/news/video-the-sound-of-dune-part-three-mix-sound-for-film-awards-season-2026"
+  },
+  {
+   "cat": "visual",
+   "date": "2026-12-06",
+   "free": true,
+   "signal": 2,
+   "source": "Derivative",
+   "take": "Derivative's official TouchDesigner 2025.33550 build lets Blackmagic devices bring up to 64 audio channels into the Audio Device In CHOP. The Audio Spectrum CHOP gets a new FFT size parameter, and the Resample CHOP no longer adds low-level static from sample jitter. The non-commercial licence is free.",
+   "title": "TouchDesigner build adds 64-channel audio input and cleaner FFT",
+   "url": "https://derivative.ca/UserGuide/Release_Notes"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-15",
+   "free": true,
+   "signal": 2,
+   "source": "ligeti zentrum",
+   "take": "The ligeti zentrum offers individual artists and scientists from any country a residency from April to June 2027 with €1,200 net a month, accommodation and lab access. Applicants choose one of four projects: generative music for a hospital, a wireless 16-speaker system, motion-driven sound sculptures in Max or Pd, or live spatial audio on 30 speakers. Deadline 10 January 2027, midnight CET.",
+   "title": "ligeti zentrum residency in Hamburg: deadline 10 January",
+   "url": "https://ligeti-zentrum.de/residency-2027/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-21",
+   "free": true,
+   "signal": 2,
+   "source": "Regional Cultural Centre",
+   "take": "The Regional Cultural Centre in Letterkenny, Ireland, invites electronic musicians, composers, producers and sound artists from anywhere to apply for at least five studio days, paid €500–1,000, plus free studio access through 2027. The studio includes a Moog One, SOMA Terra and Pulsar-23 and a baby grand piano. Travel and accommodation are not covered. Deadline 10 January 2027, 10pm.",
+   "title": "RCC Sound Studio residencies in Donegal: deadline 10 January",
+   "url": "https://regionalculturalcentre.com/open-call-rcc-sound-studio-residencies-2027/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-12-08",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "Noaidi Is An Open-Hardware 32-Voice FPGA Synthesizer (First Look)",
-   "take": "Noaidi is a 32-voice virtual-analog synthesizer built around an FPGA, with eight oscillator elements and dual filters per voice. Its hardware designs, firmware and sound engine are open.… Read More Noaidi Is An Open-Hardware 32-Voice FPGA Synthesizer (First Look)",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/13/noaidi-is-an-open-hardware-32-voice-fpga-synthesizer-first-look/"
+   "source": "A Sound Effect",
+   "take": "A Sound Effect's round-up includes whizbangsound's Combat Cloth (2,970 mid-side cloth sounds) and Krampfstadt Studio's Suburban city ambiences, which record one residential terrace every month, at three times of day, for a year. Speculative Sound's The Living Atlas Vol. 1 has field recordings from Lithuania, Georgia, Poland and Spain. All are paid.",
+   "title": "24 new SFX libraries, including a year on one street",
+   "url": "https://www.asoundeffect.com/24-new-sound-effects-libraries-combat-cloth-rally-cars/"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-10",
+   "free": false,
+   "signal": 1,
+   "source": "GameSpot",
+   "take": "At The Game Awards on 10 December, Grand Theft Auto VI won Best Audio Design over Ace Combat 8, Control Resonant, Resident Evil Requiem and Star Wars: Galactic Racer. It also won Best Score and Music.",
+   "title": "The Game Awards: Grand Theft Auto VI wins Best Audio Design",
+   "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
+  },
+  {
+   "cat": "field",
+   "date": "2026-12-08",
+   "free": true,
+   "signal": 1,
+   "source": "Field Recordings",
+   "take": "The long-running Field Recordings podcast posted a recording from the Quantock Hills in Somerset, made on 1 December, where a pheasant shoot's gunfire echoes over bird monitoring work. A second new episode is a knife grinder's whistle recorded in Gràcia, Barcelona, in 2006 by Ricard Casals Alexandri.",
+   "title": "Field Recordings podcast: gunfire over the Quantock Hills",
+   "url": "https://fieldrecordings.xyz/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-10",
+   "free": true,
+   "signal": 1,
+   "source": "EurekAlert!",
+   "take": "Xiamen University researchers report in National Science Review a two-stage receiver that sent 256QAM data underwater at 17.32 kbps effective throughput, on a 10 kHz carrier with 5 kHz bandwidth. It worked over 12.22 km in Fuxian Lake and 5 km of shallow sea with no bit errors, where four standard methods failed.",
+   "title": "Error-free acoustic data link across 12 km of lake",
+   "url": "https://www.eurekalert.org/news-releases/1155420"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-07",
+   "free": true,
+   "signal": 1,
+   "source": "Live Design",
+   "take": "Live Design announced its LDI Awards. The sound product award went to Silent Conference's HUSHconcerts XENA headphones for concerts and silent discos, and Pat MacKay Diversity in Design scholarships for sound design went to Felix Joshi and Giselle J. Morales.",
+   "title": "LDI Awards 2026 winners",
+   "url": "https://www.livedesignonline.com/news/ldi-awards-2026-and-winners-are"
+  },
+  {
+   "cat": "access",
+   "date": "2026-12-11",
+   "free": true,
+   "signal": 1,
+   "source": "Parade",
+   "take": "A University of Hong Kong study in Cell Reports Medicine followed 61,089 adults aged 55 and over with hearing loss in 33 countries. Hearing-aid users had a 9% lower dementia risk, and 14% lower among those who said their aids helped a lot. The study is observational, so it cannot show cause.",
+   "title": "Hearing-aid users show lower dementia risk in a large study",
+   "url": "https://parade.com/health/hearing-aids-dementia-risk-study"
   }
- ]
+ ],
+ "key": "2026-12-13",
+ "label": "Sun 13 Dec 2026",
+ "lead": "La Monte Young, who built a body of work on sustained tones, just intonation and the Dream House, has died at 91, and CDM published a remembrance with links to his key works. In film sound, Ren Klyce explained the analog, plug-in-free methods behind Fincher's new film, and the Behemoth! team described recording the scoring musicians on camera with the studio's own mics. Markus Guentner told CDM how a slow PC shaped his ambient debut, and free tools included a sand-covered plate reverb for Max for Live and a chaos-driven turbulence effect. Two paid European sound residencies close on 10 January.",
+ "listen": {
+  "artist": "Tony Conrad with Faust",
+  "url": "https://en.wikipedia.org/wiki/Outside_the_Dream_Syndicate",
+  "why": "Tony Conrad had played sustained, amplified violin in La Monte Young's Theatre of Eternal Music in the mid-1960s. In October 1972 producer Uwe Nettelbeck brought him to Wümme, near Bremen, to record with the krautrock group Faust: Conrad's violin drone over a fixed bass, drum and keyboard pulse, in two long pieces of about 26 minutes each. Released on Caroline in 1973, it was his only commercial musical release for many years and is regarded as a classic of drone music.",
+  "work": "Outside the Dream Syndicate",
+  "year": "1973"
+ },
+ "photo": {
+  "alt": "A Molise zampogna, the Italian bagpipe, tuned in G, belonging to the Christmas players of Ailano; its chanters and drone pipes rise from a single stock on a synthetic-leather bag.",
+  "credit": "Marcuscalabresus, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Zampogna_molisana_in_chiave_di_Sol.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Zampogna_molisana_in_chiave_di_Sol.jpg",
+  "title": "Zampogna molisana in chiave di Sol"
+ },
+ "poem": {
+  "author": "Matsuo Bashō",
+  "lang": "Japanese",
+  "note": "Bashō (1644–1694) composed this hokku in the spring of 1686 at his hermitage; the last line, mizu no oto, means the sound of water. The complete poem. Both the original and Aston's 1899 translation are in the public domain.",
+  "source": {
+   "label": "Poets.org: Ancient Pond (tr. W. G. Aston); Wikipedia: Old pond",
+   "url": "https://poets.org/poem/ancient-pond"
+  },
+  "text": "古池や\n蛙飛び込む\n水の音",
+  "title": "Furu ike ya (Old pond)",
+  "translation": "An ancient pond!\nWith a sound from the water\nOf the frog as it plunges in.",
+  "translator": "William George Aston (A History of Japanese Literature, 1899)",
+  "year": "1686"
+ },
+ "radar": [
+  {
+   "date": "2026-12-18",
+   "note": "Black Knoll and Plancha release the remaster with three extra tracks from the original period.",
+   "title": "Markus Guentner, In Moll, Japanese CD",
+   "url": "https://cdm.link/markus-guentner-on-memory-moll-reworks-and-slow-computers/"
+  },
+  {
+   "date": "2027-01-10",
+   "note": "Both residency calls close on 10 January 2027.",
+   "title": "Deadlines: ligeti zentrum and RCC Sound Studio residencies",
+   "url": "https://ligeti-zentrum.de/residency-2027/"
+  },
+  {
+   "note": "This year's theme is Process...ing, with a Spatial Audio Experimentation Lab from 21 to 24 January.",
+   "title": "CTM Festival 2027, Berlin",
+   "url": "https://www.ctm-festival.de/festival-2027/programme/practise",
+   "when": "22–31 Jan 2027"
+  },
+  {
+   "note": "A new installation on synthetic sound and psychoacoustics across Museion's second floor, with a Transart event in September 2027.",
+   "title": "Florian Hecker at Museion, Bolzano",
+   "url": "https://www.e-flux.com/announcements/6788276/exhibition-program-2027",
+   "when": "8 Jun – 14 Nov 2027"
+  }
+ ],
+ "range": "6–13 December 2026",
+ "seed": {
+  "kind": "word",
+  "lang": "Italian",
+  "note": "In music, bordone is the Italian word for a drone. Italian Wikipedia defines it as a note or chord sounded through much of a composition. By extension the word also names the part of an instrument that produces that held sound, such as the drone pipes of a bagpipe or the drone strings of a hurdy-gurdy. The page separates it from a pedal note: a pedal is limited in length, while a drone can last for the whole piece.\n\nThe same page lists drone-based instruments from the Indian tanpura, sitar and sarangi to bagpipes, the Sardinian launeddas and the hurdy-gurdy. Among composers it names Wagner's Das Rheingold prelude, built over a held E-flat, and Giacinto Scelsi, whose music is described as essentially based on drones. In the Italian zampogna, the drone pipes are called bordoni.",
+  "source": {
+   "label": "Wikipedia (it): Bordone (musica)",
+   "url": "https://it.wikipedia.org/wiki/Bordone_(musica)"
+  },
+  "text": "bordone"
+ }
 }

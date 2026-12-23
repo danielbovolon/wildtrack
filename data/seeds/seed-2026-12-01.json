@@ -1,0 +1,271 @@
+{
+ "crossover": {
+  "body": "At SIGGRAPH Asia 2009, Jeffrey N. Chadwick, Steven S. An and Doug L. James of Cornell University presented Harmonic Shells, published in ACM Transactions on Graphics. The method synthesises the sound of thin, nearly rigid objects, such as trash cans, plastic bottles, crashing cymbals and sheet metal, directly from an animated simulation. It starts from linear modal analysis and couples the modes through nonlinear thin-shell forces, so effects like pitch glide appear, and runs at audio rate at a cost that does not depend on mesh size. Far-field acoustic transfer (FFAT) maps estimate how each vibration radiates sound into the air. It is one strand of graphics research that treats Foley as something computed from the physics of the scene.",
+  "field": "Computer graphics",
+  "source": "Cornell University, Harmonic Shells project page",
+  "title": "Harmonic Shells: sound computed from a physics simulation",
+  "url": "https://www.cs.cornell.edu/projects/HarmonicShells/"
+ },
+ "generated": "2026-12-01T07:10:00+01:00",
+ "headline": "Hearing what objects are made of",
+ "items": [
+  {
+   "cat": "nature",
+   "date": "2026-11-30",
+   "deep": "The study, led by McDermott with first authors Vinayak Agarwal and James Traer, separates two things the ear receives together: the object that was hit and the event that hit it. Listeners pulled these apart because they carry an implicit model of how real objects resonate. When test sounds were altered so they no longer followed those regularities, the judgments became less accurate.\n\nFor Foley and synthetic sound design this is a measured version of an old rule of thumb: an impact reads as believable when its resonance behaves like a plausible material and support. The measurements of over 400 objects form a dataset the group describes as a base for future work, which may interest anyone building physical models or impact libraries.",
+   "free": true,
+   "signal": 3,
+   "source": "MIT News",
+   "take": "Josh McDermott's lab at MIT reports in PNAS that people infer physical properties from impact sounds, such as which of two dropped balls is heavier or whether a struck object rests on a table or is held. Listeners do this by relying on knowledge of how objects normally sound. Performance fell when the sounds broke natural statistical patterns. The team measured impulse responses of more than 400 everyday objects.",
+   "title": "Listeners hear an object's physics through learned acoustics",
+   "url": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-25",
+   "deep": "Slater's Lucier performance opens the Berghain programme and comes with a vinyl release on his Mt. Brings Death imprint the same day. Silver Streetcar is a study of one instrument's acoustics: the player changes how the triangle is damped and struck, and the room hears the partials shift. Alva Noto and Fennesz also play a tribute to Ryuichi Sakamoto.\n\nTwo strands stand out for practitioners. Treanor's project treats instrument design as access work, with synths made for and with blind and partially sighted people. The spatial lab, run with partners including UdK Berlin, ends in public performances by the six fellows at Silent Green Kuppelhalle; the page gives the date as Sunday 24 January. Tickets are on sale and the full programme is still being completed.",
+   "free": true,
+   "signal": 3,
+   "source": "CTM Festival",
+   "take": "The third announcement for CTM Festival, 22–31 January 2027 in Berlin under the theme Process…ing, adds Lucy Railton, Mark Fell and Sam Slater, who performs Alvin Lucier's Silver Streetcar for the Orchestra, a piece for triangle alone. Rian Treanor opens the festival with Rotherham Sight & Sound, building custom digital synthesisers for visually impaired residents. A Spatial Audio Experimentation Lab selected six fellows from nearly 300 applications.",
+   "title": "CTM 2027 adds Lucier, Railton, Fell and a spatial audio lab",
+   "url": "https://www.ctm-festival.de/festival-2027/welcome/ctm-2027-third-announcement"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-30",
+   "deep": "The six distortions are named HOT, CRUNCH, BITE, WARM, DARK and DIRTY, and the noise section offers GRIT, GRIME, BIT, HISS and DISINTEGRATE. Divination is a reverb that can be tuned, so it behaves partly like a resonator. The A-to-B morph can be driven by LFO, envelope or sidechain, so one gesture can sweep filters, drive and noise together.\n\nFor sound design this is a free way to degrade, roughen and pitch material in one chain, useful for creature work, broken machines and texture beds. As with any free plugin tied to an account, check the licence terms before using it in client work.",
+   "free": true,
+   "signal": 3,
+   "source": "CDM",
+   "take": "Newfangled Audio has released Obliterate 2 as a free download for macOS and Windows in AAX, AU, VST and VST3, with a free account required. It combines two morphable multimode filters, six distortions, five noise algorithms and a tunable resonant reverb called Divination. Settings morph from an A state to a B state under modulation.",
+   "title": "Obliterate 2, a free filter, distortion and noise plugin",
+   "url": "https://cdm.link/free-obliterate-2/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-30",
+   "deep": "Lyte lets users write their own instruments, effects and MIDI processors as code inside a patching environment, instead of building everything from prebuilt modules. The Pro Modules have been rebuilt in Lyte and are precompiled for iPad and iPhone; they include Lyrus8, Wave 3D with 512 waveforms, Poly Seq and modalPerc, a percussion engine with 108 instruments.\n\nThe update and the core app are free, and the Pro Modules are in-app purchases. It requires macOS 15.6 or later, or iOS and iPadOS 18. For a performer who already patches on a tablet, it opens a route to custom DSP without moving to Max, Pd or SuperCollider.",
+   "free": true,
+   "signal": 3,
+   "source": "Synthtopia",
+   "take": "The modular environment Audulus, for Mac, iPad and iPhone, now includes Lyte, an open-source language for writing audio DSP and sample-accurate MIDI tools. On Mac, Lyte code compiles to native code. The update also adds MIDI 2.0 and rebuilt Pro Modules.",
+   "title": "Audulus 4.8 adds Lyte, an open-source DSP language",
+   "url": "https://www.synthtopia.com/content/2026/11/30/audulus-4-8-lyte-midi-2-pro-modules/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-27",
+   "free": true,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "Push & Groove built Beadscape on the open-source DSP code of the Mutable Instruments Beads Eurorack module. The free Core version processes live input or an internal oscillator, in VST3 on macOS and Windows and AU on macOS. A Pro version, $19 at launch instead of $29, adds WAV import, two LFOs, a 16-step sequencer and 128 presets.",
+   "title": "Beadscape Core, a free granular plugin from Beads code",
+   "url": "https://www.synthtopia.com/content/2026/11/27/push-groove-releases-beadscape-core-free-granular-plugin-based-on-mutable-instruments-beads/"
+  },
+  {
+   "cat": "field",
+   "date": "2026-11-29",
+   "free": true,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "Ben Kazez's Impulse Arc has released a free iPhone app that records 24-bit WAV from the built-in microphone or from USB mics and interfaces, including multichannel input. It exports WAV, Apple Lossless, AAC and MP3 and includes automated mastering. It needs iOS 17 or later, and a classical-focused DAW from the same developer is in beta.",
+   "title": "Arc Recorder, a free 24-bit recorder for iPhone",
+   "url": "https://www.synthtopia.com/content/2026/11/29/free-arc-recorder-offers-24-bit-iphone-recording-for-musicians/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-30",
+   "free": false,
+   "signal": 2,
+   "source": "EuropaWire (press release)",
+   "take": "The German artist and composer Tim Otto Roth is installing aiskju:b, a light and sound work, in the public atrium of the Muziekgebouw aan 't IJ. Signals from the KM3NeT deep-sea neutrino telescope serve as the score for electroacoustic concerts. The release announces the opening for 6 January at 8 pm with tickets at €8–10; its weekday and year do not match, so check the venue.",
+   "title": "Tim Otto Roth sonifies neutrino data in Amsterdam",
+   "url": "https://news.europawire.eu/tim-otto-roth-turns-cosmic-neutrino-signals-into-light-and-sound-at-amsterdams-muziekgebouw/2026/11/30/12/06/08/190354/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-11-28",
+   "free": false,
+   "signal": 2,
+   "source": "CDM",
+   "take": "For the 25th anniversary of In Moll, Guentner has released In Moll Reworks on Black Knoll, reworking the album's seven untitled pieces. The original stems no longer exist, so he sampled the finished tracks and recreated the sources himself. The original album is reissued too, remastered by Rafael Anton Irisarri.",
+   "title": "Markus Guentner rebuilds In Moll without its stems",
+   "url": "https://cdm.link/in-moll-reworks-premiere/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-29",
+   "free": true,
+   "signal": 2,
+   "source": "Wisevoter (citing Artdaily)",
+   "take": "Two sound installations by Vivian Caccuri form part of the Hyundai Translocal Series project Via Satellite, which pairs artists with Nam June Paik's legacy. Medusa e Clepsydra at Pina Contemporânea in São Paulo uses concrete speakers; Clepsydra at the Nam June Paik Art Center in Yongin has 180 concrete structures and 90 speakers along a composed sound path. The Pinacoteca de São Paulo opened the project's second part on 28 November.",
+   "title": "Vivian Caccuri's concrete speakers in São Paulo and Yongin",
+   "url": "https://wisevoter.com/world/2026/11/29/vivian-caccuri-sound-installations-translocal-series"
+  },
+  {
+   "cat": "games",
+   "date": "2026-11-25",
+   "free": false,
+   "signal": 2,
+   "source": "GameLuster",
+   "take": "An EA Sports FC 27 update going live on 26 November adds commentary in a recreated voice of the late John Motson. It combines his original game recordings with a model trained on about ten years of his audio, with rights paid to his family. The campaign group Save Our Voices Now argues that consent should come from the person, not only the estate.",
+   "title": "EA adds an AI-recreated John Motson to FC 27",
+   "url": "https://gameluster.com/ea-sports-fc-27-john-motson-ai-commentator/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-30",
+   "free": true,
+   "signal": 2,
+   "source": "Pink Loudspeaker",
+   "take": "Issue 160 of the Pink Loudspeaker newsletter lists the call for presentations for the British and Irish Sound Archives conference at the British Library in May 2027, on the theme of the old and the new; the deadline is Friday 11 December 2026. Its cover story is Seema Mattu's LOCAL SUPERSTAR II at FACT Liverpool, where visitors play instruments that feed a growing sound archive, on until 14 February 2027.",
+   "title": "BISA 2027 call, and Seema Mattu at FACT Liverpool",
+   "url": "https://pinkloudspeaker.substack.com/p/pink-loudspeaker-issue-160"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-28",
+   "free": true,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "NUSofting has revived its West Coast-style synth Sinnah with five wavefolding waveshapes and, in place of a filter, a resonant network of three delay lines per voice. It adds looping envelopes and a modulatable notch EQ. It is donationware, in VST3 on Windows (installer in beta) and VST3 and AU on macOS.",
+   "title": "Sinnah 2.0, a free complex-oscillator synth",
+   "url": "https://synthanatomy.com/2026/11/nusofting-sinnah-2-0-free-complex-oscillator-synth-gets-a-major-update.html"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-27",
+   "free": false,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "GPR Music Project's MTRX-1K, built on discoDSP's Retromulator, runs the Matrix-1000's firmware on an emulated 6809 processor and models its CEM3396 voice chips. Users supply their own ROM image. The source is free under GPLv3; a €39 package adds the Windows installer, manual and presets.",
+   "title": "MTRX-1K runs the Oberheim Matrix-1000 firmware",
+   "url": "https://www.synthtopia.com/content/2026/11/27/open-source-mtrx-1k-recreates-the-classic-oberheim-matrix-1000/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-29",
+   "free": true,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "OFFWORLD is a free, open-source beta firmware (MPL-2.0) by swtdr34mz for the low-cost M-VAVE FM-1. It adds drone modes, a scale-locked low split, pressure shaping and a MEMORY mode that captures recent audio. It is one of several community firmwares for the FM-1 covered this month.",
+   "title": "OFFWORLD turns the M-VAVE FM-1 into a drone synth",
+   "url": "https://www.synthtopia.com/content/2026/11/29/offworold-turns-the-m-vave-fm-1-into-blade-runner-inspired-drone-synth/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-11-27",
+   "free": false,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "A Sound Effect's sale covers more than 3,700 libraries, plugins and instruments at up to 90% off until 12 December, with some offers ending sooner. It includes free sounds on the sale page, extra sounds with every order and a free premium library for orders of $59 or more.",
+   "title": "A Sound Effect's year-end library sale runs to 12 December",
+   "url": "https://bedroomproducersblog.com/2026/11/27/a-sound-effect-black-friday-deals/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-25",
+   "free": true,
+   "signal": 1,
+   "source": "SSBCrack News",
+   "take": "The BBC's Christmas audio line-up includes Greatest Living Writer, Richard Curtis's first audio sitcom with Bill Nighy, on BBC Sounds from 14 December and Radio 4 from 26 December. It also lists Peter Pan with Ncuti Gatwa as both Peter and Hook, dramatisations of Rebecca and Tintin, and a Sleeping Forecast special on 6 Music.",
+   "title": "BBC's Christmas audio drama and comedy slate",
+   "url": "https://news.ssbcrack.com/bbc-unveils-star-studded-christmas-schedule-across-radio-and-sounds-for-2026/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-24",
+   "free": true,
+   "signal": 1,
+   "source": "File 770",
+   "take": "The British Audio Awards named winners in 18 categories on 23 November. Sherlock & Co won Best Narrative Podcast and The Red Winter, read by Cameron Sullivan, won Best Audiobook in science fiction and fantasy.",
+   "title": "British Audio Awards 2026 winners",
+   "url": "https://file770.com/british-audio-awards-2026-winners/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-27",
+   "free": true,
+   "signal": 1,
+   "source": "RadioToday",
+   "take": "The Student Radio Awards were held at Indigo at the O2 in London. University Radio York won Best Station, Radio LaB 97.1 FM won Best Station Sound and Nerve Radio's Boundless Minds won Best Podcast Programming.",
+   "title": "Student Radio Awards 2026",
+   "url": "https://radiotoday.co.uk/2026/11/419985/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-24",
+   "free": true,
+   "signal": 1,
+   "source": "On the Move",
+   "take": "The EU's Culture Moves Europe scheme funds trips of 7 to 60 days to work with a partner in another Creative Europe country, with music among eligible fields. Grants cover €85 a day plus a travel allowance of €400 or €800 and a green-travel top-up. The next deadlines are 31 January, 28 February, 31 March and 30 April 2027.",
+   "title": "Culture Moves Europe individual mobility grants",
+   "url": "https://on-the-move.org/news/culture-moves-europe-call-individual-mobility-2026-2027"
+  }
+ ],
+ "key": "2026-12-01",
+ "label": "Tue 1 Dec 2026",
+ "lead": "An MIT study in PNAS shows that listeners judge mass and support from impact sounds using an internal model of how objects normally ring, and that the judgment fails when sounds break those patterns. CTM 2027 added names and a spatial audio lab to its Berlin programme, opening Berghain with Alvin Lucier's triangle piece. Free tools had a strong week: Newfangled Audio's Obliterate 2, a granular plugin built on Mutable Instruments Beads code, and an open-source DSP language inside Audulus. In sound art, Tim Otto Roth turns neutrino telescope data into a light and sound work in Amsterdam.",
+ "listen": {
+  "artist": "Tod Dockstader",
+  "url": "https://folkways.si.edu/tod-dockstader/eight-electronic-pieces/contemporary/music/album/smithsonian",
+  "why": "Folkways released this album in 1961 (FW 3434). Dockstader, who worked with tape at Gotham Recording in New York, built the pieces from recorded sources such as water, wind, cats, elevator motors, toy noisemakers and a struck saucepan, alongside oscillators. His sleeve notes describe slowing down and speeding up the recordings through several generations of tape, with filtering and echo; parts of his work were later used on the soundtrack of Fellini Satyricon (1969).",
+  "work": "Eight Electronic Pieces",
+  "year": "1961"
+ },
+ "photo": {
+  "alt": "Black-and-white photograph of Thaddeus Cahill and an assistant seated at the organ-like keyboard console of the 1906 Telharmonium in Holyoke, Massachusetts.",
+  "credit": "Unknown photographer, The World's Work, June 1906, via Wikimedia Commons",
+  "licence": "Public domain (PD-US)",
+  "page": "https://commons.wikimedia.org/wiki/File:Console_for_the_Telharmonium_in_the_Cabot_St_Music_Plant_of_the_New_England_Electric_Music_Company,_Holyoke,_Massachusetts.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Console_for_the_Telharmonium_in_the_Cabot_St_Music_Plant_of_the_New_England_Electric_Music_Company,_Holyoke,_Massachusetts.jpg",
+  "title": "Console for the Telharmonium in the Cabot St Music Plant of the New England Electric Music Company, Holyoke, Massachusetts (1906)"
+ },
+ "poem": {
+  "author": "Arthur Rimbaud",
+  "lang": "fr",
+  "note": "Rimbaud wrote this sonnet in 1871; Paul Verlaine first published it in the magazine Lutèce in October 1883. The complete poem is in the public domain; the text follows Representative Poetry Online, and some editions differ slightly in punctuation (for example a comma instead of a colon in the first line).",
+  "source": {
+   "label": "Representative Poetry Online, University of Toronto",
+   "url": "https://rpo.library.utoronto.ca/poems/voyelles"
+  },
+  "text": "A noir, E blanc, I rouge, U vert, O bleu: voyelles,\nJe dirai quelque jour vos naissances latentes:\nA, noir corset velu des mouches éclatantes\nQui bombinent autour des puanteurs cruelles,\n\nGolfes d'ombre; E, candeurs des vapeurs et des tentes,\nLances des glaciers fiers, rois blancs, frissons d'ombelles;\nI, pourpres, sang craché, rire des lèvres belles\nDans la colère ou les ivresses pénitentes;\n\nU, cycles, vibrements divins des mers virides,\nPaix des pâtis semés d'animaux, paix des rides\nQue l'alchimie imprime aux grands fronts studieux;\n\nO, suprême Clairon plein de strideurs étranges,\nSilences traversés des Mondes et des Anges:\n-- O l'Oméga, rayon violet de Ses Yeux!",
+  "title": "Voyelles",
+  "work": "Poésies",
+  "year": "1883"
+ },
+ "radar": [
+  {
+   "date": "2026-12-11",
+   "note": "Presentations for the British and Irish Sound Archives conference at the British Library, May 2027.",
+   "title": "BISA 2027 call deadline",
+   "url": "https://pinkloudspeaker.substack.com/p/pink-loudspeaker-issue-160"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "Runs 22–31 January under the theme Process…ing.",
+   "title": "CTM Festival 2027, Berlin",
+   "url": "https://www.ctm-festival.de/festival-2027/welcome/ctm-2027-third-announcement"
+  },
+  {
+   "date": "2027-01-31",
+   "note": "Next monthly deadline for individual mobility grants.",
+   "title": "Culture Moves Europe deadline",
+   "url": "https://on-the-move.org/news/culture-moves-europe-call-individual-mobility-2026-2027"
+  }
+ ],
+ "range": "24 Nov – 1 Dec 2026",
+ "seed": {
+  "by": "Ferruccio Busoni",
+  "kind": "quote",
+  "note": "Ferruccio Busoni (1866–1924) was an Italian composer and pianist, born in Empoli, who lived mostly in Berlin. His short essay Entwurf einer neuen Ästhetik der Tonkunst was first published in German in 1907; Theodore Baker's English translation, Sketch of a New Esthetic of Music, appeared in New York in 1911. The line above is from that translation.\n\nIn the same essay Busoni argues for dividing the octave more finely than the twelve semitones and names a machine that might do it: Dr Thaddeus Cahill's Dynamophone, better known as the Telharmonium, an electrical instrument built in the United States to generate music from alternating currents.",
+  "source": {
+   "label": "Project Gutenberg, eBook #31799 (Baker translation, 1911)",
+   "url": "https://www.gutenberg.org/ebooks/31799"
+  },
+  "text": "Music was born free; and to win freedom is its destiny.",
+  "work": "Sketch of a New Esthetic of Music, translated from the German by Th. Baker (G. Schirmer, New York, 1911)",
+  "year": "1907"
+ }
+}

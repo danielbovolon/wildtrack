@@ -1,300 +1,266 @@
 {
- "key": "2026-11-12",
- "label": "Thu 12 Nov 2026",
- "range": "10 November – 12 November 2026",
- "generated": "2026-11-12T14:50:05+01:00",
- "auto": true,
- "seed": {
-  "kind": "concept",
-  "text": "Graphic notation",
-  "note": "Graphic notation is the representation of music through the use of visual symbols outside the realm of traditional music notation. Graphic notation became popular in the 1950s, and can be used either in combination with or instead of traditional music notation. Graphic notation was influenced by contemporary visual art trends in its conception, bringing stylistic components from modern art into music. Composers often rely on graphic notation in experimental music, where standard musical notation can be ineffective.",
-  "quoted": true,
-  "source": {
-   "label": "Wikipedia: Graphic notation (music)",
-   "url": "https://en.wikipedia.org/wiki/Graphic_notation_(music)"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Chetham%27s_Library_2015_21.jpg/1920px-Chetham%27s_Library_2015_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Chetham%27s_Library_2015_21.jpg",
-  "title": "Chetham's Library 2015 21",
-  "alt": "Chetham's Library, Manchester, United Kingdom",
-  "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
-  "licence": "CC BY-SA 4.0",
-  "category": "Gongs"
- },
- "poem": {
-  "title": "Aspens",
-  "author": "Edward Thomas",
-  "lang": "English",
-  "text": "ALL day and night, save winter, every weather,\nAbove the inn, the smithy, and the shop,\nThe aspens at the cross-roads talk together\nOf rain, until their last leaves fall from the top.\n\nOut of the blacksmith's cavern comes the ringing\nOf hammer, shoe, and anvil; out of the inn\nThe clink, the hum, the roar, the random singing--\nThe sounds that for these fifty years have been.\n\nThe whisper of the aspens is not drowned,\nAnd over lightless pane and footless road,\nEmpty as sky, with every other sound\nNot ceasing, calls their ghosts from their abode,\n\nA silent smithy, a silent inn, nor fails\nIn the bare moonlight or the thick-furred gloom,\nIn tempest or the night of nightingales,\nTo turn the cross-roads to a ghostly room.\n\nAnd it would be the same were no house near.\nOver all sorts of weather, men, and times,\nAspens must shake their leaves and men may hear\nBut need not listen, more than to my rhymes.\n\nWhatever wind blows, while they and I have leaves\nWe cannot other than an aspen be\nThat ceaselessly, unreasonably grieves,\nOr so men think who like a different tree.",
-  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
-  "source": {
-   "label": "PoetryDB",
-   "url": "https://poetrydb.org/title/Aspens/author,title,lines"
-  }
- },
- "listen": {
-  "artist": "Iannis Xenakis",
-  "work": "Metastaseis",
-  "why": "Metastasis is the spread of a pathogenic agent from an initial or primary site to a different or secondary site within the host's body; the term is typically used when referring to metastasis by a cancerous tumor. The newly pathological sites, then, are metastases (mets). It is generally distinguished from cancer invasion, which is the direct extension and penetration by cancer cells into neighboring tissues.",
-  "url": "https://en.wikipedia.org/wiki/Metastasis",
-  "quoted": true
- },
  "crossover": {
-  "field": "Ritual",
-  "title": "The adhan",
-  "body": "The adhan is the Islamic call to prayer, usually recited by a muezzin, traditionally from the minaret of a mosque, shortly before each of the five obligatory daily prayers.",
+  "body": "Ludwig Koch (1881–1974) was given an early phonograph as a child in Frankfurt and recorded animals with it; his 1889 recording of a white-rumped shama is the first known recording of birdsong. In 1935 he and the ornithologist Oskar Heinroth published the first 'sound-book', an illustrated book with gramophone records attached. After he came to Britain in 1936 he worked for the BBC, and his recordings founded the BBC's library of natural history sound. In today's news, a study of 367 bird species draws on the large public archives of recorded birdsong that his work began.",
+  "field": "Ornithology",
   "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Adhan",
-  "quoted": true
+  "title": "Ludwig Koch and the first recording of a bird",
+  "url": "https://en.wikipedia.org/wiki/Ludwig_Koch_(sound_recordist)"
  },
- "headline": "New across the crafts",
- "lead": "24 new stories from 10 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 5 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-12T07:25:00+01:00",
+ "headline": "Rome's basilicas become sound instruments",
  "items": [
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Reading Rainbow, the Buchla synth’s “MARF,” and a prototype’s live debut",
-   "take": "Hold on for a wormhole between different nerd universes. Steve Horelick, the prolific composer behind the music for Reading Rainbow, meets the classic Buchla 200, meets a new prototype of an official recreation of the Multiple Arbitrary Function Generator (MARF). Also, Star Trek.",
-   "source": "CDM",
-   "url": "https://cdm.link/reading-rainbow-buchla-marf-steve-horelick/"
+   "cat": "space",
+   "date": "2026-11-09",
+   "deep": "On 12 November Arkbro gives the Italian premiere of an extended For Organ and Brass and plays Three for solo organ on the Luca Biagi organ of 1597–99. On 19 November James McVinnie and Tristan Perich play Perich's Infinity Gradient at Aracoeli; on 25 November Heinali, Andriana-Yaroslava Saienko and organist Hampus Lindwall premiere a new version of Hildegard at Santa Cecilia; on 1 December an ensemble directed by Jean-Luc Plouvier plays Steve Reich's Four Organs and Phase Patterns in the Pantheon. Phillip Sollmann and Konrad Sprenger's Modular Organ System is installed at Villa Lontana in Trastevere until 3 December.\n\nThe programme treats each building's acoustics as part of the instrument: long reverberation, tuning systems such as the Lateran organ's meantone, and the space of a dome are the material. Sollmann and Sprenger's system, developed since 2017, takes the organ apart into modular pipes and blowers, an approach close to sound installation.",
+   "free": true,
+   "signal": 3,
+   "source": "Artribune",
+   "take": "The second Organum Multiplum festival, run by Villa Lontana and directed by Vittoria Bonifati, pairs historic church organs in Rome with contemporary composers. Ellen Arkbro opens it tonight at San Giovanni in Laterano; later concerts are at Santa Maria in Aracoeli, Santa Cecilia in Trastevere and the Pantheon. Entry is free with booking on dice.fm.",
+   "title": "Organum Multiplum turns Rome's churches into organ instruments",
+   "url": "https://www.artribune.com/arti-performative/musica/2026/11/organum-multiplum-2026-musica-contemporanea-a-roma/"
   },
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Void Enemy releases Plenitude, a FREE synthesizer for macOS and Windows",
-   "take": "Void Enemy has released Plenitude, a free virtual analog synthesizer with three oscillators, a modulation matrix, and built-in effects for macOS and Windows. Plenitude started during Covid as Marco’s personal project, mostly out of boredom.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/12/void-enemy-plenitude/",
-   "free": true
+   "cat": "nature",
+   "date": "2026-11-07",
+   "deep": "Both birds and humans lengthen the last syllable of a phrase, keep pitch changes between neighbouring syllables small, and favour regular rhythms. Vocal learning did not explain the differences between species: songbirds and hummingbirds, which learn their songs, differed little from species that do not, such as suboscines and nightjars. The authors suggest the shared rules may come from how breathing and vocal muscles are coordinated.\n\nFor composers and sound designers working with birdsong, phrase-final lengthening and small pitch steps are concrete features to listen for, imitate or break. The study also shows how much research now rests on open archives of field recordings: the recordings people deposit become the data.",
+   "free": true,
+   "signal": 3,
+   "source": "NewsGram (republishing The Conversation)",
+   "take": "Logan S. James, Jon Sakata and Kendra Oudyk compared song from 367 bird species with speech and song in 52 human languages, using more than 70,000 annotated syllables from public recording archives. The study, published in Science, finds the same structural patterns on both sides.",
+   "title": "Birdsong and human speech share the same timing rules",
+   "url": "https://newsgram.com/research/2026/11/07/human-birds-speech-similarity"
   },
   {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Why Cloning Pro Tools Is Not a Protest: Our Verdict",
-   "take": "Open-source clones of Pro Tools and Adobe apps are being celebrated. We examine the ethics, the copyright questions, and what professionals are paying for.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/why-cloning-pro-tools-is-not-a-protest-our-verdict"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Elastic OSC: iOS/Android polysynth with MI algorithms: update 2.2 with mod animations, better MIDI & more",
-   "take": "Elastic OSC is the latest Synthesizer app from developer Oliver Greschke that takes the Mutable Instruments algorithms on a wild, modulating trip. Elastic OSC is one of my favorite synthesizers on iOS from the last [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/elastic-osc-review-ios-polysynth-takes-the-mutable-instruments-algorithms-on-a-wild-trip.html"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
+   "cat": "field",
    "date": "2026-11-11",
-   "title": "Schmidt Eight Voice Polyphonic Software Synthesizer Now Available",
-   "take": "Schmidt Synthesizer has introduced Schmidt Vi, a software recreation of its flagship analog synthesizer, bringing its four-oscillator architecture, five-filter signal path and extensive modulation capabilities to digital music production.… Read More Schmidt Eight Voice Polyphonic Software…",
+   "deep": "Apple licensed its capsule-array geometry and encoding filters to Blackmagic. Mounted on the URSA Cine Immersive camera, the mic records straight into the camera's immersive files in sync with picture; it also works with Fairlight and with the Blackmagic Camera app on iPhone, and an optional converter outputs SMPTE 2110 for broadcast.\n\nMost affordable ambisonic mics stop at first or third order. Seventh order means much finer spatial resolution, which matters for large speaker arrays, installations and headphone binaural renders where sources need to stay sharply placed. How the MEMS capsules compare in noise and colour with conventional capsules, especially for quiet field recording, will need independent tests.",
+   "free": false,
+   "signal": 3,
+   "source": "postPerspective",
+   "take": "Blackmagic Design's Ambisonic Microphone uses 108 digital MEMS capsules and encodes to 7th-order ambisonics in real time inside the mic. It connects with a single USB-C cable for audio and power, needs no drivers, and costs $1,695, with shipping planned for December.",
+   "title": "Blackmagic announces a 7th-order ambisonic microphone",
+   "url": "https://postperspective.com/blackmagic-introduces-ambisonic-mic-for-immersive-production/"
+  },
+  {
+   "cat": "field",
+   "date": "2026-11-10",
+   "free": true,
+   "signal": 2,
+   "source": "Bird-Watchers.com",
+   "take": "A new BTO conservation advice note compares passive acoustic monitoring with field observers. In 28 Scottish survey squares, recorders and observers gave almost identical community diversity (0.78 vs 0.77), but agreement varied by species, strong for skylark and weak for golden plover. The note recommends parallel human and recorder surveys for at least two seasons and expert checks of classifier detections.",
+   "title": "BTO tests sound recorders against human bird surveys",
+   "url": "https://bird-watchers.com/2026/11/10/bird-acoustic-monitoring-recovery-surveys/"
+  },
+  {
+   "cat": "film",
+   "date": "2026-11-12",
+   "free": true,
+   "signal": 2,
+   "source": "Tonebenders Podcast",
+   "take": "Episode 384 was recorded live in Toronto during TIFF. Picture editors Jane MacRae and Mohamed El-Manasterly, composers Mikel Hurwitz and Simon Poole and supervising sound editors Peter Albrechtsen and Matt Chan discuss how the three departments can understand each other's problems and work more efficiently.",
+   "title": "Tonebenders: picture, music and sound departments in one room",
+   "url": "https://tonebenderspodcast.com/384-behind-the-sound-music-editing-that-bring-stories-to-life/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-11-09",
+   "free": true,
+   "signal": 2,
+   "source": "Sound On Sound",
+   "take": "The fifth Sonic Days runs on 18–19 November at Sonic College in Kolding. Nine tracks cover film and TV sound, game audio, podcasting, sound art, museum audio and synthesis, with speakers including Peter Albrechtsen, Sam Britton, Lasse Nipkow and Michael Romanowski. All sessions and concerts are free.",
+   "title": "Sonic Days: a free two-day sound conference in Denmark",
+   "url": "https://www.soundonsound.com/news/sonic-days-2026"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-11",
+   "free": false,
+   "signal": 2,
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/11/schmidt-eight-voice-polyphonic-software-synthesizer-now-available/"
-  },
-  {
-   "cat": "radio",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Celebrating 50 Years of 3RRR, Melbourne’s Iconic Community Radio Station",
-   "take": "Melbourne's raucous, seminal, and signal-boosting community radio station celebrates five decades of boosting independent music. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/features/3rrr-50th-anniversary-feature"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Tone King Royce: AC-voiced Tube Preamp",
-   "take": "The Tone King Royce is a dual channel tube preamp based on the classic '60s AC amp tone",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/tone-king-royce-ac-voiced-tube-preamp/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Spydergum – Spydergum",
-   "take": "Spydergum Spydergum Featuring Concepción Huerta and Luka Aron among others, this large improvising ensemble contains multitudes Spydergum by Spydergum It is sticky and it penetrates the skin. That tingling feeling is tortuously triggering. Attentive listening is what is calling for Spydergum.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/spydergum-spydergum-review/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Edu Request - Hayden Kints",
-   "take": "Derivative Username Hayden_Motion Full name Hayden Kints Academic email hkints@c.ringling.edu Address 1709 N Tamiami Trl City Sarasota State / Province Florida Zip code 34234 Country United States Phone number 9413749667 Educational Institution Ringling College of Art and Design Phone Number of…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-hayden-kints/75708"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "CHIP 8: The Pong Game’s Afoot!",
-   "take": "Writing a computer game has always been hard. It is only the nature of the difficulty that changes. A modern game is as much about graphics, sound, and storytelling as …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/11/chip-8-the-pong-games-afoot/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Analog Obsession releases MasterTone, a FREE Baxandall EQ plugin",
-   "take": "Analog Obsession has released MasterTone, a free Baxandall EQ plugin for macOS and Windows. Here’s a developer who was delivering quality freebies long before the current AI wave.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/12/analog-obsession-mastertone/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Pittsburgh Modular Microvolt 3901: the 3900 semi-modular synth returns as a plugin (desktop/iPadOS)",
-   "take": "Pittsburgh Modular goes software with the Microvolt 3901, a desktop and iPadOS emulation of the Microvolt 3900 semi-modular synth plus extras. Update: out now for iPadOS! Pittsburgh Modular, led by Richard Nicol, is a US-based [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/pittsburgh-modular-microvolt-3901-the-3900-semi-modular-synth-returns-as-a-plugin-desktop-ipados.html"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Audio Damage Introduces Sandbender, A Four-Operator FM Synth With Wavefolding & MPE",
-   "take": "Audio Damage's new Sandbender synthesizer combines four-operator FM synthesis with wave shaping, wavefolding, extensive modulation, and a low-pass gate, offering a different approach to programming and performing FM sounds.… Read More Audio Damage Introduces Sandbender, A Four-Operator FM Synth…",
-   "source": "Synthtopia",
+   "take": "Sandbender is a four-operator FM synth with 10 algorithms plus a custom algorithm designer, a waveshaper on each operator, a wavefolder and a modelled low-pass gate. It adds a 16-step sequencer, a patch-variation generator, a gesture recorder, full MPE and MTS-ESP microtuning. It runs on macOS, Windows, Linux and iOS for $99.",
+   "title": "Audio Damage Sandbender joins FM with West Coast shaping",
    "url": "https://www.synthtopia.com/content/2026/11/11/audio-damage-introduces-sandbender-a-four-operator-fm-synth-with-wavefolding-mpe/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-11",
-   "title": "Kaizen Audio Axis Upmixer And Vortex Downmixer First Look",
-   "take": "Kaizen Audio offer a range of plug-ins and tools for audio post. Among them are AXIS Upmixer and Vortex Downmixer. Designed to upmix stereo to 9.1.6 Dolby Atmos, AXIS creates upmixes which Kaizen claim fold back down to stereo with a perfect null.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/kaizen-audio-axis-upmixer-and-vortex-downmixer-first-look"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Chastity Belt, “All My Friends”",
-   "take": "The drawn out dreaminess of the band's sixth album creates an insular and occasionally conversational world. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/chastity-belt-all-my-friends-review"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Epiphone EDS-1275 Doubleneck: Back & Upgraded for 2026",
-   "take": "The Epiphone EDS-1275 Doubleneck is back and has been upgraded for the latest release",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/epiphone-eds-1275-doubleneck/"
-  },
-  {
-   "cat": "radio",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "The Low Culture Podcast: The Walker Brothers’ Nite Flights",
-   "take": "In this month’s pod, John Doran and Luke Turner listen to a pioneering record in which Scott Walker bade farewell to his brothers in song Make it easy on yourself: brew a fine mahogany-toned cup of tea, fetch a virgin packet of garibaldis from the pantry, nudge the thermostat up another degree…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/subscriber-area/low-culture-podcast/the-low-culture-podcast-the-walker-brothers-nite-flights/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Test:OP Info Channels Common Page",
-   "take": "Common Operator Info Channels Page URL: https://docs.derivative.ca/Test:OP_Info_Channels_Common_Page",
-   "source": "Derivative",
-   "url": "https://derivative.ca/solr/testop-info-channels-common-page"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Roland GALAXIAS 1.9.4: new update brings redesigned arp/chord sections and more",
-   "take": "Roland GALAXIAS is a new instrument plugin that lets you turn your Cloud plugins into a four-part, multi-layer super instrument: update 1.9.4 out now GALAXIAS is a kind of “super-instrument” from Roland. It doesn’t have [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/roland-galaxias-turn-your-cloud-plugins-into-a-multi-layer-super-instrument.html"
+   "free": true,
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "OSS maps one sample across the keyboard and lets you step through a folder of samples while playing, or pick one at random. It has start point, ADSR and a hidden delay. It was £10 and is now free as VST3/AU for Windows and macOS; the article does not say whether the offer is permanent. Useful for playing your own field-recorded hits.",
+   "title": "Song Athletics makes its OSS one-shot sampler free",
+   "url": "https://bedroomproducersblog.com/2026/11/11/song-athletics-oss-free/"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Krakli Updates Its Free Synthesizer Collection With Mac Support",
-   "take": "Krakli has expanded its freeware synthesizer collection to macOS and introduced KXTRA, a new hybrid FM instrument with an expandable operator architecture.… Read More Krakli Updates Its Free Synthesizer Collection With Mac Support",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/11/krakli-updates-its-free-synthesizer-collection-with-mac-support/",
-   "free": true
+   "date": "2026-11-10",
+   "free": true,
+   "signal": 2,
+   "source": "CreativeApplications.Net",
+   "take": "Antonis Christou, linked to the MIT Media Lab's Opera of the Future group, built a bass with four fretted strings and five sympathetic strings driven by electromagnets. A Jetson board inside runs small MIDI models locally to generate responses, and a Bela Mini running SuperCollider handles the audio. A clear reference for embedding offline computation inside an acoustic instrument.",
+   "title": "Automatar: a bass guitar whose strings answer back",
+   "url": "https://www.creativeapplications.net/member/automatar-an-intelligent-ai-guitar/"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 2,
+   "source": "Musiquecontemporaine.org",
+   "take": "The Contemporary Music Lab of Aristotle University of Thessaloniki runs its sixth Xenakis competition for fixed-media works up to 8 channels, 7–15 minutes long, open to any age or nationality. Prizes are €600, €400 and €300, with a concert in November 2027. Entry fee €15. Deadline 1 January 2027.",
+   "title": "Iannis Xenakis electroacoustic composition competition",
+   "url": "https://musiquecontemporaine.org/node/2408"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-11",
-   "title": "Reasonable Audio releases Preamble, a FREE preamp distortion plugin",
-   "take": "Reasonable Audio has released Preamble, a free preamp distortion plugin for macOS, Windows, and Linux. Preamble emulates a bucket-brigade delay pedal’s input stage, without the delay itself.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/11/reasonable-audio-preamble/",
-   "free": true
+   "free": false,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "MIDGAR combines a phrase delay that replays captured fragments at different speeds, glitch and stutter, distortion, a spectral and spatial 'Fluctuator', a delay modelled on two PT2399 chips and shimmer reverb. It runs as AUv3 and standalone on iOS, iPadOS and macOS for $9.99.",
+   "title": "Bram Bos releases MIDGAR, a chain of texture effects",
+   "url": "https://www.synthtopia.com/content/2026/11/11/bram-bos-intros-midgar-creative-ambient-processor/"
   },
   {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
+   "cat": "synthesis",
    "date": "2026-11-11",
-   "title": "The Tape Label Report, October 2026",
-   "take": "5 tape labels to know and love from October. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/tape-label-report/the-tape-label-report-october-2026"
+   "free": false,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "The 34HP Eurorack module has two analog complex oscillators with wavefolders and pulse shapers, dual VCAs that can work as ring modulators or a mid-side converter, an envelope and a quadrature LFO. It costs €680 / $849.",
+   "title": "Larix Elektro Origami Duo: a stereo complex-oscillator voice",
+   "url": "https://synthanatomy.com/2026/11/larix-elektro-origami-duo-it-s-a-dual-complex-oscillator-a-synth-voice-and-more.html"
   },
   {
-   "cat": "sounddesign",
+   "cat": "art",
+   "date": "2026-11-09",
+   "free": true,
    "signal": 1,
-   "auto": true,
+   "source": "Pink Loudspeaker",
+   "take": "Issue 157 of the weekly listings newsletter collects more than 100 sound-art events, including Ryoji Ikeda at 180 Studios, Yuko Mohri at the Barbican, Justin Caguiat's Change Ringing at Serpentine South and Miroslava Večeřová at Hastings Contemporary.",
+   "title": "Pink Loudspeaker lists a busy season of sound art",
+   "url": "https://pinkloudspeaker.substack.com/p/pink-loudspeaker-issue-157"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-11",
+   "free": true,
+   "signal": 1,
+   "source": "CineD",
+   "take": "RØDE's free recording app now runs on Android, with direct connection to Wireless Micro, Wireless GO Gen 3 and Wireless PRO transmitters, microphone control and NDI output.",
+   "title": "RØDE Capture arrives on Android",
+   "url": "https://www.cined.com/rode-capture-now-available-for-android-direct-connect-for-wireless-micro-wireless-go-gen-3-and-wireless-pro-ndi-output/"
+  },
+  {
+   "cat": "radio",
    "date": "2026-11-10",
-   "title": "Soundly Brings Smarter Sound Design to Pro Tools",
-   "take": "Soundly’s free Pro Tools extension brings AI-driven sound search and Find Similar to your timeline while leaving every creative decision with the editor.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/soundly-makes-ai-sound-design-that-professionals-should-love"
+   "free": true,
+   "signal": 1,
+   "source": "Podnews",
+   "take": "Spreaker, RSS.com, Transistor and RedCircle have committed to a code of practice drafted by Podnews to deal with copycat and duplicate podcasts that copy the names and content of existing shows.",
+   "title": "Podcast hosts sign a code against copycat shows",
+   "url": "https://podnews.net/update/copycat-podcasts"
   },
   {
-   "cat": "music",
+   "cat": "design",
+   "date": "2026-11-05",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Teenage Engineering EP BC-1 CD Player Leaked!",
-   "take": "Whether it happened strategically or not, the Teenage Engineering EP BC-1 CD Player has been leaked, and it's such an exciting-looking piece of kit.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/teenage-engineering-ep-bc-1-dj/"
+   "source": "Transform",
+   "take": "In a video interview, Antfood senior producer Charlie Blasberg discusses why companies are slow to commission a sonic identity, the studio's work for Netflix, and where sonic branding is heading.",
+   "title": "Antfood on why brands hesitate over sound",
+   "url": "https://www.transformmagazine.net/articles/2026/why-limited-knowledge-of-sonic-identities-is-holding-brands-back/"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 1,
+   "source": "ilSUONO",
+   "take": "Composers write a new piece for Ensemble Suono Giallo, rehearsed and premiered during the week of 28 June to 4 July 2027, with Marco Stroppa as resident composer. Application fee €15; course fees of €500 or €220 apply if selected. Deadline 15 December 2026.",
+   "title": "ilSUONO Contemporary Music Week 2027, Sansepolcro",
+   "url": "https://www.ilsuonoacademy.com/application-composition-2027"
+  },
+  {
+   "cat": "calls",
+   "free": true,
+   "signal": 1,
+   "source": "Miso Music Portugal",
+   "take": "Miso Music Portugal's 28th competition asks for one unpublished studio work for loudspeakers only, up to 8 channels and 5–15 minutes. The prize is €1,000 and a 2027 performance by the Miso Music Loudspeakers Orchestra. No fee is mentioned. Deadline 31 July 2027.",
+   "title": "Música Viva 2027 electroacoustic composition competition",
+   "url": "https://www.misomusic.me/concurso-composicoo-2027"
   }
- ]
+ ],
+ "key": "2026-11-12",
+ "label": "Thu 12 Nov 2026",
+ "lead": "Organum Multiplum opens tonight in Rome, with Ellen Arkbro playing the 16th-century Biagi organ at San Giovanni in Laterano and concerts in three more churches through 3 December. A study in Science finds that birdsong across 367 species and human speech in 52 languages share the same timing and pitch rules. Blackmagic announced a 108-capsule, 7th-order ambisonic microphone for $1,695. Free tools and events include Song Athletics' OSS sampler and the Sonic Days conference in Denmark.",
+ "listen": {
+  "artist": "György Ligeti",
+  "url": "https://www.thediapason.com/content/gyorgi-ligetis-organ-works-and-spirit-innovation-within-tradition",
+  "why": "Ligeti's only work in graphic notation: the score draws pitch areas, durations and clusters as shapes instead of notes, so the organ plays chromatic, white-key and black-key blocks of sound. It was commissioned by Radio Bremen for Karl-Erik Welin, whose first rehearsal in Gothenburg ended in smoke when the opening cluster overloaded the church organ's electrics; Bremen Cathedral withdrew, and the recording broadcast for the premiere was finally made at the Westerkerk in Amsterdam.",
+  "work": "Volumina, for organ",
+  "year": "1961–62, rev. 1966"
+ },
+ "photo": {
+  "alt": "A pipe organ inside the Basilica of San Giovanni in Laterano in Rome.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Pipe_organ_San_Giovanni_in_Laterano_2006-09-07.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pipe_organ_San_Giovanni_in_Laterano_2006-09-07.jpg",
+  "title": "Pipe organ, San Giovanni in Laterano, Rome (7 September 2006)"
+ },
+ "poem": {
+  "author": "Adelaide Anne Procter",
+  "lang": "English",
+  "note": "First published in 1860 in The English Woman's Journal and collected in Procter's Legends and Lyrics (Second Series). Arthur Sullivan set it as the song 'The Lost Chord' in January 1877, at the bedside of his dying brother Fred. The poem is in the public domain.",
+  "source": {
+   "label": "Project Gutenberg: Legends and Lyrics, Second Series (eBook #2304)",
+   "url": "https://gutenberg.org/files/2304/2304-h/2304-h.htm"
+  },
+  "text": "Seated one day at the Organ,\nI was weary and ill at ease,\nAnd my fingers wandered idly\nOver the noisy keys.\n\nI do not know what I was playing,\nOr what I was dreaming then;\nBut I struck one chord of music,\nLike the sound of a great Amen.\n\nIt flooded the crimson twilight\nLike the close of an Angel’s Psalm,\nAnd it lay on my fevered spirit\nWith a touch of infinite calm.\n\nIt quieted pain and sorrow,\nLike love overcoming strife;\nIt seemed the harmonious echo\nFrom our discordant life.\n\nIt linked all perplexèd meanings\nInto one perfect peace,\nAnd trembled away into silence\nAs if it were loth to cease.\n\nI have sought, but I seek it vainly,\nThat one lost chord divine,\nWhich came from the soul of the Organ,\nAnd entered into mine.\n\nIt may be that Death’s bright angel\nWill speak in that chord again,—\nIt may be that only in Heaven\nI shall hear that grand Amen.",
+  "title": "A Lost Chord",
+  "work": "Legends and Lyrics: Second Series",
+  "year": "1860"
+ },
+ "radar": [
+  {
+   "date": "2026-11-18",
+   "note": "Two free days of talks, workshops and concerts on film, game and museum sound, 18–19 November.",
+   "title": "Sonic Days, Kolding",
+   "url": "https://www.soundonsound.com/news/sonic-days-2026"
+  },
+  {
+   "date": "2026-11-20",
+   "note": "MoN Takanawa and the Barbican show sound works by Ryuichi Sakamoto and Daito Manabe, Holly Herndon, Evelyn Glennie, Yuri Suzuki and others until 22 March 2027.",
+   "title": "Feel the Sound opens in Tokyo",
+   "url": "https://montakanawa.jp/en/programs/feelthesound2026/"
+  },
+  {
+   "date": "2026-12-01",
+   "note": "Organum Multiplum closes its concert series with Four Organs and Phase Patterns.",
+   "title": "Reich's Four Organs in the Pantheon",
+   "url": "https://www.artribune.com/arti-performative/musica/2026/11/organum-multiplum-2026-musica-contemporanea-a-roma/"
+  },
+  {
+   "date": "2026-12-15",
+   "note": "Applications for the Sansepolcro composition week close at 23:59 EET.",
+   "title": "ilSUONO 2027 composition deadline",
+   "url": "https://www.ilsuonoacademy.com/application-composition-2027"
+  }
+ ],
+ "range": "5–12 Nov 2026",
+ "seed": {
+  "kind": "photo",
+  "note": "San Giovanni in Laterano, the cathedral of Rome, holds what is described as the oldest organ in the city. Pope Clement VIII commissioned it in 1597 from the Perugian organ builder Luca Biagi (also spelled Blasi), who built it between 1597 and 1599 and signed it LUCHA BIAGI ME FECIT. The case was designed by Giacomo della Porta. It originally had one manual, a short pedalboard, six wedge bellows and fifteen stops; today it has two manuals and pedals, mechanical action and meantone temperament.\n\nThe organ was altered several times, restored to its historical state by Formentelli between 1984 and 1989, damaged in the bomb attack of 28 July 1993 and restored again by 1995. Tonight, 12 November, it opens the Organum Multiplum festival, where Ellen Arkbro plays it with brass.",
+  "photo": {
+   "alt": "A pipe organ inside the Basilica of San Giovanni in Laterano in Rome.",
+   "credit": "via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Pipe_organ_San_Giovanni_in_Laterano_2006-09-07.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pipe_organ_San_Giovanni_in_Laterano_2006-09-07.jpg",
+   "title": "Pipe organ, San Giovanni in Laterano, Rome (7 September 2006)"
+  },
+  "source": {
+   "label": "Wikipedia (it): Organi della basilica di San Giovanni in Laterano",
+   "url": "https://it.wikipedia.org/wiki/Organi_della_basilica_di_San_Giovanni_in_Laterano"
+  },
+  "text": "The organ of San Giovanni in Laterano, Rome"
+ }
 }

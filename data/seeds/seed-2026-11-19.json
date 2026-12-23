@@ -1,299 +1,261 @@
 {
- "key": "2026-11-19",
- "label": "Thu 19 Nov 2026",
- "range": "17 November – 19 November 2026",
- "generated": "2026-11-19T15:29:54+01:00",
- "auto": true,
- "seed": {
-  "kind": "word",
-  "text": "gorgoglio",
-  "lang": "Italian",
-  "note": "Italian noun. Wiktionary gives: (1) gurgle , gurgling",
-  "quoted": true,
-  "source": {
-   "label": "Wiktionary: gorgoglio",
-   "url": "https://en.wiktionary.org/wiki/gorgoglio#Italian"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2025-03-16_Regio-Messe_L%C3%96_020.jpg/1920px-2025-03-16_Regio-Messe_L%C3%96_020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:2025-03-16_Regio-Messe_L%C3%96_020.jpg",
-  "title": "2025-03-16 Regio-Messe LÖ 020",
-  "alt": "Regio-Messe Lörrach 2025 - Klangschalen",
-  "credit": "Ahmet Düz, Dreiländer- & Oberrheinfotograf",
-  "licence": "CC BY-SA 4.0",
-  "category": "Singing bowls"
- },
- "poem": {
-  "title": "Song II: Have No Thought for Tomorrow",
-  "author": "William Morris",
-  "lang": "English",
-  "text": "Love is enough: have no thought for to-morrow\nIf ye lie down this even in rest from your pain,\nYe who have paid for your bliss with great sorrow:\nFor as it was once so it shall be again.\nYe shall cry out for death as ye stretch forth in vain\n\nFeeble hands to the hands that would help but they may not,\nCry out to deaf ears that would hear if they could;\nTill again shall the change come, and words your lips say not\nYour hearts make all plain in the best wise they would\nAnd the world ye thought waning is glorious and good:\n\nAnd no morning now mocks you and no nightfall is weary,\nThe plains are not empty of song and of deed:\nThe sea strayeth not, nor the mountains are dreary;\nThe wind is not helpless for any man's need,\nNor falleth the rain but for thistle and weed.\n\nO surely this morning all sorrow is hidden,\nAll battle is hushed for this even at least;\nAnd no one this noontide may hunger, unbidden\nTo the flowers and the singing and the joy of your feast\nWhere silent ye sit midst the world's tale increased.\n\nLo, the lovers unloved that draw nigh for your blessing!\nFor your tale makes the dreaming whereby yet they live\nThe dreams of the day with their hopes of redressing,\nThe dreams of the night with the kisses they give,\nThe dreams of the dawn wherein death and hope strive.\n\nAh, what shall we say then, but that earth threatened often\nShall live on for ever that such things may be,\nThat the dry seed shall quicken, the hard earth shall soften,\nAnd the spring-bearing birds flutter north o'er the sea,\nThat earth's garden may bloom round my love's feet and me?",
-  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
-  "source": {
-   "label": "PoetryDB",
-   "url": "https://poetrydb.org/title/Song%20II%3A%20Have%20No%20Thought%20for%20Tomorrow/author,title,lines"
-  }
- },
- "listen": {
-  "artist": "Krzysztof Penderecki",
-  "work": "Threnody to the Victims of Hiroshima",
-  "why": "Threnody to the Victims of Hiroshima, also translated as Threnody for the Victims of Hiroshima, is a musical composition for 52 string instruments composed in 1961 by Krzysztof Penderecki. Dedicated to the residents and hibakusha who were killed or wounded in Hiroshima during the first-ever wartime usage of an atomic weapon, Penderecki's threnody won the Tribune Internationale des Compositeurs UNESCO prize in 1961.",
-  "url": "https://en.wikipedia.org/wiki/Threnody_to_the_Victims_of_Hiroshima",
-  "quoted": true
- },
  "crossover": {
-  "field": "Game design",
-  "title": "iMUSE: music that follows the player",
-  "body": "iMUSE is an interactive music system used in a number of LucasArts video games. The idea behind iMUSE is to synchronize music with the visual action in a video game so that the audio continuously matches the on-screen events and transitions from one musical theme to another are done seamlessly. iMUSE was developed in the early 1990s by composers Michael Land and Peter McConnell while working at LucasArts. The iMUSE system was patented by LucasArts in 1994, after being added to the fifth version of the SCUMM game engine in 1991.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/IMUSE",
-  "quoted": true
+  "body": "The diaphone foghorn was based on an organ stop of the same name invented by Robert Hope-Jones. John Pell Northey patented a modified design and set up the Diaphone Signal Co. in Toronto in 1903; it became standard in many North American lighthouses. A slotted piston moves inside a slotted cylinder driven by compressed air, and the sound comes when the slots line up. As the air supply is cut, the piston slows, which gives each blast its low “grunt” at the end. At Souter Lighthouse near Sunderland a diaphone sounded a five-second blast every 30 seconds in poor weather until 1988.",
+  "field": "Maritime engineering",
+  "source": "Wikipedia, “Diaphone”",
+  "title": "The diaphone: an organ stop that became a foghorn",
+  "url": "https://en.wikipedia.org/wiki/Diaphone"
  },
- "headline": "New across the crafts",
- "lead": "24 new stories from 12 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 7 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-19T07:10:00+01:00",
+ "headline": "Black holes you can hear",
  "items": [
   {
-   "cat": "visual",
-   "signal": 2,
-   "auto": true,
+   "cat": "access",
    "date": "2026-11-18",
-   "title": "Seek sick sets from SITKA, Zuggamasta, hellocatfood, in cables and code",
-   "take": "It may seem the world is closing in, the internet is dying, tides of slop are rising -- don't believe it. The underground shares signs of hope, from Kyiv's SITKA to Köln's Zuggamasta to Earth's hellocatfood. It's got modules. It's got (entirely human!) coding. It's got trippy visuals.",
+   "deep": "The show comes in two forms: an audio-only version on SoundCloud and a fulldome version that planetariums download from the European Southern Observatory. It went out worldwide on 16 November, with first screenings at the Great North Museum: Hancock in Newcastle. Partners include Durham University and the British Association of Planetaria.\n\nFor sound designers this is a useful reference in audio-first storytelling, where sound carries the explanation rather than illustrating pictures. Sonification Suite, built on the team’s STRAUSS code, lowers the barrier to mapping datasets to sound, which can feed installation, documentary and data-driven composition work.",
+   "free": true,
+   "signal": 3,
+   "source": "EuropaWire",
+   "take": "Audio Universe, led by Newcastle University and the University of Hertfordshire, released A Black Hole’s Journey, a 27-minute show that explains black holes through sound. It was co-designed with children with low vision and their teachers, and is narrated by a pupil and her teacher. The team also launched Sonification Suite, a free online tool that turns data into sound without code.",
+   "title": "A black hole show made for the ears, plus a free sonification app",
+   "url": "https://news.europawire.eu/newcastle-and-hertfordshire-universities-bring-black-holes-to-life-through-sound-with-accessible-astronomy-show-and-free-app/eu-press-release/2026/11/18/12/29/08/188324/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-17",
+   "deep": "You enter a parts list of resistors, capacitors, diodes, transistors and op-amps, see the schematic and hear the circuit run in real time; a circuit can then become a module with its own controls. There are also physical-modelling instruments, step and Euclidean sequencers and a spectrum and spectrogram analyser, and the Mac app hosts AUv3 plugins. A free course covers diode clippers, wavefolders, VCAs and ladder filters.\n\nIt joins electronics theory to listening: you can hear what a component change does to a wavefolder or filter before building anything. The free tier runs on computers, iPhone and iPad.",
+   "free": true,
+   "signal": 3,
+   "source": "Synthtopia",
+   "take": "Jorge Costa, who made the original SynthMaker, has rebuilt it from scratch for the browser and macOS. You can patch visually or in code, and simulate real electronic circuits at component level, tested against ngspice. A one-time Pro purchase unlocks building your own circuits, code and modules.",
+   "title": "SynthMaker returns as a free circuit-simulating modular environment",
+   "url": "https://www.synthtopia.com/content/2026/11/17/synthmaker-returns-as-a-modular-synthesis-circuit-simulation-environment-for-mac-your-web-browser/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-13",
+   "deep": "The works include Harmony in Motion, a small roller coaster whose horns harmonise like an organ, and the Mechanical Music Wheel, a Ferris wheel that plays rising and falling chimes. Bumper cars, a carousel and a helter-skelter of coloured horns complete the set, shown with reference material from Suzuki’s own collection.\n\nEach ride is designed around its own sound, so motion, mechanism and music are one object. It is a clear case of sound as a design material rather than an added layer, close to the thinking in product sound, exhibition design and kinetic sound sculpture.",
+   "free": false,
+   "signal": 3,
+   "source": "Fast Company",
+   "take": "Yuri Suzuki’s exhibition at the Osh Gallery, inside Pentagram’s London headquarters, runs until 7 January 2027. Co-curated with Vicky Richardson, it presents five sounding dioramas based on fairground rides, world fairs and expos. Admission is not stated.",
+   "title": "Yuri Suzuki’s Onomatopia: a small theme park built for listening",
+   "url": "https://www.fastcompany.com/91640356/yuri-suzukis-onomatopia-is-a-mini-theme-park-designed-to-be-listened-to"
+  },
+  {
+   "cat": "film",
+   "date": "2026-11-17",
+   "deep": "The film, directed by Phil Lord and Chris Miller for Amazon MGM, came out earlier in 2026; this piece is an awards-season look back. Credits also include Shannon Mills as supervising sound editor and Tommy Walter for alien vocal development. Score, performance and sound design are presented as one soundscape about communication.\n\nCreature voices that must work as both language and music sit right on the line between sound design and composition. The video is a useful look at how a sound team and a composer shared that territory, and how silence was used to pull the audience into the main character’s point of view.",
+   "free": true,
+   "signal": 3,
+   "source": "SoundWorks Collection",
+   "take": "A new SoundWorks Collection video features supervising sound editors Erik Aadahl and Ethan Van der Ryn, Rocky performer James Ortiz and composer Daniel Pemberton. They discuss the musical alien language built for Rocky, the tactile sound of life aboard the ship, and the use of silence.",
+   "title": "Project Hail Mary: giving an alien a musical language",
+   "url": "https://soundworkscollection.com/posts/the-sound-and-music-of-project-hail-mary"
+  },
+  {
+   "cat": "visual",
+   "date": "2026-11-18",
+   "free": true,
+   "signal": 2,
    "source": "CDM",
+   "take": "CDM highlights sets by SITKA, Zuggamasta and hellocatfood from the Brighton-based Gravitons Festival. hellocatfood live-codes in TidalCycles, uses Pure Data with Ableton Link to drive Eurorack over MIDI-to-CV, and syncs a video synth; Zuggamasta’s cables.gl visuals could be changed by viewers. The festival runs on Fediverse tools such as Owncast and PeerTube.",
+   "title": "Open-source live-coded sets from Gravitons Festival",
    "url": "https://cdm.link/seek-sick-sets-from-sitka-zuggamasta-hellocatfood/"
   },
   {
-   "cat": "synthesis",
+   "cat": "calls",
+   "date": "2026-11-19",
+   "free": true,
    "signal": 2,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "KeySolutions Sounds Releases Voyages, a Traveler Soundbank Supporting the Bob Moog Foundation",
-   "take": "KeySolutions Sounds has released Voyages, a collection of 215 presets for its Traveler synthesizer created by eight sound designers.",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/19/keysolutions-sounds-releases-voyages-a-traveler-soundbank-supporting-the-bob-moog-foundation/"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Spitfire Audio LABS Discontinued, 2 Packs Left Behind In The Move To Splice INSTRUMENT",
-   "take": "Spitfire Audio has discontinued its free LABS plugin and the LABS+ subscription, which stopped receiving updates, content and support on 31 October 2026. LABS content now lives in Splice INSTRUMENT, the plugin from Spitfire’s owner, Splice.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/spitfire-audio-labs-discontinued-2-packs-left-behind-in-the-move-to-splice-instrument"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Audiolatry releases UZAT, a FREE lo-fi multi-effect plugin for Windows and macOS",
-   "take": "Audiolatry has released UZAT, a free lo-fi multi-effect plugin for Windows and macOS that adds movement, worn textures, and digital degradation to your audio. I’ll start with the obvious here.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/19/audiolatry-uzat/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "UDO Audio DMNO ON is available now: desktop version of the DMNO synth with a twist",
-   "take": "UDO Audio DMNO ON is the desktop version of its dual-layer DMNO hybrid Synthesizer, expandable in controls with the ON System. Update: good news, the DMNO ON is available now at Thomann! A year ago, [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/udo-audio-dmno-on-the-hybrid-synth-gets-a-desktop-unit-with-the-on-system.html"
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Soup Activists, “Where the Rubbish Goes”",
-   "take": "Martin Meyer's instinct may be to scurry away from growing interest in his music—but he's made one of the best noisy pop records of the year. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/soup-activists-where-the-rubbish-goes-review"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Sonicware CyDrums’ – Powerful Digital Drum Synth Reimagined",
-   "take": "Sonicware's new CyDrums' puts their unashamedly digital drum synth into a more traditional groovebox format, but does it translate?",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/sonicware-cydrums-groovebox-synths/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "How Apple’s HomeView Actively Resists Repairs",
-   "take": "Over the past years there have been hopeful noises about Apple devices becoming easier to service and repair, but as [iFixit] found with their teardown of the new HomeView devices, …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/19/how-apples-homeview-actively-resists-repairs/"
-  },
-  {
-   "cat": "art",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Recovering Edward Said’s Voice",
-   "take": "Moustafa Bayoumi on a new documentary about the legendary Palestinian critic and activist; plus, can contemporary art make us laugh?",
-   "source": "Hyperallergic",
-   "url": "https://hyperallergic.com/recovering-edward-saids-voice/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Inner Rebellion: Lorenzo Senni Interviewed",
-   "take": "Ahead of the release of his latest album for Warp Records, All Ages, the Italian artist discusses the skateboarding and hardcore music culture that inspired him as a teenager, and the act of rebellion he took against himself in making the new LP Photo by Jim C.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/interviews/inner-rebellion-lorenzo-senni-interviewed/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Edu Request - Agata Siek",
-   "take": "Derivative Username agatadzi Full name Agata Siek Academic email agatasiekk@gmail.com Address batalionu ak parasol 3 City warsaw State / Province mazowieckie Zip code 01-120 Country POLAND Phone number 663646302 Educational Institution University of Warsaw Phone Number of Educational Institution…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-agata-siek/75762"
-  },
-  {
-   "cat": "nature",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "This strange creature lived 309 million years ago, long before the dinosaurs",
-   "take": "More than 300 million years ago, long before dinosaurs roamed Earth, the Chicago area was a steamy, swampy landscape teeming with bizarre creatures.",
-   "source": "ScienceDaily (animals)",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261117033928.htm"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Exquis+ Combines Expressive MIDI Control With a Built-In Composition Environment",
-   "take": "Intuitive Instruments' Exquis+ updates its isomorphic MPE controller with a revised enclosure and silicone key mat, while retaining the original instrument's expressive MIDI and CV control, harmony tools and companion composition software.… Read More Exquis+ Combines Expressive MIDI Control With a…",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/19/exquis-combines-expressive-midi-control-with-a-built-in-composition-environment/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Spitfire Audio LABS sails off into the sunset. What happens now?",
-   "take": "Spitfire Audio LABS is no more! Spitfire Audio initially launched LABS instruments for Kontakt as a donationware project. In 2018, the company reformatted LABS as a completely free entity with a dedicated plugin, and it quickly became a must-have for hordes of bedroom producers.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/19/spitfire-audio-labs-farewell/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "AI Plugin Clones: What Vibe Coding Means For Indie Devs",
-   "take": "We have talked about AI here on Production Expert. Recently, we came across an article on the Audio Damage blog where Chris Randall likens the impact of AI-assisted vibe coding and Big Tech on small plugin developers.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/ai-plugin-clones-what-vibe-coding-means-for-indie-devs"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "4 new Sinevibes oscillator plugins for the Korg NTS-1 mkII: Dense, Groove, Node, and Odds",
-   "take": "Sinevibes has ported its 4 new oscillator plugins, Dense, Groove, Node, and Odds, to the Korg NTS-1 mkII SDK-powered Synthesizer. For Korg SDK-based “logue” synthesizers, a wide range of commercial and free oscillator plugins is [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/4-new-sinevibes-oscillators-for-the-korg-nts-1-mkii-dense-groove-node-odds.html"
-  },
-  {
-   "cat": "art",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "TELLUS Took Downtown Around the World",
-   "take": "The audio magazine threw Downtown culture onto an easily-replicated mix picked up by college DJs and museum curators alike. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/features/tellus-the-audio-cassette-magazine-feature"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Verstaerker VORM FB01 Dualfilter: A FREE Plugin Version of the Famous Sherman Filterbank",
-   "take": "The Verstaerker VORM FB01 Dualfilter is a donationware plugin recreation of the Sherman Filterbank, a piece of gear that has achieved cult status over the years.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/verstaerker-vorm-fb01-dualfilter-studio/",
-   "free": true
+   "source": "On the Move",
+   "take": "The ligeti center invites artists and scientists to develop a project from one of four themes: Healing Soundscapes, the Snappi wireless multichannel speaker system, Sound Sculptures, or Live 3D-Audio Effects. The residency runs April to June 2027 and pays 1,200 EUR net a month with accommodation, workspace and the Production Lab. Deadline 10 January 2027.",
+   "title": "ligeti center Hamburg: residency “Where Sound Shapes Space”",
+   "url": "https://www.on-the-move.org/news/ligeti-center-artists-and-scientists-residence-2027-where-sound-shapes-space-germany"
   },
   {
    "cat": "calls",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-19",
-   "title": "Organic Intelligence LXII: C64 Game Soundtracks",
-   "take": "In this month’s antidote to the algorithm, Juliet Jacques explores the playful and experimental soundtracks to games on the popular tape-based home computer I spent my first year at the University of Manchester in halls of residence.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/subscriber-area/organic-intelligence/organic-intelligence-lxii-c64-game-soundtracks/"
+   "free": true,
+   "signal": 2,
+   "source": "CSIC – Jornadas sobre Arte Sonoro",
+   "take": "The III Jornadas sobre Arte Sonoro “Rebecca Collins”, linked to Spain’s CSIC, call for fixed stereo works of up to 7 minutes on ecosystems and listening, geopolitics and sonic territories, or sound maps. Entry is free, up to three works per person, with no fee paid to selected artists. Deadline 15 January 2027.",
+   "title": "Madrid sound art call on ecology, territory and sound maps",
+   "url": "https://projects.ift.uam-csic.es/jas_rebeccacollins/en/sound-art-call/"
   },
   {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Edu Request - junho jeon",
-   "take": "Derivative Username sinseonjaegon Full name junho jeon Academic email jeonjunho614@cau.ac.kr Address 경기도 안성시 대덕면 서동대로 4726 City 안성 State / Province 경기도 Zip code 17546 Country south korea Phone number 010-2372-9612 Educational Institution chung-ang university Phone Number of Educational Institution…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-junho-jeon/75761"
+   "cat": "games",
+   "date": "2026-11-17",
+   "free": true,
+   "signal": 2,
+   "source": "Blogcritics",
+   "take": "In a MIGS 2026 interview, Steve Szczepkowski describes Guardians of the Galaxy’s nearly eight hours of music, including a 10-song in-world rock album he co-wrote with sound designer Yohann Boudreault. Because audio comes last in the pipeline, he fought for dedicated time and budget for a Dolby Atmos mix in London with re-recording mixer Richard Pryke.",
+   "title": "Eidos-Montréal’s audio director on protecting the final mix",
+   "url": "https://blogcritics.org/inside-migs-2026-interview-eidos-montreal-steve-szczepkowski-shaping-sound-deus-ex-and-guardians-of-the-galaxy/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Tracking Down a Mystery Beep By Giving a Coding Agent a Few Ears",
-   "take": "[Simon Willison] recently used a coding agent in an unusual way. A software system temporarily used the microphones on devices scattered around the room to triangulate the source of a …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/18/tracking-down-a-mystery-beep-by-giving-a-coding-agent-a-few-ears/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Soundmachines DYNAMO Adds Pressure-Sensitive Control To Vintage Synth",
-   "take": "Soundmachines DYNAMO uses four force-sensing pods placed beneath an instrument to convert playing pressure and movement into MIDI, CV, triggers and expression control, with built-in stereo analog processing.… Read More Soundmachines DYNAMO Adds Pressure-Sensitive Control To Vintage Synth",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/18/soundmachines-dynamo-adds-pressure-sensitive-control-to-vintage-synth/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Avid Releases Pro Tools 2026.11.1 And Eucon 2026.11",
-   "take": "Following the release of Pro Tools 2026.11, Avid has released two updates in quick succession. The first is Pro Tools 2026.11.1, which supports macOS 27 Golden Gate, and the second is Eucon 2026.11. We have the details.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/avid-pro-tools-2026111-with-macos-golden-gate-support-and-eucon-202611"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Imaginando FRMS 2: the granular FM Synthesizer gets a wavetable upgrade",
-   "take": "Imaginando FRMS 2 is a major upgrade to its granular FM Synthesizer plugin, with a new dual-wavetable engine, drag-and-drop modulation, and more. In March 2020, the Portuguese developers at Imaginando released FRMS 2, a Synthesizer [...]",
+   "date": "2026-11-16",
+   "free": false,
+   "signal": 2,
    "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/imaginando-frms-2-the-granular-fm-synthesizer-gets-a-wavetable-upgrade.html"
+   "take": "Seconds is a bank of 48 analog-modelled bandpass filters a whole tone apart, inspired by the Sennheiser/Haller Sekundenfilterbank and the Brüel & Kjær 2131 analyser. Bands can be ring-modulated, and an analyse function imprints one sound’s spectrum onto another. The new iOS/AUv3 version costs $6.99; desktop is 29€ at introduction.",
+   "title": "Hainbach and AudioThing’s 48-band “Seconds” filter bank reaches iOS",
+   "url": "https://synthanatomy.com/2026/11/audiothing-seconds-hainbachs-new-filter-bank-plugin-lets-you-dig-into-the-sonic-unknown.html"
+  },
+  {
+   "cat": "field",
+   "date": "2026-11-12",
+   "free": false,
+   "signal": 2,
+   "source": "CineD",
+   "take": "The Blackmagic Ambisonic Microphone uses 108 MEMS capsules to record 64-channel, 7th-order ambisonics over a single USB-C cable that also powers it. A macOS recorder app captures 64 channels at 48 kHz/24-bit in AmbiX. It ships in December at US$1,695 before taxes.",
+   "title": "Blackmagic announces a 7th-order ambisonic microphone",
+   "url": "https://www.cined.com/blackmagic-ambisonic-microphone-announced-7th-order-ambisonics-108-mems-microphones-single-usb-c-cable/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-17",
+   "free": true,
+   "signal": 2,
+   "source": "Synth Anatomy",
+   "take": "The free sampler now includes an auto-sampler that plays MIDI notes at set velocities, records each one, maps the samples and flags clipping. A graphical editor handles mapping, loop points and ranges, and a UI builder adds knobs and sliders. It runs on macOS, Windows and Linux.",
+   "title": "Decent Sampler adds a free auto-sampler and preset editor",
+   "url": "https://synthanatomy.com/2026/11/decent-sampler-makes-custom-instrument-building-easier-with-auto-sampler-preset-editor-more.html"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-15",
+   "free": true,
+   "signal": 2,
+   "source": "ScienceDaily",
+   "take": "An MIT team played 50-millisecond bursts of pink noise timed to slow brain waves during sleep. In 14 volunteers this strengthened the slow waves and the related cerebrospinal-fluid waves without waking them. The study, in Science Translational Medicine, did not show that more waste was cleared.",
+   "title": "Timed pink-noise bursts in sleep strengthen brain waves",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261115085533.htm"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-17",
+   "free": false,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Taika Systems’ iOS synth moves up to 100 oscillators through a virtual 3D space following flocking rules, spreading them in pitch and stereo. Version 2 adds “predators” that disturb the flock, new stereo width modes and AUv3. It is $7.99 until 30 November.",
+   "title": "Photophore 2: a swarm synth with predators",
+   "url": "https://synthanatomy.com/2026/11/taika-systems-photophore-2-the-100-oscillator-swarm-synth-from-2014-returns-to-ios.html"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-18",
+   "free": true,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "Peter Semiletov’s open-source drum machine adds a procedural engine whose generator modules sit alongside samples in the same kit. It ships with three new synthesised kits and runs on Linux and Windows.",
+   "title": "Drumlabooh 14 generates drums from formulas",
+   "url": "https://www.synthtopia.com/content/2026/11/18/free-drumlabooh-features-synthesized-drum-kits-alongside-sample-playback/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-17",
+   "free": true,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "OR-70 combines spectral, granular, half-speed, drive, echo, pitch-shift, chorus and flanger modules under one MORPH control. Freeze, hold and a randomising mutate function make it suited to pads and ambient textures. It is free for Mac and Windows.",
+   "title": "Comet Sound OR-70: a free morphing texture effect",
+   "url": "https://www.synthtopia.com/content/2026/11/17/comet-sound-intros-free-or-70-morphing-effects-processor-for-mac-windows/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-12",
+   "free": false,
+   "signal": 1,
+   "source": "CDM",
+   "take": "Composer Steve Horelick played “Butterfly in the Cosmos” on a prototype of Buchla’s official recreation of the MARF (Multiple Arbitrary Function Generator) at the Museum of Music Technology near Philadelphia. Release is expected at the start of 2027.",
+   "title": "Buchla’s MARF recreation debuts with Steve Horelick",
+   "url": "https://cdm.link/reading-rainbow-buchla-marf-steve-horelick/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-19",
+   "free": true,
+   "signal": 1,
+   "source": "On the Move",
+   "take": "A seven-week residency in April–May or June–July 2027, open to any medium, on the theme “when the hourless seeps” with curator Ahmad Darkhabani. It pays an honorarium of up to 2,450 EUR plus material and travel budgets. Stage-one deadline 30 December 2026.",
+   "title": "AIR InSILo residency in Hollabrunn, Austria",
+   "url": "https://www.on-the-move.org/news/air-insilo-2027-residency-when-hourless-seeps-austria"
+  },
+  {
+   "cat": "access",
+   "date": "2026-11-18",
+   "free": true,
+   "signal": 1,
+   "source": "EurekAlert!",
+   "take": "Researchers in Indonesia tested the Ronnie Gardiner Method, where patients tap hands and feet to rhythm while following symbols, with 30 stroke patients at home. Limb function improved more than in controls, but the study was small and not randomised, and the authors call the results preliminary.",
+   "title": "Rhythm training at home for stroke recovery: a small pilot",
+   "url": "https://www.eurekalert.org/news-releases/1152435"
   }
- ]
+ ],
+ "key": "2026-11-19",
+ "label": "Thu 19 Nov 2026",
+ "lead": "An audio-first planetarium show about black holes, co-designed with children with low vision, went out to planetariums on 16 November with a free no-code sonification app. SynthMaker returned as a free browser and Mac environment that simulates real circuits as you patch them. In London, Yuri Suzuki’s Onomatopia turns fairground rides into listening machines, and the sound team of Project Hail Mary explained how they gave an alien a musical language. Two open calls for 2027 suit spatial and ecological sound work.",
+ "listen": {
+  "artist": "Chris Watson",
+  "url": "https://touch33.net/catalogue/to47-chris-watson-weather-report.html",
+  "why": "Released on Touch (TO:47) in 2003, the album has three 18-minute pieces: a fourteen-hour day in Kenya’s Masai Mara, four months of autumn into winter in the Scottish glen of the Lapaich, and the slow movement of ice in Iceland’s Vatnajökull glacier. It was Watson’s first work built as collages from location recordings made over long periods, using a form of time compression; his earlier releases used untreated recordings. Watson presents Longshore Drift in Sunderland on 21 November.",
+  "work": "Weather Report",
+  "year": "2003"
+ },
+ "photo": {
+  "alt": "The disused fog horn at the Mull of Galloway lighthouse in south-west Scotland, photographed from the lighthouse.",
+  "credit": "andy (Geograph project)",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fog_Horn,_Mull_of_Galloway_-_geograph.org.uk_-_26400.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Fog_Horn,_Mull_of_Galloway_-_geograph.org.uk_-_26400.jpg",
+  "title": "Fog horn, Mull of Galloway"
+ },
+ "poem": {
+  "author": "Matthew Arnold",
+  "lang": "en",
+  "note": "First published in New Poems (London: Macmillan, 1867); Arnold had kept the complete poem unpublished for about fifteen years. Complete text, in the public domain.",
+  "source": {
+   "label": "Representative Poetry Online, University of Toronto",
+   "url": "https://rpo.library.utoronto.ca/poems/dover-beach"
+  },
+  "text": "The sea is calm to-night.\nThe tide is full, the moon lies fair\nUpon the straits;--on the French coast the light\nGleams and is gone; the cliffs of England stand,\nGlimmering and vast, out in the tranquil bay.\nCome to the window, sweet is the night-air!\nOnly, from the long line of spray\nWhere the sea meets the moon-blanch'd land,\nListen! you hear the grating roar\nOf pebbles which the waves draw back, and fling,\nAt their return, up the high strand,\nBegin, and cease, and then again begin,\nWith tremulous cadence slow, and bring\nThe eternal note of sadness in.\n\nSophocles long ago\nHeard it on the Ægean, and it brought\nInto his mind the turbid ebb and flow\nOf human misery; we\nFind also in the sound a thought,\nHearing it by this distant northern sea.\n\nThe Sea of Faith\nWas once, too, at the full, and round earth's shore\nLay like the folds of a bright girdle furl'd.\nBut now I only hear\nIts melancholy, long, withdrawing roar,\nRetreating, to the breath\nOf the night-wind, down the vast edges drear\nAnd naked shingles of the world.\n\nAh, love, let us be true\nTo one another! for the world, which seems\nTo lie before us like a land of dreams,\nSo various, so beautiful, so new,\nHath really neither joy, nor love, nor light,\nNor certitude, nor peace, nor help for pain;\nAnd we are here as on a darkling plain\nSwept with confused alarms of struggle and flight,\nWhere ignorant armies clash by night.",
+  "title": "Dover Beach",
+  "work": "New Poems",
+  "year": "1867"
+ },
+ "radar": [
+  {
+   "date": "2026-11-21",
+   "note": "Free day at the National Science and Media Museum, with Sarah Angliss giving the first public demo of Oram’s digital code; booking needed.",
+   "title": "Daphne Oram at 100, Bradford",
+   "url": "https://www.scienceandmediamuseum.org.uk/whats-on/daphne-oram-100-pioneer-electronic-music-and-sound"
+  },
+  {
+   "date": "2026-11-21",
+   "note": "Sound installation on the lost city of Dunwich and East Anglia’s shifting coast, part of Boundaries Festival (20–21 Nov).",
+   "title": "Chris Watson, Longshore Drift, Sunderland Minster",
+   "url": "https://talkingnortheast.substack.com/p/boundaries-festival-sunderland"
+  },
+  {
+   "date": "2027-01-10",
+   "note": "Artists and scientists in residence in Hamburg, April–June 2027.",
+   "title": "Deadline: ligeti center residency 2027",
+   "url": "https://www.on-the-move.org/news/ligeti-center-artists-and-scientists-residence-2027-where-sound-shapes-space-germany"
+  }
+ ],
+ "range": "12–19 Nov 2026",
+ "seed": {
+  "by": "Walter Murch",
+  "kind": "quote",
+  "note": "Walter Murch is an American film editor and sound designer, known for his sound work on Apocalypse Now and for his book on editing, In the Blink of an Eye.\n\nThe line comes from his answer to a question about why audiences overlook film sound even though it affects them strongly. In the same answer he notes that we hear in a 360-degree sphere but see in a much narrower field.",
+  "source": {
+   "label": "16:9 filmtidsskrift, 12 Sep 2018",
+   "url": "https://16-9.dk/?p=5622"
+  },
+  "text": "of all the five senses, sound is the one that turns on first, about four and a half months after conception",
+  "work": "“Unsung Heroes and Silent Pioneers”, interview with Andreas Halskov, 16:9 filmtidsskrift (excerpt from the book Moving Sounds)",
+  "year": "2018"
+ }
 }

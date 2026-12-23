@@ -1,311 +1,226 @@
 {
- "key": "2026-11-20",
- "label": "Fri 20 Nov 2026",
- "range": "18 November – 20 November 2026",
- "generated": "2026-11-20T15:07:11+01:00",
- "auto": true,
- "seed": {
-  "kind": "photo",
-  "text": "2024 Grape and Wine Festival Parade 39",
-  "note": "York Lions Steel Band at the Grape and Wine Festival Parade",
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2024_Grape_and_Wine_Festival_Parade_39.jpg/1920px-2024_Grape_and_Wine_Festival_Parade_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:2024_Grape_and_Wine_Festival_Parade_39.jpg",
-   "title": "2024 Grape and Wine Festival Parade 39",
-   "alt": "York Lions Steel Band at the Grape and Wine Festival Parade",
-   "credit": "Hannah Clover",
-   "licence": "CC BY-SA 4.0",
-   "category": "Steelpans"
-  },
-  "quoted": true,
-  "source": {
-   "label": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/File:2024_Grape_and_Wine_Festival_Parade_39.jpg"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2024_Grape_and_Wine_Festival_Parade_39.jpg/1920px-2024_Grape_and_Wine_Festival_Parade_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:2024_Grape_and_Wine_Festival_Parade_39.jpg",
-  "title": "2024 Grape and Wine Festival Parade 39",
-  "alt": "York Lions Steel Band at the Grape and Wine Festival Parade",
-  "credit": "Hannah Clover",
-  "licence": "CC BY-SA 4.0",
-  "category": "Steelpans"
- },
- "poem": {
-  "title": "The Tree",
-  "author": "Anne Kingsmill Finch",
-  "lang": "English",
-  "text": "Fair tree! for thy delightful shade\n'Tis just that some return be made;\nSure some return is due from me\nTo thy cool shadows, and to thee.\nWhen thou to birds dost shelter give,\nThou music dost from them receive;\nIf travellers beneath thee stay\nTill storms have worn themselves away,\nThat time in praising thee they spend\nAnd thy protecting pow'r commend.\nThe shepherd here, from scorching freed,\nTunes to thy dancing leaves his reed;\nWhilst his lov'd nymph, in thanks, bestows\nHer flow'ry chaplets on thy boughs.\nShall I then only silent be,\nAnd no return be made by me?\nNo; let this wish upon thee wait,\nAnd still to flourish be thy fate.\nTo future ages may'st thou stand\nUntouch'd by the rash workman's hand,\nTill that large stock of sap is spent,\nWhich gives thy summer's ornament;\nTill the fierce winds, that vainly strive\nTo shock thy greatness whilst alive,\nShall on thy lifeless hour attend,\nPrevent the axe, and grace thy end;\nTheir scatter'd strength together call\nAnd to the clouds proclaim thy fall;\nWho then their ev'ning dews may spare\nWhen thou no longer art their care,\nBut shalt, like ancient heroes, burn,\nAnd some bright hearth be made thy urn.",
-  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
-  "source": {
-   "label": "PoetryDB",
-   "url": "https://poetrydb.org/title/The%20Tree/author,title,lines"
-  }
- },
- "listen": {
-  "artist": "John Cage",
-  "work": "4′33″",
-  "why": "4′33″ is a modernist composition by American experimental composer John Cage. It was composed in 1952 for any instrument or combination of instruments; the score instructs performers not to play their instruments throughout the three movements. It is divided into three movements, lasting 30 seconds, 2 minutes and 23 seconds, and 1 minute and 40 seconds, respectively, although Cage later stated that the movements' durations can be determined by the musician.",
-  "url": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3",
-  "quoted": true,
-  "year": "1952"
- },
  "crossover": {
-  "field": "Medicine",
-  "title": "Medical ultrasound",
-  "body": "Medical ultrasound includes diagnostic techniques using ultrasound, as well as therapeutic applications of ultrasound. In diagnosis, it is used to create an image of internal body structures such as tendons, muscles, joints, blood vessels, and internal organs, to measure some characteristics or to generate an informative audible sound. The usage of ultrasound to produce visual images for medicine is called medical ultrasonography or simply sonography. Sonography using ultrasound reflection is called echography.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Medical_ultrasound",
-  "quoted": true
+  "body": "Christine Sun Kim (born 1980) is a Berlin-based American artist who has been profoundly deaf since birth and whose first language is ASL; she works mainly in drawing, performance and video, and her work looks at how sound operates in society. In her series “The Sound of” she turns musical dynamics into notation: in The Sound of Obsessing, the letter p, for quiet, repeats more densely as the obsession grows. Degrees of Deaf Rage (2018), six charcoal drawings shaped as angles from “acute” to “full-on rage”, was shown at the 2019 Whitney Biennial. In 2020 she performed the US national anthem in ASL at Super Bowl LIV.",
+  "field": "Drawing",
+  "source": "Wikipedia, “Christine Sun Kim”",
+  "title": "Christine Sun Kim draws sound as notation",
+  "url": "https://en.wikipedia.org/wiki/Christine_Sun_Kim"
  },
- "headline": "New across the crafts",
- "lead": "24 new stories from 9 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 4 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-20T06:50:00+01:00",
+ "headline": "Sound felt before it is heard",
  "items": [
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Korg’s phase8 acoustic synthesizer adds companion app, updated firmware",
-   "take": "Korg's phase8 remains an acoustic, resonating fascination, just at a time when everything seems lost in a sea of software.",
-   "source": "CDM",
-   "url": "https://cdm.link/korgs-phase8-update-companion/"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
+   "cat": "art",
    "date": "2026-11-20",
-   "title": "RiverFlux Audio adds RF-201 FREE tape echo and spring reverb to Relic",
-   "take": "RiverFlux Audio has released RF-201, a free tape echo with spring reverb, as part of the Relic 0.4.8 update for macOS, Windows, and Linux. The collection is now up to eighteen free plugins, just days after the RF-BUS compressor joined the bundle.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/20/riverflux-audio-rf-201/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Phase Fiasco Kazu: a sequenceable multi-FX plugin from the Tape Fiasco 2 creator – now for iPadOS",
-   "take": "Phase Fiasco Kazu is a new, powerful, sequenceable multi-FX plugin for macOS, Linux, Windows, and now for iPadOS, from the creator of the Tape Fiasco 2 plugin. Update: out now for iPadOS on the App [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/phase-fiasco-kazu-a-sequenceable-multi-fx-plugin-from-the-tape-fiasco-2-creator.html"
-  },
-  {
-   "cat": "film",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "How To Get The Best From Pro Tools Pre And Post Roll For Music",
-   "take": "Handing engineers powerful command over Pro Tools’ transport behaviour for recording, the workstation’s Pre and Post roll functions have much to offer. Here we highlight all of the ways to harness Pre and Post roll for better punch-ins and more.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/how-to-get-the-best-from-pro-tools-pre-and-post-roll-for-music"
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "The Best Punk on Bandcamp, November 2026",
-   "take": "Our guide to the month’s crucial punk releases. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/best-punk/the-best-punk-on-bandcamp-november-2026"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Magerit Introduces Laniakea Pro Eight-Voice Synthesizer For Eurorack & Standalone Use",
-   "take": "Magerit's Laniakea Pro combines five digital synthesis engines, five sound-shaping algorithms and three reverbs in an eight-voice instrument that operates as either a 20HP Eurorack module or a battery-powered standalone synthesizer.… Read More Magerit Introduces Laniakea Pro Eight-Voice Synthesizer…",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/18/magerit-introduces-laniakea-pro-eight-voice-synthesizer-for-eurorack-standalone-use/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Edu Request - Chaeyoung Park",
-   "take": "Derivative Username chaengee Full name Chaeyoung Park Academic email chaengee21@gmail.com Address 21, Seongsan-ro 14-gil City Seoul State / Province Seodaemun-gu Zip code 03727 Country Republic of Korea Phone number +821032737363 Educational Institution Konkuk University Phone Number of Educational…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-chaeyoung-park/75768"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Church Of Sounds Launches Label, Releases Compilation Featuring Recording of Final Tony Allen Performance",
-   "take": "Clapton Hymns, Vol. 1 collects 12 live performance recordings captured at the London event series Photo by Joe Hart Church Of Sounds has launched a record label, and its first release is a compilation made up of live performance recordings captured at the London event series.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/news/church-of-sounds-launches-label-releases-compilation-featuring-recording-of-final-tony-allen-performance/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Hip-Hop Sampling: 3 Tools That Make Beat Creation More Fun",
-   "take": "As an art form, Hip-Hop Sampling goes back decades and has evolved from performance-based turntable techniques to precise DAW workflows.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/hip-hop-sampling-synth-studio/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "AudioKit Pro Super 909 Drums for iOS/macOS: a free TR-909 emulation for everyone",
-   "take": "AudioKit Pro Super 909 Drums is a new free, hybrid-synthesis TR-909 emulation for iOS and macOS and probably the best you can get. Last August, Matthew Fecher from AudioKit Pro released the excellent Super 606 [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/audiokit-pro-super-909-drums-for-ios-macos-a-free-tr-909-emulation-for-ios-and-macos.html",
-   "free": true
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "The Best Ambient Music on Bandcamp, November 2026",
-   "take": "Our guide to the month’s crucial ambient LPs. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/best-ambient/the-best-ambient-music-on-bandcamp-november-2026"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Exploring fMusic Extension Organisation For Pro Tools",
-   "take": "Bringing a new way to organise sessions automatically, the fMusic Extension brings existing Forte functions directly into Pro Tools. Here we look at how its virtual assistance can let engineers prep imports, reorganise existing sessions, and oversee deliverables.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/exploring-fmusic-extension-organisation-for-pro-tools"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "13x Audio releases LOFT, a FREE vintage reverb with drawable envelopes",
-   "take": "13x Audio has released LOFT, a free vintage reverb plugin for macOS, Windows, and Linux that lets you draw how the tail moves over time. We’ve previously covered the developer’s Aurora dynamic EQ and Colony multi-effect.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/19/13x-audio-loft/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "New FAC Shifter Multiband Frequency Shifter AUv3 Plugin",
-   "take": "Developer Fred Anton Corvest has introduced FAC Shifter AUv3 Plugin, a multiband stereo frequency shifter. … Read More New FAC Shifter Multiband Frequency Shifter AUv3 Plugin",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/18/new-fac-shifter-multiband-frequency-shifter-auv3-plugin/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Edu Request - IT Department",
-   "take": "Derivative Username umprum Full name IT Department Academic email postprodukce-sw@umprum.cz Address nam. Jana Palacha 80/3 City Praha State / Province Praha Zip code 11693 Country Czech republic Phone number +420251098333 Educational Institution Vysoká škola uměleckoprůmyslová v Praze / Academy of…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-it-department/75767"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Reissue of the Week: Hi Scores by Boards of Canada",
-   "take": "BOC’s Hi Scores was the original portal opening up to give us an early glimpse of future possibilities says Gerry Valle Hi Scores by Boards of Canada Like many, I fell in love with Boards of Canada when I first listened to 1998’s Music Has The Right To Children.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/reissue-of-the-week/boards-of-canada-hi-scores-review/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "The Top 5 Best-Rated Standalone DJ Controllers: All Hands on Decks",
-   "take": "In the market for a new controller but can’t make up your mind? Check out these best-rated standalone DJ controllers.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/the-top-5-best-rated-standalone-dj-controllers-dj/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "KB Live Solutions param8: small, fully customizable MIDI controller with screen – available now",
-   "take": "param8 by KB Live Solutions is a new small, fully customizable MIDI controller with two screens for Ableton Live and other MIDI gear. Update: it’s available now until November 30th, 2026. You can get 15% [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/kb-live-solutions-param8-small-fully-customizable-midi-controller.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "CoordN8 announces Path, a MIDI morphing app for Ableton Live",
-   "take": "CoordN8 has announced Path, an upcoming macOS app that lets you morph between two MIDI clips in Ableton Live and play the variations in real time. Path is a standalone companion app with a Max for Live device connecting it to your session.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/19/coordn8-path/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Costa Rica’s Never-Ending Death Metal Renaissance, Mapped",
-   "take": "Exploring one of Central America's most historic—and overlooked— scenes, launched in the mid-’80s and still going strong. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/scene-report/costa-rica-death-metal-scene-report"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Steinberg's Free Chromaspheres Builds Synths From Your Samples",
-   "take": "Steinberg has announced Chromaspheres, a free instrument for HALion and HALion Sonic that turns any sample dropped onto it into a playable sound.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/steinbergs-free-chromaspheres-builds-synths-from-your-samples",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Free Drumlabooh Features Synthesized Drum Kits Alongside Sample Playback",
-   "take": "Drumlabooh 14.0 adds a procedural synthesis engine to its free drum machine, combining formula-based drum generation with sample playback, three new kits, faster loading and an updated effects architecture.… Read More Free Drumlabooh Features Synthesized Drum Kits Alongside Sample Playback",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/18/free-drumlabooh-features-synthesized-drum-kits-alongside-sample-playback/",
-   "free": true
+   "deep": "The show is built on the idea that sound reaches the body before it reaches the ear, so many works deal with vibration, touch and space rather than listening alone. Daito Manabe, Max Cooper, Ryuichi Sakamoto, Jan St. Werner, Raymond Antrobus and the Intelligent Instruments Lab are among the other names listed. It is the exhibition's first showing in Japan.\n\nIt opens in the same building and on the same day as MUTEK.JP (20–23 November), which makes the venue this week's meeting point for audiovisual and installation work. For sound designers, the exhibition is a useful survey of how sound is staged for the whole body, and of how makers of instruments, voice work and installations treat the room as part of the piece.",
+   "free": false,
+   "signal": 3,
+   "source": "MoN Takanawa",
+   "take": "The Barbican's exhibition Feel the Sound opens today at MoN Takanawa: The Museum of Narratives in Tokyo and runs to 22 March 2027. Curated by Luke Kemp, it brings together about 30 artists including Evelyn Glennie, Holly Herndon, Yuri Suzuki, Ei Wada, Nicole L'Huillier and Miyu Hosoi.",
+   "title": "Feel the Sound opens in Tokyo",
+   "url": "https://montakanawa.jp/en/programs/feelthesound2026/"
   },
   {
    "cat": "nature",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Energy Flowing, Energy Growing: Martin Gore & Cliff Damavandi Interviewed",
-   "take": "Our man in San Francisco Ned Raggett hears about joint single 'Cross Whisper', birds as harbinger of the beyond and the problem of long patch cables...",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/interviews/martin-gore-interview/"
+   "date": "2026-11-19",
+   "deep": "Each dataset gets its own timbre. In Rho Ophiuchi, X-ray sources are high glassy tones, stars are metallic plucks and dark dust clouds are left as silent gaps. In Orion, infrared dust and gas become low tones, distorted strings and a digital harp. M82 is played as a radar-like sweep that gets louder on brighter sources, with X-rays at the top of the range and infrared as a low drone.\n\nThe mappings are documented clearly, which makes the set a good reference for anyone designing data sonification: separate instruments per data layer, silence as information, and a scanning motion to turn an image into time. They are free to listen to.",
+   "free": true,
+   "signal": 3,
+   "source": "EarthSky",
+   "take": "NASA released sonifications of Rho Ophiuchi, the Orion Nebula, the Carina Nebula and the starburst galaxy M82 on 17 November. They combine Chandra X-ray data with Webb infrared data, and M82 also uses Hubble and Spitzer.",
+   "title": "NASA sonifies four star-forming regions",
+   "url": "https://earthsky.org/space/what-do-baby-stars-sound-like-listen/"
   },
   {
-   "cat": "visual",
+   "cat": "synthesis",
+   "date": "2026-11-19",
+   "deep": "The app extends sequences from 16 to 8, 16 or 32 steps, adds unquantized sequencing and a Euclidean pattern generator, and brings voice editing and control automation. Patterns can be stored on the computer or on the instrument, and firmware updates run through the same app.\n\nThe phase8 makes its sound by exciting physical metal resonators, so timing off the grid and generative patterns change how the instrument rings and decays in a room. That makes the update relevant beyond studio use, for installation and live work where a physical sound source is sequenced in irregular patterns.",
+   "free": true,
+   "signal": 3,
+   "source": "CDM",
+   "take": "Korg released a free web companion app for the phase8 acoustic synthesizer, running in Chrome or Chromium over USB-C. Firmware 1.3 fixes inconsistent resonator behaviour and improves sync and MIDI.",
+   "title": "Korg phase8 gets a web companion and firmware 1.3",
+   "url": "https://cdm.link/korgs-phase8-update-companion/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-18",
+   "free": true,
+   "signal": 2,
+   "source": "Sound and Music",
+   "take": "Cities and Memory invites artists to make a 2–20 minute piece from one of about 200 field recordings from 36 countries, including some of the original. No AI is allowed in the music or the text. Join by email (subject “Joining the 2026 Autumn Project”); the deadline is 13 December 2026, with no fee mentioned.",
+   "title": "Cities and Memory autumn project: remix one field recording",
+   "url": "https://soundandmusic.org/opportunities/listing/cities-and-memory-autumn-project/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-17",
+   "free": true,
+   "signal": 2,
+   "source": "CreativeApplications.Net",
+   "take": "Cologne composer Jumpel, co-founder of Cinematique Instruments, has built TONEVELD, a growing set of free browser tools that need no plugins or account. They include PENDRA, a virtual kinetic installation of pendulums striking resonant objects, a four-head tape looper, a granular processor and an additive synth, built on Web Audio, AudioWorklet and Web MIDI.",
+   "title": "TONEVELD: free sound machines in the browser",
+   "url": "https://www.creativeapplications.net/member/toneveld-a-growing-collection-of-browser-based-sound-machines/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-11-18",
+   "free": true,
+   "signal": 2,
+   "source": "SVG Europe",
+   "take": "A Sports Audio Summit panel in London on 12 November covered Formula E's audio project, where real-time car telemetry drives sound design for broadcasts of near-silent electric cars. Speakers came from Formula E, Gravity Media, Sennheiser AMBEO and Salsa Sound; the session recording is in the article. It is close to the parameter-driven methods of game audio.",
+   "title": "Formula E builds race sound from car telemetry",
+   "url": "https://www.svgeurope.org/blog/headlines/sports-audio-summit-2026-inside-the-sound-design-of-formula-e/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-18",
+   "free": true,
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "Chromaspheres has wavetable, granular, spectral and sample engines, 30 sound-shaping modes, an arpeggiator, effects and MPE. It runs in the free HALion Sonic player (VST3/AAX on Windows, AU on macOS) and needs a Steinberg account and online activation.",
+   "title": "Steinberg Chromaspheres, a free sample-shaping synth",
+   "url": "https://bedroomproducersblog.com/2026/11/18/steinberg-chromaspheres/"
+  },
+  {
+   "cat": "games",
+   "date": "2026-11-17",
+   "free": false,
+   "signal": 2,
+   "source": "Blogcritics",
+   "take": "In a MIGS 2026 interview, Eidos-Montréal's senior audio director describes moving from rock bands to sound design at 30 and on to Deus Ex: Human Revolution. For Guardians of the Galaxy he delivered about eight hours of music and pushed for a dedicated Dolby Atmos mix in London with film re-recording mixer Richard Pryke.",
+   "title": "Steve Szczepkowski on audio direction at Eidos-Montréal",
+   "url": "https://blogcritics.org/inside-migs-2026-interview-eidos-montreal-steve-szczepkowski-shaping-sound-deus-ex-and-guardians-of-the-galaxy/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-19",
+   "free": false,
+   "signal": 2,
+   "source": "ScienceDaily",
+   "take": "Researchers at the University of Zurich describe Scaphokogia huachafo, a Late Miocene pygmy sperm whale from Peru's Pisco Formation whose skull shows the most extreme facial asymmetry known in any whale or dolphin. They link it to feeding on the seafloor and possibly to echolocation for finding buried prey; the sonar role is an inference. The study is in Communications Biology.",
+   "title": "A fossil whale with the most lopsided skull known",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261118065528.htm"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-19",
+   "free": false,
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "Spitfire Audio sunset LABS and LABS+ on 31 October 2026; packs can no longer be installed or redownloaded and get no fixes. The content has moved to Splice INSTRUMENT, which has free and paid tiers. Installed copies may stop working at any time, so the article advises replacing LABS instances or bouncing those tracks to audio.",
+   "title": "Spitfire LABS is gone: what to do with old projects",
+   "url": "https://bedroomproducersblog.com/2026/11/19/spitfire-audio-labs-farewell/"
+  },
+  {
+   "cat": "access",
+   "date": "2026-11-17",
+   "free": false,
    "signal": 1,
-   "auto": true,
+   "source": "The Hearing Review",
+   "take": "ShokzHear's OpenHear BM420, a professionally fitted, non-surgical bone-conduction hearing aid with an open-ear design, was named a CES 2027 Innovation Awards honoree in Accessibility & Longevity. US availability through hearing centres and ENT clinics starts 20 November.",
+   "title": "Bone-conduction hearing aid named CES 2027 honoree",
+   "url": "https://hearingreview.com/hearing-products/implants-bone-conduction/bone-conduction-solutions/shokzhears-openhear-bm420-named-a-ces-2027-innovation-awards-honoree"
+  },
+  {
+   "cat": "field",
    "date": "2026-11-20",
-   "title": "Edu Request - Russell Cooper",
-   "take": "Derivative Username russ_cooper Full name Russell Cooper Academic email rcoope94@pratt.edu Address 48 Mayer Drive City Suffern State / Province NY Zip code 10901 Country United States Phone number 914-584-2027 Educational Institution Pratt Institute Phone Number of Educational Institution (718)…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-russell-cooper/75766"
+   "free": false,
+   "signal": 1,
+   "source": "Travel And Tour World",
+   "take": "A travel-trade piece looks at Quiet Parks International, which certifies wilderness sites where multi-year monitoring shows human-made noise below 30 dB, from Ecuador's Zabalo River to NamibRand in Namibia. It also lists urban quiet parks such as Hampstead Heath in London.",
+   "title": "Quiet Parks and listening-based travel",
+   "url": "https://travelandtourworld.com/news/article/yy990w9uyxe1"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-11-13",
+   "free": false,
+   "signal": 1,
+   "source": "IT Brief UK",
+   "take": "Krotos Studio 3.0 adds a Sounds tab that searches one-shots and presets across more than 300 subcategories, and sends a sound to the Pro Tools timeline cursor with one key. Its ambience tool arranges existing Krotos recordings rather than generating audio. It is a free update for subscribers.",
+   "title": "Krotos Studio 3.0 adds unified sound search",
+   "url": "https://itbrief.co.uk/story/krotos-studio-3-0-adds-searchable-sounds-pro-tools"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-17",
+   "free": false,
+   "signal": 1,
+   "source": "RadioToday",
+   "take": "The Audio Academy's 16th 30 Under 30 list, supported by Aiir, names young people in radio, podcasting, audiobooks and music, including sound engineering. Producers from Goalhanger, Guardian Studios and BBC 6 Music are among them.",
+   "title": "Audio Academy 30 Under 30 for 2026",
+   "url": "https://radiotoday.co.uk/2026/11/aiir-audio-academy-30-under-30-revealed-for-2026/"
+  },
+  {
+   "cat": "design",
+   "date": "2026-11-15",
+   "free": false,
+   "signal": 1,
+   "source": "Wallpaper*",
+   "take": "Wallpaper* argues that Bluetooth is still unreliable and that wired headphones are returning alongside vinyl, citing new wired models from Sony and Marshall. A short read on connection friction as part of audio product design.",
+   "title": "The case for the headphone cable",
+   "url": "https://www.wallpaper.com/tech/bluetooth-doesnt-work"
   }
- ]
+ ],
+ "key": "2026-11-20",
+ "label": "Fri 20 Nov 2026",
+ "lead": "Feel the Sound, a Barbican-curated exhibition about sound reaching the body before the ear, opens today in Tokyo alongside MUTEK.JP. NASA released new sonifications of star-forming regions that map X-ray and infrared data to separate timbres. Korg gave its acoustic phase8 synth a free web companion with 32-step, unquantized and Euclidean sequencing. Cities and Memory opened its autumn project to remix one of about 200 field recordings, with no AI allowed.",
+ "listen": {
+  "artist": "John Cage",
+  "url": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3",
+  "why": "Written for any instrument or combination of instruments, the score tells the performers not to play for the whole of its three movements. David Tudor gave the premiere on 29 August 1952 at Maverick Concert Hall in Woodstock, New York, closing the piano lid to begin each movement and opening it to end it. The piece is made of the sounds of the room: at the premiere, wind in the first movement, rain on the roof in the second, and people talking or walking out in the third.",
+  "work": "4′33″",
+  "year": "1952"
+ },
+ "photo": {
+  "alt": "A hearing acuity test being carried out inside an anechoic chamber, photographed in 1949.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Hearing_acuity_test_in_anechoic_chamber_1949.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Hearing_acuity_test_in_anechoic_chamber_1949.jpg",
+  "title": "Hearing acuity test in an anechoic chamber, 1949"
+ },
+ "poem": {
+  "author": "Thomas Hood",
+  "lang": "en",
+  "note": "A sonnet by Thomas Hood (1799–1845), printed under the heading “Sonnet — Silence” in The Poetical Works of Thomas Hood, edited by William Michael Rossetti. Complete text, in the public domain.",
+  "source": {
+   "label": "Poets.org (Academy of American Poets), public-domain text; also Project Gutenberg eBook #15652",
+   "url": "https://poets.org/poem/silence-1"
+  },
+  "text": "There is a silence where hath been no sound,\nThere is a silence where no sound may be,\nIn the cold grave—under the deep deep sea,\nOr in wide desert where no life is found,\nWhich hath been mute, and still must sleep profound;\nNo voice is hush'd—no life treads silently,\nBut clouds and cloudy shadows wander free.\nThat never spoke, over the idle ground:\nBut in green ruins, in the desolate walls\nOf antique palaces, where Man hath been,\nThough the dun fox, or wild hyaena, calls,\nAnd owls, that flit continually between,\nShriek to the echo, and the low winds moan,—\nThere the true Silence is, self-conscious and alone.",
+  "title": "Silence",
+  "work": "The Poetical Works of Thomas Hood"
+ },
+ "radar": [
+  {
+   "note": "Edition 11 at MoN Takanawa, with Max Cooper, Ryoichi Kurokawa, Daito Manabe × ELEVENPLAY and the premiere of Plastikman's Polyphonic Fermentation.",
+   "title": "MUTEK.JP, Tokyo",
+   "url": "https://tokyo.mutek.org/en/news/mutek-jp-2026-edition-11",
+   "when": "20–23 Nov 2026"
+  },
+  {
+   "note": "Dates announced; theme still to come.",
+   "title": "CTM Festival 2027, Berlin",
+   "url": "https://www.ctm-festival.de/news/ctm-2027-festival-save-the-date",
+   "when": "22–31 Jan 2027"
+  }
+ ],
+ "range": "13–20 Nov 2026",
+ "seed": {
+  "kind": "photo",
+  "note": "An anechoic chamber is a room built to absorb reflections of sound, so that a listener or microphone receives only the direct sound, as in a free field. Its walls are lined with wedges of porous material such as foam or mineral wool; the depth of the wedges, roughly a quarter of the wavelength of the lowest frequency to be absorbed, sets the room's low-frequency limit. Orfield Laboratories in Minneapolis regained the Guinness record for the quietest place in 2021 at −24.9 dBA.\n\nIn 1951 John Cage visited the anechoic chamber at Harvard University expecting silence. He heard two sounds, which the engineer told him were his nervous system and his blood circulation. Cage concluded that absolute silence does not exist, and the experience led to 4′33″ the following year.",
+  "photo": {
+   "alt": "A hearing acuity test being carried out inside an anechoic chamber, photographed in 1949.",
+   "credit": "via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Hearing_acuity_test_in_anechoic_chamber_1949.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Hearing_acuity_test_in_anechoic_chamber_1949.jpg",
+   "title": "Hearing acuity test in an anechoic chamber, 1949"
+  },
+  "source": {
+   "label": "Wikipedia, “Anechoic chamber” and “4′33″”",
+   "url": "https://en.wikipedia.org/wiki/Anechoic_chamber"
+  },
+  "text": "A hearing test in an anechoic chamber, 1949"
+ }
 }

@@ -1,282 +1,247 @@
 {
- "key": "2026-12-10",
- "label": "Thu 10 Dec 2026",
- "range": "8 December – 10 December 2026",
- "generated": "2026-12-10T21:58:45+01:00",
- "auto": true,
- "seed": {
-  "kind": "word",
-  "text": "gazouillis",
-  "lang": "French",
-  "note": "French noun. Wiktionary gives: (1) chirping of birds, tweeting (2) tweet",
-  "quoted": true,
-  "source": {
-   "label": "Wiktionary: gazouillis",
-   "url": "https://en.wiktionary.org/wiki/gazouillis#French"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/28._August_2011_an_der_Kirche_in_Eckweiler._Viel_bestaunt_wurde_die_uralte_Walzendrehorgel%2C_die_mit_einer_Bronzemedaille_der_zweiten_Weltausstellung_1867_auf_dem_Champ_de_Mars_in_Paris_ausgezeichnet_wurde_-_panoramio.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:28._August_2011_an_der_Kirche_in_Eckweiler._Viel_bestaunt_wurde_die_uralte_Walzendrehorgel,_die_mit_einer_Bronzemedaille_der_zweiten_Weltausstellung_1867_auf_dem_Champ_de_Mars_in_Paris_ausgezeichnet_wurde_-_panoramio.jpg",
-  "title": "28. August 2011 an der Kirche in Eckweiler. Viel bestaunt wurde die uralte Walzendrehorgel, die mit einer Bronzemedaille",
-  "alt": "28. August 2011 an der Kirche in Eckweiler.",
-  "credit": "giggel",
-  "licence": "CC BY 3.0",
-  "category": "Barrel organs"
- },
- "poem": {
-  "title": "Home",
-  "author": "Anne Bronte",
-  "lang": "English",
-  "text": "How brightly glistening in the sun\nThe woodland ivy plays!\nWhile yonder beeches from their barks\nReflect his silver rays.\nThat sun surveys a lovely scene\nFrom softly smiling skies;\nAnd wildly through unnumbered trees\nThe wind of winter sighs:\n\nNow loud, it thunders o'er my head,\nAnd now in distance dies.\nBut give me back my barren hills\nWhere colder breezes rise;\n\nWhere scarce the scattered, stunted trees\nCan yield an answering swell,\nBut where a wilderness of heath\nReturns the sound as well.\n\nFor yonder garden, fair and wide,\nWith groves of evergreen,\nLong winding walks, and borders trim,\nAnd velvet lawns between;\n\nRestore to me that little spot,\nWith grey walls compassed round,\nWhere knotted grass neglected lies,\nAnd weeds usurp the ground.\n\nThough all around this mansion high\nInvites the foot to roam,\nAnd though its halls are fair within --\nOh, give me back my HOME!",
-  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
-  "source": {
-   "label": "PoetryDB",
-   "url": "https://poetrydb.org/title/Home/author,title,lines"
-  }
- },
- "listen": {
-  "artist": "Edgard Varèse",
-  "work": "Ionisation",
-  "why": "Ionisation (1929–1931) is a musical composition by Edgard Varèse written for thirteen percussionists. It was among the first concert hall compositions for percussion ensemble alone, although Alexander Tcherepnin had composed an entire movement for percussion alone in his Symphony No. 1 from 1927.",
-  "url": "https://en.wikipedia.org/wiki/Ionisation_(Var%C3%A8se)",
-  "quoted": true
- },
  "crossover": {
-  "field": "Film editing",
-  "title": "The Kuleshov effect",
-  "body": "The Kuleshov effect is a film editing (montage) effect demonstrated by Russian filmmaker Lev Kuleshov in the 1910s and 1920s. It is a cognitive phenomenon by which viewers derive more meaning from the interaction of two sequential shots than from a single shot in isolation. Prior to the 1960s, the phenomenon was sometimes known as the Pudovkin effect and the Mozzhukhin experiment.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Kuleshov_effect",
-  "quoted": true
+  "body": "Geophysicists led by Julien Chaput buried 34 broadband seismic sensors in the snow on Antarctica's Ross Ice Shelf and recorded from late 2014 to early 2017. They found the snow layer on top of the ice vibrating almost constantly as wind blew across its dunes, at five or more cycles per second, and the pitch of this hum shifted when storms reshaped the dunes or temperature changed the snow. Chaput compared it to blowing a flute across the ice and sped a 2015 recording up about 1,200 times to make it audible. The study, in Geophysical Research Letters (2018), proposes the hum as a way to monitor the shelf's condition remotely.",
+  "field": "Glaciology",
+  "source": "American Geophysical Union",
+  "title": "The Ross Ice Shelf hums in the wind",
+  "url": "https://news.agu.org/press-release/antarctic-ice-shelf-sings-as-winds-whip-across-its-surface/"
  },
- "headline": "New across the crafts",
- "lead": "22 new stories from 10 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 5 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-12-10T06:50:00+01:00",
+ "headline": "Clouds over a stage, maps as scores",
  "items": [
   {
-   "cat": "stage",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Remembering La Monte Young – Drone, Repetition, and Inner Being",
-   "take": "La Monte Young's death this week marks the loss of a musical imagination that moved so many in our wider music community, including students, collaborators, and friends. At any age, those people leave a void. Our hearts go out to you. Here's a remembrance to add to the many heartfelt memorials.",
-   "source": "CDM",
-   "url": "https://cdm.link/remembering-la-monte-young/"
+   "cat": "space",
+   "date": "2026-12-08",
+   "deep": "The ceiling is a field of white 'clouds': 6 mm steel sheet with about 2 inches of shotcrete, sprayed underneath with a microtexture that scatters high frequencies. Nagata refined their shapes over about nine months. The attic is left open to the hall to add volume and reverberation, the 120 ft balcony is separated from the back wall so sound can pass behind the audience, and the hall is built as a box in a box.\n\nFor anyone working in theatre and live sound, the interest is the brief: one room meant to serve an orchestra, amplified concerts and dance, with the first row level with the performers. The reflectors also hide the technical systems, so acoustic, mechanical and A/V design were solved in the same objects.",
+   "signal": 3,
+   "source": "Architectural Record",
+   "take": "Architectural Record reviews the Colburn School's new Gehry building in Los Angeles. Its 1,000-seat Kohl Hall is designed for acoustic and amplified music, theatre and dance, with a 100 × 100 ft stage, the same size as Disney Hall's, and no stage edge. Nagata Acoustics designed the acoustics; the building is due to open in September 2027.",
+   "title": "Gehry's Colburn hall: reflectors that shape the room",
+   "url": "https://www.architecturalrecord.com/articles/18574-the-colburn-schools-new-gehrydesigned-building-adds-a-pop-of-color-and-finely-tuned-acoustics-to-bunker-hill"
   },
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Waldorf Blofeld Gets Final Orange Edition As Production Ends",
-   "take": "Waldorf is ending Blofeld production with a limited orange edition of 600 desktop and keyboard instruments, featuring an inverted display and the Desktop model’s included Sample License.… Read More Waldorf Blofeld Gets Final Orange Edition As Production Ends",
+   "cat": "calls",
+   "date": "2027-01-03",
+   "deep": "Pairs work remotely through January with any instruments and can play the score as given or change it. The pieces become a free album in February 2027 with an online listening party, and each duo appears as a line on a world map. Optional Bandcamp payments fund places at future residencies.\n\nThe project grew out of the Sound Maps residency that Star started in Cornwall with Tom Whitwell of Music Thing Modular. That residency returns to the Helford River on 17–22 April 2027, with fully funded places and applications due 24 January. For a field recordist, the score format is a direct way to turn a home landscape into structure.",
+   "free": true,
+   "signal": 3,
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/10/waldorf-blofeld-gets-final-orange-edition-as-production-ends/"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "NUGEN VisLM 3: Stems Mode, LDR and QC Reports Explained",
-   "take": "NUGEN Audio recently released VisLM 3, a major update to their highly popular loudness meter. VisLM 3 gains a number of new features including stem monitoring within a single instance of the plugin, channel support up to 9.1.6, Loudness to Dialog Ratio measurement, timestamped notes,QC report…",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/nugen-vislm-3-stems-mode-ldr-and-qc-reports-explained"
+   "take": "Dion Star of Dyski pairs people in different parts of the world and sends each pair a graphic score built from the contours, rivers, paths and roads around their two locations. Everyone who signs up is paired, with no selection; participants must be 18 or over. Sign-ups close 3 January 2027.",
+   "title": "Sound Maps | Duets: a graphic score drawn from two places",
+   "url": "https://www.synthtopia.com/content/2026/12/08/free-online-project-sound-maps-duets-pairs-musicians-worldwide-to-make-music-from-graphic-scores/"
   },
   {
    "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Drizzlet Hygrostat: create your own custom Beads texture synth module in your browser",
-   "take": "Drizzlet Hygrostat is a new web-based editor that lets you create a custom Mutable Instruments Beads texture synth right in your browser. This summer, Rubato Audio released Plaits Palette, a web-based editor that lets you [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/drizzlet-hygrostat-create-your-own-custom-beads-texture-synth-module-in-your-browser.html"
+   "date": "2026-12-08",
+   "deep": "Other projects include Regroove's Fluyt, which ports nine engines from Felucca, the open-source firmware for the M-VAVE FM-1, to the drumlogue and microKORG2. Developer edkij made six effects for the original NTS-1 with ChatGPT, four of them in one evening; the article notes they still need testing on hardware.\n\nThe Pd route matters most for patchers. A DSP idea sketched in Pure Data can run on a small, battery-friendly instrument without writing C, within limits: only some Pd objects are supported, and each device's memory and CPU restrict what fits. It continues the wider move this autumn of hardware makers opening their platforms.",
+   "free": true,
+   "signal": 3,
+   "source": "Synthtopia",
+   "take": "Synthtopia surveys community work on Korg's 'logue SDK, which covers the prologue, minilogue xd, NTS-1, NTS-1 mkII, NTS-3, drumlogue and microKORG2. Developer Boochow has built browser converters that use Heavy (hvcc) to turn supported Pure Data patches into 'logue oscillators and effects. He has also ported Mutable Instruments' Braids oscillator.",
+   "title": "Pure Data patches onto Korg hardware via the 'logue SDK",
+   "url": "https://www.synthtopia.com/content/2026/12/08/korgs-logue-sdk-renaissance-ai-and-community-developers-expanding-platforms-options/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-03",
+   "deep": "Frequency trend, duration and bandwidth were the features that best separated the two populations. The recordings were sampled at 16 kHz, so the analysis is limited to that band.\n\nThe result means passive recorders alone can show which population is present, without sightings or tags. The authors see it as a way to follow belugas as Arctic conditions change. For field recordists it is another case where careful call cataloguing, done by ear and spectrogram before any classifier, turns long unattended recordings into evidence.",
+   "signal": 3,
+   "source": "Journal of the Acoustical Society of America",
+   "take": "A study in the Journal of the Acoustical Society of America by researchers at the University of St Andrews and NOAA's Alaska Fisheries Science Center analysed calls from a seafloor mooring at 43 m in the north-east Chukchi Sea. From 746 calls they described 35 call types, about 91% of them whistles. A random-forest classifier assigned about 79% of calls to the right population, Eastern Chukchi or Beaufort Sea.",
+   "title": "Beluga populations told apart by their calls",
+   "url": "https://pubs.aip.org/asa/jasa/article/160/6/4612/3409687/Variation-in-vocal-repertoires-of-the-eastern"
   },
   {
    "cat": "synthesis",
+   "date": "2026-12-06",
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "DAWJunkie releases DSS-130SE, a FREE Yamaha PSS-130-inspired synth plugin",
-   "take": "From developer DAWJunkie comes DSS-130SE, a free Yamaha PSS-130-inspired synth plugin. It’s always nice when DAWJunkie drops a new release. Whether it’s Super Duper Basses, Jack Johnsynth, or Drumbo Jr, a DAWJunkie plugin is always fun, hassle-free, and ready to use right away.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/",
-   "free": true
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Shane Butler, “Heavy Debt”",
-   "take": "On his first solo outing, the ex-Quilt member adds ambient minimalism and meditative drones to his swirling folk-rock and psychedelia. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/shane-butler-heavy-debt-review"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Plugins for Software Synths: Supercharge Your Synth Plugins",
-   "take": "We explore a selection of plugins for software synths that can turn even basic stock synth plugins into sound creation powerhouses in your DAW.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/plugins-for-software-synths-studio/"
+   "source": "Synthtopia",
+   "take": "Aletebon's Centum uses two 60 × 60 pin matrices, one for audio and one for control voltages, each with a 'historical' mode that models the original resistor network. It has 12 oscillators, 8 filters, ring modulators, trapezoid envelopes, two spring reverbs, an octave filter bank and Sequencer 256, plus MPE and Scala support. Mac (AU, VST3, standalone) and Windows (VST3, standalone); $49 for the first 100 copies, then $79, with a demo.",
+   "title": "Centum: a Synthi 100-style pin-matrix synth",
+   "url": "https://www.synthtopia.com/content/2026/12/06/aletebon-centum-brings-ems-synthi-100-style-pin-matrix-synthesis-to-mac-windows/"
   },
   {
    "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "The ‘Disclosure Day’ Crafts Team Breaks Down Steven Spielberg’s Ending, from Alien Found Footage to a Newsroom Close Encounter",
-   "take": "Cinematographer Janusz Kaminski, visual effects supervisor Matt Butler, sound editor Andy Nelson, editor Sarah Broshar, and supervising sound editor, sound designer, and re-recording mixer Gary Rydstrom talk about crafting the revelatory final sequence of Spielberg's latest foray into the world of…",
-   "source": "IndieWire (craft)",
-   "url": "https://www.indiewire.com/features/craft/disclosure-day-team-breaks-down-ending-scene-vfx-1235234652/"
+   "date": "2026-12-08",
+   "free": true,
+   "signal": 2,
+   "source": "Tonebenders",
+   "take": "Damian Volpe, supervising sound editor, sound designer and re-recording mixer on Robert Eggers' upcoming Werwulf, talks with Michael Fentum about the film without spoilers. Topics include panning, blending wolf sounds into human voices and using sound to set the atmosphere to match the film's other crafts.",
+   "title": "Tonebenders on the sound of Eggers' Werwulf",
+   "url": "https://tonebenderspodcast.com/389-werwulf-no-spoilers/"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Sony FX3 & FX6 Get Open Gate Via Hack | Nikon Z70 With 8K RAW | Camera Shipments to China Halve – Focus Check ep146",
-   "take": "Sony still doesn’t offer open gate on the FX3 – so the community did it themselves. Arcane Lantern, a hack that patches settings in the camera’s memory instead of flashing firmware, now unlocks 3:2 full-sensor recording on the a7 IV, FX3, FX30 and FX6, and a 5.7K mode at 24p on the a7 IV at up to…",
-   "source": "CineD",
-   "url": "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146/"
+   "cat": "stage",
+   "date": "2026-12-07",
+   "signal": 2,
+   "source": "Live Design",
+   "take": "Live Design details the L-Acoustics K Series rig for Rush's Fifty Something tour, supplied by Clair Global: 14 K1 over 4 K2 per side and 18 KS28 subs in six cardioid clusters. Left and right sources alternate across every box, front-fills included, so nothing is summed to mono. The aim is a near-discrete stereo image across the whole arena.",
+   "title": "Rush's arena system keeps true stereo in every seat",
+   "url": "https://www.livedesignonline.com/news/l-acoustics-k-series-puts-rush-back-road-true-stereo-image-every-seat"
   },
   {
    "cat": "radio",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Low Culture Podcast: 2026 in Review",
-   "take": "In this month’s Subscriber podcast, John and Luke look back over the past year in our favourite releases, artists and gigs In the final Low Culture Podcast of 2026, Luke and John cast their ears back over the music that has thrilled us during the past year.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/subscriber-area/low-culture-podcast/low-culture-podcast-2026-in-review/"
+   "date": "2026-12-08",
+   "signal": 2,
+   "source": "Podnews",
+   "take": "Noiser has released a serialised audiobook podcast of Stevenson's Treasure Island in which Rupert Grint voices every character, from Jim Hawkins to the parrot Captain Flint, inside an immersive sound design. In this format the sound design has to do much of the work of separating characters and scenes.",
+   "title": "One voice, a full sound design: Noiser's Treasure Island",
+   "url": "https://podnews.net/update/grint-golden-globes"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Otherworldly undulating winds in Sinevibes Drift plug-in — free",
-   "take": "The winds of the Lorenz attractors are blowing again. Drift is a gorgeous, evolving wind turbulence simulator made into a fine-tuned audio effect. And Sinevibes is giving it away for free on macOS, Windows, and Linux.",
-   "source": "CDM",
-   "url": "https://cdm.link/sinevibes-drift-plug-in-free/",
-   "free": true
+   "cat": "nature",
+   "date": "2026-12-08",
+   "signal": 2,
+   "source": "ScienceDaily",
+   "take": "A study in The Astrophysical Journal, from the Center for Astrophysics, Harvard & Smithsonian, finds that sound waves appear to add energy to the solar wind close to the Sun, with magnetic Alfvén waves adding heat and speed further out. It combined observations of the April 2024 eclipse from eight ground telescopes with Parker Solar Probe and Solar Orbiter. The release notes that solar sound waves become audible if sped up about 42,000 times.",
+   "title": "Sound waves help power the solar wind",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Behringer MINI POPS 7 Brings Classic Oxygène Drum Machine Back",
-   "take": "Behringer’s MINI POPS 7 recreates the classic Korg rhythm machine with 13 analog drum voices, a 16-step sequencer, 32 patterns, nine independent outputs and built-in distortion.… Read More Behringer MINI POPS 7 Brings Classic Oxygène Drum Machine Back",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/10/behringer-mini-pops-7-brings-classic-oxygene-drum-machine-back/"
+   "cat": "field",
+   "date": "2026-12-07",
+   "signal": 2,
+   "source": "Wisevoter",
+   "take": "PepsiCo and the UK start-up Soil Acoustics report a multi-year study of more than 4,000 soil recordings from potato fields in 12 European countries. Fields under regenerative farming had busier underground soundscapes, which the companies read as more invertebrate activity. Soil Acoustics' co-founder says the method does not replace standard soil tests and that moisture, temperature and soil type affect the recordings.",
+   "title": "Listening to soil in potato fields",
+   "url": "https://wisevoter.com/world/2026/12/07/pepsico-soil-listening-study-potato-fields"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "NoiseWorks VoiceAssist 2.0 Adds Editable Module Lanes And A Faster Clean",
-   "take": "NoiseWorks Audio has today announced VoiceAssist 2.0, the second major version of its vocal and dialogue editing plugin. The update is aimed at editors cleaning up voice recordings against the clock.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/noiseworks-voiceassist-20-adds-editable-module-lanes-and-a-faster-clean"
+   "cat": "calls",
+   "date": "2027-01-10",
+   "signal": 2,
+   "source": "On the Move",
+   "take": "The ligeti center offers artists and scientists a residency from April to the end of June 2027, paying €1,200 net a month with accommodation in Hamburg, a workspace in Harburg and access to its Production Lab. Proposals must build on one of four projects: Healing Soundscapes, Snappi, Sound Sculptures or Live 3D-Audio Effects. Deadline 10 January 2027.",
+   "title": "ligeti center residency in Hamburg: Where Sound Shapes Space",
+   "url": "https://on-the-move.org/news/ligeti-center-artists-and-scientists-residence-2027-where-sound-shapes-space-germany"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Waldorf Blofeld Orange: the final edition of a modern classic Synthesizer",
-   "take": "Blofeld Orange: Waldorf bids farewell to its digital Synthesizer—a modern classic—with a final edition for the desktop and keyboard versions. The 2000s were a decade in which virtual analog synthesizers were a major topic. Notable [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/waldorf-blofeld-orange-the-final-edition-of-a-modern-classic-synthesizer.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Keyspike is a FREE multiband drum gate and envelope shaper for Windows and macOS",
-   "take": "Keyspike, Kohina Audio’s first plugin, is a free multiband envelope shaper and gate for Windows and macOS that lets you draw how each part of a drum hit opens and fades away. To get it, select €0 on the product page and enter your email address.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "An Affordable Tube Synthesizer?! Plus Moog Trivia Cards, More: Synth Journal",
-   "take": "Eternal Engine’s Apparatus Mini may be the most affordable boutique tube synthesizer ever. That and much more in this week’s Synth Journal.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/an-affordable-tube-synthesizer-synth-journal/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "The ‘Michael’ Sound Mixer’s Months of Research Culminated in a Box of Microphones — Watch",
-   "take": "At IndieWire's Craft Roudntables, Ed Novick broke down his committed approach to ensuring period accurate audio.",
-   "source": "IndieWire (craft)",
-   "url": "https://www.indiewire.com/features/craft/michael-sound-mixer-craft-roundtables-1235234953/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Sound Pro Academy Releases BETTER, A Free One-Knob Mix Processor",
-   "take": "Sound Pro Academy’s BETTER is a free one-knob audio processor that dynamically rebalances mixes across 40 frequency bands, with VST3 and AU versions for Mac and Windows.… Read More Sound Pro Academy Releases BETTER, A Free One-Knob Mix Processor",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/10/sound-pro-academy-releases-better-a-free-one-knob-mix-processor/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Audiomodern Filterstep 2: free rhythmic filter plugin evolves into a multi-FX",
-   "take": "Audiomodern Filterstep 2 is the successor to its free rhythmic filter plugin (Mac, Windows, iOS), evolving into a deeper multi-FX processor. Update: Audiomodern Filterstep 2 is also now available for iPadOS on the Apple App [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/audiomodern-filterstep-2-0-free-rhythmic-filter-plugin-evolves-into-a-multi-fx.html",
-   "free": true
+   "cat": "calls",
+   "date": "2027-01-15",
+   "free": true,
+   "signal": 2,
+   "source": "Instituto de Física Teórica UAM-CSIC",
+   "take": "The third Rebecca Collins workshop at CSIC in Madrid invites fixed stereo works of up to 7 minutes on ecosystems and listening, geopolitics and sonic territories, or cartographies and sound maps. Entry is free and previously shown work is allowed, but selected artists are not paid. Works may be presented in Madrid and broadcast on Radio Clásica's Ars Sonora; deadline 15 January 2027.",
+   "title": "Rebecca Collins Sound Art Workshop call, Madrid",
+   "url": "https://projects.ift.uam-csic.es/jas_rebeccacollins/en/sound-art-call/"
   },
   {
    "cat": "film",
+   "date": "2026-12-04",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "KRK Mesh Brings Wireless Grouping And EQ To V Series Five Monitors, But Not Measured Room Correction",
-   "take": "KRK has today announced it will spotlight KRK Mesh and the KRK Control app at the 2027 NAMM Show, on booth 14313. The patent-pending wireless platform launched in August with the V Series Five studio monitors.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/krk-mesh-brings-wireless-grouping-and-eq-to-v-series-five-monitors-but-not-measured-room-correction"
+   "source": "Tonebenders",
+   "take": "Recorded in front of an audience in Toronto, David Acord, supervising sound editor and re-recording mixer on the music-driven film Behemoth!, discusses syncing effects rhythmically to the score and using sound to mark jumps in time.",
+   "title": "Tonebenders live: David Acord on Behemoth!",
+   "url": "https://tonebenderspodcast.com/388-behemoth-with-david-acord-live-in-toronto/"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-07",
+   "signal": 1,
+   "source": "Live Design",
+   "take": "Live Design's audio round-up from LDI 2026 includes two wireless-headphone concert systems from Hush Concerts, a preconfigured Luminex network switch, ENCO's automated captioning and voice translation, and OverDrive battery units to replace diesel generators.",
+   "title": "Headphone concerts and battery power at LDI",
+   "url": "https://www.livedesignonline.com/news/ldi-2026-new-technology-breakfasts-audio"
   },
   {
    "cat": "tools",
+   "date": "2026-12-09",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Instrument X gets four new solo strings in Dreamtonics’ $249 collection",
-   "take": "Dreamtonics is launching Orchestral Strings Collection 2, a set of four new solo string instruments for its Instrument X platform. The new collection includes Violin 2, Violin 3, Viola 2, and Cello 2, along with the Instrument X editor.",
    "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/10/instrument-x-gets-four-new-solo-strings-in-dreamtonics-249-collection/"
+   "take": "Manifest Audio's update adds global temperature, sea ice, El Niño and earthquake data, ratcheting, shared scales across its three plugins and new spectral effects, plus Bluetooth heart-rate input in its iOS app. The bundle is $199. The article is sponsored by the developer.",
+   "title": "Sonification Tools 3 adds climate data sources",
+   "url": "https://bedroomproducersblog.com/2026/12/09/manifest-audio-sonification-tools/"
   },
   {
-   "cat": "tools",
+   "cat": "space",
+   "date": "2026-12-07",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "beyerdynamic DT-265 Thomann Edition: Affordable Over-Ear Headphones for Any Application",
-   "take": "The beyerdynamic DT-265 is a special budget-friendly version of the DT-270 headphones created exclusively for Thomann customers, and it's now in stock.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/beyerdynamic-dt-265-thomann-edition-studio/"
+   "source": "Live Design",
+   "take": "Meymandi Concert Hall, home of the North Carolina Symphony and designed for acoustic music, now has a Martin Audio line-array system for film-with-orchestra and rock programmes, with flown cardioid subs, fills and choir foldback. The story is a manufacturer release.",
+   "title": "Amplifying an acoustic hall in Raleigh",
+   "url": "https://www.livedesignonline.com/news/martin-audio-wavefront-precision-wps-delivers-acoustic-excellence-north-carolina-symphonys"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-08",
+   "signal": 1,
+   "source": "BrightSurf",
+   "take": "The University of Plymouth's CryptoMAS project, funded with about £493,000 by the UK agency ARIA, will test whether changing underwater ambient sound can generate encryption keys for autonomous marine vehicles. The two-year project is only starting.",
+   "title": "Ocean noise as a source of encryption keys",
+   "url": "https://www.brightsurf.com/news/LVDOXK5L/does-the-ocean-hold-the-key-to-more-secure-communications-between-autonomous-systems.html"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-09",
+   "signal": 1,
+   "source": "CineD",
+   "take": "A full-duplex DECT headset intercom for up to eight users and up to 280 m line of sight, with dual-mic noise cancellation and swappable batteries. Kits start at $259; it does not work with earlier Solidcom models.",
+   "title": "Hollyland Solidcom SE 2 crew intercom",
+   "url": "https://www.cined.com/hollyland-solidcom-se-2-launched-1-9ghz-dect-up-to-eight-users-and-swappable-batteries/"
   }
- ]
+ ],
+ "key": "2026-12-10",
+ "label": "Thu 10 Dec 2026",
+ "lead": "Gehry's new Colburn School hall in Los Angeles shows acoustic reflectors and an open attic shaping the architecture, with Nagata Acoustics. Community developers are turning Pure Data patches into code for Korg's 'logue instruments, and a free project pairs musicians across the world to play graphic scores drawn from their local maps. In bioacoustics, a JASA study shows that beluga populations can be told apart by their call repertoires alone.",
+ "listen": {
+  "artist": "Pauline Oliveros, Stuart Dempster and Panaiotis",
+  "url": "https://en.wikipedia.org/wiki/Deep_Listening_(album)",
+  "why": "The trio recorded the album on 8 October 1988 inside the Fort Worden Cistern in Port Townsend, Washington, an empty water tank with a reverberation time of about 45 seconds. Oliveros played accordion, Dempster trombone and didjeridu, and Panaiotis voice; Al Swanson recorded on location. The room's long decay is part of every phrase, and the record gave its name to the Deep Listening Band and to Oliveros's later practice.",
+  "work": "Deep Listening",
+  "year": "1989"
+ },
+ "photo": {
+  "alt": "Black-and-white photograph from 1913 of Luigi Russolo's intonarumori, box-shaped Futurist noise instruments fitted with large horns.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Intonarumori,_1913.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Intonarumori,_1913.jpg",
+  "title": "Intonarumori, 1913"
+ },
+ "poem": {
+  "author": "Carl Sandburg",
+  "lang": "English",
+  "note": "The complete poem, first published in Chicago Poems (New York: Henry Holt and Company, 1916), p. 71. It was published before 1929 and is in the public domain; the text follows Representative Poetry Online, which prints the opening word in capitals.",
+  "source": {
+   "label": "Representative Poetry Online, University of Toronto",
+   "url": "https://rpo.library.utoronto.ca/poems/fog-0"
+  },
+  "text": "The fog comes\non little cat feet.\nIt sits looking\nover harbor and city\non silent haunches\nand then moves on.",
+  "title": "Fog",
+  "work": "Chicago Poems",
+  "year": "1916"
+ },
+ "radar": [
+  {
+   "date": "2027-01-03",
+   "note": "Free, open to anyone 18+; pairs work remotely through January.",
+   "title": "Sound Maps | Duets sign-ups close",
+   "url": "https://www.synthtopia.com/content/2026/12/08/free-online-project-sound-maps-duets-pairs-musicians-worldwide-to-make-music-from-graphic-scores/"
+  },
+  {
+   "date": "2027-01-15",
+   "note": "Fixed stereo works up to 7 minutes, 23:59 Spain time.",
+   "title": "Rebecca Collins sound art call closes",
+   "url": "https://projects.ift.uam-csic.es/jas_rebeccacollins/en/sound-art-call/"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "Runs 22–31 January under the theme Process...ing; transmediale runs 28–31 January.",
+   "title": "CTM Festival 2027, Berlin",
+   "url": "https://www.ctm-festival.de/festival-2027/welcome"
+  }
+ ],
+ "range": "3–10 December 2026",
+ "seed": {
+  "by": "Luigi Russolo",
+  "kind": "quote",
+  "note": "Luigi Russolo (1885–1947) was an Italian Futurist painter who turned to sound. The Art of Noises began as a letter-manifesto dated 11 March 1913 and argued that the noises of machines and cities should become musical material.\n\nWith his assistant Ugo Piatti he then built the intonarumori, mechanical 'noise intoners' with crank or lever-driven mechanisms and large horns. Wikiquote cites this line from the 1967 English translation published by Something Else Press.",
+  "source": {
+   "label": "Wikiquote: Luigi Russolo",
+   "url": "https://en.wikiquote.org/wiki/Luigi_Russolo"
+  },
+  "text": "Noise accompanies every manifestation of our life. Noise is familiar to us. Noise has the power to bring us back to life.",
+  "work": "The Art of Noises (L'arte dei rumori), translated by Robert Filliou (Something Else Press, 1967), p. 9",
+  "year": "1913"
+ }
 }

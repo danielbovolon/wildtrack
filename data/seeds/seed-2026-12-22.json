@@ -1,271 +1,302 @@
 {
- "key": "2026-12-22",
- "label": "Tue 22 Dec 2026",
- "range": "20 December – 22 December 2026",
- "generated": "2026-12-22T13:47:26+01:00",
- "auto": true,
- "seed": {
-  "kind": "word",
-  "text": "euphony",
-  "lang": "English",
-  "note": "English noun. Wiktionary gives: (1) A pronunciation of letters and syllables which is pleasing to the ear. (2) The tendency to make phonetic change for ease of pronunciation.",
-  "quoted": true,
-  "source": {
-   "label": "Wiktionary: euphony",
-   "url": "https://en.wiktionary.org/wiki/euphony#English"
-  }
- },
- "photo": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/A_concert_hall_-_Flickr_-_odako1_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "page": "https://commons.wikimedia.org/wiki/File:A_concert_hall_-_Flickr_-_odako1_(1).jpg",
-  "title": "A concert hall - Flickr - odako1 (1)",
-  "alt": "w/ Nikon 1 V1 +11-27.5mm",
-  "credit": "Koichi Oda",
-  "licence": "CC BY-SA 2.0",
-  "category": "Concert halls"
- },
- "listen": {
-  "artist": "Iannis Xenakis",
-  "work": "Metastaseis",
-  "why": "Metastasis is the spread of a pathogenic agent from an initial or primary site to a different or secondary site within the host's body; the term is typically used when referring to metastasis by a cancerous tumor. The newly pathological sites, then, are metastases (mets). It is generally distinguished from cancer invasion, which is the direct extension and penetration by cancer cells into neighboring tissues.",
-  "url": "https://en.wikipedia.org/wiki/Metastasis",
-  "quoted": true
- },
  "crossover": {
-  "field": "Product/UX",
-  "title": "The Macintosh startup chime",
-  "body": "The startup sequence for Apple's Macintosh computers includes hardware tests and diagnostics which can trigger the startup chimes, or other instances of success or failure or both of the startup routines.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Macintosh_startup",
-  "quoted": true
+  "body": "In 1816, at the Hôpital Necker in Paris, the physician René Laennec rolled a quire of paper into a cylinder, placed one end on a patient's chest and the other at his ear, and heard the heart more clearly than with his ear against the body. He drew on the known fact that sound travels well through wood. He called the method 'mediate auscultation', named the instrument the stethoscope, and set out a vocabulary of heart and lung sounds in De l'Auscultation Médiate (1819), an early systematic catalogue of diagnostic listening.",
+  "field": "Medicine",
+  "source": "Wikipedia: René Laennec",
+  "title": "Laennec's rolled paper and mediate auscultation",
+  "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Laennec"
  },
- "headline": "New across the crafts",
- "lead": "22 new stories from 10 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 5 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-12-22T06:58:00+01:00",
+ "headline": "Silence takes the lead role",
  "items": [
   {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Free BLEASS Spectral Gate on Mac, Windows, Linux, and iOS",
-   "take": "The beautifully designed lineup from BLEASS, across desktop and mobile, continues to blossom. Today, you can grab a free spectral gate -- band-by-band transformation of an input signal. It's out now as a VST3, AU, and AAX plug-in, with iOS on its way soon (nudge, nudge, Apple App Store).",
-   "source": "CDM",
-   "url": "https://cdm.link/free-bleass-spectral-gate/",
-   "free": true
+   "cat": "film",
+   "date": "2026-12-18",
+   "deep": "The opening battle is played entirely through effects and atmosphere. Villeneuve and supervising sound editor Richard King worked out together what the rain should sound like, and the score is held back until the Fremen reach the ocean. One silent pause on Robert Pattinson's Scytale runs nine seconds and was shaped on set and in the cut.\n\nFor the shapeshifting, King's team layered body sounds, and re-recording mixer Doug Hemphill compared each transformation to a percussion solo. Zimmer was asked to use instruments absent from the first two films, starting from the question of what an orchestra 10,000 years from now might sound like. The film is on the Oscar shortlist for Best Sound, so this is a useful record of how restraint and body Foley were planned in a large studio picture.",
+   "free": false,
+   "signal": 3,
+   "source": "Animation World Network",
+   "take": "Denis Villeneuve calls silence his favourite sound and built the film's desert around it. The opening Enfeil battle has no music, and Hans Zimmer's score arrives almost 16 minutes in. Richard King's team made the Scytale transformations from knuckle cracks and bone crunches; the film was mixed in Dolby Atmos and remixed separately for IMAX.",
+   "title": "Dune: Part Three opens on sound, rain and held silence",
+   "url": "https://www.awn.com/vfxworld/dune-part-three-denis-villeneuve-rebuilds-arrakis-scratch"
   },
   {
-   "cat": "synthesis",
+   "cat": "tools",
+   "date": "2026-12-21",
+   "deep": "Block size, hop and smoothing set how finely the signal is divided, and the tilt slope lets the threshold vary across the spectrum. At gentle settings it is a restoration tool for hiss and room tone. Pushed hard, it leaves only the strongest partials and gives a sparse, glassy result.\n\nFreeze locks the detector on a moment of sound, so a single noise print can gate a whole take. Delta outputs what the gate removes, which turns a cleanup tool into a way of isolating the 'noise' layer of a field recording as material in itself. The sidechain lets one sound decide which bands of another pass, a simple route to spectral cross-shaping.",
+   "free": true,
+   "signal": 3,
+   "source": "CDM",
+   "take": "BLEASS released Spectral Gate, a free plugin that splits audio into frequency bands and attenuates or rejects them by threshold. It has tilt, sharpness, attack and release, a sidechain with listen mode, a freeze for the detector and a delta mode that swaps what is kept and removed. VST3, AU and AAX are out now; iOS is coming.",
+   "title": "BLEASS Spectral Gate is free",
+   "url": "https://cdm.link/free-bleass-spectral-gate/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-17",
+   "deep": "De Perrot began as a DJ in Zurich clubs and moved into theatre and installation. The show brings together pieces that each use sound as the main stage element: a smoke, light and everyday-sound performance (NIEMANDSLAND, a Swiss Design Award winner), an orange inflatable canopy above a vibrating floor (UNTER UNS), a mechanical ear that turns surrounding noise into movement (SCHAUFENSTER), a sounding floor of underground and surface sounds (INTO THE DIRT) and suspended spherical speakers that have toured for nearly a decade (STRANDGUT & BLUMEN).\n\nThe artist's project page says it is his first show in China and the museum's first exhibition built around sound. It is a model of how earlier works can be recombined and toured as a single listening environment, with a new work made from what is left over.",
+   "free": false,
+   "signal": 3,
+   "source": "Meet in Shanghai",
+   "take": "The Swiss sound artist and stage designer opened his largest solo exhibition at the Museum of Art Pudong, running 18 Dec 2026 to 14 Feb 2027. It combines earlier works such as NIEMANDSLAND, UNTER UNS and SCHAUFENSTER with a new piece, STILL HERE, made from leftover installation material.",
+   "title": "Dimitri de Perrot's Theatre of Sound opens in Shanghai",
+   "url": "https://www.meet-in-shanghai.net/en/news/sound-takes-center-stage-at-museum-of-art-pudong-586030/"
+  },
+  {
+   "cat": "space",
+   "date": "2026-12-15",
+   "deep": "A dome tends to focus sound into hot and dead spots. Here the pyramid panels scatter it in many directions, while catwalk reflectors return strong early reflections, including to audience members seated behind the actors on the three-sided stage.\n\nThe design relies on the ear's fusion of reflections that arrive within about 50 milliseconds of the direct sound: they make speech louder and clearer, while later ones are heard as echo. It is a compact case study for anyone staging unamplified voice outdoors or in site-specific work, where geometry has to do what loudspeakers would otherwise do.",
+   "free": false,
+   "signal": 3,
+   "source": "EurekAlert! (Acoustical Society of America)",
+   "take": "At the ASA meeting in Baltimore, Shane Jerome Kanter of Threshold Acoustics described the Samuel H. Scripps Theater Center for Hudson Valley Shakespeare, designed with Studio Gang and Fisher Dachs. The venue has no walls and no amplification; pyramid-shaped wood panels in its shallow dome and reflectors at the catwalk carry voices to every seat.",
+   "title": "An open-air theatre where the roof is the sound system",
+   "url": "https://www.eurekalert.org/news-releases/1155036"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-12-16",
+   "free": false,
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Low Hiss Systems eSPi Mini: an open SP-1200 clone for under $1000",
-   "take": "Low Hiss Systems from France is previewing the eSPi Mini, a battery-powered open SP-1200 clone for under $1000. The SP-1200 has returned big to the spotlight in the music tech world this year. Behringer announced [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/low-hiss-systems-espi-mini-an-open-sp-1200-clone-for-under-1000.html"
+   "source": "Krotos Studio blog",
+   "take": "The Japan Actors Union, with about 2,600 actors and voice actors, published voluntary guidelines: separate written consent for training, voice recreation and generated speech, contracts generally limited to one year, separately negotiated pay, per-language consent for AI translation and disclosure of AI speech. A Tokyo court ruled in September that publicity rights can cover a voice.",
+   "title": "Japan's actors' union sets rules for AI voice use",
+   "url": "https://krotos.studio/blog/ai-voice-rights-japan-actors-union-guidelines"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-12-20",
+   "free": true,
+   "signal": 2,
+   "source": "Krotos Studio blog",
+   "take": "A round-up of Foley methods for snow: squeezing a bag of cornflour for footsteps, with pressure and speed setting depth, and dragging a paperclip-tipped glove across a frozen pizza for an animal crossing snow, as used for the game Never Alone. It also advises recording real snow for the space and props for timing.",
+   "title": "Snow Foley from household objects",
+   "url": "https://krotos.studio/blog/snow-foley-sound-effects-household-objects"
   },
   {
    "cat": "film",
+   "date": "2026-12-21",
+   "free": false,
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Audio Pros' Products Of 2026: Monitors, Reverb, Immersive FX",
-   "take": "Naming their standout audio products from 2026, the Experts’ perfect picks once again present an enormous range of audio items.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/audio-pros-products-of-2026-monitors-reverb-immersive-fx"
+   "source": "Krotos Studio blog",
+   "take": "The ten films on the Academy's Best Sound shortlist include Dune: Part Three, The Odyssey, Project Hail Mary and Tuner. Sound branch screenings run 8–10 January, nominations voting 11–15 January, and nominations are announced on 21 January, ahead of the ceremony on 14 March 2027.",
+   "title": "Best Sound shortlist: the road to nominations",
+   "url": "https://krotos.studio/blog/oscars-2027-best-sound-shortlist"
   },
   {
    "cat": "synthesis",
+   "date": "2026-12-20",
+   "free": true,
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "CLOCKstep:MULTI 2.0 Adds Assisted Beat Matching For MIDI And Eurorack",
-   "take": "JMK Music Pedals’ CLOCKstep:MULTI is a hardware hub for synchronizing DAWs, MIDI instruments and Eurorack gear. Version 2.0 adds Tempo Match and improved tools for following live drummers.… Read More CLOCKstep:MULTI 2.0 Adds Assisted Beat Matching For MIDI And Eurorack",
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/21/clockstepmulti-2-0-adds-assisted-beat-matching-for-midi-and-eurorack/"
+   "take": "DanZai's free firmware for the M-VAVE FM-1 runs a GRU model trained from scratch on 6,000 songs. It generates drums, bass, chords and melodies on the device, and varies phrases the player enters. A developer package includes weights, the C engine and the training code.",
+   "title": "FM-AI: a small neural network running on a pocket synth",
+   "url": "https://www.synthtopia.com/content/2026/12/20/fm-ai-trained-neural-network-m-vave-fm-1/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-18",
+   "free": true,
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "Colours groups harmonics into 16 colour-coded families of octave-related partials, with amplitude and pan per group or per harmonic, plus noise bands, envelopes and LFOs. It runs as AU, CLAP and VST3 on Windows, macOS and Linux; a free edition plays the factory library, and the full edition unlocks sound design.",
+   "title": "TeMuFra Colours: additive synthesis by harmonic family",
+   "url": "https://www.kvraudio.com/news/temufra-releases-colours---redesigned-additive-synthesizer-with-free-and-full-editions-70682"
   },
   {
    "cat": "synthesis",
+   "date": "2026-12-17",
+   "free": false,
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Build a guitar rig around your NAM captures with Aurora DSP DriveThru FREE",
-   "take": "DriveThru FREE is Aurora DSP’s new modular guitar and bass rig. Don’t let the price at the top of the product page confuse you. That’s the price for DriveThru PRO, but it took me a few moments to realize there’s a fully functional version at the bottom of the same page.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/21/aurora-drivethru-free/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "SplitRig 1.1.13 Released – Better Bluetooth Mic Sound for the Free iPhone Dual Camera App",
-   "take": "SplitRig, the free app that records the front and rear iPhone cameras into one video, has just been updated to version 1.1.13.",
-   "source": "CineD",
-   "url": "https://www.cined.com/splitrig-1-1-13-released-better-bluetooth-mic-sound-for-the-free-iphone-dual-camera-app/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "1010music bento – New Beta Firmware Brings Further Enhancements",
-   "take": "The bento just keeps on growing as a new beta firmware adds more features to make this already powerful unit even more so!",
    "source": "Gearnews",
-   "url": "https://www.gearnews.com/1010music-bento-synths/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Radical Traditional: Folk Music for Winter, by Patrick Clarke",
-   "take": "Our columnist marks the winter solstice by wondering how long the new wave of folk music will remain in vogue, and rounds up ten of his favourite new records Milkweed, photo by Hannah Murrell Amid the fading of the daylight, consumed by end-of-year burnout, I've been thinking about how 'scenes',…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/folk-music-reviews/new-experimental-folk-music-review-tanz-mein-herz-tresque-milkweed/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "3D Printing the FDM Version of Wax Audio Cylinders",
-   "take": "Before the era of flat disc shellac and vinyl records, the go-to format for audio recording and playback involved phonograph cylinders, as invented by [Thomas Edison] in the late 19th …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/"
+   "take": "eMOTION recreates the Movement MCS-II by emulating its original Nascom computer hardware from ROMs, schematics and recordings, with help from the original designer Dave Goodway. It loads user samples, maps to MIDI and costs $9.99 for macOS, Windows and Linux.",
+   "title": "A rare 1980s British drum machine returns as an emulation",
+   "url": "https://www.gearnews.com/movement-mcs-ii-lives-again-synth-journal-synths/"
   },
   {
    "cat": "nature",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-21",
-   "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
-   "take": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
-   "source": "ScienceDaily (animals)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+   "free": true,
+   "signal": 2,
+   "source": "Zenodo",
+   "take": "Lucy Whalley released version 0.2.0 of SingingMaterials, an MIT-licensed Python package that turns first-principles phonon data, the computed vibrations of atoms in a material, into sound. The code is archived on Zenodo and mirrored on GitHub.",
+   "title": "SingingMaterials sonifies the vibrations of crystals",
+   "url": "https://zenodo.org/records/25495922"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
+   "cat": "calls",
+   "date": "2027-01-18",
+   "free": true,
+   "signal": 2,
+   "source": "On the Move",
+   "take": "Organisations in Creative Europe countries can apply to host one to five artists from abroad for 21 to 90 days between April 2027 and March 2028. Hosts receive €50 a day per resident; residents get €30 a day plus travel. Deadline 18 January 2027.",
+   "title": "Culture Moves Europe: host international artists in residence",
+   "url": "https://on-the-move.org/news/culture-moves-europe-call-residency-hosts-2026-2027"
+  },
+  {
+   "cat": "calls",
+   "date": "2027-02-01",
+   "free": true,
+   "signal": 2,
+   "source": "On the Move",
+   "take": "A six-week residency in Belgrade, 15 March to 23 April 2027, on neurodivergence and the sensory experience of space, with a €1,200 fee, accommodation, travel and materials. Any medium is accepted, and applications can be submitted as audio. Deadline 1 February 2027.",
+   "title": "Invisible Cartographies residency on neurodivergence and sensory space",
+   "url": "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia"
+  },
+  {
+   "cat": "film",
    "date": "2026-12-22",
-   "title": "Fovea Acoustics Releases Free LensVox Vocal Effects Plugin",
-   "take": "LensVox combines reverb, tempo-synced delay and stereo ambience in a free vocal plugin. Its three effects automatically duck while a singer performs and rise in the gaps between phrases.… Read More Fovea Acoustics Releases Free LensVox Vocal Effects Plugin",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/21/fovea-acoustics-releases-free-lensvox-vocal-effects-plugin/",
-   "free": true
+   "free": false,
+   "signal": 1,
+   "source": "Gold Derby via Yahoo Entertainment",
+   "take": "Dune editor Joe Walker says that on Villeneuve's films the editor has to shape the silences and pauses that sound later fills. He lays first-pass effects early, before Richard King's team takes over. Contains spoilers.",
+   "title": "Joe Walker on building silences in the edit",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/british-film-editor-bucket-list-010000436.html"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Sound Radix MuteØmatic Studio: Talkback And Cue Mix Routing In Your DAW",
-   "take": "Offering a complete studio communication system for your DAW, MuteØmatic Studio sets out to turbo-boost talkback for smoother sessions. Here we load it into our session to explore what exactly what it can do for better communication for everyone in the studio.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/sound-radix-mutematic-studio-talkback-and-cue-mix-routing-in-your-daw"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Magnetic Matter is the FREE saturation plugin RiverFlux Audio",
-   "take": "A few weeks ago, RiverFlux Audio showed off some of the plugins they’d developed but never released. Many viewers asked for Magnetic Matter, so RiverFlux decided to release the saturation plugin for free.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/21/magnetic-matter-riverflux/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "E-MU Audity: will Dave Rossum’s analog polysynth finally arrive at NAMM 2027?",
-   "take": "Rossum Electro-Music is teasing a new product for NAMM 2027, possibly the E-MU Audity polyphonic analog Synthesizer as a product. In a little over a month, NAMM 2027 will kick off in Anaheim (LA). New [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/e-mu-audity-will-dave-rossums-analog-polysynth-finally-arrive-at-namm-2027.html"
-  },
-  {
-   "cat": "stage",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Qasu – Serpent Of The Invisible",
-   "take": "Qasu Serpent Of The Invisible Following up their tQ Album of the Week from earlier in the year, black metal trio Qasu burrow even deeper into the experimental edges of the form Serpent of the Invisible by Qasu Metal occupies an odd spot in today’s musical order.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/qasu-serpent-of-the-invisible/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Acustica Audio BOY-8: Eight Huge Voices of Pinstripe Power",
-   "take": "Acustica Audio is back with another software synthesizer emulation, this time taking on the big Oberheim polys with BOY-8.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/acustica-audio-boy-8-synth/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Rigbox Web App Launched – Wiring Plans That Check Every Connection",
-   "take": "There is quite a bit to work out before a multicamera shoot, particularly when cameras, monitors, switchers, and audio equipment from different manufacturers are involved.",
-   "source": "CineD",
-   "url": "https://www.cined.com/rigbox-web-app-launched-wiring-plans-that-check-every-connection/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Pedal Lets AI Agents Rebuild Audio Plugin Signal Paths Inside Your DAW",
-   "take": "Pedal Synth and Pedal FX are plugin instruments built around an open signal graph that AI coding agents can reconfigure through MCP, letting users build custom synthesizers and effects within a DAW session.… Read More Pedal Lets AI Agents Rebuild Audio Plugin Signal Paths Inside Your DAW",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/21/pedal-lets-ai-agents-rebuild-audio-plugin-signal-paths-inside-your-daw/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Hookpad 3 brings Hooktheory’s chord and melody editor to your DAW",
-   "take": "Hooktheory has released Hookpad 3, the first version of its browser-based songwriting software to include a DAW plugin. In Hookpad, you can write an entire chord progression using the number keys on your computer keyboard.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/21/hookpad-3-hooktheory/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-20",
-   "title": "Behringer Polivoks is ready for pre-order: clone of the vintage Soviet duophonic analog synth",
-   "take": "Behringer Polivoks, a clone of the vintage Soviet duophonic analog synth, made in collaboration with Vladimir Kuzmin (RIP), is now available for pre-order. At the end of October, Sonicstate spotted Behringer’s Polivoks clone/replica at Music [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/behringer-polivoks-new-duophonic-analog-synth-in-collaboration-with-vladimir-kuzmin.html"
+   "free": false,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "Phase Fiasco previewed a node-based modular environment that runs standalone or as VST3/AU on macOS, Windows and Linux, with generative sequencers and modulation sources. Pricing has not been announced.",
+   "title": "Modular Fiasco: a node-based modular that runs as DAW or plugin",
+   "url": "https://www.synthtopia.com/content/2026/12/20/modular-fiasco-node-based-modular-daw-plugin/"
   },
   {
-   "cat": "synthesis",
+   "cat": "tools",
+   "date": "2026-12-15",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "5 Ways to Spot Bad NAM Captures Before You Download",
-   "take": "NAM Captures - there are so many! Almost 1 million at TONE3000! How do you tell good ones from bad ones? We've got a few tips!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/5-ways-to-spot-bad-nam-captures-before-you-download/"
+   "source": "Bedroom Producers Blog",
+   "take": "BPB's list includes a physical-modelling string synth (Khorlo), a vocal-tract speech synth (Pink Trombone), a spectral editor with clone and blur tools (Noise Canvas) and a transient-triggered cavitation distortion.",
+   "title": "The year's most unusual free plugins",
+   "url": "https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/"
   },
   {
    "cat": "music",
+   "date": "2026-12-18",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "An-Ting & Ian Gallagher Head Beneath the Waves for Underwater",
-   "take": "Tour and album of collaboration inspired by under-sea life coming in 2027 Dr An-Ting Chang, composer, musician, and research fellow at Norwich University of the Arts, is to release an album and perform a UK tour with physicist and \"creative technologist\" Ian Gallagher in 2027, including a date at…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/news/an-ting-ian-gallagher-heave-beneath-the-waves-for-underwater/"
+   "source": "Bandcamp Daily",
+   "take": "The list leans towards process: EVA808 builds tracks from manipulated natural and physical noise, and Carmen Villain's Memoria uses echoes, drones and natural sounds in a dub-techno frame.",
+   "title": "Bandcamp Daily's best electronic music of 2026",
+   "url": "https://daily.bandcamp.com/best-of-2026/the-best-electronic-music-of-2026"
+  },
+  {
+   "cat": "access",
+   "date": "2026-12-18",
+   "free": false,
+   "signal": 1,
+   "source": "Aurahear",
+   "take": "SlimIoT's Stethopod sends heart and lung sounds over Bluetooth LE Audio to any number of receivers, so a whole class can hear the same sound. It is for teaching only while regulatory approval is pending.",
+   "title": "A stethoscope that broadcasts over Auracast",
+   "url": "https://aurahear.com/2026/12/stethopod-auracast-stethoscope/"
+  },
+  {
+   "cat": "access",
+   "date": "2026-12-18",
+   "free": false,
+   "signal": 1,
+   "source": "The Hearing Review",
+   "take": "Starkey and MED-EL extended DualSync, which streams synchronised audio to a hearing aid on one ear and a cochlear implant processor on the other, from Apple devices to Android.",
+   "title": "Bimodal hearing streaming comes to Android",
+   "url": "https://hearingreview.com/hearing-products/hearing-aids/starkey-and-med-el-expand-dualsync-partnership-to-android-users"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-15",
+   "free": false,
+   "signal": 1,
+   "source": "Culture Multure",
+   "take": "Club Guy & Roni, HIIIT and Studio Boris Acket stage a 90-minute piece in which a standing audience moves through Acket's installation to electronic music and spoken word, at Internationaal Theater Amsterdam, 14–17 January 2027.",
+   "title": "The Current: club-culture dance theatre in a Boris Acket installation",
+   "url": "https://www.culturemulture.com/en/post/from-flamenco-to-rave-dance-in-the-netherlands-2026-27"
+  },
+  {
+   "cat": "calls",
+   "date": "2027-02-15",
+   "free": true,
+   "signal": 1,
+   "source": "On the Move",
+   "take": "Organisations and sole traders linked to music in Creative Europe countries, established at least a year, can apply for grants of €30k, €45k or €60k for greening their practice. Deadline 15 February 2027.",
+   "title": "GreenBeat Nexus grants for a greener music sector",
+   "url": "https://on-the-move.org/news/greenbeat-nexus-supporting-green-transition-european-music-sector-open-call-1"
   }
- ]
+ ],
+ "key": "2026-12-22",
+ "label": "Tue 22 Dec 2026",
+ "lead": "Dune: Part Three opens with a 16-minute battle carried by sound alone, and its makers describe silence as a designed element. BLEASS released a free spectral gate whose freeze and delta modes suit creative work as much as cleanup. In Shanghai, Dimitri de Perrot opened a floor-filling exhibition built around sound, and an open-air Shakespeare theatre in New York shows how a roof can work as the sound system. Japan's actors' union published consent and pay rules for AI voices.",
+ "listen": {
+  "artist": "Henry Cowell",
+  "url": "https://en.wikipedia.org/wiki/String_piano",
+  "why": "Cowell's first piece written entirely for what he called the 'string piano': the player silently holds down chords on the keyboard and sounds the strings directly by sweeping, strumming and plucking them inside the instrument. It was first published in 1930 and imitates the murmuring of a wind harp. Its accompaniment was later reused in his song How Old Is Song? (1930–31).",
+  "work": "Aeolian Harp",
+  "year": "c. 1923"
+ },
+ "photo": {
+  "alt": "A tall outdoor wind-harp sculpture by Jutta Kelm, with strings stretched along its frame, standing in the open air in Wilhelmshaven.",
+  "credit": "Gerd Fahrenhorst",
+  "licence": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Windharfe_Whv_17.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Windharfe_Whv_17.jpg",
+  "title": "Windharfe (Aeolian harp) by Jutta Kelm, Wilhelmshaven"
+ },
+ "poem": {
+  "author": "Henry David Thoreau",
+  "lang": "en",
+  "note": "First published in The Dial in October 1842; the complete poem of four quatrains. Thoreau died in 1862 and the poem is in the public domain.",
+  "source": {
+   "label": "The Walden Woods Project: Rumors from an Æolian Harp",
+   "url": "https://www.walden.org/our-collections/rumors-from-an-aeolian-harp/"
+  },
+  "text": "There is a vale which none hath seen,\nWhere foot of man has never been,\nSuch as here lives with toil and strife,\nAn anxious and a sinful life.\n\nThere every virtue has its birth,\nEre it descends upon the earth,\nAnd thither every deed returns,\nWhich in the generous bosom burns.\n\nThere love is warm, and youth is young,\nAnd poetry is yet unsung.\nFor Virtue still adventures there,\nAnd freely breathes her native air.\n\nAnd ever, if you hearken well,\nYou still may hear its vesper bell,\nAnd tread of high-souled men go by,\nTheir thoughts conversing with the sky.",
+  "title": "Rumors from an Æolian Harp",
+  "work": "The Dial, Vol. III, No. II",
+  "year": "1842"
+ },
+ "radar": [
+  {
+   "date": "2027-01-14",
+   "note": "Immersive club-culture dance piece with a Boris Acket installation, 14–17 January.",
+   "title": "The Current, Internationaal Theater Amsterdam",
+   "url": "https://www.culturemulture.com/en/post/from-flamenco-to-rave-dance-in-the-netherlands-2026-27"
+  },
+  {
+   "date": "2027-01-18",
+   "note": "Last day for organisations to apply to host artists in residence.",
+   "title": "Culture Moves Europe host deadline",
+   "url": "https://on-the-move.org/news/culture-moves-europe-call-residency-hosts-2026-2027"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "'Process...ing', 22–31 January, with a Spatial Audio Experimentation Lab.",
+   "title": "CTM Festival 2027, Berlin",
+   "url": "https://www.ctm-festival.de/festival-2027/welcome"
+  },
+  {
+   "date": "2027-02-14",
+   "note": "Last day of Dimitri de Perrot's exhibition at the Museum of Art Pudong.",
+   "title": "Theatre of Sound closes in Shanghai",
+   "url": "https://www.meet-in-shanghai.net/en/news/sound-takes-center-stage-at-museum-of-art-pudong-586030/"
+  }
+ ],
+ "range": "15–22 Dec 2026",
+ "seed": {
+  "kind": "photo",
+  "note": "An Aeolian harp is a string instrument played by the wind. Air moving across a string sheds alternating vortices (a von Kármán vortex street), which set the string vibrating in fractions of its length, so the instrument sounds overtones such as the octave and twelfth rather than the fundamental. Athanasius Kircher described it in Musurgia Universalis (1650), and Lord Rayleigh explained the mechanism in his 1915 paper 'Æolian Tones'.\n\nThe harp in this photograph is a sound installation by the German luthier and sculptor Jutta Kelm, dated 2002, in Wilhelmshaven on the North Sea coast. The photograph is by Gerd Fahrenhorst.",
+  "photo": {
+   "alt": "A tall outdoor wind-harp sculpture by Jutta Kelm, with strings stretched along its frame, standing in the open air in Wilhelmshaven.",
+   "credit": "Gerd Fahrenhorst",
+   "licence": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Windharfe_Whv_17.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Windharfe_Whv_17.jpg",
+   "title": "Windharfe (Aeolian harp) by Jutta Kelm, Wilhelmshaven"
+  },
+  "source": {
+   "label": "Wikipedia: Aeolian harp",
+   "url": "https://en.wikipedia.org/wiki/Aeolian_harp"
+  },
+  "text": "Jutta Kelm's wind harp (Windharfe) on the shore at Wilhelmshaven"
+ }
 }

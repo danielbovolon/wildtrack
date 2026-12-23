@@ -1,0 +1,287 @@
+{
+ "crossover": {
+  "body": "After twelve months of ageing, each wheel of Parmigiano Reggiano is struck with a small hammer by an expert called the battitore, who listens to the sound of every blow. An even sound across the wheel means a solid interior; a change points to a crack or a cavity. The result decides whether the wheel is fire-branded. It is non-destructive testing by impulse response, with the ear as the analyser. According to The Cheese Professor, 24 tappers check about four million wheels a year and can find a defect in six or seven seconds.",
+  "field": "Cheesemaking",
+  "source": "The Cheese Professor",
+  "title": "The battitore: grading Parmigiano by ear",
+  "url": "https://www.cheeseprofessor.com/blog/cheese-wheel-tapping"
+ },
+ "generated": "2026-12-23T06:46:42+01:00",
+ "headline": "Writing for the room you have",
+ "items": [
+  {
+   "cat": "space",
+   "date": "2026-12-21",
+   "deep": "The spatial software was used from pre-production onwards, so placement was part of the composition and not a late mixing step. Simon Chenaux composed and orchestrated the score and directed the audio; Brice Chevallier led the immersive mix. The orchestra is spread through the space while keeping the layout a listener expects, and single sounds can move with the projected images.\n\nThe cathedral has a long reverberation, and the team chose to work with it. Hearing the pre-mix through the building's measured response let them judge the result before arriving, with the aim of needing little corrective EQ on site. The same steps apply to any reverberant venue: measure it, model the loudspeakers, write for the decay, then refine in the room. The article centres on the software used, so read it as a user story and not as an independent test.",
+   "free": true,
+   "signal": 3,
+   "source": "FOH Magazine",
+   "take": "Celestia, a projection and orchestral show in St. John's Cathedral, Denver, runs on a 19.1 system with more than 3,500 audio tracks placed as objects. 3.6 Studio of Montréal rebuilt the loudspeaker layout in FLUX:: SPAT Revolution from technical plans. The team then monitored through impulse responses captured in the building. It runs until 17 January 2027.",
+   "title": "Composing an immersive show for a cathedral's own reverb",
+   "url": "https://fohonline.com/featured/celestia-opens-at-st-johns-cathedral-in-denver-with-flux-spat-revolution/"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-22",
+   "deep": "Sound designer Will Dunn recorded with two Sennheiser MKH 8040s, an MKH 30, LOM MikroUsi microphones and a Geofon contact mic. He attached the Geofon to his own throat to capture low growls and vocal fry for engine idles. The Tiger Moth start-ups became the core of the engine start sequence.\n\nIn the mix, engines sit at the bottom of an HDR priority system, so every one-shot pushes them down and the driving feels more responsive. Passing vehicles carry spheres that update as they move: an anticipation loop plays on approach and a whoosh lands at the closest point. Audio director Sian Harris also describes the concussion effect. The team avoided the usual high ringing because it can be unpleasant for people with tinnitus, and used a lower tone with wind and rock layers instead.",
+   "free": true,
+   "signal": 3,
+   "source": "A Sound Effect",
+   "take": "A long interview with the Fuse Games audio team follows a racing game from field recording to runtime mix. Sources include a Tiger Moth gathering in the Cotswolds, airshow jets, dragsters, scrapyard metal and a floor sander. Interface sounds were played through speakers and picked up by a baby monitor for a worn 1970s character.",
+   "title": "Inside the engines of Star Wars: Galactic Racer",
+   "url": "https://www.asoundeffect.com/star-wars-galactic-racer-game-audio/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-16",
+   "deep": "The tenore section occupies the old stables and follows a narrative by Omar Bandinu, an ethnomusicologist who also sings in the tradition. UNESCO recognised the practice in 2005. Architect Giovanni Maria Filindeu designed interconnected rooms, with materials arranged in a rhythm derived from paradiddles.\n\nThe sound art works use very different transducers. Spanghero's Quartet is built from four organ pipes. Douglas Henderson puts water in woofers. Kubisch's Il Respiro del Mare (1981) works by electromagnetic induction. Pugliese turns tree trunks into loudspeakers, and Pe Lang and Marianthi Papalexandri-Alexandri set hollow stems moving with wind. A large sounding stone by Sciola is cut from Orosei marble. The MAN museum in Nuoro contributes to direction and management. It is rare for a permanent collection to place a living vocal practice and sound sculpture in the same building. Details of the works are from Finestre sull'Arte, 11 December.",
+   "free": false,
+   "signal": 3,
+   "source": "Sky Arte",
+   "take": "Bitti, in the province of Nuoro, has a new permanent museum in a former 19th-century barracks. It joins the four-voice Sardinian tenore tradition with a collection of sound art. Artists include Christina Kubisch, Michele Spanghero, Roberto Pugliese, Brian Eno and Pinuccio Sciola.",
+   "title": "A museum of sound and canto a tenore in Sardinia",
+   "url": "https://arte.sky.it/news/2026/museo-canto-tenore-bitti-sardegna"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-21",
+   "free": true,
+   "signal": 2,
+   "source": "The Credits",
+   "take": "Production mixer Willie D. Burton says a new, much larger camera blimp let about 99% of the dialogue be shot with the camera covered. It weighed a couple of hundred pounds and took about six people to carry. For the Cyclops, loudspeakers were placed high in a Greek cave so an actor's voice bounced off the walls. At sea, Burton worked below deck with his kit under bin bags.",
+   "title": "Recording dialogue beside an IMAX camera on The Odyssey",
+   "url": "https://www.motionpictures.org/2026/12/sound-and-fury-how-oscar-winning-sound-mixer-willie-d-burton-conquered-the-elements-on-christopher-nolans-the-odyssey/"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-21",
+   "free": true,
+   "signal": 2,
+   "source": "FOH Magazine",
+   "take": "Music supervisor Tom Deering went through the original album track by track to recreate its orchestration for the London staging. Sound designer Adam Fisher uses plate and EMT-style reverbs for period colour, then larger string reverbs when the orchestra enters. Guitars run through real amplifiers and cabinets. Plug-in presets are recalled per cue, and one edit updates every cue that shares the preset.",
+   "title": "Jesus Christ Superstar rebuilt from the 1970 album",
+   "url": "https://fohonline.com/featured/jesus-christ-superstar-staged-in-uk-with-transform-engine/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-21",
+   "free": true,
+   "signal": 2,
+   "source": "EurekAlert",
+   "take": "Wild kea, the mountain parrots of New Zealand, warbled about four times more often in sunny weather than under cloud, regardless of season. The effect held whether or not the birds were playing. The researchers suggest the call may mark contentment. For recordists, it is a case of weather changing what a species says, and not only the background noise.",
+   "title": "Kea give their play call more often in the sun",
+   "url": "https://www.eurekalert.org/news-releases/1156933"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-21",
+   "free": true,
+   "signal": 2,
+   "source": "MIT News",
+   "take": "MIT researchers trained neural networks to give a range of answers, not one best guess, for sound localisation and pitch. Human volunteers did the same tasks and bet money on their answers. Confidence rose and fell in very similar ways in both. Pure tones and sounds from the side were harder to locate than broadband sounds such as footsteps on gravel.",
+   "title": "Listeners know when they cannot place a sound",
+   "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-22",
+   "free": true,
+   "signal": 2,
+   "source": "CDM",
+   "take": "Pete Dowling (Stkr) has released a free GenExpr library covering signal smoothing, antialiased saturation and linear and nonlinear TPT filters, including Korg and Moog models. It runs in Gen, MSP and RNBO, so the code can move to Max for Live or hardware. It installs from the Package Manager and needs Max 9.2 or later.",
+   "title": "evieve: open filter and saturation code for Max",
+   "url": "https://cdm.link/evieve-library-for-max/"
+  },
+  {
+   "cat": "visual",
+   "date": "2026-12-22",
+   "free": true,
+   "signal": 2,
+   "source": "CDM",
+   "take": "Vision is a free Max package for tracking faces, hands, whole bodies, text and objects, with depth estimation and person matting. Everything runs locally: Apple's Vision framework on Mac, MediaPipe and Transformers.js on Windows. Cycling '74 and Tom Hall are publishing one example patch a day through December. CDM gives no latency figures.",
+   "title": "Vision tracks bodies, hands and faces inside Max",
+   "url": "https://cdm.link/vision-for-max/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-17",
+   "free": true,
+   "signal": 2,
+   "source": "Bandcamp Daily",
+   "take": "Peter Margasak's list of 2026 contemporary classical albums is strong on process. Chiyoko Szlavnics and Marco Fusi combine viola d'amore, playback and sine waves. Eric Wubbels sets three bassoons in a canon from a graphic score. Dewa Alit writes for his Gamelan Salukat with pianist Sri Hanuraga. Three Occam pieces by Éliane Radigue, who died in February, are also included.",
+   "title": "Bassoons, sine waves and retuned pianos: a year in new composition",
+   "url": "https://daily.bandcamp.com/best-of-2026/the-best-contemporary-classical-music-of-2026"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-12-17",
+   "free": true,
+   "signal": 2,
+   "source": "ARD Sounds",
+   "take": "A 38-minute piece by burgund t brandt in ARD's sound art series. The performance takes in signals through software-defined radio and layers them with sonified electromagnetic data and electroacoustic and bioacoustic sounds. The programme page is in German.",
+   "title": "Between Distances: radio art from software-defined radio",
+   "url": "https://www.ardsounds.de/episode/urn:ard:episode:c5cb809f18fce268/"
+  },
+  {
+   "cat": "field",
+   "date": "2026-12-17",
+   "free": true,
+   "signal": 2,
+   "source": "Reasons to be Cheerful",
+   "take": "A feature on listening to nature gathers several projects. SONOSYLVA has recorders in more than 100 protected French forests, taking one minute in every 15. TreeMon listens to bark for drought stress and beetles. Brian House builds instruments for sound below 20 Hz and speeds the recordings up about 60 times.",
+   "title": "Forests on a timer, and a day of infrasound in 24 minutes",
+   "url": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-12-18",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "A Sound Effect is giving newsletter subscribers the Dromos Starter Pack: about 96 minutes of 5.0 ambiences at 24-bit/96 kHz. It includes a regional train, rain on a metal structure and a moving ski gondola. It normally costs $10. Use in music and video is royalty-free; redistribution as sound effects is not allowed.",
+   "title": "22 surround ambiences, free until 26 December",
+   "url": "https://bedroomproducersblog.com/2026/12/18/dromos-starter-pack/"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-22",
+   "free": true,
+   "signal": 1,
+   "source": "Tonebenders",
+   "take": "Five members of the team join one conversation: production mixer Gareth John, supervising sound editor Richard King, supervising music editor Clint Bennett and re-recording mixers Doug Hemphill and Ron Bartlett. Topics include reworking the sandworms, the Stone Burner weapon and how score and effects developed together on the mix stage.",
+   "title": "Tonebenders talks to the Dune: Part Three crew",
+   "url": "https://tonebenderspodcast.com/391-dune-part-3/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-21",
+   "free": true,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "Firmware 1.9 for the Tasty Chips GR-2 and GR-MEGA records knob and fader movements and replays them as modulation sources. An editor can smooth and stitch them. The free update also adds Scala microtuning, fuller MPE support and keys that recall up to 16 parameter settings.",
+   "title": "Granular synths learn to record hand movements",
+   "url": "https://www.synthtopia.com/content/2026/12/21/tasty-chips-gr-2-gr-mega-firmware-1-9-gesture-recording/"
+  },
+  {
+   "cat": "visual",
+   "date": "2026-12-21",
+   "free": false,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "James H Ball's new app animates shapes, text and 3D models on a tempo-synced timeline and outputs them as audio. The signal can drive a real oscilloscope or an RGB laser, or be exported as video or WAV. It costs $79, or $59 until 8 January.",
+   "title": "osci-motion draws moving pictures with stereo sound",
+   "url": "https://www.kvraudio.com/news/james-h-ball-releases-osci-motion---motion-graphics-and-music-videos-for-oscilloscopes-70736"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-16",
+   "free": true,
+   "signal": 1,
+   "source": "Acoustical Society of America",
+   "take": "UCLA researchers compared topological theory with laser speckle measurements of a singing saw. Bending the blade into an S traps standing waves near the points where the curve changes direction. No repeating structure is needed, which is unusual. The measured behaviour agreed well with predictions.",
+   "title": "Why a bent saw sings",
+   "url": "https://acoustics.org/mastering-the-song-of-the-saw-the-topological-localization-of-singing-saws-asa191/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-16",
+   "free": true,
+   "signal": 1,
+   "source": "Acoustical Society of America",
+   "take": "Logan Kim of UC Davis separated two musicians with a partition and gave one of them noise-cancelling headphones. The player who heard less took the lead on phrasing and the other followed. Both felt impaired, but listeners said phrases still began and ended together. It is a qualitative study of one duo.",
+   "title": "A duet with one player in noise-cancelling headphones",
+   "url": "https://acoustics.org/artistic-agency-and-acoustics-studying-musical-coordination-in-irregular-settings-asa191/"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 2,
+   "source": "Abbaye royale de Fontevraud",
+   "take": "The Murmures call commissions a sound work for the abbey's Cour Saint-Benoît, with its six-bell installation La Ronde as the thread. It offers a €3,000 grant, €500 for meals, up to €500 for travel and a €2,000 technical budget. The residency falls between March and October 2027 and the work opens on 27 November. Artists, duos and collectives can apply.",
+   "title": "Fontevraud Abbey wants a sound piece about bells, deadline 22 January",
+   "url": "https://www.fontevraud.fr/residence/appel-a-projet-murmures/"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 1,
+   "source": "Medienfrische",
+   "take": "Three weeks in the mountain village of Boden, 1 to 20 June 2027, on the theme of ground and who it belongs to. Music, digital media and other fields are welcome. Accommodation and meals are covered, plus up to €100 for travel. Two places are reserved for artists from Tyrol.",
+   "title": "Medienfrische residency in Tyrol, deadline 21 February",
+   "url": "https://www.medienfrische.com/en/open-call/"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 1,
+   "source": "ARCHiVe, Fondazione Giorgio Cini",
+   "take": "Two one-month residencies on San Giorgio Maggiore in Venice, between 15 February and 10 December 2027. Artists make original audiovisual work from the foundation's digitised collections, with access to its digitisation lab. Applications can be in Italian or English.",
+   "title": "Fondazione Giorgio Cini digital residency, deadline 10 January",
+   "url": "https://www.archive-venice.org/project/d-a-i-r-digital-artist-in-residence-2027/"
+  }
+ ],
+ "key": "2026-12-23",
+ "label": "Wed 23 Dec 2026",
+ "lead": "In Denver, an immersive show was mixed through impulse responses of the cathedral it plays in. The Galactic Racer team explained how a throat microphone, a baby monitor and a strict priority system shaped its engines. Bitti in Sardinia now has a permanent museum that joins tenore singing with sound art. In research, wild kea were found to give their play call about four times more often in the sun.",
+ "listen": {
+  "artist": "Anton Webern",
+  "url": "https://ressources.ircam.fr/en/works/work/12660",
+  "why": "Four songs for soprano and small ensemble, lasting about seven minutes in all. The last one, dated 10 July 1918, sets today's poem by Trakl. The ensemble includes celesta, glockenspiel, harp and bass clarinet, and Hermann Scherchen conducted the premiere in Winterthur in 1928.",
+  "work": "Vier Lieder, Op. 13",
+  "year": "1914–1918"
+ },
+ "photo": {
+  "alt": "The church of Saint Antony in Urtijëi, South Tyrol, in falling snow, with Christmas decorations.",
+  "credit": "Moroder, via Wikimedia Commons",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Snowing_in_Urtij%C3%ABi_Saint_Antony_church_Christmas_decoration.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Snowing_in_Urtij%C3%ABi_Saint_Antony_church_Christmas_decoration.jpg/1920px-Snowing_in_Urtij%C3%ABi_Saint_Antony_church_Christmas_decoration.jpg",
+  "title": "Snow falling on the church of Saint Antony, Urtijëi (Ortisei), Val Gardena"
+ },
+ "poem": {
+  "author": "Georg Trakl",
+  "lang": "German",
+  "note": "The complete poem, from the collection Sebastian im Traum. Trakl died in 1914 and the text is in the public domain.",
+  "source": {
+   "label": "Projekt Gutenberg-DE",
+   "url": "https://projekt-gutenberg.org/authors/georg-trakl/books/sebastian-im-traum/chapter/18"
+  },
+  "text": "Wenn der Schnee ans Fenster fällt,\nLang die Abendglocke läutet,\nVielen ist der Tisch bereitet\nUnd das Haus ist wohlbestellt.\n\nMancher auf der Wanderschaft\nKommt ans Tor auf dunklen Pfaden.\nGolden blüht der Baum der Gnaden\nAus der Erde kühlem Saft.\n\nWanderer tritt still herein;\nSchmerz versteinerte die Schwelle.\nDa erglänzt in reiner Helle\nAuf dem Tische Brot und Wein.",
+  "title": "Ein Winterabend",
+  "work": "Sebastian im Traum",
+  "year": "1915"
+ },
+ "radar": [
+  {
+   "date": "2026-12-31",
+   "note": "Free access to seven studios for professional composers and sound artists based outside Sweden; travel and accommodation are not funded.",
+   "title": "EMS Stockholm residency closes",
+   "url": "https://elektronmusikstudion.se/en/our-studios/ems-artist-in-residence-program/"
+  },
+  {
+   "note": "Rian Treanor opens the festival with Rotherham Sight & Sound, using synthesisers designed for visually impaired players.",
+   "title": "No Bounds x CTM, Berlin",
+   "url": "https://www.ctm-festival.de/festival-2027/programme/features/no-bounds-x-ctm",
+   "when": "22–31 January 2027"
+  },
+  {
+   "note": "The festival is at silent green; the exhibition fragile currents runs at the Akademie der Künste until 7 March.",
+   "title": "transmediale 2027: groundstates, Berlin",
+   "url": "https://www.transmediale.de/en/2027",
+   "when": "28–31 January 2027"
+  }
+ ],
+ "range": "16–23 December 2026",
+ "seed": {
+  "by": "Morton Feldman",
+  "kind": "quote",
+  "note": "Morton Feldman (1926–1987) was an American composer associated with John Cage, Earle Brown and Christian Wolff. This was his answer when the French composer Jean-Yves Bosseur asked whether silence played a role in his music.\n\nThe interview was held in English in 1967 and printed in French in the Revue d'Esthétique. The tapes are lost, so the English wording is Ivan Ilić's translation back from the French, published by Music & Literature in 2015.",
+  "source": {
+   "label": "Music & Literature: Away from the Big Cities",
+   "url": "https://www.musicandliterature.org/features/2015/10/28/away-from-the-big-cities-brmorton-feldman-interviewed-by-jean-yves-bosseur"
+  },
+  "text": "My music is inside the silence.",
+  "work": "Interview with Jean-Yves Bosseur",
+  "year": "1967"
+ }
+}

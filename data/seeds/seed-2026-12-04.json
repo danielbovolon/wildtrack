@@ -1,261 +1,247 @@
 {
- "key": "2026-12-04",
- "label": "Fri 4 Dec 2026",
- "range": "2 December – 4 December 2026",
- "generated": "2026-12-04T07:02:33+01:00",
- "auto": true,
- "seed": {
-  "kind": "word",
-  "text": "susurro",
-  "lang": "Spanish",
-  "note": "Spanish noun. Wiktionary gives: (1) whisper , murmur",
-  "quoted": true,
-  "source": {
-   "label": "Wiktionary: susurro",
-   "url": "https://en.wiktionary.org/wiki/susurro#Spanish"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2015-08-08_10-31-16_reconst-histo.jpg/1920px-2015-08-08_10-31-16_reconst-histo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:2015-08-08_10-31-16_reconst-histo.jpg",
-  "title": "2015-08-08 10-31-16 reconst-histo",
-  "alt": "This file was uploaded with Commonist . Reconstitution historique : les lieux de cantonnements pendant la première guerre mondiale : gramophone.",
-  "credit": "Thomas Bresson",
-  "licence": "CC BY 3.0",
-  "category": "Gramophones"
- },
- "listen": {
-  "artist": "Brian Eno",
-  "work": "Ambient 1: Music for Airports",
-  "why": "Ambient 1: Music for Airports is the sixth studio album by the English musician Brian Eno. It was released in February 1979 through E.G. Records and Polydor Records.",
-  "url": "https://en.wikipedia.org/wiki/Ambient_1%3A_Music_for_Airports",
-  "quoted": true,
-  "year": "1978"
- },
  "crossover": {
-  "field": "Architecture",
-  "title": "The Elbphilharmonie",
-  "body": "The Elbphilharmonie, popularly nicknamed Elphi, is a concert hall in the HafenCity quarter of Hamburg, Germany, on the Grasbrook peninsula of the Elbe River.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Elbphilharmonie",
-  "quoted": true
+  "body": "When sound arrived in film around 1927–29, cameras were too noisy to run near a microphone. Many of the earliest talkies were shot from soundproofed cabinets, which drastically reduced the ability to move the camera, until new camera casings called blimps and boom microphones freed the frame again. Dorothy Arzner, directing Paramount's first talking picture, The Wild Party (1929), had a microphone attached to the end of a fishing rod so that Clara Bow could move while speaking; this is recorded as the first boom mic. The same year, Rouben Mamoulian's Applause varied the volume of ambient sound to create acoustic depth.",
+  "field": "Cinematography",
+  "source": "Wikipedia, \"Dorothy Arzner\" and \"Sound film\"",
+  "title": "The camera that had to be silenced",
+  "url": "https://en.wikipedia.org/wiki/Dorothy_Arzner"
  },
- "headline": "New across the crafts",
- "lead": "21 new stories from 9 sources over the last 48 hours, including A Sound Effect, Production Expert, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 4 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-12-04T07:20:00+01:00",
+ "headline": "Seabirds that hear ghost ships",
  "items": [
   {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "LAST CHANCE to save up to 90% on 1000s of sound libraries, plugins & instruments (+ get free sounds with ANY order!)",
-   "take": "Land excellent deals on sound libraries, plugins and instruments here - while you have the chance!",
-   "source": "A Sound Effect",
-   "url": "https://www.asoundeffect.com/sale/",
-   "free": true
+   "cat": "nature",
+   "date": "2026-12-02",
+   "deep": "Ships at sea are normally tracked by the signals they broadcast, so a vessel that switches off its transmitter disappears from the map. This study turns the birds into mobile listening posts. Gannets, with wingspans of up to two metres, range widely over the sea and are drawn to fishing boats, and the microphones they carry record engine and vessel noise as they meet them.\n\nFor field recordists the interesting point is that animal-borne audio is used here as evidence, not as atmosphere. Small biologging recorders capture what an animal actually hears, which a fixed hydrophone or a person on a boat cannot. The method also raises practical questions familiar from any long unattended recording: how to detect events in hours of material, and how to tell one engine from another.",
+   "free": false,
+   "signal": 3,
+   "source": "Nature",
+   "take": "Northern gannets fitted with miniature audio recorders met fishing and other vessels more often than official tracking data suggests. Some of the boats they heard lacked functional transmitters. The study, by J. D. Rutter and colleagues, appears in Science Advances.",
+   "title": "Microphone-carrying gannets reveal ghost ships",
+   "url": "https://www.nature.com/articles/d41586-026-03903-5"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-02",
+   "deep": "The panel puts production mixers and supervising sound editors side by side, from large studio films to smaller, stranger projects. Johnnie Burn gives the title line: you can close your eyes but not your ears. He argues that sound reaches the audience emotionally and immediately, while picture engages the reasoning mind.\n\nThe value is in the comparison. Production sound on location (Novick, Burton) and designed sound in post (King, Aadahl, Burn) are usually discussed separately. Here they are in one conversation about the same year's films, which shows how decisions made on set limit or free what happens on the dub stage.",
+   "free": true,
+   "signal": 3,
+   "source": "IndieWire (via Yahoo)",
+   "take": "IndieWire's winter craft roundtable on sound, moderated by Chris O'Falt, brings together Ed Novick (Michael), Johnnie Burn (Tuner), Erik Aadahl (Project Hail Mary), Willie Burton (The Odyssey), Richard King (Dune: Part Three, Digger) and Margit Pfeiffer (Behemoth!). The full video discussion is free to watch.",
+   "title": "IndieWire's 2026 sound roundtable",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/shut-eyes-t-shut-ears-233000090.html"
   },
   {
    "cat": "nature",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-   "take": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
-   "source": "ScienceDaily (acoustics)",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm"
+   "date": "2026-12-01",
+   "deep": "A common problem in sonification is that faithful mappings sound random and musical mappings distort the data. ECHO keeps the two things that carry meaning in event data, which category an event belongs to and when it happens, and treats pitch assignment as an optimisation problem over chord harmony. The author demonstrates it on purchases, transit, neuron firing, earthquakes and astronomical X-ray data.\n\nIn the survey, 63.6% chose the optimised version as more beautiful against 19.4% for a matched random assignment, and 70.2% against 19.0% for pleasantness. For composers working with data in installations or performance, the paper offers a method that is explicit about what it preserves and what it changes. It is open access under CC BY 4.0.",
+   "free": true,
+   "signal": 3,
+   "source": "arXiv",
+   "take": "Yuji Ikegaya's preprint describes event-conserving harmonic optimisation (ECHO). Each data event becomes one note at its original time, and pitches are chosen to optimise harmony across the whole piece. In a blinded survey of 453 people, most preferred the optimised versions for beauty and pleasantness.",
+   "title": "ECHO: sonification that keeps every event",
+   "url": "https://arxiv.org/abs/2612.00852"
   },
   {
-   "cat": "film",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "AudioKit Pro Super C80 review: a Yamaha CS-80 emulation for iOS musicians",
-   "take": "AudioKit Pro Super C80 is the first Yamaha CS-80 emulation for iOS; it fits in your trouser pocket and works on macOS. Last week, the new series Blade Runner 2099 premiered on Amazon Prime, with [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/audiokit-pro-super-c80-review-a-yamaha-cs-80-emulation-for-ios-musicians.html"
+   "cat": "art",
+   "date": "2026-12-01",
+   "deep": "The work follows coffee from soil to processing, using recordings made on farms in Sicily. The audience sits inside the speaker array while the sound moves around them, and the run includes an acousmatic performance and masterclasses with Silpakorn University, PGVIM and Mahidol University. The final day, 4 December, has two masterclasses.\n\nThe project is organised by the Italian Cultural Institute Bangkok with Live Promotions Bkk. For an Italian field recordist and electroacoustic performer it is a useful model: a site-specific recording project turned into a touring multichannel piece, with teaching attached, supported by the network of Italian cultural institutes abroad.",
+   "free": true,
+   "signal": 3,
+   "source": "Time Out Bangkok",
+   "take": "Italian composer and sound artist Riccardo Mazza presents Invisible Connections at Asvin, Bangkok, from 1 to 4 December, with visuals by Laura Pol. The piece is built from field recordings made on Sicilian coffee farms and is played over a multichannel speaker system around the audience. Entry is free with registration.",
+   "title": "Riccardo Mazza's coffee-farm soundscape in Bangkok",
+   "url": "https://www.timeout.com/bangkok/news/riccardo-mazza-sound-art-show-in-bangkok-120126"
   },
   {
-   "cat": "synthesis",
+   "cat": "art",
+   "date": "2026-12-01",
+   "free": true,
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Unsoniq Adds A New Editor, Librarian And Multitimbral Controller For The Ensoniq ESQ-1",
-   "take": "Unsoniq is an editor, librarian and multitimbral controller for the Ensoniq ESQ-1, with Mac and iPad versions. It adds graphical patch editing, bank management, nine-part setups and a shareable program-tag format.… Read More Unsoniq Adds A New Editor, Librarian And Multitimbral Controller For The…",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/03/unsoniq-adds-a-new-editor-librarian-and-multitimbral-controller-for-the-ensoniq-esq-1/"
+   "source": "designboom",
+   "take": "Christopher Joshua Benton's A Lore Supreme, commissioned by Faena Art, is a mirrored globe 27 ft high and 44 ft wide on Faena Beach, Miami Beach, open free from 1 to 6 December. Speakers inside play music and oral histories gathered over more than 36 fieldwork sessions, research that took Zora Neale Hurston's 1935 folklore journey across Florida as a starting point.",
+   "title": "A disco ball that plays oral histories",
+   "url": "https://www.designboom.com/art/7000-flickering-mirrors-giant-disco-ball-miami-beach-faena-christopher-joshua-benton/"
   },
   {
-   "cat": "film",
+   "cat": "games",
+   "date": "2026-12-01",
+   "free": true,
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Can Acon Restoration Suite 3 Build Your Audio Repair Chain?",
-   "take": "Acon Digital's Restoration Suite 3 can listen to a few seconds of your audio, work out what's wrong with it and build the repair chain for you. Paul Maunder takes a look at what's in the bundle, what each module does, and why it’s such an indispensable tool.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/can-acon-restoration-suite-3-build-your-audio-repair-chain"
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "The Noisy New Era of Chilango Rock",
-   "take": "From suburban emo to politically charged art-punk, Mexico City’s rock underground is thriving in the face of mounting adversity. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/scene-report/mexico-city-rock-scene-report"
+   "source": "Flutu Music",
+   "take": "Victor Hime argues that concepts matter more than the choice between FMOD and Wwise: sound in games is triggered by gameplay at runtime, not laid on a timeline. He suggests building complete systems such as footsteps, weapons, interactive music and occlusion, learning basic C# or Blueprints, and rebuilding the same ideas in MetaSounds.",
+   "title": "Which game audio middleware to learn",
+   "url": "https://flutumusic.com/2026/12/01/which-game-audio-middleware-to-learn/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Veles Audio’s FREE Feedback Emulator guitar plugin now supports macOS",
-   "take": "Mac users can now try Feedback Emulator, Veles Audio’s free guitar feedback plugin, which was Windows-only when we first covered it. The macOS version comes in AU and VST3 formats for Intel and Apple Silicon Macs.",
+   "date": "2026-12-02",
+   "free": true,
+   "signal": 2,
    "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/03/veles-audios-feedback-emulator/",
-   "free": true
+   "take": "Ohlhorst Digital's free OD Examer hosts plugins and measures them offline: frequency and phase response, harmonic distortion and aliasing, dynamics, a scope and live spectrum. It can also measure outboard gear through an interface and export graphs as PNG. It runs on Windows, macOS and Linux; the licence comes through a newsletter sign-up.",
+   "title": "OD Examer measures what a plugin does",
+   "url": "https://bedroomproducersblog.com/2026/12/02/od-examer/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-03",
+   "free": true,
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "Infinite Digits' NEMABREAK cuts and rearranges loops with 12 stackable operations, including retrigger, granular, stretch, filter, reverb and tape stop. The processing chain is stored separately from the source, so it can be applied to a different sample. The free edition allows three source files per project, with a periodic reminder.",
+   "title": "NEMABREAK slices loops with reusable chains",
+   "url": "https://bedroomproducersblog.com/2026/12/03/nemabreak-free/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-02",
+   "free": false,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "Vexon Audio's Tensile tracks a clean electric bass signal (pitch, attack, dynamics and sustain) and drives a monophonic synth voice from it without converting to MIDI. It has three layers, an A/B morph that playing dynamics can control, four filter types and an LFO. Windows only for now, with macOS listed as coming.",
+   "title": "Tensile turns a bass guitar into a synth voice",
+   "url": "https://www.synthtopia.com/content/2026/12/02/vexon-audio-tensile-turns-electric-bass-performance-into-a-synth-voice/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-02",
+   "free": false,
+   "signal": 2,
+   "source": "Bandcamp Daily",
+   "take": "Bandcamp Daily's November tape label report includes Landmast by Seeded Plain and Mitch Stahlmann on Sacred Tapes, improvised electroacoustic music on self-built instruments made from scavenged materials. It also covers SkyeVoyager's Firebreaks, which reworks radio transmissions to process wildfire, and the Bilbao label Eclectic Reactions.",
+   "title": "Tape labels: scavenged instruments and wildfire radio",
+   "url": "https://daily.bandcamp.com/tape-label-report/the-tape-label-report-november-2026"
+  },
+  {
+   "cat": "access",
+   "date": "2026-12-01",
+   "free": true,
+   "signal": 2,
+   "source": "How-To Geek",
+   "take": "Android's December update lets Gboard transcribe American Sign Language and finger spelling through the camera on some Android 17 phones. Hearing aids can be controlled from the lock screen or by voice. Auracast broadcasting is in preview, so a phone can broadcast audio to nearby devices, joined by NFC or QR code.",
+   "title": "Android adds Auracast sharing and sign-language input",
+   "url": "https://howtogeek.com/android-december-2026-updates"
   },
   {
    "cat": "calls",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Crys Cole – Testing The Waters",
-   "take": "Crys Cole Testing The Waters Originally conceived as a 2023 radio commission from Germany’s WDR 3, the new album from the Berlin-based Canadian sound artist rewards deep engagement from its listeners Testing the Waters by crys cole Crys Cole has always had an instinct for fashioning intricate…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/crys-cole-testing-the-waters-review/"
+   "date": "2026-12-28",
+   "free": true,
+   "signal": 2,
+   "source": "On the Move",
+   "take": "Narva Art Residency and Tallinn University offer a fellowship on commoning, green practices and livelihoods, in Narva, Estonia, from 1 May to 30 June 2027. It includes free accommodation and studio, a €1,500 grant, up to €1,000 for production and up to €500 for travel, and is open to music and performance. Deadline: 28 December 2026.",
+   "title": "Narva artistic research fellowship 2027",
+   "url": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
+   "cat": "calls",
+   "date": "2027-03-16",
+   "free": true,
+   "signal": 2,
+   "source": "IDM Film & Music Commission Südtirol",
+   "take": "IDM Südtirol's Music Fund supports production, recording, post-production and touring by musicians and music companies with an Italian VAT number. The first 2027 call closes on 16 March 2027 at noon; the last mandatory consultation is on 2 March 2027 and decisions are due on 7 May 2027.",
+   "title": "IDM Music Fund South Tyrol, call 1 of 2027",
+   "url": "https://www.film-music.idm-suedtirol.com/en/music/deadlines"
+  },
+  {
+   "cat": "games",
    "date": "2026-12-03",
-   "title": "Isla Electronics VANIX: The AN1x Returns!",
-   "take": "Hot on the heels of ASYX comes VANIX, a software emulation of Yamaha's first Virtual Analog synthesizer, the AN1x. Does it hit the spot?",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/isla-electronics-vanix-the-an1x-returns/"
+   "free": false,
+   "signal": 1,
+   "source": "Game*Spark",
+   "take": "Hytacka, a former FromSoftware developer, describes voicing his game OVERSEEKER with ElevenLabs text-to-speech. Newer models added emotion tags but made one character sound like several people across consecutive lines, so he sometimes went back to an older model for consistency. He plans to record Japanese voices with people late in development.",
+   "title": "An indie developer on the limits of AI voices",
+   "url": "https://en.gamespark.jp/article/2026/12/03/2960.html"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "VirSyn AddStation: morphing additive synth (iOS/macOS) gets free 2.0 update",
-   "take": "VirSyn AddStation 2.0: the morphing sequenceable additive Synthesizer for iOS and macOS just got a free 2.0 update. Six years ago, Harry Gohs of VirSyn released AddStation, a Synthesizer that took his previous additive synthesis [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/virsyn-addstation-futuristic-additive-synthesizer-with-morph-sequencing-for-ios.html",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Reverie Turns Your Mobile Phone Into A TP-7-Inspired Music Player",
-   "take": "Reverie is a music player for iOS and Android with a tactile, TP-7-inspired wheel for scrubbing tracks and adjusting tempo, pitch and reverb. Recent updates add playlists, folder importing and Navidrome streaming.… Read More Reverie Turns Your Mobile Phone Into A TP-7-Inspired Music Player",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/03/reverie-turns-your-mobile-phone-into-a-tp-7-inspired-music-player/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Damon Locks & D-Composed, “Dawning”",
-   "take": "Damon Locks and D-Composed dismantle the traditional relationship between strings and samples, building something exhilarating in its place. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/damon-locks-d-composed-dawning-review"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "BOROZ is a FREE parallel saturation and compression plugin from fedDSP",
-   "take": "I already have too many saturators to justify adding another one to my arsenal. That said, I really like the simplicity of BOROZ, fedDSP’s new free saturation, compression, and tone-shaping plugin for macOS and Windows.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/03/boroz-feddsp/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Who Asked For Stem Separation And Who Is Using It? Take Our Poll",
-   "take": "Stem separation now ships in most DAWs, but who actually asked for it? Take our poll, tell us if you'd miss it, and see how other engineers really use it.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/who-asked-for-stem-separation-and-who-is-using-it-take-our-poll"
-  },
-  {
-   "cat": "stage",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "How to Read a Dance Floor: 6 Tips to Keep The Crowd Engaged",
-   "take": "One of the most difficult DJ skills to learn is how to read a dance floor. Here are six tips to make sure you never clear out the club.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/how-to-read-a-dance-floor-dj-1/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "PISS – You made me / Skin on linen",
-   "take": "PISS You made me / Skin on linen Like sonic alchemists, Vancouver hardcore band transmute pain into noise you made me / skin on linen by PISS On their debut, the Vancouver hardcore band put sexual violence front and centre, with vocalist Taylor Zantingh’s testimony set against fifteen tracks of…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/piss-you-made-me-skin-on-linen-review/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Isla Electronics VANIX: the first Yamaha AN1X Synthesizer emulation is available now",
-   "take": "Isla Electronics VANIX is a new and the first emulation of the popular 1997 digital keyboard Synthesizer, the Yamaha AN1X. The Yamaha AN1X, a digital synthesizer released in 1997, remains popular today. As one of [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/isla-electronics-vanix.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "MARS Lets You Check Your Mix On A Phone Speaker In Real Time",
-   "take": "MARS is a free app that routes audio from a Mac DAW to an iPhone, iPad or Android device over USB, letting you check how a mix sounds through the phone’s built-in speaker without exporting files.… Read More MARS Lets You Check Your Mix On A Phone Speaker In Real Time",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/03/mars-lets-you-check-your-mix-on-a-phone-speaker-in-real-time/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Warsaw Wave updates Revolt Patchable Synth to v1.1 ($59 now)",
-   "take": "Warsaw Wave has released version 1.1 of Revolt Patchable Synth, its configurable synthesizer for macOS, Windows, and Linux, with a Black Friday price of $59 until December 10. Revolt Patchable Synth combines analog-style and wavetable oscillators with a patchable modulation system.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/03/warsaw-wave-revolt/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "IKEA KULTURELL: A Bluetooth Speaker with Wavy Flowing Curves",
-   "take": "The IKEA KULTURELL is a compact speaker designed to punctuate your living space with its unique shape and, of course, your music of choice.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/ikea-kulturell-tech/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
+   "cat": "film",
    "date": "2026-12-02",
-   "title": "Divide And Dissolve Details New Classical Album, ‘For When I Forget To Breathe’",
-   "take": "The 10-track record will be released in March Photo by Abbey Raymonde Divide And Dissolve, the project of Takiaya Reed, will release a classical music-focused album next spring. Spanning 10 tracks, For When I Forget To Breathe marks Reed's sixth full-length release via the project.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/news/divide-and-dissolve-details-new-classical-album-for-when-i-forget-to-breathe/"
+   "free": false,
+   "signal": 1,
+   "source": "CDM",
+   "take": "Zach Weddington's documentary Arcade Dreams, on 100 years of arcade machines, is now streaming. Composer Paulee Alex Bow scored it in a vintage copy of Cubase SX3 with old soundfonts and Gigasampler libraries, plus a Prophet 600, Polybrute, Korg DSS1 and a Lexicon PCM81 for reverb.",
+   "title": "Scoring Arcade Dreams with period tools",
+   "url": "https://cdm.link/arcade-dreams-documentary/"
+  },
+  {
+   "cat": "design",
+   "date": "2026-12-01",
+   "free": false,
+   "signal": 1,
+   "source": "Dezeen",
+   "take": "Johanna Jelinek's first speaker for IKEA has a wave-shaped chrome body with a perforated front and a dimmable light inside the curve. It can stand as an arch or be turned upright. Price and availability were not given.",
+   "title": "IKEA's Kulturell speaker stands two ways",
+   "url": "https://www.dezeen.com/2026/12/01/ikea-speaker-kulturell-metal/"
+  },
+  {
+   "cat": "design",
+   "date": "2026-12-03",
+   "free": false,
+   "signal": 1,
+   "source": "Creative Bloq",
+   "take": "Spotify Wrapped 2026 matches each user with the listener whose habits are closest, showing a general location and star sign but no way to make contact. Users and the writer found the feature pointless, and the article notes privacy concerns about turning listening data into a branded reveal.",
+   "title": "Spotify Wrapped's Audio Twin falls flat",
+   "url": "https://www.creativebloq.com/news/everyones-saying-the-same-thing-about-spotify-wrappeds-audio-twin-feature"
   }
- ]
+ ],
+ "key": "2026-12-04",
+ "label": "Fri 4 Dec 2026",
+ "lead": "Gannets carrying miniature microphones have detected vessels that do not appear in official ship-tracking data, a new study in Science Advances reports. A Japanese preprint proposes a way to make data sonification sound harmonious without changing the timing or category of any event. IndieWire gathered six leading film sound supervisors and mixers for its annual sound roundtable. Italian sound artist Riccardo Mazza ends a free run of a multichannel piece built from Sicilian coffee-farm recordings in Bangkok today.",
+ "listen": {
+  "artist": "Charles Dodge",
+  "url": "https://www.columbia.edu/cu/computinghistory/cpemc.html",
+  "why": "Dodge mapped a year of readings of the Earth's magnetic field to musical sound: about 2,920 measurements were set across a four-octave span of 45 notes. The sounds were synthesised directly on the IBM 360/91 mainframe at the Columbia University Computer Center, with programs run late at night, and the album was released by Nonesuch. It is an early example of parameter-mapping sonification released as music.",
+  "work": "Earth's Magnetic Field: Realizations in Computed Electronic Sound",
+  "year": "1970"
+ },
+ "photo": {
+  "alt": "A Wiechert horizontal seismograph, a mechanical instrument for recording ground motion.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Sejsmograf_Wiecherta_Poziomy.JPG",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Sejsmograf_Wiecherta_Poziomy.JPG",
+  "title": "Wiechert horizontal seismograph"
+ },
+ "poem": {
+  "author": "Heinrich Heine",
+  "lang": "German",
+  "note": "Poem 6 of the cycle \"Neuer Frühling\" in Heine's Neue Gedichte (1844), given here as LiederNet prints it from the tenth Hoffmann und Campe edition (1871), in the old spelling \"Gemüth\". LiederNet lists many song settings of it. It is in the public domain.",
+  "source": {
+   "label": "The LiederNet Archive (text checked against Neue Gedichte, 10th ed., Hamburg 1871, p. 10)",
+   "url": "https://www.lieder.net/lieder/get_text.html?TextId=7548"
+  },
+  "text": "Leise zieht durch mein Gemüth\nLiebliches Geläute.\nKlinge, kleines Frühlingslied,\nKling' hinaus in's Weite.\n\nKling' hinaus bis an das Haus,\nWo die Blumen sprießen.\nWenn du eine Rose schaust,\nSag' ich lass' sie grüßen.",
+  "title": "Leise zieht durch mein Gemüth",
+  "work": "Neue Gedichte, \"Neuer Frühling\", no. 6",
+  "year": "1844"
+ },
+ "radar": [
+  {
+   "date": "2026-12-13",
+   "note": "Last day of the joint exhibition at Moderna Museet Malmö and the Museum of Contemporary Art Roskilde, with Hajra Waheed's 16-channel HUM and Hanne Lippard's Vox Humana.",
+   "title": "The Sound of closes, Malmö and Roskilde",
+   "url": "https://www.e-flux.com/announcements/6787624/the-sound-of"
+  },
+  {
+   "date": "2026-12-28",
+   "note": "Applications close for the Narva Art Residency artistic research fellowship 2027.",
+   "title": "Narva fellowship deadline",
+   "url": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "CTM runs from 22 to 31 January 2027 under the theme Process...ing; more of the programme is due before the holidays.",
+   "title": "CTM Festival 2027, Berlin",
+   "url": "https://www.ctm-festival.de/festival-2027/welcome"
+  }
+ ],
+ "range": "27 Nov – 4 Dec 2026",
+ "seed": {
+  "kind": "concept",
+  "note": "Audification is the most direct way of turning data into sound. Gregory Kramer defined it as the direct translation of a data waveform into sound. A one-dimensional signal, such as a seismometer trace, is played back as an audio waveform, usually sped up so that slow vibrations fall into the audible range. Florian Dombois and Gerhard Eckel set it apart from parameter-mapping sonification, in which data values control the pitch, loudness or timing of separate sounds.\n\nThe first scientific paper on audifying seismic recordings was S. D. Speeth's \"Seismometer Sounds\" of 1961. Chris Hayward raised the topic at the first International Conference on Auditory Display in 1992. Dombois later published a CD of the Kobe earthquake of 16 January 1995, accelerated 2,200 times (1999). Older relatives include Laennec's stethoscope (1819) and the Geiger counter.",
+  "source": {
+   "label": "Florian Dombois and Gerhard Eckel, \"Audification\", chapter 12 of The Sonification Handbook (2011)",
+   "url": "https://sonification.de/handbook/chapters/chapter12/"
+  },
+  "text": "Audification"
+ }
 }

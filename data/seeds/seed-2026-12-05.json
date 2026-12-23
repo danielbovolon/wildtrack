@@ -1,300 +1,213 @@
 {
- "key": "2026-12-05",
- "label": "Sat 5 Dec 2026",
- "range": "3 December – 5 December 2026",
- "generated": "2026-12-05T15:27:58+01:00",
- "auto": true,
- "seed": {
-  "kind": "photo",
-  "text": "Anechoic chamber blue-1",
-  "note": "Detail of anechoic chamber.",
-  "photo": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Anechoic_chamber_blue-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Anechoic_chamber_blue-1.jpg",
-   "title": "Anechoic chamber blue-1",
-   "alt": "Detail of anechoic chamber.",
-   "credit": "Tom Marvel",
-   "licence": "CC BY 2.0",
-   "category": "Anechoic chambers"
-  },
-  "quoted": true,
-  "source": {
-   "label": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/File:Anechoic_chamber_blue-1.jpg"
-  }
- },
- "photo": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Anechoic_chamber_blue-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "page": "https://commons.wikimedia.org/wiki/File:Anechoic_chamber_blue-1.jpg",
-  "title": "Anechoic chamber blue-1",
-  "alt": "Detail of anechoic chamber.",
-  "credit": "Tom Marvel",
-  "licence": "CC BY 2.0",
-  "category": "Anechoic chambers"
- },
- "listen": {
-  "artist": "Tōru Takemitsu",
-  "work": "November Steps",
-  "why": "November Steps  is a musical composition by Tōru Takemitsu, for the traditional Japanese musical instruments, shakuhachi and biwa, and western orchestra. The work was commissioned by the New York Philharmonic on the occasion of its 125th anniversary, and premiered in November 1967 by the orchestra under the direction of Seiji Ozawa.",
-  "url": "https://en.wikipedia.org/wiki/November_Steps",
-  "quoted": true,
-  "year": "1967"
- },
  "crossover": {
-  "field": "Astronomy",
-  "title": "Musica universalis",
-  "body": "The musica universalis, also called music of the spheres or harmony of the spheres, is a philosophical concept that regards proportions in the movements of celestial bodies—the Sun, Moon, and planets—as a form of music. The theory, originating in ancient Greece, was a tenet of Pythagoreanism, and was later developed by 16th-century astronomer Johannes Kepler. Kepler did not believe this \"music\" to be audible, but felt that it could nevertheless be heard by the soul. The idea continued to appeal to scholars until the end of the Renaissance, influencing many schools of thought, including humanism.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Musica_universalis",
-  "quoted": true
+  "body": "In the steam age, large stations and goods yards employed wheel tappers. They struck each train wheel with a long-handled hammer and listened: a cracked wheel, like a cracked bell, does not \"ring true\". They also felt axle boxes with the back of the hand to find overheating bearings. The job mattered most in the 19th century, when bearings were grease-lubricated and steel could not be reliably tested for cracks. Planned maintenance and line-side defect detectors have made the role redundant in most countries, though it survives in parts of eastern Europe.",
+  "field": "Railway engineering",
+  "source": "Wikipedia, \"Wheel tapper\"",
+  "title": "Wheel tappers: listening for cracks",
+  "url": "https://en.wikipedia.org/wiki/Wheel_tapper"
  },
- "headline": "New across the crafts",
- "lead": "24 new stories from 12 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 7 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-12-05T07:10:00+01:00",
+ "headline": "Albums made under hard rules",
  "items": [
   {
    "cat": "music",
-   "signal": 2,
-   "auto": true,
    "date": "2026-12-04",
-   "title": "These extensions add extra digging and playback features to Bandcamp",
-   "take": "It's the last Bandcamp Friday of the year -- and every day is a good day to support artists and independent labels directly. Own, don't stream.",
-   "source": "CDM",
-   "url": "https://cdm.link/bandcamp-extensions/"
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "ASM Hydrasynth Deluxe Oxygène Edition: celebrating 50 years of a groundbreaking album",
-   "take": "ASM (Ashun Sound Machines) celebrates the 50th anniversary of Jean-Michel Jarre’s Oxygène album with a special edition of the Hydrasynth Deluxe Synthesizer. When Jean-Michel Jarre released the album Oxygène in 1976, few believed it would [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/asm-hydrasynth-deluxe-oxygene-edition.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "DBridge is a FREE diode-bridge compressor from Analog Obsession",
-   "take": "You can now download DBridge, Analog Obsession’s new diode-bridge compressor for macOS and Windows, for free from their Patreon. The download links are in the public Patreon post, including a Mac installer and a choice of an installer or ZIP for Windows.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "Atmospheres 2 From Zak Sound - Free Reverb Plugin Using Text Prompts",
-   "take": "Zak Sound has released an interesting free reverb plugin where you imagine a space, describe it in a text prompt, and it generates a reverb based on your description. We explore what it does and try it out.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/atmospheres-2-from-zak-sound-free-reverb-plugin-using-text-prompts",
-   "free": true
-  },
-  {
-   "cat": "space",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "On “All Ages,” Lorenzo Senni Relives His Punk-Rock Past",
-   "take": "Inspired by the punk and hardcore of his youth, the \"pointilistic trance\" architect is rebelling against his own framework. Read full story on the Bandcamp Daily .",
+   "deep": "Senni built his name on what he calls pointillistic trance: the build-ups of rave music with the drums and drops taken out. He told Bandcamp Daily that the system he set up around Quantum Jelly (2014) had reached its limit by Scacco Matto (2020), and that the new record grew from the tension between what he wanted to do and the limits of that system.\n\nFor anyone who works with self-imposed rules, the interview is a clear account of what happens when a method becomes a cage. Senni keeps the drumless structure but lets voices, spoken word and guitar-band samples into it, so the rule set is extended rather than thrown away.",
+   "free": false,
+   "signal": 3,
    "source": "Bandcamp Daily",
+   "take": "Lorenzo Senni's All Ages is his first album in six years and the first of his records with vocals. Jamie Stewart of Xiu Xiu and Rob Bellusci sing, skateboarders Chad Muska and Jamie Thomas speak, and Refused and Brainiac are sampled. Bandcamp Daily's interview traces the shift back to his punk and skate years.",
+   "title": "Lorenzo Senni breaks his own rules on All Ages",
    "url": "https://daily.bandcamp.com/features/lorenzo-senni-persona-interview"
   },
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Super C80 Brings CS-80-Inspired Polyphonic Synthesis To iPhone, iPad And Mac",
-   "take": "AudioKit Pro’s Super C80 is a CS-80-inspired virtual instrument for iPhone, iPad and Mac, with two-layer synthesis, expressive aftertouch, MPE, microtonal tuning, effects and built-in sequencing.… Read More Super C80 Brings CS-80-Inspired Polyphonic Synthesis To iPhone, iPad And Mac",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/04/super-c80-brings-cs-80-inspired-polyphonic-synthesis-to-iphone-ipad-and-mac/"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "Under the Paving Stones, The Beat! May ’68 on Vinyl",
-   "take": "To celebrate the release of his new book, BARRICADE SOUNDS: Music and May ‘68, author Josh MacPhee gives us a rundown of ten records that provided a soundtrack to the événements on the streets of Paris When most people think about the raucous events of May and June 1968 in France, they don’t think…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/culture/books/josh-macphee-barricade-sounds-playlist/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "A Better Spice",
-   "take": "The daddy of all circuit analysis software is SPICE, which has its origins in research performed at the University of California, Berkeley, in the early 1970s. If you’re old enough …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/04/a-better-spice/"
-  },
-  {
    "cat": "music",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-04",
-   "title": "ASM Hydrasynth Deluxe Oxygène 50th Anniversary Edition: Breathe it in",
-   "take": "Celebrate half a century of Jean-Michele Jarre’s groundbreaking album with the Hydrasynth Deluxe Oxygène 50th Anniversary Edition featuring original sounds recreated from the album.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/asm-hydrasynth-deluxe-oxygene-synth/"
-  },
-  {
-   "cat": "radio",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "A New Podcast Explores the Growing Crisis of AI Music in Movies",
-   "take": "Mark Henry Phillips, creator of the \"Light Box\" podcast, tells IndieWire how AI is impacting composers now that services like Suno have struck studio deals.",
-   "source": "IndieWire (craft)",
-   "url": "https://www.indiewire.com/features/craft/light-box-podcast-suno-ai-music-1235228494/"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "How “Primetime” Was Shot – ALEXA 35 at ISO 6400, a 16mm Print, DV Hidden Cameras and a 1982 Tube Camera",
-   "take": "A24’s “Primetime” has earned about $59 million worldwide, and its look is a big part of the conversation. DP David Bolen shot most of the film on the ARRI ALEXA 35 at ISO 6400, printed it to 16mm Kodak 50D at Cinelab London and mixed in Panasonic DVX100 hidden cameras, a 1982 Sony Plumbicon tube…",
-   "source": "CineD",
-   "url": "https://www.cined.com/how-primetime-was-shot-alexa-35-at-iso-6400-a-16mm-print-dv-hidden-cameras-and-a-1982-tube-camera/"
-  },
-  {
-   "cat": "nature",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-   "take": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators.",
-   "source": "ScienceDaily (animals)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm"
-  },
-  {
-   "cat": "stage",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "On “the chemo sessions,” Samir Ghobril chronicles relapse at its most raw",
-   "take": "Music production is often glossy, hyper-edited, a display of technique. But \"the chemo sessions\" captures something different -- pure emotion in the moment, facing challenges that test our ability to find musical inspiration. The results feel restorative.",
-   "source": "CDM",
+   "deep": "CDM describes a record of hollow samples, fragile melodies and vocal fragments, kept close to the state in which it was made. The tool matters to the story: the Move is a small standalone box, which made it possible to keep working where a studio was out of reach.\n\nThe release raises a practical question for anyone who sketches on portable gear: when is a sketch finished? Ghobril chose to leave the material largely as it was recorded, treating the conditions of its making as part of the work. The album is out on digital platforms and Bandcamp.",
+   "free": false,
+   "signal": 3,
+   "source": "CDM Create Digital Music",
+   "take": "Berlin-based producer Samir Ghobril (Disco Samir), from the Lebanese diaspora, made almost all of the chemo sessions on an Ableton Move between a hospital bed and home, during chemotherapy for a relapsed cancer earlier this year. Now in remission, he released it with only arrangement changes and minor edits.",
+   "title": "Samir Ghobril's chemo sessions, made on an Ableton Move",
    "url": "https://cdm.link/the-chemo-sessions-samir-ghobril/"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "RemoteFM1: play M-VAVE FM-1 firmwares on your iOS and macOS (standalone and plugin)",
-   "take": "RemoteFM1 by M.P. Jones is a new free app that lets you run M-VAVE FM-1 firmware on your iPhone, iPad, or macOS (standalone and AUv3 plugin). Countless alternative firmwares are available for the M-VAVE FM-1, [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/remotefm1-play-m-vave-fm-1-firmwares-on-your-ios-and-macos-standalone-and-plugin.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "3 Ways To Control Vocal Vibrato In AutoTune Advanced",
-   "take": "Created in the image of an industry titan of tuning, Antares’ AutoTune Advanced features a raft of functions to help vocal producers. Following on from our exploration of advanced earlier this year, here we revisit the plugin to explore its brand new functionality for all-things vibrato-based.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/3-ways-to-control-vocal-vibrato-in-autotune-advanced"
-  },
-  {
    "cat": "space",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-04",
-   "title": "Riemann Dub Techno 5 sample pack is FREE for a limited time",
-   "take": "Riemann Dub Techno 5 gives you loops, one-shots, and MIDI for building dub techno tracks, and the €29.95 sample pack is currently free.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/04/riemann-dub-techno-5-free/",
-   "free": true
+   "deep": "The study tested a 2D enclosure, 2D sound radiation from a source and a 3D enclosure. In the 2D radiation case the error fell by about 91% compared with a purely data-driven model, with R² of 0.99; the 3D cases reached 0.96 and 0.98. The paper appeared in Advances in Engineering Software, volume 220.\n\nFinite-element simulation is accurate but slow, which limits how many design variations an acoustician can try. A model constrained by wave physics that answers in milliseconds could make interactive room and enclosure design possible, and could feed spatial audio tools that need sound fields on the fly. It is still a research result, tested on simplified geometries.",
+   "free": false,
+   "signal": 3,
+   "source": "PR Newswire / Jeonbuk National University",
+   "take": "A team led by Haeseong Cho at Jeonbuk National University combined a neural operator with the Helmholtz equation and modal compression to predict acoustic fields. After training, each frequency query takes about 1 ms, against 1–2 s for 2D and 14 s for 3D finite-element runs.",
+   "title": "Physics-guided model predicts sound fields in a millisecond",
+   "url": "https://prnewswire.com/news-releases/jeonbuk-national-university-researchers-develop-physics-informed-ai-for-faster-acoustic-simulations-302957463.html"
   },
   {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
+   "cat": "film",
    "date": "2026-12-04",
-   "title": "Morphine, “Cocoon”",
-   "take": "Recorded in the late ’90s and later shelved, this \"lost\" album is a long-awaited denouement in the Boston band's career. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/morphine-cocoon-review"
+   "free": true,
+   "signal": 2,
+   "source": "Tonebenders",
+   "take": "Tonebenders episode 388 was recorded in front of a sold-out theatre in Toronto. David Acord, supervising sound editor and re-recording mixer on Behemoth!, talks with host Timothy Muirhead about syncopating effects to the score and using sound to mark the film's jumps in time.",
+   "title": "Tonebenders live: David Acord on Behemoth!",
+   "url": "https://tonebenderspodcast.com/388-behemoth-with-david-acord-live-in-toronto/"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "VirtBand Turns Chord Charts Into Browser-Based Backing Bands",
-   "take": "VirtBand is a free browser-based auto-arranger that turns chord charts into full backing arrangements, with song-form support, melody editing, external MIDI output and MIDI export.… Read More VirtBand Turns Chord Charts Into Browser-Based Backing Bands",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/03/virtband-turns-chord-charts-into-browser-based-backing-bands/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
+   "cat": "design",
    "date": "2026-12-04",
-   "title": "Motorola Synths: These Gorgeous Classic Synthesizers Are All Powered by the Same DSP Chips",
-   "take": "These are the Motorola synths - and some are still being made today.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/motorola-synths/"
-  },
-  {
-   "cat": "radio",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Nick Cave Reveals European Tour Dates for 2027",
-   "take": "The Australian artist will be joined by Radiohead bassist Colin Greenwood for the shows next August, September and October Photo by Sacha Lecca Nick Cave is heading out on a special tour of Europe next year, with the Australian artist set to play his music on a grand piano with accompaniment from…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/news/nick-cave-reveals-european-tour-dates-for-2027/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Tour Tips From Armand Hammer",
-   "take": "The rap duo share their strategies for surviving life on the road. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/features/tour-tips-from-armand-hammer"
+   "free": false,
+   "signal": 2,
+   "source": "afaqs!",
+   "take": "Indian investing platform Angel One launched The Sound of Investing, an audio-led brand film mixed in Dolby spatial audio and meant for earphones. It strings together sounds of life moments, such as a newborn's first cry and a school bell. The article names no composer or agency.",
+   "title": "Angel One builds a sonic identity on life sounds",
+   "url": "https://www.afaqs.com/news/mktg/angel-one-launches-the-sound-of-investing-to-build-sonic-identity-12866449"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Acustica Audio releases VISTA, a FREE plugin and hardware analyzer",
-   "take": "I’ve usually avoided Acustica Audio’s effects because they’ve always been too CPU-demanding for my use, even though they sound very good. The company’s new release, VISTA, is a different kind of tool, though.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/",
-   "free": true
+   "date": "2026-12-03",
+   "free": true,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "New Goat Audio released Fat Pig (saturation with tape, tube, transformer, triode and pentode modes), Holy Cow (room and hall reverb with ducking and freeze) and Pretty Parrot (three-band EQ with drive). All are free for personal and commercial use, as VST3 and AU for macOS and Windows.",
+   "title": "New Goat Audio gives away three effects",
+   "url": "https://www.synthtopia.com/content/2026/12/03/new-goat-audio-offers-three-free-effects-plugins-for-mac-windows/"
   },
   {
-   "cat": "field",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Understanding Practical Decorrelation Workflows For The Immersive Mixer",
-   "take": "How far can copies of a sound drift apart before your ears stop fusing them into one? Drawing on decades of stereo and immersive work, Nicolas Lefevre looks at decorrelation: how it builds width and envelopment, where it breaks down on headphones and in binaural renders, and the practical workflows…",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/understanding-practical-decorrelation-workflows-for-the-immersive-mixer"
+   "cat": "tools",
+   "date": "2026-12-03",
+   "free": true,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "MARS, a free app by Marco Augusto Comba, routes audio from a Mac DAW over USB to a phone's built-in speaker in real time, as a quick small-speaker check. The Mac companion adds a virtual output. It works offline, needs no account and runs on iOS 16 and Android 7 or later.",
+   "title": "MARS sends your mix to a phone speaker",
+   "url": "https://www.synthtopia.com/content/2026/12/03/mars-lets-you-check-your-mix-on-a-phone-speaker-in-real-time/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-03",
+   "free": false,
+   "signal": 2,
+   "source": "Synth Anatomy",
+   "take": "Behringer says Enigma, its Eurorack replica of the Buchla Music Easel 208 circuits, is now in production. The 2022 concept listed 14 optocouplers, a complex oscillator, a dual low-pass gate and total recall via an OLED display. Final price, features and launch date have not been announced.",
+   "title": "Behringer's Easel-style Enigma enters production",
+   "url": "https://synthanatomy.com/2026/12/behringer-enigma-a-399-buchla-easel-208-synthesizer-clone-replica-for-eurorack.html"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-02",
+   "free": false,
+   "signal": 2,
+   "source": "Matchess newsletter",
+   "take": "Whitney Johnson (Matchess), Lia Kohl and Macie Stewart present Ecology for Strings, an eight-channel sound installation, at Experimental Sound Studio on 12 December as part of Sonic Pavilion Redux. The trio then plays Zebulon in Los Angeles on 17 December and The Lab in San Francisco on 18 December.",
+   "title": "Ecology for Strings, an eight-channel installation in Chicago",
+   "url": "https://matchess.substack.com/p/december-2026"
   },
   {
    "cat": "music",
+   "date": "2026-12-02",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "The Usual Suspects release a free collection of Roland & BOSS effects emulators",
-   "take": "The Usual Suspects has released its first effects emulators for macOS, Linux, and Windows, including five vintage Roland hardware units and one from Boss. Since mid-September, it has been officially known that The Usual Suspects [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/the-usual-suspects-release-a-free-collection-of-roland-boss-effects-emulators.html",
-   "free": true
+   "source": "Synthtopia",
+   "take": "Freefall Studio's Roostbox is free for iPhone and iPad, with no purchases or account, and runs standalone or as an AUv3 instrument. One kit is steered by flying a ship through grooves with 303-style bass; the other is four-track techno with a Turing-machine bass line and Euclidean generators.",
+   "title": "Roostbox, a free arcade-style groovebox for iOS",
+   "url": "https://www.synthtopia.com/content/2026/12/02/roostbox-is-a-free-ios-groovebox-that-plays-like-a-retro-arcade-game/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-04",
+   "free": true,
+   "signal": 1,
+   "source": "CDM Create Digital Music",
+   "take": "CDM rounds up community-made extensions for Bandcamp: Tempo Adjust adds a pitch fader and BPM detection and now has a free Safari app for iPhone and iPad; Bandcamp Dig adds playlists and release tracking; Bandcamp Play, open source on GitHub, adds speed and pitch control and looping.",
+   "title": "Browser extensions for digging on Bandcamp",
+   "url": "https://cdm.link/bandcamp-extensions/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-04",
+   "free": false,
+   "signal": 1,
+   "source": "EurekAlert! / Caltech",
+   "take": "A Caltech team led by Claire Rabut and George Daghlian, with Mikhail Shapiro, used gas vesicles, air-filled protein structures made by bacteria, as an acoustic contrast agent that gathers in glioblastoma. In mice the ultrasound signal could be imaged through human skull and a skull prosthesis. The work is in Nature Biomedical Engineering and still preclinical.",
+   "title": "Ultrasound and gas vesicles light up brain tumours",
+   "url": "https://www.eurekalert.org/news-releases/1154617"
+  },
+  {
+   "cat": "access",
+   "date": "2026-12-02",
+   "free": false,
+   "signal": 1,
+   "source": "EurekAlert! / Zhejiang University School of Medicine",
+   "take": "A review in the Journal of Otology looks at two mitochondrial DNA mutations, m.1555A>G and m.1494C>T, that raise the risk of hearing loss, especially after aminoglycoside antibiotics. The authors propose a mitochondrial translational reserve to explain why relatives with the same mutation hear differently. Genetic testing can already steer doctors to other antibiotics.",
+   "title": "Why the same gene mutation affects hearing differently",
+   "url": "https://www.eurekalert.org/news-releases/1154151"
+  },
+  {
+   "cat": "visual",
+   "date": "2026-12-01",
+   "free": true,
+   "signal": 1,
+   "source": "CreativeApplications.Network",
+   "take": "CreativeApplications.Network, the long-running creative-coding site, launched its seventh version, with window and classic reading modes, a node-based editor called Constructor, a keyboard terminal and twelve topics grouped by embeddings. Sound is a small part of its coverage, but the archive remains a key reference for audiovisual work.",
+   "title": "CreativeApplications.Network rebuilds as V7",
+   "url": "https://www.creativeapplications.net/news/v7-development-log-11-2026/"
   }
- ]
+ ],
+ "key": "2026-12-05",
+ "label": "Sat 5 Dec 2026",
+ "lead": "Two new albums show how constraints shape electronic music: Lorenzo Senni broke his own drumless trance rules to add vocals, and Samir Ghobril made a record on an Ableton Move during chemotherapy. Researchers in Korea reported a physics-guided model that predicts sound fields about a thousand times faster than finite-element simulation. Free tools this week include three plugins from New Goat Audio, a phone-speaker mix checker and an arcade-style iOS groovebox. Tonebenders went live in Toronto with David Acord on locking effects to the score of Behemoth!.",
+ "listen": {
+  "artist": "Steve Reich",
+  "url": "https://en.wikipedia.org/wiki/It%27s_Gonna_Rain",
+  "why": "Reich's first major work, a tape piece of about 18 minutes built from a 1964 recording of the Pentecostal preacher Brother Walter in San Francisco's Union Square, with a pigeon taking flight in the background. Two Wollensak tape recorders played the same loop of the phrase \"It's gonna rain\"; small differences in the machines, the spliced loops and playback speed made them drift out of sync, and Reich used that drift as phase shifting. The second half phases shorter cut-up phrases with added tape delay.",
+  "work": "It's Gonna Rain",
+  "year": "1965"
+ },
+ "photo": {
+  "alt": "A portable reel-to-reel tape recorder made by Wollensak, the American brand of machine Steve Reich used for his early tape-loop phase pieces.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Wollensak_portable_reel-to-reel_tape_recorder.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Wollensak_portable_reel-to-reel_tape_recorder.jpg",
+  "title": "Wollensak portable reel-to-reel tape recorder"
+ },
+ "poem": {
+  "author": "Walt Whitman",
+  "lang": "English",
+  "note": "An early version appeared as number 20 of the section Chants Democratic in the 1860 edition of Leaves of Grass; the text here is the version from the 1867 edition, later placed under Inscriptions. The poem is in the public domain.",
+  "source": {
+   "label": "Poets.org (Academy of American Poets), public-domain text",
+   "url": "https://poets.org/poem/i-hear-america-singing/print"
+  },
+  "text": "I hear America singing, the varied carols I hear,\nThose of mechanics, each one singing his as it should be blithe and strong,\nThe carpenter singing his as he measures his plank or beam,\nThe mason singing his as he makes ready for work, or leaves off work,\nThe boatman singing what belongs to him in his boat, the deckhand singing on the steamboat deck,\nThe shoemaker singing as he sits on his bench, the hatter singing as he stands,\nThe wood-cutter’s song, the ploughboy’s on his way in the morning, or at noon intermission or at sundown,\nThe delicious singing of the mother, or of the young wife at work, or of the girl sewing or washing,\nEach singing what belongs to him or her and to none else,\nThe day what belongs to the day—at night the party of young fellows, robust, friendly,\nSinging with open mouths their strong melodious songs.",
+  "title": "I Hear America Singing",
+  "work": "Leaves of Grass",
+  "year": "1860"
+ },
+ "radar": [
+  {
+   "date": "2026-12-12",
+   "note": "Eight-channel installation by Whitney Johnson, Lia Kohl and Macie Stewart in Sonic Pavilion Redux.",
+   "title": "Ecology for Strings, Experimental Sound Studio, Chicago",
+   "url": "https://matchess.substack.com/p/december-2026"
+  },
+  {
+   "date": "2027-01-07",
+   "note": "Last day of Suzuki's funfair-ride dioramas for public acoustic works at Osh Gallery, Pentagram, Essex Road.",
+   "title": "Yuri Suzuki: Onomatopia closes, London",
+   "url": "https://www.designboom.com/art/yuri-suzuki-amusement-park-rides-acoustic-sculptures-onomatopia/"
+  }
+ ],
+ "range": "30 Nov – 5 Dec 2026",
+ "seed": {
+  "by": "Steve Reich",
+  "kind": "quote",
+  "note": "Steve Reich wrote the short essay Music as a Gradual Process in 1968. He opens it by saying he does not mean the process of composition, but pieces of music that are, literally, processes. In such pieces the process sets both the sound-to-sound detail and the overall form at the same time.\n\nThe essay followed his early tape works. In It's Gonna Rain (1965) and Come Out (1966) he played the same loop on two tape machines and let them drift slowly out of phase, so the process itself became the piece you hear.",
+  "source": {
+   "label": "Steve Reich, \"Music as a Gradual Process\" (1968), course reading at CCRMA, Stanford",
+   "url": "https://ccrma.stanford.edu/courses/220b/readings/Reich_Gradual-Process.pdf"
+  },
+  "text": "I am interested in perceptible processes. I want to be able to hear the process happening throughout the sounding music.",
+  "work": "Music as a Gradual Process",
+  "year": "1968"
+ }
 }

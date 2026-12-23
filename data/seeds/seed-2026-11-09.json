@@ -1,289 +1,283 @@
 {
- "key": "2026-11-09",
- "label": "Mon 9 Nov 2026",
- "range": "6 November – 9 November 2026",
- "generated": "2026-11-09T14:59:34+01:00",
- "auto": true,
- "seed": {
-  "kind": "concept",
-  "text": "Soundwalk",
-  "note": "A soundwalk is a walk with a focus on listening to the environment. The term was first used by members of the World Soundscape Project under the leadership of composer R. Murray Schafer in Vancouver in the 1970s. Hildegard Westerkamp, from the same group of artists and founder of the World Forum of Acoustic Ecology, defines soundwalking as \"... any excursion whose main purpose is listening to the environment.",
-  "quoted": true,
-  "source": {
-   "label": "Wikipedia: Soundwalk",
-   "url": "https://en.wikipedia.org/wiki/Soundwalk"
-  }
- },
- "photo": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Bwenieve_Studio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "page": "https://commons.wikimedia.org/wiki/File:Bwenieve_Studio.jpg",
-  "title": "Bwenieve Studio",
-  "alt": "Bwenieve Studio control room",
-  "credit": "Terryanna",
-  "licence": "CC BY-SA 4.0",
-  "category": "Recording studios"
- },
- "listen": {
-  "artist": "Karlheinz Stockhausen",
-  "work": "Kontakte",
-  "why": "Kontakte is an electronic music work by Karlheinz Stockhausen, realized in 1958–60 at the Westdeutscher Rundfunk (WDR) electronic-music studio in Cologne with the assistance of Gottfried Michael Koenig. The score is Nr. 12 in the composer's catalogue of works, and is dedicated to Otto Tomek.",
-  "url": "https://en.wikipedia.org/wiki/Kontakte",
-  "quoted": true
- },
  "crossover": {
-  "field": "Linguistics",
-  "title": "Whistled languages",
-  "body": "Whistled speech is a form of speech surrogacy in which whistling is used to mimic speech. Speakers of more than 80 languages have been found to practice various degrees of whistled speech, most of them in rugged topography or dense forests, where movement to carry messages is challenging, and whistling expands the distance of communication. The practice is generally threatened by increased modernization and faster roads, but successful conservation efforts are recorded.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Whistled_language",
-  "quoted": true
+  "body": "Archaeoacoustics studies how ancient sites and objects sounded and how people may have used that sound. At Chavín de Huántar, a ceremonial centre in the Peruvian Andes, Miriam Kolar and colleagues at Stanford measured the spatial and perceptual acoustics of the site's galleries and found spaces that hold the same resonance as the pututus, conch-shell trumpets excavated there. Other work in the field includes Aaron Watson's studies of Stonehenge and megalithic sites (1999), David Lubman's analysis of the chirped echo at Chichén Itzá (1998), and a 2020 acoustic scale model of Stonehenge by Trevor Cox and Bruno Fazenda.",
+  "field": "Archaeology",
+  "source": "Wikipedia: Archaeoacoustics",
+  "title": "Archaeoacoustics at Chavín de Huántar",
+  "url": "https://en.wikipedia.org/wiki/Archaeoacoustics"
  },
- "headline": "New across the crafts",
- "lead": "24 new stories from 10 sources over the last 72 hours, including Production Expert, Synthtopia, Synth Anatomy, Bedroom Producers Blog, Gearnews and 5 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-09T07:40:00+01:00",
+ "headline": "Instruments open up to their players",
  "items": [
   {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "StemStation Prints Pro Tools Stems Unattended And Restarts Pro Tools If It Crashes",
-   "take": "Nashville mix engineer Dafydd Thomas launched StemStation today, a macOS app that prints stems and stereo mixes from a batch of Pro Tools sessions without anyone at the desk.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/stemstation-prints-pro-tools-stems-unattended-and-restarts-pro-tools-if-it-crashes"
-  },
-  {
-   "cat": "field",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "x.y.r., “Saga”",
-   "take": "Using vintage Soviet synthesizers, field recordings, and hypnotic percussion, x.y.r. builds an ambient universe that feels both ancient and futuristic. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/x-y-r-saga-review"
-  },
-  {
    "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Pulsar Modular releases Q BIT, a FREE bitcrusher with rhythmic Time Hold",
-   "take": "Pulsar Modular has released Q BIT, a free bitcrusher that combines digital distortion inspired by vintage hardware with a Time Hold effect for some pretty interesting rhythmic results.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/09/pulsar-modular-qbit/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Feedback Modules The Matrix: a no-nonsense matrix mixer for Eurorack",
-   "take": "Feedback Modules The Matrix is a super hands-on, straightforward 4×4 matrix mixer for Eurorack, developed in collaboration with CMS-LAB. In the Eurorack world, certain topics are always in vogue. One moment it’s granular modules, the [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/feedback-modules-the-matrix-a-no-nonsense-matrix-mixer-for-eurorack.html"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Morpheral Machines Introduces The Swarm, A New Approach To Wavetable Synthesis",
-   "take": "Morpheral Machines introduces The Swarm, a wavetable synthesizer that uses up to 24 independently moving oscillators per voice.",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/08/morpheral-machines-introduces-the-swarm-a-new-approach-to-wavetable-synthesis/"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Web Satellite Tracker Plays the Music of the Spheres",
-   "take": "There are a dizzying number of satellites in orbit around the Earth these days, and more are being added at an incredible rate. Those of us with an interest in …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/09/web-satellite-tracker-plays-the-music-of-the-spheres/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Sundragon Dragonette: Jimmy Page Signature Combo",
-   "take": "The Sundragon Dragonette is a 6-watt tube combo designed with Jimmy Page for a Led Zeppelin tone",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/sundragon-dragonette-jimmy-page-signature-combo/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Edu Request - IT FHGR",
-   "take": "Derivative Username FHGRTouch Full name IT FHGR Academic email jan.fiess@fhgr.ch Address Pulvermühlestrasse 57 City Chur State / Province GR Zip code 7000 Country Switzerland Phone number 0782428280 Educational Institution FHGR Phone Number of Educational Institution 0782428280 Name of…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-it-fhgr/75664"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "A Hymn of Selfishness: Sheherazaad Interviewed",
-   "take": "Khudgarzi is the debut album of Sheherazaad; the ghostly sound of female resistance in experimental pop and gothic folk. Words: Arusa Qureshi.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/interviews/sheherazaad-interview/"
+   "date": "2026-11-05",
+   "deep": "The company describes the products as finished and complete, with openness added on top rather than offered instead of features. CEO Jack O'Donnell put it as openness not requiring incompleteness. CDM's Peter Kirn expects custom code to run in a separate environment, similar to Ableton's Extensions, rather than as open hardware or open firmware. No SDK has been published yet.\n\nFor performers this would turn a standalone sampler into a programmable instrument: custom sequencing, processing or visuals running on the box itself, with no laptop on stage. It continues a trend of hardware makers opening firmware to their users. The details to watch at NAMM are what the sandbox can reach (audio engine, MIDI, display) and the licence terms for sharing code.",
+   "free": false,
+   "signal": 3,
+   "source": "CDM",
+   "take": "inMusic, which owns Akai, Moog, Numark, Alesis and Denon, says many of its 22 January launches will be open to programmers and modders. Versions of the MPC Sample and MPC Sample Keys will accept custom code. A public Creator Lab at NAMM 2027 will show pre-production prototypes with engineers on hand.",
+   "title": "inMusic opens the MPC and new gear to coders",
+   "url": "https://cdm.link/inmusic-opens-up-for-namm/"
   },
   {
    "cat": "nature",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "An ancient ocean full of giant predators reveals a surprising twist in evolution",
-   "take": "A remarkable fossil discovery in Colombia is challenging how scientists understand major evolutionary changes in Earth's history.",
-   "source": "ScienceDaily (animals)",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261106174535.htm"
+   "date": "2026-11-02",
+   "deep": "The authors, Logan James, Jon Sakata and Kendra Oudyk, found little evidence that vocal learning explains the shared patterns: species that learn their songs did not clearly differ from those that do not. They suggest, without having tested it, that shared mechanics such as coordinating breath with the vocal muscles could be the cause.\n\nTwo points matter for sound work. The dataset was built from public archives, so recordists' uploads fed directly into the research. The three patterns are also concrete rules for vocal and creature design, and for editing birdsong so phrases end and move naturally.",
+   "free": false,
+   "signal": 3,
+   "source": "UBC News / The Conversation",
+   "take": "A study in Science compared songs from 367 bird species with song and speech in 52 human languages. In both, phrases end on longer syllables, neighbouring syllables stay close in pitch, and rhythms tend to be regular. The team annotated more than 70,000 birdsong syllables taken from public recording archives.",
+   "title": "Speech and birdsong follow the same phrase patterns",
+   "url": "https://news.ubc.ca/2026/11/human-speech-follows-the-same-patterns-as-birdsong-new-research/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-02",
+   "deep": "The diffusion is by Simone Conforti (IRCAM) and UMS'nJIP. The jury is Javier Hagen (president), Kotoka Suzuki, Reuben de Lautour and Jaime E. Oliver La Rosa. The organisers say the call has no entry fee and no ranking, and that selected composers receive royalties and paid accommodation. Last year 26 works were played and 14 more received a special mention.\n\nA listing by the British Electroacoustic Network summarises the format as fixed media, up to two works per composer, 2 to 16 channels and roughly ten minutes. Check the full rules on the festival site before submitting. The venue is a few hours from Bolzano, and the format suits multichannel pieces built from field recordings.",
+   "free": true,
+   "signal": 3,
+   "source": "Forum Wallis",
+   "take": "The twelfth Ars Electronica Forum Wallis call for acousmatic works (music for loudspeakers only) is open from 2 November to 31 December 2026. Selected pieces are performed at MEbU in Münster/Goms, Switzerland, during the festival on 3–6 June 2027. Results are due online by 1 March 2027.",
+   "title": "Forum Wallis 2027 calls for acousmatic works",
+   "url": "https://forumwallis.ch/programm-2027arselectronicaforumwallis.htm"
+  },
+  {
+   "cat": "access",
+   "date": "2026-11-04",
+   "deep": "One point is technical: standalone receivers pick up weaker signals than hearing aids, whose antennas are smaller, so a venue tested only with receivers can end up with poor coverage. The advice is to test with people who have hearing loss and to check every seat, including those booked for captioning. The guide also says the broadcast feed needs its own mix. A dialogue-only show may work from the front-of-house feed, but a show with music or effects may not; one guest described a musical whose broadcast lost much of the music.\n\nFor theatre and installation sound designers, the broadcast mix is becoming one more deliverable. RNID says it has already briefed a group of 60 to 80 UK venue access managers.",
+   "free": false,
+   "signal": 3,
+   "source": "Hearing Health & Technology Matters",
+   "take": "GN Hearing and RNID have published the Auracast Theatre Playbook, a guide to broadcasting a show's audio straight to hearing aids and earbuds. It covers signal coverage, the broadcast mix, staff awareness and telling audiences the service exists. It was discussed in a podcast recorded at EUHA 2026.",
+   "title": "An Auracast playbook for theatres",
+   "url": "https://hearinghealthmatters.org/thisweek/2026/auracast-gn-rnid-theater-playbook/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Emo Bands Left Behind By Streaming",
-   "take": "Spotlighting under-appreciated emo records from the mid-’90s through the 21st century. Read full story on the Bandcamp Daily .",
+   "date": "2026-11-08",
+   "free": true,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "Developer pingw33n has released OpenRB-338, a GPLv3 recreation of Propellerhead's 1997 ReBirth with two 303-style basslines, an 808 and a 909. The audio engine was rebuilt from ReBirth 2.01 and checked against more than 1,200 songs. It opens old song files and includes a command-line tool, orb, for rendering. MIDI, VST, AU and ReWire are not yet supported.",
+   "title": "OpenRB-338 brings ReBirth back as open source",
+   "url": "https://www.synthtopia.com/content/2026/11/08/free-open-source-openrb-338-brings-rebirth-back-for-modern-computers/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-11-04",
+   "free": false,
+   "signal": 2,
+   "source": "postPerspective",
+   "take": "For an ASICS film directed by Rob Leggatt, Luke Isom of Creative Outpost studied Planet Earth to see how its sound follows close-ups and slow motion, then applied the same grammar to office workers. Single keyboard clicks and passing chatter stand in for wildlife detail. Sigourney Weaver recorded the narration over SourceConnect, replacing an AI guide voice used in the offline edit.",
+   "title": "Nature-documentary grammar for an office satire",
+   "url": "https://postperspective.com/turning-humans-sedentary-habits-into-satirical-nature-doc-for-asics/"
+  },
+  {
+   "cat": "field",
+   "date": "2026-11-04",
+   "free": false,
+   "signal": 2,
    "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/left-behind-by-streaming/emo-bands-left-behind-by-streaming"
+   "take": "Bandcamp Daily's monthly column includes Rick Blything recording machinery in a disused acoustic lab beneath the BT Tower with electromagnetic-field microphones, and Petra Kapš using hydrophones, geophones and contact mics at Vesuvius and on Slovenian glaciers. Also listed: crys cole's WDR 3 commission on water and a 36-hour Antarctic blizzard by Philip Samartzis and Michael Vorfeld.",
+   "title": "October's field recordings on Bandcamp",
+   "url": "https://daily.bandcamp.com/best-field-recordings/the-best-field-recordings-on-bandcamp-october-2026"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-05",
+   "free": false,
+   "signal": 2,
+   "source": "University of Washington News",
+   "take": "A University of Washington-led study estimates 4,018 Antarctic blue whales, up from about 418 after whaling ended, yet still about 1.9% of the pre-whaling population. Numbers are growing about 4.5% a year. Recordings of the whales' song are used to estimate density, but researchers cannot yet infer total numbers from acoustics alone.",
+   "title": "Blue whales recover, but song can't yet count them",
+   "url": "https://www.washington.edu/news/2026/11/05/as-antarctic-blue-whales-advance-along-the-road-to-recovery-continued-oversight-is-key/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-07",
+   "free": false,
+   "signal": 2,
+   "source": "Synth Anatomy",
+   "take": "Unfiltered Audio's Sinusoidal Run Rhythm builds pulses from up to six sine partials with integer frequency ratios and adjustable phase, after a rhythm theory by composer Steffen Krebber. The interference patterns modulate amplitude, filter, panning and binaural offset. It costs EUR 39.95 for desktop.",
+   "title": "Rhythm from interfering sine waves",
+   "url": "https://synthanatomy.com/2026/11/unfiltered-audio-sinusoidal-run-rhythm-a-unique-pulsating-fx-fueled-by-wave-interference.html"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-04",
+   "free": false,
+   "signal": 2,
+   "source": "Synth Anatomy",
+   "take": "Synthux Academy's Audrey III makes sound from three voices of feedback string synthesis. You raise the feedback until it self-oscillates into a drone, and a stereo input lets external sound excite the resonators. It has eight pressure-sensitive touch plates and costs EUR 499.",
+   "title": "Audrey III: a synth with no oscillators",
+   "url": "https://synthanatomy.com/2026/11/synthux-academy-audrey-iii-the-evolution-of-the-feedback-driven-synthesizer.html"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-08",
+   "free": true,
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "Leigh Pierce's REV-246 is a free, open-source reverb inspired by the EMT 246, with one program based on the older EMT 250. A 16-bit mode adds noise and clipping; a float mode removes them. It runs as VST3 on macOS, Windows and Linux and as AU on macOS, with about 1 ms latency.",
+   "title": "REV-246: a free model of an early digital reverb",
+   "url": "https://bedroomproducersblog.com/2026/11/08/rev-246-reverb/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-03",
+   "free": false,
+   "signal": 2,
+   "source": "Catalan News",
+   "take": "Sónar 2027 goes back to separate day and night events on 17–19 June. Sónar by Day moves to the Barcelona seafront and takes the Sónar+D creative-technology strand back into its programme. Sónar by Night runs two nights at Fira Gran Via.",
+   "title": "Sónar+D returns to Sónar by Day",
+   "url": "https://www.catalannews.com/culture/item/sonar-announces-changes-to-festival-format-and-first-2027-headliners"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-08",
+   "free": true,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Ian Webster's SynthEdit plugins, Windows-only and 32-bit since the early 2000s, now have 64-bit macOS and Windows versions. They include additive, physical-modelling and CS-80-inspired synths. A new hybrid FM synth, KXTRA, takes as many operators as the CPU allows.",
+   "title": "Krakli's free synths reach macOS",
+   "url": "https://synthanatomy.com/2026/11/kraklis-free-plugins-are-now-available-for-macos-too-after-two-decades-arminator.html"
+  },
+  {
+   "cat": "games",
+   "date": "2026-11-03",
+   "free": false,
+   "signal": 1,
+   "source": "Mix",
+   "take": "Sound designer Bill Kole recorded bounces, rim hits and net swooshes outdoors with a 22-microphone array plus a pre-release Lectrosonics shotgun. His aim was to keep the reflections around each impact rather than isolate it. The piece is partly a product test, but the method carries over.",
+   "title": "Recording basketball for sports games",
+   "url": "https://www.mixonline.com/recording/music-production/field-testing-lectrosonics-new-mic"
   },
   {
    "cat": "film",
+   "date": "2026-11-05",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Steinberg Ends Full Support For Nuendo 13 And SpectraLayers 11 In January 2027",
-   "take": "Steinberg has today announced that it will end full technical support for Nuendo 13 and SpectraLayers 11 on 1 January 2027. From that date, help for both products will be limited to licensing questions and startup problems on compatible systems.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/steinberg-ends-full-support-for-nuendo-13-and-spectralayers-11-in-january-2027"
+   "source": "postPerspective",
+   "take": "In an interview with director Sian Heder, sound mixer and designer Onnalee Blank describes scenes with about 25 people on screen, where not every voice could be captured on set. Actors recorded extra off-camera talk in ADR sessions to fill the room, and Blank said the film needed an unusually large number of dialogue and ADR sessions.",
+   "title": "Group ADR for Being Heumann",
+   "url": "https://postperspective.com/coda-director-sian-heder-on-shoot-and-post-for-new-film-being-heumann/"
   },
   {
-   "cat": "synthesis",
+   "cat": "games",
+   "date": "2026-11-03",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Scrap Brain Audio releases 2G, a FREE lo-fi sampler with a retro phone interface",
-   "take": "Scrap Brain Audio’s 2G is a free lo-fi sampler inspired by early-2000s mobile phones, with text-to-sound generation. I’m absolutely in love with the interface. In fact, it’s one of the coolest and most fun plugin interfaces I’ve ever used.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/09/scrap-brain-audio-26/",
-   "free": true
+   "source": "Kotaku",
+   "take": "In a video from Embark Studios, audio director Bence Pajor argued that recording every variant of the game's callout lines would overwhelm actors. Embark said in March it would replace the AI voices with human ones. Kotaku disputes the video's framing.",
+   "title": "Arc Raiders team defends its AI voices",
+   "url": "https://kotaku.com/arc-raiders-ai-voice-acting-embark-studios-video-shani-celeste-2000752744"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Aqeel Aadam Grasswhistle: a free arpeggiator plugin (mac, win & iOS) built to inspire",
-   "take": "Aqeel Aadam Grasswhistle is a new, free, colorful arpeggiator plugin for macOS, Windows, and iOS (AUv3) built to inspire. Aqeel Aadam Sounds is one of my favorite plugin and iOS app developers. Their design language [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/aqeel-aadam-grasswhistle-a-free-arpeggiator-plugin-mac-win-ios-built-to-inspire.html",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
+   "cat": "radio",
    "date": "2026-11-08",
-   "title": "Free, Open-Source OpenRB-338 Brings ReBirth Back For Modern Computers",
-   "take": "OpenRB-338 is a free, open-source reimplementation of Propellerhead's ReBirth RB-338, bringing its combination of two TB-303 basslines and TR-808 and TR-909 drum machines to modern macOS, Windows, and Linux computers.… Read More Free, Open-Source OpenRB-338 Brings ReBirth Back For Modern Computers",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/08/free-open-source-openrb-338-brings-rebirth-back-for-modern-computers/",
-   "free": true
+   "free": true,
+   "signal": 1,
+   "source": "Horror Fuel",
+   "take": "Bang Zoom! Studios' audio anthology The Strange Thing About, made for headphones in the dark with original scores, adds James Cromwell, Keith David and Jackie Tohn to its cast. It is free on its site, YouTube, Spotify and Apple Podcasts.",
+   "title": "Headphone horror from a dubbing studio",
+   "url": "https://horrorfuel.com/2026/11/08/james-cromwell-keith-david-and-jackie-tohn-join-the-voice-cast-of-audio-horror-the-strange-thing-about/"
   },
   {
-   "cat": "synthesis",
+   "cat": "design",
+   "date": "2026-11-05",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Fender Brent Mason Telecaster: ’67 Back in Black!",
-   "take": "Fender Brent Mason Telecaster signature model a limited edition in black based on his original 1967 guitar",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/fender-brent-mason-telecaster-67-back-in-black/"
+   "source": "designboom",
+   "take": "Paris studio Waiting For Ideas' PP-2 has no exposed tonearm: an optical stylus reads the record, and a direct-drive motor corrects speed 1,000 times a second. The studio also showed a rendered concept for a glass listening room in Tokyo.",
+   "title": "A turntable that reads grooves with light",
+   "url": "https://www.designboom.com/technology/pp-2-turntable-reads-vinyls-without-tonearm-glass-listening-room-tokyo-waiting-for-ideas/"
   },
   {
-   "cat": "visual",
+   "cat": "calls",
+   "date": "2026-11-05",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Edu Request - Nathalie Ferrari",
-   "take": "Derivative Username zlow Full name Nathalie Ferrari Academic email info@webkantine.ch Address Zena Areal City Affoltern am Albis State / Province Zürich Zip code 8910 Country Schweiz Phone number +41 78 796 39 93 Educational Institution Creative Coding Phone Number of Educational Institution +41 78…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-nathalie-ferrari/75663"
+   "source": "Buongiorno Südtirol",
+   "take": "A regional call for contemporary dance by artists under 30 from Trentino-Alto Adige/Südtirol and Veneto, run by Centro Servizi Culturali S. Chiara, Pergine Festival and partners. The selected work premieres at Pergine Festival in July 2027. Deadline: 12:00 on 5 December 2026.",
+   "title": "Non Addomesticabili 2027 for artists under 30",
+   "url": "https://www.buongiornosuedtirol.it/de/2026/11/05/danza-contemporanea-torna-non-addomesticabili-un-bando-per-i-giovani-talenti-under-30/"
   },
   {
-   "cat": "tools",
+   "cat": "calls",
+   "date": "2026-11-05",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Determining Location by Listening for Airplanes",
-   "take": "Beyond what people deliberately disclose, there’s a surprising amount of information hidden in everyday messages, especially photos and videos. Even when people try to hide the location or time at …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/09/determining-location-by-listening-for-airplanes/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Manley ecliptic: First Manley EQ Plugin May Become Hardware",
-   "take": "Four months after buying back Brainworx and Plugin Alliance, Dirk Ulrich has published his third open letter to users, and it introduces the first product of the RCKFRC era.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/manley-ecliptic-first-manley-eq-plugin-may-become-hardware"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Tuned launches its V2 vocal plugin bundle for $9.99 with “F*CK AI SLOP” campaign",
-   "take": "Tuned Plugins has released Vocal Essentials Bundle V2, a collection of four updated vocal effects for macOS and Windows, with a 72-hour launch offer priced at $9.99.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/09/tuned-fck-ai-slop/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "FX Aid for VCV Rack: Happy Nerding’s 100+ algorithm all-in-one multi-FX for your virtual modular",
-   "take": "Happy Nerding has turned its FX Aid multi-FX module into a virtual version for VCV Rack with over 100+ algorithms. Effects in Eurorack are fantastic; they bring movement and depth to patches. My favorite FX [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/fx-aid-for-vcv-rack-happy-nerding-s-100-algorithm-all-in-one-multi-fx.html"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "Stylophone On-The-Fly Performance Sequencer Features 24 Memories, Loop Recording",
-   "take": "Stylophone's On-The-Fly is a hardware performance sequencer that lets musicians change pitch, rhythm, playback direction, and step behavior while sequences are running.… Read More Stylophone On-The-Fly Performance Sequencer Features 24 Memories, Loop Recording",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/06/stylophone-on-the-fly-performance-sequencer-features-24-memories-loop-recording/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "SONY MDR-3R: Retro WALKMAN Headphones?",
-   "take": "The SONY MDR-3R is a modern reissue of the classic WALKMAN headphones from 1979, and there's a special Stranger Things limited edition.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/sony-mdr-3r-tech/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Edu Request - 주빈 김",
-   "take": "Derivative Username jubinkim Full name 주빈 김 Academic email jubinkimfrapr6@gmail.com Address 면목동 300-13 403호 City 중랑구 State / Province 서울시 Zip code 02197 Country 대한민국 Phone number 010-4400-5814 Educational Institution 경희대학교 Phone Number of Educational Institution 02-961-0552 Name of Professor/Course…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-%EC%A3%BC%EB%B9%88-%EA%B9%80/75662"
+   "source": "On the Move",
+   "take": "The festival seeks experimental theatre and performance projects of up to 60 minutes for its 9–13 June 2027 edition. It offers a fee and a production budget that covers travel and accommodation. Deadline: 21 November 2026.",
+   "title": "Festival Opera Prima 2027, Rovigo",
+   "url": "https://on-the-move.org/news/festival-opera-prima-2027-experimental-theatre-and-performing-arts-projects-italy"
   }
- ]
+ ],
+ "key": "2026-11-09",
+ "label": "Mon 9 Nov 2026",
+ "lead": "inMusic says many of its 22 January launches, including MPC Sample models, will accept custom code, with a Creator Lab at NAMM 2027. A study in Science finds that human speech and birdsong share the same phrase patterns: longer final syllables, small pitch steps and regular rhythm. GN Hearing and RNID published an Auracast playbook for theatres, and Forum Wallis opened its free call for acousmatic works. It was a quiet week for film and game sound craft.",
+ "listen": {
+  "artist": "Maryanne Amacher",
+  "url": "https://en.wikipedia.org/wiki/Maryanne_Amacher",
+  "why": "Amacher's first album on Tzadik. Its subtitle refers to sounds generated inside the listener's own ear: when certain pure tones are played together at a high enough level, the ear produces further tones of its own that seem to sit in or around the head. Amacher called them 'ear tones' and from 1992 used the term otoacoustic emissions, after reading the work of David T. Kemp and Thomas Gold; she was the first to explore them systematically in electroacoustic music.",
+  "work": "Sound Characters (Making the Third Ear)"
+ },
+ "photo": {
+  "alt": "Interior of the Gol Gumbaz mausoleum in Bijapur: the tombs of Muhammad Adil Shah and his family under the vast unsupported dome, whose base carries the whispering gallery.",
+  "credit": "Mukul Banerjee",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Adil_Shah's_Tomb,_Inside_Gol_Gumbaz,_Bijapur,_Karnataka.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Adil_Shah's_Tomb,_Inside_Gol_Gumbaz,_Bijapur,_Karnataka.jpg",
+  "title": "Inside the Gol Gumbaz, Bijapur (Vijayapura), Karnataka, 2010"
+ },
+ "poem": {
+  "author": "Matsuo Bashō",
+  "lang": "Japanese",
+  "note": "Bashō (1644–1694) composed this hokku in spring 1686, and it appeared that year in Haru no Hi, a collection of the Bashō school. Romanised, it reads 'furu ike ya kawazu tobikomu mizu no oto'; it names the splash of water, not the frog's croak. Public domain.",
+  "source": {
+   "label": "Wikipedia: Haiku (Examples)",
+   "url": "https://en.wikipedia.org/wiki/Haiku"
+  },
+  "text": "古池や蛙飛び込む水の音",
+  "title": "Furu ike ya (The old pond)",
+  "work": "Haru no Hi (Spring Days), ed. Yamamoto Kakei",
+  "year": "1686"
+ },
+ "radar": [
+  {
+   "date": "2026-11-12",
+   "note": "Marina Herlop, Litošt and the AV set 'dreamachine' at Kino Šiška; the festival runs to 14 November.",
+   "title": "SONICA, Ljubljana",
+   "url": "https://www.thenewnoise.it/a-novembre-sonica-porta-a-lubiana-marina-herlop-fujita-e-altri-ancora/"
+  },
+  {
+   "date": "2026-11-20",
+   "note": "Four days at MoN Takanawa with Max Cooper, Robert Lippok and others, 20–23 November.",
+   "title": "MUTEK.JP, Tokyo",
+   "url": "https://www.timeout.com/tokyo/news/sprawling-digital-art-music-and-tech-festival-mutek-is-returning-to-tokyo-in-november-091626"
+  },
+  {
+   "date": "2026-11-24",
+   "note": "Historical and modern instruments shown with sculpture, to 7 March 2027.",
+   "title": "Klangkörper, Bode-Museum Berlin",
+   "url": "https://www.smb.museum/presse/pressemitteilungen/detail/museumsinsel-berlin-bode-museum-klangkoerper-24112026-732027/"
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Fixed-media works for the June 2027 concerts in Münster/Goms.",
+   "title": "Forum Wallis acousmatic call closes",
+   "url": "https://forumwallis.ch/programm-2027arselectronicaforumwallis.htm"
+  }
+ ],
+ "range": "2–9 Nov 2026",
+ "seed": {
+  "kind": "concept",
+  "note": "A whispering gallery is a circular, elliptical or hemispherical enclosure, often beneath a dome or vault, where a whisper made close to the wall can be heard clearly far across the space. The sound travels as 'whispering-gallery waves' that cling to the curved wall. In an ellipse, a sound made at one focus is carried to the other. Two concave dishes facing each other can produce the same effect.\n\nLord Rayleigh explained the effect at the gallery of St Paul's Cathedral, London, in The Theory of Sound (1878), and returned to it in a 1910 paper, 'The problem of the whispering gallery'. Other examples include the Gol Gumbaz in Bijapur, the Echo Wall of the Temple of Heaven in Beijing, the Ear of Dionysius in Syracuse and a landing near the Oyster Bar in New York's Grand Central Terminal. Physicists later borrowed the term for light and matter waves (whispering-gallery modes).",
+  "source": {
+   "label": "Wikipedia: Whispering gallery",
+   "url": "https://en.wikipedia.org/wiki/Whispering_gallery"
+  },
+  "text": "Whispering gallery"
+ }
 }

@@ -1,150 +1,263 @@
 {
- "key": "2026-12-20",
- "label": "Sun 20 Dec 2026",
- "range": "18 December – 20 December 2026",
- "generated": "2026-12-20T11:54:48+01:00",
- "auto": true,
- "seed": {
-  "kind": "photo",
-  "text": "Edo gong",
-  "note": "Gong, Edo peoples, Benin Kingdom, Nigeria, Mid 16th-late 19th century, Copper alloy, iron This bird was originally cast atop a cylindrical handle forming a gong. Benin Kingdom chiefs strike the beak of bird gongs as a reminder that a divine oba succeeds where others fail.",
-  "photo": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Edo_gong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Edo_gong.jpg",
-   "title": "Edo gong",
-   "alt": "Gong, Edo peoples, Benin Kingdom, Nigeria, Mid 16th-late 19th century, Copper alloy, iron This bird was originally cast atop a cylindrical handle forming a gong. Benin Kingdom chiefs strike the beak of bird gongs as a reminder that a divine oba succeeds where others fail.",
-   "credit": "cliff1066",
-   "licence": "CC BY 2.0",
-   "category": "Gongs"
-  },
-  "quoted": true,
-  "source": {
-   "label": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/File:Edo_gong.jpg"
-  }
- },
- "photo": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Edo_gong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "page": "https://commons.wikimedia.org/wiki/File:Edo_gong.jpg",
-  "title": "Edo gong",
-  "alt": "Gong, Edo peoples, Benin Kingdom, Nigeria, Mid 16th-late 19th century, Copper alloy, iron This bird was originally cast atop a cylindrical handle forming a gong. Benin Kingdom chiefs strike the beak of bird gongs as a reminder that a divine oba succeeds where others fail.",
-  "credit": "cliff1066",
-  "licence": "CC BY 2.0",
-  "category": "Gongs"
- },
- "listen": {
-  "artist": "Harry Partch",
-  "work": "Delusion of the Fury",
-  "why": "Delusion of the Fury is a stage play by the American composer Harry Partch that is based on a Japanese Noh drama.",
-  "url": "https://en.wikipedia.org/wiki/Delusion_of_the_Fury",
-  "quoted": true
- },
  "crossover": {
-  "field": "Ritual",
-  "title": "The adhan",
-  "body": "The adhan is the Islamic call to prayer, usually recited by a muezzin, traditionally from the minaret of a mosque, shortly before each of the five obligatory daily prayers.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Adhan",
-  "quoted": true
+  "body": "Storms that produce tornadoes can emit infrasound more than an hour before a tornado forms. At Oklahoma State University, Brian Elbing's group placed three infrasound microphones in a triangle about 200 feet apart to record the range from 0.5 to 20 Hz. Each sits in a sealed container with four openings, fitted with soaker hoses stretched in opposite directions. Wind noise is incoherent, so averaging it over a large area cancels much of it, while the tornado signal stays coherent over long distances. The aim is earlier warnings and fewer false alarms.",
+  "field": "Meteorology",
+  "source": "EurekAlert / Acoustical Society of America, 2018",
+  "title": "Listening for tornadoes below 20 Hz",
+  "url": "https://www.eurekalert.org/news-releases/895669"
  },
- "headline": "New across the crafts",
- "lead": "9 new stories from 3 sources over the last 48 hours, including Synthtopia, Bedroom Producers Blog, Gearnews. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-12-20T06:43:48+01:00",
+ "headline": "Moving sources, moving air",
  "items": [
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "MICROWAVE//SAMPLER Brings Beatmaking And Scratching To iPhone And iPad",
-   "take": "MICROWAVE//SAMPLER is an iPhone and iPad beatmaking app combining sample chopping, stem separation, performance effects and touch-controlled scratching, with recorded gestures integrated into its arrangement timeline.… Read More MICROWAVE//SAMPLER Brings Beatmaking And Scratching To iPhone And iPad",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/19/microwave-sampler-brings-beatmaking-and-scratching-to-iphone-and-ipad/"
+   "cat": "film",
+   "date": "2026-12-14",
+   "deep": "Storm chaser Reed Timmer reported a pressure drop of 50 millibars in 60 seconds, with 23 of them in the last 0.75 seconds. Re-recording mixer Steve Bucino used three instances of The Cargo Cult's Slapper for rotation: one for each side of the room and one rising into the height channels. He kept this mostly for moments inside the vortex. Subquake added harmonics to the low end, and Soundtoys Tremolator gave the wind fast treble roll-offs and swells.\n\nThe source audio came from cinema cameras, VHS, livestreams and news broadcasts, with up to 12 devices running at once and no traditional production mixer. Director Ken Cole recorded in 32-bit float, which let dialogue and music mixer Keith Rogers recover clipped tracks. The gap between lightning and thunder was shortened as the chasers got closer. The work shows measured quantities such as pressure, distance and rotation standing in for a recording that does not exist.",
+   "signal": 3,
+   "source": "postPerspective",
+   "take": "The sound team of the documentary Never Stop Chasing explains how it built storms that the original microphones could not capture. Professional chasers told them a tornado does not sound like a freight train. Supervising sound editor Brent Findley worked from chasers' accounts and from reported pressure readings. The film was mixed in Dolby Atmos at StudioPost on the Universal lot.",
+   "title": "Building a tornado from pressure data",
+   "url": "https://postperspective.com/inside-the-storm-creating-soundscape-for-never-stop-chasing/"
   },
   {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "The 8 best FREE reverb plugins of 2026",
-   "take": "2026 was an unusually busy year for plugins overall, but I think we’re especially spoiled when it comes to free reverb plugins.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/19/free-reverbs-2026/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-20",
-   "title": "STIMMVERK, VORLAN, loadNgo: Free Plugins of the Week",
-   "take": "STIMMVERK brings Kraftwerk's robot voices to your DAW, VORLAN is a multi-engine synth, and loadNgo lets you mix and match IRs: Free Plugins of the Week!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/stimmverk-free-plugins/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "Chroma Audio Announces Free Chroma Pocket Groovebox And Plugin Collection",
-   "take": "Chroma Audio has announced Chroma Pocket, a free eight-track browser and mobile groovebox, alongside a Windows collection of plugins and additional free audio effects for music production.… Read More Chroma Audio Announces Free Chroma Pocket Groovebox And Plugin Collection",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/19/chroma-audio-announces-free-chroma-pocket-groovebox-and-plugin-collection/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "Mad Filter 2 adds a step sequencer and goes FREE for Christmas",
-   "take": "The new step sequencer in Mad Filter 2 lets you turn a sustained chord into a rhythmic pattern with different types of filter modulation. Rast Sound is giving away the full version of the filter plugin (regularly €79) for three weeks as a Christmas gift.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "What is the Future of Guitar?",
-   "take": "This week I discuss some of my thoughts on the future of the guitar. Could it become even better?",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/what-is-the-future-of-guitar/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "Steinberg Cubasis 3.9 Adds Stem Separation, Tape Saturation And A New Arpeggiator",
-   "take": "Steinberg Cubasis 3.9 adds up-to-six-part stem separation, AUv3 MIDI Learn, a tape saturation effect and a new Arpeggiator, alongside MediaBay improvements and support for iOS 27 and iPhone Duo.… Read More Steinberg Cubasis 3.9 Adds Stem Separation, Tape Saturation And A New Arpeggiator",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/19/steinberg-cubasis-3-9-adds-stem-separation-tape-saturation-and-a-new-arpeggiator/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
+   "cat": "space",
    "date": "2026-12-18",
-   "title": "Noiz Audio’s FREE Micrograph plugin stretches audio up to 32x in real time",
-   "take": "I use time stretching a lot for sound design. I tried Noiz Audio’s new free plugin, Micrograph, and it’s very handy for getting time-stretching effects instantly in your DAW. Unfortunately, it’s currently Windows-only.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/18/noiz-audio-micrograph/",
-   "free": true
+   "deep": "A Leslie cabinet uses motors to turn a horn and a baffle, so the source really moves and the pitch, level and direction change together. Many electronic imitations alter the phase of a signal sent to one speaker. The Nottingham design instead works on the sound waves in the room, as they travel toward and around the listener. The researchers say this gives a more natural result with greater depth.\n\nThe release gives no speaker count, measurements, price or product plans, so the claim of better sound rests on the team's own account for now. The principle is close to circular panning over a loudspeaker ring, which is familiar from multichannel electroacoustic music. Here it is applied at the scale of an instrument cabinet. The reference is \"The Solid-State 'Rotary' Speaker\", JAES 74(9), page 681.",
+   "signal": 3,
+   "source": "ScienceDaily",
+   "take": "Engineers at the University of Nottingham have built a solid-state version of the Leslie speaker. Several fixed loudspeakers stand in a circle, and the signal is shifted electronically around them to imitate a moving source. Master's student Nicholas Wolstenholme developed the prototype with Fernando Pérez-Cota. The paper is in the Journal of the Audio Engineering Society.",
+   "title": "A rotary speaker with no moving parts",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-17",
+   "deep": "Creative Time commissioned the project and presents it with The Clemente. Gongs hang from armatures on the ground floor, and visitors stand on a specially built vibrational floor during the sessions. The floor strengthens the physical sensation of the gongs' sound waves. The article does not explain its construction. A renewed version of Mariposa Relámpago, a decommissioned bus Maravilla has used as a venue for sound baths, is split into sections and arranged as a glowing altar.\n\nWoven hammocks hang from the ceiling beams, and shells, plastic toys and silverware are set into the structures. The same objects therefore act as sculpture, instrument and venue. For spatial sound work, the point of interest is the floor: it makes the building surface part of the playback system, so listening happens through the feet as well as the ears.",
+   "signal": 3,
+   "source": "Colossal",
+   "take": "Guadalupe Maravilla's Consejos de las Estrellas fills Synod Hall, beside the Cathedral of St. John the Divine in New York. It brings together nearly 100 new sculptures and textile works, including hanging gongs and a dismantled school bus. The artist hosts weekly sound baths on a floor engineered to carry the vibrations. It runs until 7 February.",
+   "title": "Gong sound baths on a vibrating floor",
+   "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-12-18",
+   "signal": 2,
+   "source": "A Sound Effect",
+   "take": "A Sound Effect's round-up of 29 new libraries includes several built on one subject. Krampfstadt Studio offers 26 hydrophone recordings from Serbia and Croatia, including the Danube, the Adriatic and a frozen lake. NomadTunz recorded drawknife, axe, hammer and saw on a single ash trunk in Andorra. Strange World Sound drew about 400 sounds from DVD and Blu-ray cases.",
+   "title": "A frozen lake, an ash trunk and 400 film cases",
+   "url": "https://www.asoundeffect.com/29-new-sound-effects-libraries-electric-zaps-dry-thunder/"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-17",
+   "free": true,
+   "signal": 2,
+   "source": "Tonebenders",
+   "take": "Tonebenders 390 was recorded before an audience at SoundDay LA. Director Brian Duffield joins supervising sound editors Will Files and Chris Terhune, sound designer James Miller, mixer Paul Massey and production mixer Peter Devlin. The main character is trapped inside a whale. The show notes say design and mix tell much of what is not shown.",
+   "title": "The Whalefall team on stage in Los Angeles",
+   "url": "https://tonebenderspodcast.com/390-whalefall-live-from-soundday-la/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-15",
+   "free": true,
+   "signal": 2,
+   "source": "Bandcamp Daily",
+   "take": "Bandcamp Daily's ambient list for 2026 includes Maxime Denuc's Club Imperiale. He connected the pipe organ of a German church to MIDI with Max/MSP and played parts no organist could, working between services. Also listed is Colleen's Libres antes del final, built on Moog arpeggios and then re-amped in a Barcelona space.",
+   "title": "A church organ played from Max/MSP",
+   "url": "https://daily.bandcamp.com/best-of-2026/the-best-ambient-music-of-2026"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-17",
+   "signal": 2,
+   "source": "The Quietus",
+   "take": "Jakub Knera picks 20 records from the region for The Quietus. Gamut Inc's Music For Air uses L'Explorateur, a modular instrument with more than 700 pipes and computer-controlled air pressure. Juli Deák's Brisk works with circular breathing on the traverso flute. Ivo Malec's Luminétudes collects electroacoustic pieces made with tape, synthesis and early computer tools.",
+   "title": "Air as material: the year in Central and Eastern Europe",
+   "url": "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-17",
+   "signal": 2,
+   "source": "The Quietus",
+   "take": "An essay revisits Steve Reich's 1970 piece, in which the tones of one dominant 11th chord are gradually lengthened over a maraca pulse. A Carnegie Hall performance under Michael Tilson Thomas became chaotic. The writer doubts the well-known story of a listener banging her shoe on the stage. The work recently closed the Organum Multiplum festival in Rome's Pantheon.",
+   "title": "Four Organs, from scandal to the Pantheon",
+   "url": "https://thequietus.com/opinion-and-essays/black-sky-thinking/steve-reich-four-organs-review/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-15",
+   "free": true,
+   "signal": 2,
+   "source": "EurekAlert / Acoustical Society of America",
+   "take": "Nikita Finger of Johns Hopkins University placed big brown bats in a branching corridor with targets hidden around corners. The bats aimed their sonar at a reflecting panel and detected the objects through indirect echoes. As the task got harder they called in rapid bursts, shortened their calls near the target and widened the pitch range. The findings are preliminary.",
+   "title": "Bats use a panel as an acoustic mirror",
+   "url": "https://www.eurekalert.org/news-releases/1155231"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
+   "date": "2026-12-19",
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "Daisy's Seed3 Desktop Dev Kit puts an embedded audio board behind 8 knobs, 16 lit buttons, MIDI, CV, gates and stereo audio. It is programmed in C++ or in Bell, a browser-based visual patcher still in development. The hardware files are published under the MIT licence. It costs $349.99.",
+   "title": "A desktop box for building your own instrument",
+   "url": "https://www.synthtopia.com/content/2026/12/19/daisy-seed3-desktop-dev-kit-makes-it-easier-to-build-custom-synths-effects-and-samplers/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-12-17",
+   "signal": 2,
+   "source": "Casa degli Artisti",
+   "take": "Casa degli Artisti seeks projects on relationships, loneliness and social disconnection, between art, science and health. Sound and music are named among the disciplines, and applicants from outside the EU are welcome. Residencies run in two cycles from 21 April 2027 to mid-January 2028. The deadline has been extended to 11 January 2027. The page does not state a stipend.",
+   "title": "IRIS: ten residencies in Milan, deadline 11 January",
+   "url": "https://www.casadegliartisti.org/open-call/iris-pratiche-della-relazione/"
+  },
+  {
+   "cat": "calls",
+   "free": true,
+   "signal": 2,
+   "source": "Sounding Future",
+   "take": "Tom Whitwell of Music Thing Modular leads five nights on the Helford River from 17 to 22 April 2027. The group works with graphic scores, improvisation and modular synths, and makes an album in one week. The listing gives no fee and says the residency has fully funded places. Applications close on 24 January 2027.",
+   "title": "Sound Maps residency in Cornwall, deadline 24 January",
+   "url": "https://soundingfuture.com/whats-on/calls/dyski-grants-sound-maps-residency-with-tom-whitwell-port-nav-284f97"
+  },
+  {
+   "cat": "art",
    "date": "2026-12-18",
-   "title": "Steinberg Cubasis 3.9: A Free Update Brings Stem Separation, Tape Saturation, and More",
-   "take": "Now in version 3.9, Steinberg Cubasis introduces a range of useful creative enhancements, workflow features, and iPhone Duo compatibility.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/steinberg-cubasis-studio/",
-   "free": true
+   "free": true,
+   "signal": 1,
+   "source": "designboom",
+   "take": "Designboom's ten installations of 2026 include Céleste Boursier-Mougenot's clinamen (v.11) at the Park Avenue Armory. Nearly 800 porcelain bowls drift on three water basins and ring when gentle currents make them collide. Also listed is Fujiko Nakaya's fog work at the Bourse de Commerce in Paris, which changes with air, humidity and visitors.",
+   "title": "Porcelain bowls, fog and light",
+   "url": "https://www.designboom.com/art/top-10-installations-2026/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-17",
+   "free": true,
+   "signal": 1,
+   "source": "CDM",
+   "take": "Airraid Audio's rack extensions had been missing from the Reason shop for years and now cost nothing. They include Spectre, a spectral delay, Mutagen, a multiband distortion, and small building blocks such as a grain delay. Peter Kirn notes their shared design: multiband processing, modulation and switchable routing. A Reason licence is needed.",
+   "title": "Airraid's Reason effects return for free",
+   "url": "https://cdm.link/airraid-for-free/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-18",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Fingerlab's app for iPhone, iPad and macOS pairs a six-voice, four-operator FM engine with eight physics modulators. Gravity, bounce, impulse, angle and speed can drive any synth or effect parameter. Each key can hold a different preset. The download is free, with the full version as an in-app purchase.",
+   "title": "Phynth: FM modulated by bouncing objects",
+   "url": "https://synthanatomy.com/2026/12/fingerlab-phynth-an-fm-synth-for-ios-macos-with-a-physics-and-aphex-twin-twist.html"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-18",
+   "free": true,
+   "signal": 1,
+   "source": "CDM",
+   "take": "Baby Audio's new environment places pattern makers, sound sources, modulators and effects on a block-like grid. Generators include FM, wavetable, granular and drums. It runs standalone or as AU, VST3 and AAX. It is free during the beta, with a $129 release planned for 23 February.",
+   "title": "BA-Connect: patching on an open grid",
+   "url": "https://cdm.link/baby-audio-made-an-open-grid-for-connecting-their-dsp-and-its-free-now/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-16",
+   "free": true,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Polyend has put the source code for its Tracker family on GitHub under a non-commercial licence. Community Update 1.1 adds convolution reverb, sample cross-modulation and speech generation in the style of the Amiga. The original Tracker gains stereo samples, and projects can hold up to 16 tracks. The update is free for owners.",
+   "title": "Polyend Tracker firmware opens to its users",
+   "url": "https://synthanatomy.com/2026/12/polyend-tracker-family-now-open-source-and-community-update-with-major-new-features.html"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-16",
+   "free": true,
+   "signal": 1,
+   "source": "JoBlo",
+   "take": "JoBlo has video interviews with the makers of Brad Bird's animated film, now on Netflix. Sound designer Ben Burtt discusses the everyday objects he used for its retro-future technology and the sounds of the hero's sidearms. Composer Michael Giacchino also takes part.",
+   "title": "Ben Burtt on the objects behind Ray Gunn",
+   "url": "https://www.joblo.com/ray-gunn-interviews-brad-bird-michael-giacchino-ben-burtt/"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-17",
+   "signal": 1,
+   "source": "CTM Festival",
+   "take": "The Berlin festival's fourth announcement includes a performance by Dania using 3D-scanned Mesopotamian artefacts and a new live AV work by NVST and Mika Oki. Listening sessions under the title A Century in Sound involve Caterina Barbieri and Bill Kouligas. CTM runs from 22 to 31 January 2027.",
+   "title": "CTM adds scanned artefacts and listening sessions",
+   "url": "https://www.ctm-festival.de/festival-2027/welcome/ctm-2027-fourth-announcement"
+  },
+  {
+   "cat": "calls",
+   "signal": 1,
+   "source": "Leipziger Hörspielsommer",
+   "take": "The 25th International Audio Drama and Sound Art Competition accepts pieces of 3 to 45 minutes in German or English. Entrants may have published no more than three pieces professionally. The work must be no more than two years old and not made with a public broadcaster. Entries close on 1 February 2027.",
+   "title": "Leipzig audio drama competition, deadline 1 February",
+   "url": "https://hoerspielsommer-verein.de/english-version/international_competition/"
   }
- ]
+ ],
+ "key": "2026-12-20",
+ "label": "Sun 20 Dec 2026",
+ "lead": "The sound team of a tornado documentary explained how it built storms from pressure data and chasers' accounts. Engineers in Nottingham replaced the turning horn of a Leslie speaker with a ring of fixed loudspeakers. In New York, Guadalupe Maravilla's gongs are felt through a vibrating floor. New research shows bats using a reflecting panel to find objects around corners.",
+ "listen": {
+  "artist": "John Chowning",
+  "url": "https://en.wikipedia.org/wiki/John_Chowning",
+  "why": "A computer piece for four loudspeakers in which synthesised sounds appear to travel around and past the listener. Chowning wrote a program that added Doppler shift to the cues for angle and distance, so pitch changes with the speed of the moving source. The sounds are made with FM synthesis, which he had developed in 1967.",
+  "work": "Turenas",
+  "year": "1972"
+ },
+ "photo": {
+  "alt": "A Leslie speaker built into a clear plastic cabinet, so that its inner workings are visible.",
+  "credit": "Hustvedt, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Leslie_Speaker.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leslie_Speaker.jpg",
+  "title": "Leslie speaker in a clear cabinet"
+ },
+ "poem": {
+  "author": "Robert Louis Stevenson",
+  "lang": "English",
+  "note": "Published in 1885 in A Child's Garden of Verses; its metre follows the movement of a train. The poem is complete and in the public domain.",
+  "source": {
+   "label": "Project Gutenberg eBook 136 (GITenberg copy)",
+   "url": "https://github.com/GITenberg/A-Child-s-Garden-of-Verses_136"
+  },
+  "text": "Faster than fairies, faster than witches,\nBridges and houses, hedges and ditches;\nAnd charging along like troops in a battle\nAll through the meadows the horses and cattle:\nAll of the sights of the hill and the plain\nFly as thick as driving rain;\nAnd ever again, in the wink of an eye,\nPainted stations whistle by.\n\nHere is a child who clambers and scrambles,\nAll by himself and gathering brambles;\nHere is a tramp who stands and gazes;\nAnd here is the green for stringing the daisies!\nHere is a cart run away in the road\nLumping along with man and load;\nAnd here is a mill, and there is a river:\nEach a glimpse and gone forever!",
+  "title": "From a Railway Carriage",
+  "work": "A Child's Garden of Verses",
+  "year": "1885"
+ },
+ "radar": [
+  {
+   "date": "2027-01-03",
+   "note": "Pairs of musicians in different places make a piece from a shared graphic score; free and open to anyone over 18.",
+   "title": "Sound Maps Duets sign-up closes",
+   "url": "https://soundingfuture.com/whats-on/calls/dyski-grants-sound-maps-residency-with-tom-whitwell-port-nav-284f97"
+  },
+  {
+   "date": "2027-01-11",
+   "note": "Ten residencies at Casa degli Artisti on relationships and social disconnection.",
+   "title": "IRIS residencies, Milan: deadline",
+   "url": "https://www.casadegliartisti.org/open-call/iris-pratiche-della-relazione/"
+  },
+  {
+   "note": "Sculptures, gongs and weekly sound baths on a vibrational floor.",
+   "title": "Guadalupe Maravilla, Synod Hall, New York",
+   "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
+   "when": "Until 7 Feb 2027"
+  }
+ ],
+ "range": "14–20 December 2026",
+ "seed": {
+  "kind": "concept",
+  "note": "The change in the observed frequency of a wave when source and listener move relative to each other. A passing siren is heard above its resting pitch as it approaches and below it as it recedes. Christian Doppler described the effect in Prague in 1842, in a paper about the colour of double stars.\n\nChristoph Buys Ballot tested it with sound in 1845 on the railway between Utrecht and Maarssen. Trumpeters on an open car held a steady note while he rode on the locomotive. Snow and hail stopped the first attempt in February, and he repeated it in June. Musicians beside the track heard the note about a half-tone high on approach and a half-tone low afterwards.",
+  "source": {
+   "label": "David D. Nolte, The fall and rise of the Doppler effect, Physics Today (2020)",
+   "url": "https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect"
+  },
+  "text": "Doppler effect"
+ }
 }

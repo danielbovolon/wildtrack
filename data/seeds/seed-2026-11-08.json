@@ -1,238 +1,247 @@
 {
- "key": "2026-11-08",
- "label": "Sun 8 Nov 2026",
- "range": "6 November – 8 November 2026",
- "generated": "2026-11-08T12:59:05+01:00",
- "auto": true,
- "seed": {
-  "kind": "photo",
-  "text": "2023.09-Location-micros-numeriques-Neumann",
-  "note": "Un kit de micros numériques destinés à la location",
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2023.09-Location-micros-numeriques-Neumann.jpg/1920px-2023.09-Location-micros-numeriques-Neumann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:2023.09-Location-micros-numeriques-Neumann.jpg",
-   "title": "2023.09-Location-micros-numeriques-Neumann",
-   "alt": "Un kit de micros numériques destinés à la location",
-   "credit": "NumEric-D",
-   "licence": "CC BY-SA 4.0",
-   "category": "Microphones"
-  },
-  "quoted": true,
-  "source": {
-   "label": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/File:2023.09-Location-micros-numeriques-Neumann.jpg"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2023.09-Location-micros-numeriques-Neumann.jpg/1920px-2023.09-Location-micros-numeriques-Neumann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:2023.09-Location-micros-numeriques-Neumann.jpg",
-  "title": "2023.09-Location-micros-numeriques-Neumann",
-  "alt": "Un kit de micros numériques destinés à la location",
-  "credit": "NumEric-D",
-  "licence": "CC BY-SA 4.0",
-  "category": "Microphones"
- },
- "poem": {
-  "title": "Sonnet 07 - The face of all the world is changed, I think",
-  "author": "Elizabeth Barrett Browning",
-  "lang": "English",
-  "text": "The face of all the world is changed, I think,\nSince first I heard the footsteps of thy soul\nMove still, oh, still, beside me, as they stole\nBetwixt me and the dreadful outer brink\nOf obvious death, where I, who thought to sink,\nWas caught up into love, and taught the whole\nOf life in a new rhythm. The cup of dole\nGod gave for baptism, I am fain to drink,\nAnd praise its sweetness, Sweet, with thee anear.\nThe names of country, heaven, are changed away\nFor where thou art or shalt be, there or here;\nAnd this . . . this lute and song . . . loved yesterday,\n(The singing angels know) are only dear\nBecause thy name moves right in what they say.",
-  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
-  "source": {
-   "label": "PoetryDB",
-   "url": "https://poetrydb.org/title/Sonnet%2007%20-%20The%20face%20of%20all%20the%20world%20is%20changed%2C%20I%20think/author,title,lines"
-  }
- },
- "listen": {
-  "artist": "William Basinski",
-  "work": "The Disintegration Loops",
-  "why": "The Disintegration Loops is a series of four albums by the American ambient musician William Basinski, released in 2002 to 2003 on Basinski's label 2062. Made from looping magnetic tapes that sampled earlier recordings, each track's loop decays, creating an ambient and drone soundscape.",
-  "url": "https://en.wikipedia.org/wiki/The_Disintegration_Loops",
-  "quoted": true
- },
  "crossover": {
-  "field": "Theatre",
-  "title": "The wind machine",
-  "body": "The wind machine is a friction idiophone used to produce the sound of wind for orchestral compositions and musical theater productions.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Wind_machine",
-  "quoted": true
+  "body": "Voyager 1 and Voyager 2, launched in 1977, each carry a 12-inch gold-plated copper phonograph record meant to convey a picture of Earth to anyone who might find it. A committee chaired by Carl Sagan chose the contents: natural sounds such as surf, wind, thunder, birds and whales, spoken greetings in 55 languages, a 90-minute selection of music from many cultures and eras, and encoded images. The disc plays at 16⅔ rpm and travels in an aluminium jacket with a cartridge and needle, its cover engraved with instructions for playing it and for locating Earth.",
+  "field": "Astronomy and space exploration",
+  "source": "NASA Science: Voyager Golden Record",
+  "title": "The Voyager Golden Record",
+  "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/"
  },
- "headline": "New across the crafts",
- "lead": "17 new stories from 7 sources over the last 48 hours, including Synthtopia, Synth Anatomy, Bedroom Producers Blog, Gearnews, Bandcamp Daily and 2 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-08T07:30:00+01:00",
+ "headline": "Noise counted as a global pollutant",
  "items": [
   {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "tinyant releases purpl, a FREE chorus and shimmer reverb plugin",
-   "take": "tinyant has released purpl, a free chorus and reverb plugin for Windows and Linux. It felt super refreshing to discover a free plugin from a developer I haven’t heard of before, and to find a website without the AI design and bombastic marketing messages we’re seeing everywhere nowadays.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/08/tinyant-purpl-shimmer-reverb/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "Isla Electronics VANIX: a Yamaha AN1X Synthesizer emulation is coming soon",
-   "take": "Isla Electronics VANIX is an upcoming emulation of the popular 1997 digital keyboard Synthesizer, the Yamaha AN1X. The Yamaha AN1X, a digital synthesizer released in 1997, remains popular today. As one of the early virtual [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/isla-electronics-vanix.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "AudioThingies MicroMonsta 2 Firmware 3.0 Adds Polyphonic Aftertouch & Expanded Chord Tools",
-   "take": "AudioThingies has released firmware 3.0 for its MicroMonsta 2 synthesizer, adding polyphonic aftertouch, expanded scale and chord capabilities, a second modulation sequencer and additional modulation destinations.… Read More AudioThingies MicroMonsta 2 Firmware 3.0 Adds Polyphonic Aftertouch &…",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/07/audiothingies-micromonsta-2-firmware-3-0-adds-polyphonic-aftertouch-expanded-chord-tools/"
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
+   "cat": "nature",
    "date": "2026-11-06",
-   "title": "Essential Releases, November 6, 2026",
-   "take": "Experimental metal, experimental folk, holiday music, and more. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/essential-releases/essential-releases-november-6-2026"
+   "deep": "The figures are stark. Mortality rose by as much as 138% under noise and overall fitness fell by 27%. Predators increased hunting effort by more than 150% yet succeeded about 25% less often. Examples include house sparrow chicks with weaker predator responses and signs of early ageing, and slower-growing Atlantic cod larvae.\n\nFor field recordists this puts numbers behind something heard every day: quiet places are becoming rare and are habitat in their own right. The idea of acoustic refuges gives soundscape documentation a conservation role, and long-term recordings from quiet Alpine valleys become baseline evidence as well as material.",
+   "signal": 3,
+   "source": "ThePrint",
+   "take": "Hansjoerg Kunc and Rouven Schmidt of Queen's University Belfast analysed 214 experimental studies on 177 species across six continents. Human noise altered physiology, development or behaviour in about 80% of them. The paper, published in Science on 5 November, calls for low-noise zones and acoustic refuges.",
+   "title": "Noise harms four in five species studied, Science review finds",
+   "url": "https://theprint.in/science/human-noise-pollution-is-harming-80-of-species-studied-find-scientists/3092379/"
   },
   {
-   "cat": "visual",
+   "cat": "art",
+   "date": "2026-11-06",
+   "deep": "Kunst-Mag points to Ton-Säulen-Feld (1999) and the Soundcube, designed in 1969, as early models of rooms where sound is placed and moved deliberately in three dimensions. Leitner has worked this way since the late 1960s, treating loudspeaker arrays as tools for building space rather than reproducing music.\n\nFor anyone composing for multichannel or immersive systems, his work is a reference for thinking of sound as architecture. The Secession is open Tuesday to Sunday, 10:00 to 18:00; admission is €13, reduced €7.50.",
+   "signal": 3,
+   "source": "Kunst-Mag",
+   "take": "Soundspacesculpture, a show of the Austrian artist born in Feldkirch in 1938, runs at the Secession until 22 November. Visitors walk through works in which sound moves through space as sculptural material.",
+   "title": "Bernhard Leitner's sound spaces at the Vienna Secession",
+   "url": "https://www.kunst-mag.de/2026/11/06/bernhard-leitner-ausstellung-wien/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-05",
+   "deep": "The cast includes Anthony Mackie, Ariana DeBose and John Leguizamo. In the interview Weir presents the series as a way to revive the radio play, with the immersive mix doing the work that pictures would do on screen.\n\nIt is a sign of where budgets are moving: one of the best-known film post-production houses is now building worlds for audio-only drama. For sound designers that means more audio fiction made to a cinematic standard, and more work where spatial design and Foley carry the whole story without a picture to lean on.",
+   "signal": 3,
+   "source": "Space.com",
+   "take": "Exoplanet, a seven-episode full-cast science-fiction thriller, was released as an Audible Original on 5 November. It is written by Benjamin Percy with Andy Weir as executive producer, and Lucasfilm's Skywalker Sound created its immersive sound.",
+   "title": "Skywalker Sound on an audio-only sci-fi drama",
+   "url": "https://www.space.com/entertainment/andy-weir-says-his-sci-fi-audio-drama-exoplanet-is-a-way-to-revive-the-old-art-of-radio-plays-interview"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-04",
    "signal": 2,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "Edu Request - jihun lee",
-   "take": "Derivative Username leejihun Full name jihun lee Academic email wwwstory@karts.ac.kr Address 302-ho, 29, Bokjeong-ro 118beon-gil, Sujeong-gu City Seongnam-si State / Province Gyeonggi-do Country South Korea Phone number +82-10-3600-4254 Educational Institution Korea National University of Arts…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-jihun-lee/75660"
+   "source": "EurekAlert",
+   "take": "A USDA Forest Service pilot used passive recorders and BirdNET across Southwestern US forests and detected 93 species. The authors found acoustic monitoring 50% more efficient than traditional surveys for species of management interest and are designing a regional programme.",
+   "title": "51,000 hours of forest sound for wildlife monitoring",
+   "url": "https://www.eurekalert.org/news-releases/1150456"
   },
   {
-   "cat": "tools",
+   "cat": "calls",
+   "date": "2026-11-16",
    "signal": 2,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "ZL Limiter, ClassicQlite, simpleTapeStop: Free Plugins of the Week",
-   "take": "ZL Limiter is a free limiter from the creator of ZL Equalizer, ClassicQlite is a British-style EQ, and simpleTapeStop does just what it says.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/zl-limiter-free-plugins/",
-   "free": true
+   "source": "On the Move",
+   "take": "Artists of any age and nationality working across visual arts and musical or sound creation can apply for a residency at Aniane. It offers a €6,000 grant, accommodation and abbey spaces for rehearsal and recording. Deadline 16 November 2026.",
+   "title": "Montpellier 2028 residency for visual arts and sound",
+   "url": "https://on-the-move.org/news/montpellier-2028-residency-visual-arts-and-music-2027-france"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "Artemis II Rocket Was Powerful Enough to Disrupt GPS",
-   "take": "Rockets certainly have a substantial impact if you ever see a launch in person. The noise, shock waves, and even heat can be awe-inspiring. What is less obvious are the …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/07/artemis-ii-rocket-was-powerful-enough-to-disrupt-gps/"
+   "cat": "nature",
+   "date": "2026-11-05",
+   "signal": 2,
+   "source": "Mongabay",
+   "take": "A pilot near Bardiya National Park in Nepal used solar-powered recorders costing about $50 to detect alarm calls of chital, macaques and langurs as a sign of a nearby tiger or leopard. It stalled for lack of funding and support.",
+   "title": "Listening for prey alarm calls to warn of tigers",
+   "url": "https://news.mongabay.com/short-article/2026/11/ai-tiger-warning-system-rooted-in-local-knowledge-stalls-for-lack-of-support/"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "Rubén Terron Rodriguez’s new iOS app blends Kalimba playing with a Synthesizer",
-   "take": "Rubén Terron Rodriguez has released Kalimba: Pocket Synth, a new iOS app that blends the character of a Kalimba with a Synthesizer. At this year’s Superbooth, Bastl Instruments unveiled the Kalimba Synthesizer that became an [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/ruben-terron-rodriguez-s-new-ios-app-blends-kalimba-playing-with-a-synthesizer.html"
+   "cat": "space",
+   "date": "2026-11-06",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "Zahav in Philadelphia installed a Meyer Sound Constellation system with 16 microphones and 13 loudspeakers in four zones. It adapts to changing noise so sound carries less across the room.",
+   "title": "Active acoustics in a restaurant",
+   "url": "https://www.prosoundweb.com/meyer-sound-improves-acoustics-at-zahav-in-philadelphia/"
   },
   {
    "cat": "sounddesign",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "Splice Create Combines A Full DAW With Integrated Sound Library & AI Assistance",
-   "take": "Splice has introduced Create, a new digital audio workstation that combines its extensive sample library, virtual instruments and effects with AI-assisted production tools and interactive tutorials.… Read More Splice Create Combines A Full DAW With Integrated Sound Library & AI Assistance",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/07/splice-create-combines-a-full-daw-with-integrated-sound-library-ai-assistance/"
+   "date": "2026-11-05",
+   "free": true,
+   "signal": 2,
+   "source": "Tonebenders",
+   "take": "Episode 383 is a roundtable recorded before a sold-out audience at Sound Lounge in Manhattan, with Lidia Tamplenizza, David Forshee, Megan Chase, Daniel Timmons and Steve Giammaria. They discuss breaking into New York audio post, mentoring and where the industry is heading.",
+   "title": "Tonebenders live from New York",
+   "url": "https://tonebenderspodcast.com/383-live-from-new-york-its-tonebenders/"
+  },
+  {
+   "cat": "space",
+   "date": "2026-11-05",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "The 5,270-seat hall has added more than 140 d&b cardioid loudspeakers to its 2018 distributed system of over 400, including permanent hangs that extend its Soundscape object-based system. Processing moves to three DS110 units, one for redundancy.",
+   "title": "Royal Albert Hall extends its immersive system",
+   "url": "https://www.prosoundweb.com/royal-albert-hall-in-london-upgrades-with-db-audiotechnik/"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-07",
-   "title": "Meet NOMN, the Tokyo studio making bubble synths and unusual spatial effects",
-   "take": "NOMN is a Tokyo-based software studio whose range includes a bubble synthesizer, an evolving MIDI composer, spatial effects, and a remote listening service. NOMN develops tools rooted in the developer’s own music, research, and client work.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/07/nomn-tokyo-studio/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "Edu Request - saif mohammed",
-   "take": "Derivative Username saif364 Full name saif mohammed Academic email S0000005364@ud.ac.ae Address Dubai City Dubai State / Province Dubai Zip code 00000 Country UAE Phone number +971 50 343 0004 Educational Institution Zayed University Phone Number of Educational Institution +971 4 402 1111 Name of…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-saif-mohammed/75659"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "5 Forgotten Synths: Lost to Time",
-   "take": "Not every synth can be a classic. There are countless that never make it into the collective unconscious. These are five of those forgotten synths.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/5-forgotten-synths/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "Unfiltered Audio Sinusoidal Run Rhythm: a unique pulsating FX fueled by wave interference (desktop and now iOS)",
-   "take": "Unfiltered Audio Sinusoidal Run Rhythm adds movement to your sounds through rhythmic patterns created through mathematical wave interference Update: Sinusoidal Run Rhythm is also now available for iOS on the Apple App Store at a [...]",
+   "signal": 2,
    "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/unfiltered-audio-sinusoidal-run-rhythm-a-unique-pulsating-fx-fueled-by-wave-interference.html"
+   "take": "Diego Capoccitti's semi-modular plugin, inspired by the SOMA Pulsar-23, has four voices, 133 patch points and no step sequencer. Four tape-style loopers record finger gestures instead. It costs €9.99 on desktop and $4.99 on iOS.",
+   "title": "ImpulseDie: a Pulsar-style drum synth with gesture loopers",
+   "url": "https://synthanatomy.com/2026/11/diego-capoccitti-impulsedie-a-semi-modular-synth-desktop-ios-a-la-soma-pulsar-23.html"
   },
   {
-   "cat": "synthesis",
+   "cat": "games",
+   "date": "2026-11-06",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "Sampleson Wavefinder Uses Local AI To Search Audio Libraries By Sound",
-   "take": "Rather than relying on filenames or manually assigned tags, Wavefinder analyzes audio files and ranks them by similarity to a text description or reference recording.… Read More Sampleson Wavefinder Uses Local AI To Search Audio Libraries By Sound",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/07/sampleson-wavefinder-uses-local-ai-to-search-audio-libraries-by-sound/"
+   "source": "Game Developer",
+   "take": "A new Pre-Funding Pitch agreement lets developers hire union voice and motion performers for pitches, vertical slices and demos. Projects already more than 30% funded or intended for release are excluded.",
+   "title": "SAG-AFTRA sets terms for actors in game pitches",
+   "url": "https://www.gamedeveloper.com/production/sag-aftra-introduces-new-process-for-using-actors-in-game-pitches"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-06",
+   "signal": 1,
+   "source": "Podnews",
+   "take": "Maria Passingham's Great Days Out won the top prize at the Independent Podcast Awards in London. Runner-up War Hall covers the wartime history of Walthamstow's Assembly Hall.",
+   "title": "Bus trips from Buxton win Independent Podcast of the Year",
+   "url": "https://podnews.net/update/independent-awards-2026"
+  },
+  {
+   "cat": "access",
+   "date": "2026-11-04",
+   "signal": 1,
+   "source": "Digital Trends",
+   "take": "Samsung is adding a five-minute hearing test and a hearing aid feature using the NAL-NL2 fitting formula to Galaxy Buds 4 Pro and 3 Pro. The FDA cleared the aid in August; rollout timing varies by country.",
+   "title": "Hearing aid mode comes to Galaxy Buds",
+   "url": "https://digitaltrends.com/home-theater/samsungs-galaxy-buds-are-getting-one-of-the-airpods-best-health-features"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-15",
+   "signal": 1,
+   "source": "On the Move",
+   "take": "The EU Delegation to the US offers funded residencies and exchanges with American artists for EU-based visual artists, songwriters and filmmakers. Only the first 300 applications are accepted; deadline 15 November 2026.",
+   "title": "Transatlantic Stars 2027 for EU artists",
+   "url": "https://www.on-the-move.org/news/eu-delegation-united-states-america-transatlantic-stars-programme-2027-usa"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-30",
+   "signal": 1,
+   "source": "On the Move",
+   "take": "A forest research site in Kentucky offers a $2,500 stipend, a cabin and studio, and access to ecologists. Sound artists are eligible if the work includes a visual element. Deadline 30 November 2026.",
+   "title": "Bernheim Arboretum residency 2027",
+   "url": "https://on-the-move.org/news/bernheim-arboretum-and-research-forest-artist-residence-programme-2027-usa"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "Previously commercial Glow Shrimp Limiter is now FREE",
-   "take": "Glow Shrimp Limiter is now available as a free download (it was originally commercial software), and it’s definitely one of the best free limiters right now. Unfortunately, there seems to be an issue with the Mac version of the plugin, but it runs on Windows without any problems.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/07/glow-shrimp-limiter/",
-   "free": true
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "Edu Request - Shirley Estrada",
-   "take": "Derivative Username snakewing Full name Shirley Estrada Academic email snakewingyc@boxerworkable.site Address 88 City 64 State / Province 36 Country 95 Phone number 72 Educational Institution 30 Phone Number of Educational Institution 74 Name of Professor/Course Administrator Justina Academic email…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-shirley-estrada/75658"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-06",
-   "title": "Modern Synth Classics: 9 Incredible Synthesizers We’ll Still Be Talking About in 30 Years",
-   "take": "These are the modern synth classics that we’ll wax nostalgic over in decades to come. Did your favorite make the list?",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/modern-synth-classics-synth/"
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Green Oak's long-running free Crystal synth adds VST3, native Apple Silicon support and a resizable interface.",
+   "title": "Free Crystal synth reaches 2.6",
+   "url": "https://bedroomproducersblog.com/2026/11/06/green-oak-crystal-update/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-07",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Jesse Hufstetler's formerly paid limiter has only Gain and Ceiling controls. The reviewer notes the Mac build is old and did not work for them.",
+   "title": "Glow Shrimp Limiter is now free",
+   "url": "https://bedroomproducersblog.com/2026/11/07/glow-shrimp-limiter/"
   }
- ]
+ ],
+ "key": "2026-11-08",
+ "label": "Sun 8 Nov 2026",
+ "lead": "A Queen's University Belfast review in Science finds that human noise changed the behaviour, development or physiology of about 80% of the 177 species studied. Bernhard Leitner's room-sized sound sculptures close at the Vienna Secession on 22 November. Skywalker Sound made the immersive sound for Exoplanet, a new audio-only sci-fi drama. Elsewhere: BirdNET in forest monitoring, active acoustics in a restaurant, and a paid sound residency in France closing on 16 November.",
+ "listen": {
+  "artist": "Pauline Oliveros, Stuart Dempster, Panaiotis",
+  "url": "https://en.wikipedia.org/wiki/Deep_Listening_Band",
+  "why": "Recorded on 8 October 1988 inside the disused Fort Worden Cistern in Port Townsend, Washington, a two-million-gallon tank with a natural reverberation of about 45 seconds. The three players used only acoustic sources, among them accordion, trombone, didjeridu, conch shells, garden hose, metal and voice, with no electronic processing; Al Swanson made the location recording. Released by New Albion, it gave its name to the Deep Listening Band and to Oliveros's listening practice.",
+  "work": "Deep Listening",
+  "year": "1989"
+ },
+ "photo": {
+  "alt": "A tree-shaped sculpture made of horizontal layers of galvanised steel pipes, standing on open moorland on a hill above Burnley.",
+  "credit": "SG2012 (Steve Glover), via Wikimedia Commons",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Singing_Ringing_Tree.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Singing_Ringing_Tree.jpg",
+  "title": "Singing Ringing Tree, Crown Point, Burnley (2 July 2011)"
+ },
+ "poem": {
+  "author": "Christina Rossetti",
+  "lang": "English",
+  "note": "Untitled in the original and known by its first line, it appeared in Sing-Song, illustrated by Arthur Hughes, first published in London in 1872. Text from the 1893 Macmillan edition; Rossetti died in 1894 and the poem is in the public domain.",
+  "source": {
+   "label": "Project Gutenberg eBook #76703",
+   "url": "https://www.gutenberg.org/ebooks/76703"
+  },
+  "text": "Who has seen the wind?\nNeither I nor you:\nBut when the leaves hang trembling\nThe wind is passing thro’.\n\nWho has seen the wind?\nNeither you nor I:\nBut when the trees bow down their heads\nThe wind is passing by.",
+  "title": "Who has seen the wind?",
+  "work": "Sing-Song: A Nursery Rhyme Book",
+  "year": "1872"
+ },
+ "radar": [
+  {
+   "date": "2026-11-20",
+   "note": "Runs 20–23 November at MoN Takanawa.",
+   "title": "MUTEK.JP Edition 11, Tokyo",
+   "url": "https://www.timeout.com/tokyo/news/sprawling-digital-art-music-and-tech-festival-mutek-is-returning-to-tokyo-in-november-091626"
+  },
+  {
+   "date": "2026-11-22",
+   "note": "Last day of Soundspacesculpture.",
+   "title": "Bernhard Leitner closes at the Secession, Vienna",
+   "url": "https://secession.at/en/ausstellung_bernhard_leitner"
+  },
+  {
+   "date": "2026-11-26",
+   "note": "Opens 26 November and runs to 7 March 2027.",
+   "title": "Soundwalk Collective & Patti Smith, Correspondences, Triennale Milano",
+   "url": "https://triennale.org/en/events/correspondences-soundwalk-patti-smith"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "Festival runs 22–31 January 2027.",
+   "title": "CTM 2027, Berlin",
+   "url": "https://www.ctm-festival.de/festival-2027/welcome/ctm-2027-first-announcement"
+  }
+ ],
+ "range": "4–8 Nov 2026",
+ "seed": {
+  "kind": "photo",
+  "note": "The Singing Ringing Tree is a wind-powered sound sculpture about 3 metres tall, built from stacked pipes of galvanised steel in the shape of a tree bent by the wind. It was designed by the architects Mike Tonkin and Anna Liu (Tonkin Liu), completed in 2006, and stands in the Pennine hills above Burnley, Lancashire. It is one of four Panopticons, an arts and regeneration project of the East Lancashire Environmental Arts Network.\n\nWind passing over the pipes produces a low, slightly discordant choral sound across several octaves. Some pipes are structural or visual; the sounding ones were tuned by cutting them to length and adding holes on their undersides. The sculpture won a RIBA National Award in 2007.",
+  "photo": {
+   "alt": "A tree-shaped sculpture made of horizontal layers of galvanised steel pipes, standing on open moorland on a hill above Burnley.",
+   "credit": "SG2012 (Steve Glover), via Wikimedia Commons",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Singing_Ringing_Tree.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Singing_Ringing_Tree.jpg",
+   "title": "Singing Ringing Tree, Crown Point, Burnley (2 July 2011)"
+  },
+  "source": {
+   "label": "Wikipedia: Singing Ringing Tree (sculpture)",
+   "url": "https://en.wikipedia.org/wiki/Singing_Ringing_Tree_(sculpture)"
+  },
+  "text": "Singing Ringing Tree, Crown Point, Burnley"
+ }
 }

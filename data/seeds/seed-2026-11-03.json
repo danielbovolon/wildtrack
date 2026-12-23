@@ -1,289 +1,285 @@
 {
- "key": "2026-11-03",
- "label": "Tue 3 Nov 2026",
- "range": "1 November – 3 November 2026",
- "generated": "2026-11-03T12:01:25+01:00",
- "auto": true,
- "seed": {
-  "kind": "concept",
-  "text": "Tape loop",
-  "note": "In music, tape loops are loops of magnetic tape used to create repetitive, rhythmic musical patterns or dense layers of sound when played on a tape recorder. Originating in the 1940s with the work of Pierre Schaeffer, they were used among contemporary composers of 1950s and 1960s, such as Éliane Radigue, Steve Reich, Terry Riley, and Karlheinz Stockhausen, who used them to create phase patterns, rhythms, textures, and timbres. Popular music authors of 1960s and 1970s, particularly in psychedelic, progressive and ambient genres, used tape loops to accompany their music with innovative sound effects.",
-  "quoted": true,
-  "source": {
-   "label": "Wikipedia: Tape loop",
-   "url": "https://en.wikipedia.org/wiki/Tape_loop"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2025_Ko%C5%82obrzeg_kataryniarz_01.jpg/1920px-2025_Ko%C5%82obrzeg_kataryniarz_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:2025_Ko%C5%82obrzeg_kataryniarz_01.jpg",
-  "title": "2025 Kołobrzeg kataryniarz 01",
-  "alt": "Kataryniarz przy plaży w Kołobrzegu w 2025 roku",
-  "credit": "Zala",
-  "licence": "CC BY-SA 4.0",
-  "category": "Barrel organs"
- },
- "listen": {
-  "artist": "Mort Garson",
-  "work": "Mother Earth's Plantasia",
-  "why": "Mother Earth's Plantasia is an electronic album by Mort Garson released in 1976.",
-  "url": "https://en.wikipedia.org/wiki/Mother_Earth's_Plantasia",
-  "quoted": true,
-  "year": "1976"
- },
  "crossover": {
-  "field": "Film editing",
-  "title": "The Kuleshov effect",
-  "body": "The Kuleshov effect is a film editing (montage) effect demonstrated by Russian filmmaker Lev Kuleshov in the 1910s and 1920s. It is a cognitive phenomenon by which viewers derive more meaning from the interaction of two sequential shots than from a single shot in isolation. Prior to the 1960s, the phenomenon was sometimes known as the Pudovkin effect and the Mozzhukhin experiment.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Kuleshov_effect",
-  "quoted": true
+  "body": "Electric and hybrid cars are nearly silent at low speed, so regulators now require an acoustic vehicle alerting system (AVAS). EU Regulation 540/2014 applies to four-wheeled electric and hybrid models approved from 1 July 2019 and to all new quiet vehicles registered from July 2021: below 20 km/h the car must emit a continuous sound of at least 56 dBA, and no more than 75 dBA. The US rule (NHTSA, 2018) covers speeds below 30 km/h; Japan issued guidelines in January 2010. Nissan's early system swept a tone between 2.5 kHz and 600 Hz and was developed with cognitive and acoustic psychologists and a Hollywood sound design studio, then tested by driving cars past listeners on street corners.",
+  "field": "Automotive engineering",
+  "source": "Wikipedia: Electric vehicle warning sounds",
+  "title": "Quiet cars that must make a sound",
+  "url": "https://en.wikipedia.org/wiki/Electric_vehicle_warning_sounds"
  },
- "headline": "New across the crafts",
- "lead": "24 new stories from 12 sources over the last 48 hours, including A Sound Effect, Production Expert, CDM, Synthtopia, Synth Anatomy and 7 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-03T07:45:00+01:00",
+ "headline": "Droids, Detroit and a Taipei retrospective",
  "items": [
   {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "Mixxx could unlock free and open standalone DJing — but, like, stable",
-   "take": "Daniel Schürmann of the long-running libre/free DJ software project Mixxx has a compelling proposal for uniting efforts to develop their DJ software on embedded hardware, from emerging cheap \"open\" hardware to DIY projects.",
-   "source": "CDM",
-   "url": "https://cdm.link/mixxx-could-unlock-free-and-open-standalone-djing/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
+   "cat": "sounddesign",
    "date": "2026-11-02",
-   "title": "DROIDS: How a Lucasfilm team invented the DAW – go behind Matteo Milani’s new book (and get it for free!)",
-   "take": "Matteo Milani takes you behind his new book + shares stories behind synthesized arrows for Indiana Jones, washing-machine-sized hard disks - and how Hollywood reacted to seeing sound for the first time:",
+   "deep": "Milani began the interviews in 2008 for his Unidentified Sound Object blog. The book includes chapters with engineers John Snell, Curtis Abbott, Bernard Mont-Reynaud, Marie-Dominique Baudot, John Strawn and Jeffrey Barish, plus conversations with Michael Rubin, Tomlinson Holman, Gary Rydstrom and Richard Beggs, and covers Ben Burtt as the first sound designer to use the machine. A Sound Effect reports that SoundDroid's waveform editing was shown at SMPTE in Los Angeles in October 1985.\n\nThe book is a first-hand account, by the people who designed it, of one of the first systems to edit sound on a computer screen for film. Because it is free, under a Creative Commons licence and available in Italian, it can be shared directly with students and colleagues.",
+   "free": true,
+   "signal": 3,
    "source": "A Sound Effect",
-   "url": "https://www.asoundeffect.com/droids-book/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "ARA Plugins In 2026 - What’s Available And Why You Should Care",
-   "take": "Since its beginnings in the early 2010s, ARA has since become the plugin format to be reckoned with. With an ever expanding pool of processors that can access the tech, here we roundup not only what’s out there, but also what ARA-enabled magic means for you and your timeline.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/ara-plugins-in-2026-whats-available-and-why-you-should-care"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "MONAD turns the Maschine MK3 MIDI controller into an 8-part sampling groovebox",
-   "take": "MONAD is a personal project by Shift Sync that turns the Maschine MK3 MIDI controller into an 8-part sampling groovebox with multiple engines. Over the past few weeks, many music tech products have been turned [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/monad-turns-the-maschine-mk3-midi-controller-into-an-8-part-sampling-groovebox.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "BangZilla releases Wave Theory, a MIDI plugin that turns waveforms into melodies",
-   "take": "BangZilla has released Wave Theory, a MIDI sequencer that turns the shape of a waveform into melodies for your software and hardware instruments. Created with UK instrument makers Boxed Ear, Wave Theory costs $59 / €49 / £49.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/02/bangzilla-wave-theory/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "Behringer Teases $200 Polykeys 61 MIDI Controller With Polyphonic Aftertouch",
-   "take": "The POLYKEYS 61 will offer 61 mini keys with polyphonic aftertouch, plus a ribbon controller.… Read More Behringer Teases $200 Polykeys 61 MIDI Controller With Polyphonic Aftertouch",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/02/behringer-teases-200-polykeys-61-midi-controller-with-polyphonic-aftertouch/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "XLN Audio RC-20 Retro Color v2 Update: A Wide World of New Effects!",
-   "take": "Now in version 2, XLN Audio RC-20 Retro Color expands with a range of different effects across its various modules and an improved workflow.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/xln-audio-rc-20-retro-color-studio/"
+   "take": "Italian sound designer Matteo Milani has published DROIDS, a book of conversations with the Lucasfilm team led by James A. 'Andy' Moorer that built the SoundDroid system in the early 1980s. It is free as PDF and ePub in English, Italian and Spanish under a CC BY-NC-ND 4.0 licence, with a foreword by Gary Rydstrom.",
+   "title": "DROIDS: a free history of how Lucasfilm built the DAW",
+   "url": "https://www.asoundeffect.com/droids-book/"
   },
   {
    "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "Daphne Oram at 100: Nine Artists on the Pioneer’s Enduring Influence",
-   "take": "As celebrations of Daphne Oram's centenary culminate with an all-day celebration in Bradford, Claire Biddles speaks to a host of artists, from her contemporaries to previous Oram Award winners, to get a measure of her immense contribution to electronic music Photo © Daphne Oram Trust The pioneering…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/news/daphne-oram-at-100-bradford-influence-hannah-peel-annea-lockwood/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "Edu Request - Chalalai Konggiatnarong",
-   "take": "Derivative Username Glow_Nun Full name Chalalai Konggiatnarong Academic email chalalai.kon@student.mahidol.ac.th Address 119 สุขุมวิท 62 แยก 1 City พระโขนง State / Province กรุงเทพมหานคร Zip code 10260 Country Thailand Phone number 0810651450 Educational Institution Mahidol University Phone Number…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-chalalai-konggiatnarong/75623"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "The Components for Life May Not Have Arrived By Comet",
-   "take": "When it comes to abiogenesis, i.e. the formation of the first biological cells on Earth, there are many theories on how this got kickstarted. One of the more popular theories …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/03/the-components-for-life-may-not-have-arrived-by-comet/"
+   "date": "2026-11-01",
+   "deep": "Atkins was one of the Belleville Three with Derrick May and Kevin Saunderson. CDM recalls that his first synthesizer was a Korg MS-10, bought with help from his grandmother Lily, who played a Hammond B-3. He warned more than once that easy technology could make producers lazy about pushing boundaries, and made the same point about AI.\n\nCybotron, which Atkins founded in Detroit in 1980 with Richard '3070' Davis, used drum machines and synthesizers extensively and drew on funk, Kraftwerk and Yellow Magic Orchestra. Its 1983 single 'Clear' is today's listening pick. MusicRadar and the Detroit papers have also published obituaries.",
+   "free": false,
+   "signal": 3,
+   "source": "CDM",
+   "take": "Juan Atkins, credited with coining the term techno, has died at 64. He recorded as Cybotron from 1980 and later as Model 500, Infiniti and, with Moritz von Oswald, Borderland. No cause of death was given.",
+   "title": "Juan Atkins, the originator of techno, has died at 64",
+   "url": "https://cdm.link/the-techno-originator-juan-atkins-has-died-at-64/"
   },
   {
    "cat": "art",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-02",
-   "title": "Ana Mendieta's Lasting Imprint on Art",
-   "take": "A major survey at Tate Modern asks us to take notice of the earth, the power of the female body, and the artist’s remarkable practice.",
-   "source": "Hyperallergic",
-   "url": "https://hyperallergic.com/ana-mendietas-lasting-imprint-on-art/"
+   "deep": "The works are collaborations: with Shiro Takatani, water state 1 (2013), LIFE–fluid, invisible, inaudible... (2007) and LIFE– immersion (2023); a new Taipei version of Sensing Streams with Daito Manabe; async–first light (2017) and Durmiente (2021) with Apichatpong Weerasethakul; Carsten Nicolai's PHOSPHENES/ENDO EXO (2024) with Sakamoto's music; and async–volume (2017) with Zakkubalan. An interactive 'Sound Box' is open to visitors with a confirmed reservation.\n\nThe show places sound in a room alongside water, light and moving image, and each piece comes from a different collaboration. For anyone designing installations it is a catalogue of ways to stage one composer's material.",
+   "free": false,
+   "signal": 3,
+   "source": "e-flux",
+   "take": "'Ryuichi Sakamoto / seeing sound, hearing time' runs at Taipei Fine Arts Museum from 31 October 2026 to 14 March 2027, curated by Sachiko Namba. It brings together seven large installations with nine works, plus archive material from his 1999 opera LIFE.",
+   "title": "Ryuichi Sakamoto retrospective opens in Taipei",
+   "url": "https://www.e-flux.com/announcements/6788489/ryuichi-sakamotoseeing-sound-hearing-time"
   },
   {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
+   "cat": "tools",
+   "date": "2026-10-31",
+   "free": true,
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "ZL Audio has released a first public pre-release (0.0.1) of ZL Limiter with true-peak limiting, up to 32x oversampling, lookahead and a Delta mode to hear what is removed. It meters momentary, short-term and integrated LUFS, loudness range and true peak. VST3 on Windows, macOS and Linux, plus AU and LV2; the developer advises testing it in an empty session first.",
+   "title": "ZL Limiter: a free open-source true-peak limiter",
+   "url": "https://bedroomproducersblog.com/2026/10/31/zl-audio-releases-zl-limiter-a-free-limiter-for-windows-macos-and-linux/"
+  },
+  {
+   "cat": "synthesis",
    "date": "2026-11-02",
-   "title": "Nikon Raises Profit Forecast by 50% – but Cuts Its Camera Sales Plan for the Holiday Half",
-   "take": "Nikon just raised its full-year profit forecast by 50%, and if you only read the headline number, that sounds like great news for a company that lost more than ¥100 billion last year.",
-   "source": "CineD",
-   "url": "https://www.cined.com/nikon-raises-profit-forecast-by-50-but-cuts-its-camera-sales-plan-for-the-holiday-half/"
+   "free": false,
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "TouchMachines' Terrarium generates a soundscape of wind, rain, insects, water and a distant road that stays in key and never loops. You play it by moving the time of day or triggering storms, across six worlds, 16 scales and eleven tuning systems including maqam and just intonation. Its weather layers output MIDI and OSC, so it can drive other instruments. $19.99 for VST3/AU/standalone; the iOS version is $9.99.",
+   "title": "Terrarium: a synth you play by changing the weather",
+   "url": "https://www.kvraudio.com/news/touchmachines-releases-terrarium---generative-world-synthesizer-you-play-by-grabbing-the-weather-vst3-au-standalone-ios-69565"
   },
   {
    "cat": "sounddesign",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-02",
-   "title": "12 great new sound effects libraries: Cinematic explosions, barking dogs, Roman ambiences, jungles of Laos & more",
-   "take": "Explore 12 new sound effects libraries, including cinematic explosions, dogs barking across a Spanish valley, Roman ambiences, the jungles of Laos, and more.",
+   "free": false,
+   "signal": 2,
    "source": "A Sound Effect",
+   "take": "A Sound Effect's roundup of 12 new libraries includes Enrico Mereu's Shades of ROME (56 files from places such as Campo de' Fiori and the metro), Nicola Dinelli's Southeast Asia Vol.2 from two weeks in Laos, and Justin Jet Zorbas's Haunted Winds, recorded in a mountainside cabin during a storm. BARKSCAPES gathers more than 700 sounds from over 30 dogs recorded at night in northern Spain.",
+   "title": "New libraries from Rome, Laos and a Wellington storm",
    "url": "https://www.asoundeffect.com/12-new-sound-effects-libraries-explosions-dog-barks/"
   },
   {
    "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-01",
-   "title": "The techno originator, Juan Atkins, has died at 64",
-   "take": "It's a loss that's beyond words. Juan Atkins, who coined the term \"techno\" and is often called \"the originator,\" has died at 64. My deepest condolences to friends, family, and so many people I know who worked with and were inspired by this singular human being.",
-   "source": "CDM",
-   "url": "https://cdm.link/the-techno-originator-juan-atkins-has-died-at-64/"
+   "date": "2026-11-02",
+   "free": false,
+   "signal": 2,
+   "source": "Bandcamp Daily",
+   "take": "Light in the Attic's compilation, put together by Carlos 'Tropicaza' Icaza and Mark 'Frosty' McNeill, gathers 25 pieces by artists including Antonio Zepeda and Eugenio Toussaint, Jorge Reyes and Antonio Russek. Bandcamp Daily describes pre-Hispanic instruments such as the clay flute tlapitzalli, synthesised birdsong, field recordings and drum machines. It is the first of two volumes.",
+   "title": "A La Altura: visionary Mexican music, 1977–1999",
+   "url": "https://daily.bandcamp.com/album-of-the-day/various-artists-a-la-altura-visionary-mexican-music-1977-1999-volume-1-review"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "How Bogren A-Class Vocal Recreates Type-A Vocal Sheen",
-   "take": "Hoping to summon the elixir of noise-reduction hardware used with a twist, Bogren’s latest foray into the world of plugin effects for any instrument promises big studio sheen for voices and more. Here we strap A-Class Vocal across our tracks to see if its aeriated signature can deliver.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/how-bogren-a-class-vocal-recreates-type-a-vocal-sheen"
+   "cat": "field",
+   "date": "2026-10-29",
+   "free": true,
+   "signal": 2,
+   "source": "LAist",
+   "take": "The Los Angeles Field Recording Club, founded by George Jensen, has launched an interactive map it calls a living sonic archive of the city. Anyone can contribute recordings of birds, traffic, water, machinery or anything unexpected, made on any recorder including a phone. It is a simple model for a community sound map of any town.",
+   "title": "A crowdsourced sound map of Los Angeles",
+   "url": "https://laist.com/news/los-angeles-activities/new-interactive-map-sounds-of-la-how-to-contribute"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "Polyend Tracker family now open-source and community update with major new features",
-   "take": "Polyend has announced that its entire Tracker family (OG, + and Mini) is going open source, and they released a community update 1.0 with major new features. AI has turned the music-tech market upside down, [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/polyend-tracker-family-now-open-source-and-community-update-with-major-new-features.html"
+   "cat": "field",
+   "date": "2026-10-29",
+   "free": false,
+   "signal": 2,
+   "source": "WFAE",
+   "take": "The World Forum for Acoustic Ecology held its 8th conference on Zakynthos, Greece, from 29 October to 1 November under the theme 'Acoustic Heritage'. The programme covered soundscapes, traditional sound practices, dialects and oral history archives, with soundwalks, installations, concerts and workshops.",
+   "title": "WFAE meets on Zakynthos to discuss acoustic heritage",
+   "url": "https://wfae.net/8%ce%bf-%cf%83%cf%85%ce%bd%ce%ad%ce%b4%cf%81%ce%b9%ce%bf-%ce%b1%ce%ba%ce%bf%cf%85%cf%83%cf%84%ce%b9%ce%ba%ce%ae%cf%82-%ce%bf%ce%b9%ce%ba%ce%bf%ce%bb%ce%bf%ce%b3%ce%af%ce%b1%cf%82-8th-conference-on/"
   },
   {
-   "cat": "space",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "Detroit Techno Pioneer & Electronic Music Visionary Juan Atkins Has Died At The Age Of 64",
-   "take": "Juan Atkins, a founding architect of Detroit techno, has died at 64, leaving behind a body of work that helped transform electronic music into a global movement.… Read More Detroit Techno Pioneer & Electronic Music Visionary Juan Atkins Has Died At The Age Of 64",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/02/detroit-techno-pioneer-electronic-music-visionary-juan-atkins-has-died-at-the-age-of-64/"
+   "cat": "calls",
+   "date": "2026-10-26",
+   "free": false,
+   "signal": 2,
+   "source": "MA/IN",
+   "take": "The MA/IN festival in Castrignano De' Greci, Lecce and Potenza invites acousmatic, mixed, audiovisual, live and sound and media art works, one per author, for its 11th edition in late summer or autumn 2027. Selected works may also be programmed at Artescienza in Rome and AGON in Milan. Entry requires a €20 donation to LOXOSconcept; results come in January 2027.",
+   "title": "MA/IN festival 2027 call for works: deadline 30 Nov",
+   "url": "https://www.mainfest.it/en/call27/"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "PSP Audioware releases ClassicQlite, a FREE British-style EQ plugin",
-   "take": "PSP Audioware has released PSP ClassicQlite, a free British-style equalizer plugin for macOS and Windows, inspired by classic console designs, including early Neve EQs.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/02/psp-audioware-releases-classicqlite-a-free-british-style-eq-plugin/",
-   "free": true
+   "cat": "calls",
+   "date": "2026-11-03",
+   "free": true,
+   "signal": 2,
+   "source": "On the Move",
+   "take": "The European Media Art Platform offers two-month production residencies at 15 hosts including MEET in Milan, Ars Electronica and Kapelica in Ljubljana, with a €4,000 artist grant, €4,000 for production and €2,000 for a partner, plus travel and accommodation. It is open to residents of Creative Europe countries; check that a sound project fits the media-art brief.",
+   "title": "EMAP media art residencies 2027: deadline 6 Nov",
+   "url": "https://on-the-move.org/news/european-media-art-platform-residency-programme-2027"
   },
   {
    "cat": "music",
+   "date": "2026-10-28",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "Steven Slate Audio VSX Horizon One: A Major Update for the Flexible VSX Ecosystem",
-   "take": "The Steven Slate Audio VSX Horizon One expands the popular VSX headphone range, alongside the release of MSX for AirPods Pro and VSX 8.0.",
+   "source": "CTM Festival",
+   "take": "CTM's 28th edition, themed 'Process...ing', runs in Berlin from 22 to 31 January 2027 at venues including Radialsystem, Berghain and Volksbühne. In Listening commissions by Zara Julius and Pedro Oliveira premiere on 23 January, and Kali Malone and Stephen O'Malley play the Gedächtniskirche on 25 and 26 January.",
+   "title": "CTM 2027 adds its second wave",
+   "url": "https://www.ctm-festival.de/festival-2027/welcome"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-11-02",
+   "free": false,
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Krotos Studio 3.0 adds a Sounds tab of individual WAV files searchable alongside presets, and a key command that places a sound at the Pro Tools edit cursor, with DaVinci Resolve also supported. Its ambience tools build presets from existing recordings rather than generating audio. You cannot yet add your own library to the Sounds tab.",
+   "title": "Krotos Studio 3.0 sends sounds to the Pro Tools cursor",
+   "url": "https://www.production-expert.com/production-expert-1/krotos-studio-30-adds-unified-sound-search-and-send-to-pro-tools-cursor"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-01",
+   "free": true,
+   "signal": 1,
    "source": "Gearnews",
-   "url": "https://www.gearnews.com/steven-slate-audio-vsx-horizon-one-studio/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "Marta Salogni & Stefano Pilia – Phren",
-   "take": "Marta Salogni & Stefano Pilia Phren Spooky sounds from two Italian masters of modern electro-acoustic composition Phren by Marta Salogni & Stefano Pilia Marta Salogni and Stefano Pilia’s Phren is music of accretion.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/marta-salogni-stefano-pilia-phren-review/"
-  },
-  {
-   "cat": "space",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "Edu Request - 김 민서",
-   "take": "Derivative Username KIMMINSEOddd Full name 김 민서 Academic email ysc9356@khu.ac.kr Address 105, Gulp-ro, Bupyeong-gu, Incheon, Republic of Korea, Building 101, Unit 705, Samsan Town 1 Complex City Incheon State / Province Incheon Zip code 21328 Country South Korea Phone number +82-10-8971-3365…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-%EA%B9%80-%EB%AF%BC%EC%84%9C/75622"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "RME Control 3.5 Puts TotalMix FX Volume, Dim And Mono Controls In The Mac Menu Bar",
-   "take": "A developer on RME’s user forum has released RME Control 3.5, a third-party macOS menu bar app that controls RME audio interfaces through TotalMix FX.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/rme-control-35-puts-totalmix-fx-volume-dim-and-mono-controls-in-the-mac-menu-bar"
+   "take": "Born Second's Timetravel is a reverse delay modelled on Old Blood Noise Endeavors' discontinued BL-44, where changing the sample rate also changes how far back it reaches; it runs on macOS, Windows and Linux. Pulsar Audio's DigiTape models two early-2000s digital tape simulations, and Analog Obsession's The Machine adds a tape machine with a tube preamp.",
+   "title": "Free this week: a reverse delay and two tape tools",
+   "url": "https://www.gearnews.com/digitape-free-plugins/"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "4Pockets SpectraPad: a spectral synth (iPadOS/macOS) built for hands-on sound design",
-   "take": "4Pockets SpectraPad is a new spectral Synthesizer for iPadOS and macOS with an immediate, hands-on operating concept made for everyone. Additive, spectral, and resynthesis-based synthesizers are enjoying a major renaissance in 2026. More new desktop [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/4pockets-spectrapad-a-spectral-synth-ipados-macos-built-for-hands-on-sound-design.html"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-01",
-   "title": "Craig Padilla – Surface Ascent (Live Performance)",
-   "take": "Ambient/space music artist Craig Padilla shared this live performance of Surface Ascent, an extended electronic instrumental piece, in four parts. … Read More Craig Padilla – Surface Ascent (Live Performance)",
+   "free": false,
+   "signal": 1,
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/01/craig-padilla-surface-ascent-live-performance/"
+   "take": "WMD's Modbox MKII combines a three-phase LFO, a skew LFO, sample-and-hold, track-and-hold, a Turing Machine mode looping 1 to 32 values, analogue noise and clock ratios from 1:512 to 4:1. Both LFOs can run at audio rate and track 1V/oct. $279.",
+   "title": "WMD Modbox MKII packs LFOs and a Turing Machine into 8HP",
+   "url": "https://www.synthtopia.com/content/2026/11/01/wmd-modbox-mkii-offers-complex-cv-generation-in-a-compact-eurorack-module/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-01",
+   "free": false,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "discoDSP's Retromulator 2.1 adds a clean-room C++ reimplementation of the original Nord Lead's DSP program, which the company says is bit exact and needs no ROM. It is a free update for owners of Retromulator ($99.99).",
+   "title": "Retromulator rebuilds the 1995 Nord Lead without a ROM",
+   "url": "https://www.kvraudio.com/news/discodsp-releases-thrillme-classic-adds-new-free-nord-lead-1-core-in-retromulator-2-updates-ted-8-and-discovery-pro-9-synths-69553"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-01",
+   "free": false,
+   "signal": 1,
+   "source": "designboom",
+   "take": "designboom's November exhibition list includes Tai Shani's M.I.A.S.M.A. at Jupiter Artland near Edinburgh, from 30 October 2026 to 11 April 2027, which transforms the gallery through sculpture and sound. Mariko Mori's All That Shines opened at the Mori Art Museum in Tokyo on 31 October.",
+   "title": "Tai Shani fills Jupiter Artland with sculpture and sound",
+   "url": "https://www.designboom.com/art/exhibition-radar-november-2026/"
+  },
+  {
+   "cat": "access",
+   "date": "2026-11-02",
+   "free": true,
+   "signal": 1,
+   "source": "A4HC",
+   "take": "The US Federal Communications Commission voted 3-0 on 29 October to review its accessibility rules, described as the largest such review in more than 15 years. It asks how to build accessible design in early, how to make logins accessible, and how accurate AI captions are, and notes that voice verification can shut out deaf and hard-of-hearing users.",
+   "title": "US regulator reopens its accessibility rules",
+   "url": "https://a4hc.substack.com/p/in-the-room-as-the-fcc-opened-the"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-03",
+   "free": true,
+   "signal": 1,
+   "source": "On the Move",
+   "take": "The European Cultural Foundation offers one €10,000 fellowship to research its archives at the Historical Archives of the EU in Florence in early 2027, in any medium, with a public outcome due by 31 July 2027. Open to residents of Council of Europe states.",
+   "title": "ECF archive fellowship in Florence: deadline 1 Dec",
+   "url": "https://on-the-move.org/news/european-cultural-foundation-creative-research-fellowship-research-erasmus-and-european"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-03",
+   "free": false,
+   "signal": 1,
+   "source": "Iannis Xenakis Competition",
+   "take": "The 6th Iannis Xenakis International Competition in Thessaloniki takes fixed-media electroacoustic works of 7 to 15 minutes on up to eight channels, anonymous and open to any age or nationality. Prizes are €600, €400 and €300, with a concert in November 2027. Entry costs €15.",
+   "title": "Xenakis electronic music competition: deadline 1 Jan",
+   "url": "https://xenakis.web.auth.gr/rules/"
   }
- ]
+ ],
+ "key": "2026-11-03",
+ "label": "Tue 3 Nov 2026",
+ "lead": "Matteo Milani has released DROIDS, a free book of interviews with the Lucasfilm team that built SoundDroid, an early digital audio workstation, in English, Italian and Spanish. Juan Atkins, who coined the word techno with Cybotron, has died at 64. A Ryuichi Sakamoto retrospective of installations made with Shiro Takatani, Daito Manabe, Carsten Nicolai and Apichatpong Weerasethakul opened in Taipei. Elsewhere: a free open-source limiter, a synth played by changing the weather, and open calls in Italy and across Europe.",
+ "listen": {
+  "artist": "Cybotron (Juan Atkins and Richard Davis)",
+  "url": "https://en.wikipedia.org/wiki/Clear_(Cybotron_song)",
+  "why": "Juan Atkins and Richard '3070' Davis founded Cybotron in Detroit in 1980, working mainly with drum machines and synthesizers and drawing on funk, Kraftwerk and Yellow Magic Orchestra. 'Clear', recorded in April 1982 and produced by Atkins, was released on Fantasy in 1983 with 'Industrial Lies' on the B-side and appears on the album Enter. Its loop has been sampled widely, including on Missy Elliott's 'Lose Control'.",
+  "work": "Clear",
+  "year": "1983"
+ },
+ "photo": {
+  "alt": "A Korg MS-10, the monophonic analogue synthesizer Korg made from 1978 to 1981, with 32 keys and one oscillator. It was Juan Atkins's first synthesizer.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Korg_ms10.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Korg_ms10.jpg",
+  "title": "Korg MS-10"
+ },
+ "poem": {
+  "author": "Antonio Machado",
+  "lang": "Spanish",
+  "note": "Poem V of the Soledades section of Machado's Poesías completas (1899–1917), published in Madrid by the Residencia de Estudiantes in 1917. Machado died in 1939, so the poem is in the public domain; the text follows Project Gutenberg's edition of the 1917 book.",
+  "source": {
+   "label": "Project Gutenberg: Antonio Machado, Poesías completas",
+   "url": "https://www.gutenberg.org/cache/epub/68525/pg68525.txt"
+  },
+  "text": "Una tarde parda y fría\nde invierno. Los colegiales\nestudian. Monotonía\nde lluvia tras los cristales.\n\nEs la clase. En un cartel\nse representa a Caín\nfugitivo, y muerto Abel\njunto a una mancha carmín.\n\nCon timbre sonoro y hueco\ntruena el maestro, un anciano\nmal vestido, enjuto y seco,\nque lleva un libro en la mano.\n\nY todo un coro infantil\nva cantando la lección:\nmil veces ciento, cien mil,\nmil veces mil, un millón.\n\nUna tarde parda y fría\nde invierno. Los colegiales\nestudian. Monotonía\nde la lluvia en los cristales.",
+  "title": "Recuerdo infantil",
+  "work": "Poesías completas (1899–1917), Soledades, V",
+  "year": "1917"
+ },
+ "radar": [
+  {
+   "date": "2026-11-06",
+   "note": "Applications for the 2027 European Media Art Platform residencies close.",
+   "title": "EMAP residency deadline",
+   "url": "https://on-the-move.org/news/european-media-art-platform-residency-programme-2027"
+  },
+  {
+   "date": "2026-11-20",
+   "note": "Four days of electronic music and digital art at MoN Takanawa, 20–23 November.",
+   "title": "MUTEK.JP, Tokyo",
+   "url": "https://www.timeout.com/tokyo/news/sprawling-digital-art-music-and-tech-festival-mutek-is-returning-to-tokyo-in-november-091626"
+  },
+  {
+   "date": "2026-11-26",
+   "note": "Field recordings answered by poetry at Triennale Milano, until 7 March 2027.",
+   "title": "Soundwalk Collective & Patti Smith, Correspondences",
+   "url": "https://triennale.org/en/events/correspondences-soundwalk-patti-smith"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "The 28th edition, 'Process...ing', runs 22–31 January.",
+   "title": "CTM Festival 2027, Berlin",
+   "url": "https://www.ctm-festival.de/festival-2027/welcome"
+  }
+ ],
+ "range": "27 October – 3 November 2026",
+ "seed": {
+  "by": "Ryuichi Sakamoto",
+  "kind": "quote",
+  "note": "Sakamoto said this about async, the album he began from scratch in April 2016 and finished in eight months. Wikipedia quotes it from Andy Beta's interview published on 12 June 2017.\n\nFor the album he recorded the two Steinway pianos in his home studio, a piano that had been drowned by tsunami water (used on the track 'Zure'), unedited takes of three musicians playing triangles, and street sound he collected with a phone microphone in New York, Tokyo, Kyoto and Paris. He conceived it as the soundtrack for a nonexistent film by Andrei Tarkovsky. A retrospective of his installations opened at Taipei Fine Arts Museum on 31 October.",
+  "source": {
+   "label": "Wikipedia: async (album), citing Andy Beta, 'Ryuichi Sakamoto interview' (2017)",
+   "url": "https://en.wikipedia.org/wiki/Async_(album)"
+  },
+  "text": "I just wanted to hear sounds of things, everyday things, even the sounds of instruments, musical instruments as things.",
+  "work": "Interview with Andy Beta about the album async",
+  "year": "2017"
+ }
 }

@@ -1,310 +1,257 @@
 {
- "key": "2026-11-11",
- "label": "Wed 11 Nov 2026",
- "range": "9 November – 11 November 2026",
- "generated": "2026-11-11T13:47:35+01:00",
- "auto": true,
- "seed": {
-  "kind": "photo",
-  "text": "Campanacci tradizionali valdostani esposti alla Fiera di Sant'Orso 2026 (Aosta)",
-  "note": "Campanacci tradizionali valdostani creati da Mauro Savin, esposti alla Fiera di Sant'Orso 2026 (Aosta)",
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Campanacci_tradizionali_valdostani_esposti_alla_Fiera_di_Sant%27Orso_2026_%28Aosta%29.jpg/1920px-Campanacci_tradizionali_valdostani_esposti_alla_Fiera_di_Sant%27Orso_2026_%28Aosta%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Campanacci_tradizionali_valdostani_esposti_alla_Fiera_di_Sant%27Orso_2026_(Aosta).jpg",
-   "title": "Campanacci tradizionali valdostani esposti alla Fiera di Sant'Orso 2026 (Aosta)",
-   "alt": "Campanacci tradizionali valdostani creati da Mauro Savin, esposti alla Fiera di Sant'Orso 2026 (Aosta)",
-   "credit": "Elena moz",
-   "licence": "CC BY-SA 4.0",
-   "category": "Cowbells"
-  },
-  "quoted": true,
-  "source": {
-   "label": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/File:Campanacci_tradizionali_valdostani_esposti_alla_Fiera_di_Sant%27Orso_2026_(Aosta).jpg"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Campanacci_tradizionali_valdostani_esposti_alla_Fiera_di_Sant%27Orso_2026_%28Aosta%29.jpg/1920px-Campanacci_tradizionali_valdostani_esposti_alla_Fiera_di_Sant%27Orso_2026_%28Aosta%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Campanacci_tradizionali_valdostani_esposti_alla_Fiera_di_Sant%27Orso_2026_(Aosta).jpg",
-  "title": "Campanacci tradizionali valdostani esposti alla Fiera di Sant'Orso 2026 (Aosta)",
-  "alt": "Campanacci tradizionali valdostani creati da Mauro Savin, esposti alla Fiera di Sant'Orso 2026 (Aosta)",
-  "credit": "Elena moz",
-  "licence": "CC BY-SA 4.0",
-  "category": "Cowbells"
- },
- "poem": {
-  "title": "Upon the Loss of His Mistresses",
-  "author": "Robert Herrick",
-  "lang": "English",
-  "text": "I have lost, and lately, these\nMany dainty mistresses:--\nStately Julia, prime of all;\nSapho next, a principal:\nSmooth Anthea, for a skin\nWhite, and heaven-like crystalline:\nSweet Electra, and the choice\nMyrha, for the lute and voice.\nNext, Corinna, for her wit,\nAnd the graceful use of it;\nWith Perilla:--All are gone;\nOnly Herrick's left alone,\nFor to number sorrow by\nTheir departures hence, and die.",
-  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
-  "source": {
-   "label": "PoetryDB",
-   "url": "https://poetrydb.org/title/Upon%20the%20Loss%20of%20His%20Mistresses/author,title,lines"
-  }
- },
- "listen": {
-  "artist": "Ron Grainer and Delia Derbyshire",
-  "work": "Doctor Who theme",
-  "why": "The Doctor Who theme music is the theme song of the science fiction programme Doctor Who. It was written by the Australian composer Ron Grainer and realised by Delia Derbyshire at the BBC Radiophonic Workshop in 1963, and was the first electronic music signature tune for television. It has been adapted and covered many times.",
-  "url": "https://en.wikipedia.org/wiki/Doctor_Who_theme_music",
-  "quoted": true,
-  "year": "1963"
- },
  "crossover": {
-  "field": "Linguistics",
-  "title": "Tone in language",
-  "body": "In linguistics, tone is a language's use of musical pitch, pitch contour, pitch register, or a combination of these to distinguish words' meanings. A particular tone is a pitch and its movement: whether held steady, or sliding upwards or downwards, or any complex combination of these. Simply worded, in certain languages, the tone of a given word or syllable is used to differentiate or inflect words. Some scholars also classify phonation, or changes in vocal cord vibrations, under the umbrella of tone.",
+  "body": "In 1880 Alexander Graham Bell and Charles Sumner Tainter built the photophone, which sent speech on a beam of sunlight. The voice vibrated a thin flexible mirror at the end of a speaking tube, so the reflected light grew brighter and dimmer with the sound; at the receiver a selenium cell, whose resistance changes with light, turned those variations back into current for an earphone. On 3 June 1880 they sent speech about 213 m, from the roof of the Franklin School in Washington to Bell's laboratory window, and the patent followed that December. Wikipedia describes it as a precursor of fibre-optic communication — the same kind of glass cable that, in today's lead story, is now being used to listen to whales.",
+  "field": "Telecommunications engineering",
   "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Tone_(linguistics)",
-  "quoted": true
+  "title": "Bell and Tainter's photophone: speech carried on a beam of light",
+  "url": "https://en.wikipedia.org/wiki/Photophone"
  },
- "headline": "New across the crafts",
- "lead": "24 new stories from 10 sources over the last 48 hours, including Production Expert, Synthtopia, Synth Anatomy, Bedroom Producers Blog, Gearnews and 5 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-11T06:51:35+01:00",
+ "headline": "Telecom fibre hears bowhead whales",
  "items": [
   {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Pulsar Audio Releases DigiTape, A Free Early Digital Tape Plugin",
-   "take": "Pulsar Audio has released DigiTape, a free plugin combining two early 2000s digital tape algorithms with a modern interface and five tape types. Here are the details.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/pulsar-audio-releases-digitape-a-free-early-digital-tape-plugin",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Larix Elektro Origami Duo: it’s a dual complex oscillator, a synth voice, and more",
-   "take": "Larix Elektro Origami Duo is a dual analog complex oscillator module that is a synth voice, a stereo waveshaper, and more. Some products take longer to develop, and occasionally, they end up being completely overhauled [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/larix-elektro-origami-duo-it-s-a-dual-complex-oscillator-a-synth-voice-and-more.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
+   "cat": "nature",
    "date": "2026-11-10",
-   "title": "Universal Audio Plug-In Lets You Record Like You Are At Capitol Studios",
-   "take": "Universal Audio has introduced a room-modeling and reverb plug-in that recreates Capitol Studios A and B, including their microphones, consoles, outboard gear and underground echo chambers… Read More Universal Audio Plug-In Lets You Record Like You Are At Capitol Studios",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/10/universal-audio-plug-in-lets-you-record-like-you-are-at-capitol-studios/"
+   "deep": "DAS sends laser pulses down an ordinary telecom fibre and reads tiny strains along its length, so a single cable behaves like thousands of sensors in a line. Earlier DAS studies mostly caught the loud, very low calls of blue and fin whales, below 100 Hz. Bowhead calls are quieter and sit higher, around 150–300 Hz, so detecting them suggests the method can reach other baleen whales. The work was done with local whaling and wildlife groups.\n\nThe authors present it as a complement to hydrophones, not a replacement, and as a step toward monitoring from land, possibly in real time. For field recordists and sound artists it is a reminder that infrastructure can be a microphone: the same cable that carries data can be read as an extended, distributed listening instrument, with its own spatial resolution and noise floor.",
+   "free": true,
+   "signal": 3,
+   "source": "Cornell Chronicle",
+   "take": "Léa Bouffaut of Cornell's K. Lisa Yang Center for Conservation Bioacoustics reports the first detections of bowhead whale calls in distributed acoustic sensing (DAS) data, recorded on Quintillion's fibre-optic cable at Utqiaġvik, Alaska, in spring 2026. Her review of DAS for marine mammal monitoring was published on 10 November in Methods in Ecology and Evolution.",
+   "title": "A telecom cable picks up bowhead whale calls",
+   "url": "https://news.cornell.edu/stories/2026/11/repurposing-internets-backbone-advance-whale-monitoring"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-09",
+   "deep": "The noise tracks the keyboard, so interference can carry melodies and chords rather than sitting as a fixed texture. A sidechain input lets external audio run through the same character: the GSM mode chops a signal into bursts, while the Mains mode rectifies and saturates it. Stutter, Grid and Lock controls shape the noise into rhythmic transmissions.\n\nThe article says Desense grew out of the interference sounds in the studio's Swarm demo. For sound design it is a quick way to degrade voices, radios and drums with plausible electromagnetic artefacts, and to play the kind of noise usually captured with induction coils and telephone pickups. The Linux build is a welcome detail.",
+   "free": true,
+   "signal": 3,
+   "source": "Bedroom Producers Blog",
+   "take": "Morpheral Machines, the Berlin studio founded by Renoise creator Eduard Müller, has released Desense for free. It turns GSM bursts, mains hum, modem chatter and radio static into noise you play from a keyboard, with pitch following the notes. It runs as VST3 and CLAP on Windows, macOS and Linux, plus AUv2 on Mac, with no account needed.",
+   "title": "Desense: a free instrument made of interference",
+   "url": "https://bedroomproducersblog.com/2026/11/09/morpheral-desense/"
   },
   {
    "cat": "stage",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Finnish Tango Is Far From Finished",
-   "take": "How jazz, prog, punk, and classical musicians are giving Finland's beloved dance music a thoroughly modern makeover. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/scene-report/finnish-tango-scene-report"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Never Found Audio releases MG-Mini, a FREE MIDI grabber plugin for Windows",
-   "take": "Never Found Audio, a new plugin developer based in Lower Saxony, Germany, has released MG-Mini, a free MIDI grabber plugin for Windows. We recently covered the developer’s debut plugin, VT-Mini, a free vocal tuner.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/09/never-found-audio-mg-mini/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
    "date": "2026-11-11",
-   "title": "Universal Audio Cooper Time Cube: The Garden Hose Delay is Now Native!",
-   "take": "It's been a favorite amongst Apollo users for years, and now the Universal Audio Cooper Time Cube plugin is available for all DAW users.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/universal-audio-cooper-time-cube-studio/"
+   "deep": "Sound is part of several works. TACITERE (2027) is described as a work of choreography, light and sound, and Of Many Minds, made with Random International, is a flock of autonomous spheres that respond to touch and movement. Deepstaria Void (2025) has a soundscape by Invisible Mountain that is continuously recomposed by the Bronze audio engine, so it never plays back the same way. Theresa Baumgartner's 30 Watts of Mortality uses biological sensors to read the dancers' internal states.\n\nFor anyone designing sound for dance or for spaces people walk through, it is a large-scale example of scores that run for weeks rather than for a single performance, and of sound that reacts to bodies in the room. The opening is on 23 April 2027.",
+   "free": false,
+   "signal": 3,
+   "source": "e-flux",
+   "take": "LAS Art Foundation will present Wayne McGregor's Second Natures at Kraftwerk Berlin from 24 April to 6 June 2027, with dancers from his company in the building for the whole run. It is his first German presentation that moves his choreography off the stage and into installations.",
+   "title": "Wayne McGregor takes choreography into installation at Kraftwerk Berlin",
+   "url": "https://www.e-flux.com/announcements/6788540/wayne-mcgregorsecond-natures"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-10",
+   "deep": "The Drum Synth follows the active tuning system and responds to polyphonic pitch bend, so percussion can sit in non-12-tone tunings. Looplet is a Max for Live device with four tape-style playheads that scrub over a sound for tape and granular textures. Racks gain multi-band and mid/side modes and up to 32 macros, and ARA 2 links Live to editors such as Melodyne (bundled as Essentials in Suite) and SpectraLayers.\n\nPeter Kirn says the multi-band Racks are the feature that keeps him from going back to Live 12; he did not test ARA 2. For live electroacoustic work, the combination of scrubbing playheads, microtonal drum synthesis and spectral editing on field recordings is the part worth trying in the beta. No release date or price was given.",
+   "free": false,
+   "signal": 3,
+   "source": "CDM",
+   "take": "Ableton Live 13 is in public beta for registered users, and Live 12 owners will get the upgrade free when it is released. CDM's hands-on covers ARA 2 support, a new Drum Synth, Looplet, step-sequencer clips and multi-band and mid/side Racks.",
+   "title": "Ableton Live 13 beta: microtonal drums and tape playheads",
+   "url": "https://cdm.link/ableton-live-13-hands-on-whats-new/"
+  },
+  {
+   "cat": "field",
+   "date": "2026-11-10",
+   "free": false,
+   "signal": 2,
+   "source": "Avant Music News",
+   "take": "Sawyer Spaces, the Sawyer Editions imprint for experimental music, field recording and soundscape composition, will release five albums on 27 November on download and CD. They include John Andrew Wilhite playing amplified instruments in Norway's Harpefoss gorge, Cheryl E. Leonard's pieces from California's national parks, and a radio composition by Biliana Voutchkova that follows a walk in Los Angeles.",
+   "title": "Sawyer Spaces announces five site-based releases",
+   "url": "https://avantmusicnews.com/2026/11/10/sawyer-spaces-announces-five-november-releases"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-10",
+   "free": false,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "Rich Aucoin recorded an album of classical arrangements on TONTO, the huge custom modular built by Malcolm Cecil and Robert Margouleff and heard on Stevie Wonder's 1970s records, at the National Music Centre in Calgary. The pieces run from Bach, Beethoven and Satie to Arvo Pärt, and he also used the centre's ARP 2600, Oberheim SEM and Memorymoog. A museum instrument played, not just shown.",
+   "title": "Classical Tonto: Bach to Pärt on Malcolm Cecil's giant synth",
+   "url": "https://www.synthtopia.com/content/2026/11/10/new-album-classical-tonto-features-switched-on-classics-played-on-stevie-wonders-monster-synth/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-08",
+   "free": false,
+   "signal": 2,
+   "source": "Sound On Sound",
+   "take": "Acon Digital's Restoration Suite 3 adds an Analyze button that listens to a few seconds of audio, identifies problems such as broadband noise, hum or clicks, and loads a chain of modules. DeNoise 3 gains a machine-learning automatic mode. The suite is designed to keep production sound like footsteps and doors, and is $68 until 17 November, then $99.",
+   "title": "Acon Restoration Suite 3 analyses noise before it cleans",
+   "url": "https://www.soundonsound.com/news/acon-digital-release-restoration-suite-3"
+  },
+  {
+   "cat": "field",
+   "date": "2026-11-10",
+   "free": false,
+   "signal": 2,
+   "source": "CineD",
+   "take": "Deity has released the PR-2ii, the second version of its two-AA pocket recorder, often hidden on talent as a wireless backup. A dual-ADC preamp is said to lower self-noise by 5.4 dB, the body is IP54 dust- and splash-rated, and it adds WAV file recovery, microSD up to 1 TB and USB-C timecode. Small, sealed recorders also suit unattended field and wildlife setups.",
+   "title": "Deity PR-2ii: a quieter, sealed pocket recorder",
+   "url": "https://www.cined.com/deity-pr-2ii-pocket-recorder-released-dual-adc-preamp-ip54-sealing-and-wav-file-recovery/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-10",
+   "free": false,
+   "signal": 2,
+   "source": "designboom",
+   "take": "A designboom feature looks at CERN's residency and commission programme in Geneva, including Emilija Škarnulytė, who won the Collide Stockholm award, and Semiconductor's HALO (2018), which turned ATLAS detector data into sound and light. Artists named as past residents or guests include AGF, GAIKA, Ryoji Ikeda and Tomás Saraceno.",
+   "title": "Arts at CERN: physics as installation",
+   "url": "https://www.designboom.com/art/arts-at-cern-translate-the-mechanics-of-the-universe-into-creative-installations/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-09",
+   "free": false,
+   "signal": 2,
+   "source": "CDM",
+   "take": "Logic Pro 13 is a free upgrade for existing owners. A unified browser adds Find Similar, which searches by audio example, and natural-language search, alongside drum isolation and replacement and wider touch support. CDM found the subscription-only Gemini assistant slower and less useful than the manual.",
+   "title": "Logic Pro 13: search by sound, mixed verdict on the assistant",
+   "url": "https://cdm.link/logic-pro-13-touch-and-intelligence/"
   },
   {
    "cat": "sounddesign",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Adobe Premiere 27.0 Released – Color Mode, AI Assistant Panel, and Generative Audio Tools",
-   "take": "Adobe has released Premiere 27.0 with Color Mode, an AI Assistant panel, and tools that generate music, sound effects, and soundscapes in the timeline.",
-   "source": "CineD",
-   "url": "https://www.cined.com/adobe-premiere-27-0-released-color-mode-ai-assistant-panel-and-generative-audio-tools/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Edu Request - ko nakatsukasa",
-   "take": "Derivative Username nakamu Full name ko nakatsukasa Academic email nakamuaonoko555@gmail.com Address 102 F.Carmen 8-2, Miyake 1-chome, Minami-ku, City Fukuoka-shi State / Province Fukuoka Zip code 8111344 Country Japan Phone number 08025601559 Educational Institution Kyushu University Phone Number…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-ko-nakatsukasa/75700"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "It Never Went Away: Radie Peat’s Favourite Albums",
-   "take": "On the verge of her debut solo album, Radie Peat of Lankum and ØXN presents 13 records that have held sway over her life and work, from Nico to Beak > Photo by Dave Smith Radie Peat is rightly known as a generational talent in traditional folk music.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/interviews/bakers-dozen/radie-peat-lankum-oxn-interview-favourite-albums/"
-  },
-  {
-   "cat": "nature",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Scientists discover a giant 66-pound rodent that lived 34 million years ago",
-   "take": "Scientists have uncovered fossils of a giant rodent that lived in Thailand 34 million years ago, revealing that enormous rodents evolved much earlier than previously thought.",
-   "source": "ScienceDaily (animals)",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261110042532.htm"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "How To Name Mix Versions So Nobody Plays The Wrong One",
-   "take": "Label a mix “final” and the changes start arriving, until you’re sending “Final Final v4” and nobody is sure which one is the last.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/how-to-name-mix-versions-so-nobody-plays-the-wrong-one"
+   "date": "2026-11-06",
+   "free": false,
+   "signal": 2,
+   "source": "Sound On Sound",
+   "take": "Pro Tools 2026.11 introduces Extensions, a format that works across tracks and whole sessions rather than on a single insert. The first ones include Pro Sound Effects and Soundly for finding effects, and a stem separator (up to six stems) is included in all versions. Full MPE support also arrives.",
+   "title": "Pro Tools gets SFX library search in the timeline",
+   "url": "https://www.soundonsound.com/news/avid-introduce-pro-tools-202611"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-10",
-   "title": "Schmidt Vi: the Schmidt Eightvoice synth as a plugin is out now & final hardware comeback",
-   "take": "Schmidt Vi is out now: an emulation of the Schmidt Eightvoice Synthesizer as a plugin, plus the hardware, makes a final comeback. At Superbooth, hardware synthesizers generally take center stage, though software products have also [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/schmidt-vi-deck-the-flagship-schmidt-synthesizer-as-a-plugin-for-your-daw.html"
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "DJW Audio's DW-303 recreates the 303's oscillator, filter and envelopes, with a step sequencer holding 64 patterns that chain into songs. Overlapping MIDI notes slide and velocity sets accent. It runs on macOS, Windows and Linux, including CLAP and LV2, with no licence key.",
+   "title": "DW-303: a free TB-303 with its sequencer",
+   "url": "https://bedroomproducersblog.com/2026/11/10/djw-audio-dw-303/"
   },
   {
    "cat": "tools",
+   "date": "2026-11-09",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Dawuna, “Love’s Arp”",
-   "take": "Dawuna builds on the triumph of “Glass Lit Dream” with a soulful exploration of love. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/dawuna-loves-arp-review"
+   "source": "Synth Anatomy",
+   "take": "Aqeel Aadam's free Grasswhistle defines patterns by chord position (lowest note, second-lowest and so on) and applies that shape to whatever chord you play. It includes a small ocarina-like synth and can drive any MIDI instrument, as VST3, AU and AAX on Mac and Windows and AUv3 on iOS.",
+   "title": "Grasswhistle: an arpeggiator that thinks in chord positions",
+   "url": "https://synthanatomy.com/2026/11/aqeel-aadam-grasswhistle-a-free-arpeggiator-plugin-mac-win-ios-built-to-inspire.html"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-08",
+   "free": false,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Happy Nerding has ported its FV-1-based Eurorack multi-effect to VCV Rack. The software version includes all 100+ algorithms, among them a Karplus-Strong delay, shimmer, vowel filters, granular processing and drum generators, chosen visually. It costs $30.",
+   "title": "FX Aid comes to VCV Rack with every algorithm",
+   "url": "https://synthanatomy.com/2026/11/fx-aid-for-vcv-rack-happy-nerding-s-100-algorithm-all-in-one-multi-fx.html"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-09",
-   "title": "SSL Blitzer compressor is $19.99 at Plugin Boutique until November 30",
-   "take": "Solid State Logic’s SSL Blitzer compressor is on sale for $19.99, down from $99, until November 30. The offer is available at Plugin Boutique, and the great news is that it also qualifies for a free gift.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/09/ssl-blitzer-deal/"
+   "free": false,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Parallel Minds' Atavism removes drums from a track and keeps the harmonic content as a pad that stays in key, with controls for slow pulsation, an added upper octave and filters on the pad only. The AUv3 version costs $4.99.",
+   "title": "Atavism turns any track into a pad, now on iPad",
+   "url": "https://www.kvraudio.com/news/parallel-minds-releases-atavism-spectral-effect-for-ipad-auv3-69707"
   },
   {
-   "cat": "synthesis",
+   "cat": "games",
+   "date": "2026-11-06",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Oxo Synth2 Revives Classic Synth1 As A Free, Open-Source Software Synthesizer",
-   "take": "Oxo Music has released Oxo Synth2, a free, open-source recreation of Daichi Laboratory’s Synth1 that brings compatibility with its existing patches and banks to modern macOS and iPad systems.… Read More Oxo Synth2 Revives Classic Synth1 As A Free, Open-Source Software Synthesizer",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/09/oxo-synth2-revives-classic-synth1-as-a-free-open-source-software-synthesizer/",
-   "free": true
+   "source": "TechRadar",
+   "take": "Jason Graves, who scored the multiplayer music for Call of Duty: Modern Warfare 4, says he keeps an aluminium garbage can lid for special occasions. His palette mixes heavy percussion, distorted electronics and real-world sounds processed until they are hard to identify.",
+   "title": "A garbage can lid in the Modern Warfare 4 score",
+   "url": "https://www.techradar.com/gaming/call-of-duty-modern-warfare-4-composer-reveals-the-secret-tech-behind-his-work-i-have-an-aluminum-garbage-can-lid-that-i-save-for-special-occasions"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Yamaha URX, MGX, and CC1 Update: Deeper Integration and Customization Features",
-   "take": "With this new update, there are new features and improvements for the Yamaha URX audio interfaces, the MGX digital mixers, and the CC1 controllers.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/yamaha-urx-cc1-studio/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Creator Royalties Hit Record €15.5 Billion, Audiovisual Passes €750 Million – CISAC Global Collections Report 2026",
-   "take": "CISAC’s Global Collections Report 2026 is out, and the headline is a record: creators worldwide collected €15.5 billion in royalties in 2025. For filmmakers, the more interesting number is further down in the report.",
-   "source": "CineD",
-   "url": "https://www.cined.com/creator-royalties-hit-record-e15-5-billion-audiovisual-passes-e750-million-cisac-global-collections-report-2026/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Edu Request - Eunkang An",
-   "take": "Derivative Username dmsrkd1039 Full name Eunkang An Academic email dmsrkd1039@gmail.com Address 11, Cheongnyong 8-gil, Gwanak-gu, Seoul, 701 City Seoul State / Province Metropolitan Zip code 08785 Country South Korea Phone number +821065489542 Educational Institution Korea National University of…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-eunkang/75699"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Coil – Gold is the Metal (with the Broadest Shoulders)",
-   "take": "Coil Gold is the Metal (with the Broadest Shoulders) Assembled from the discarded off-cuts from Horse Rotorvator and the group's unused Hellraiser score, Coil's third album proves far more than the sum of its parts Gold Is The Metal (With The Broadest Shoulders) by Coil Alchemy.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/coil/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
+   "cat": "tools",
    "date": "2026-11-10",
-   "title": "Toontrack Releases Neon Void EKX For EZkeys 2",
-   "take": "Neon Void EKX is a new expansion for EZkeys 2 built around dark synths, heavily processed textures and cinematic effects. It is aimed at producers and composers working across darkwave, synth-driven industrial metal and sci-fi-influenced scoring, where melodic parts and transitional sound design…",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/toontrack-releases-neon-void-ekx-for-ezkeys-2"
-  },
-  {
-   "cat": "synthesis",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Body Synths Laboratory: a dual FX box with a feedback synth twist – available now",
-   "take": "Body Synths Laboratory, announced at SB 2026, is now available: a new patchable hybrid dual-FX processor with four feedback paths that turns into a drone synth. Superbooth took place six months ago, and looking back, [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/body-synths-laboratory-a-dual-fx-box-with-a-feedback-synth-twist.html"
-  },
-  {
-   "cat": "radio",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Morpheral Machines releases Desense, a FREE lo-fi interference instrument",
-   "take": "Morpheral Machines has released Desense, a free instrument that turns stuff like phone interference, electrical hum, and radio noise into sounds you can play from your keyboard. The developer is a new Berlin studio founded by Renoise creator Eduard Müller.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/09/morpheral-desense/",
-   "free": true
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Valeton VDS Series: 3 Dual-Engine Effects for Pitchshifting, Modulation, and Delay/Reverb",
-   "take": "The three pedals in the new Valeton VDS series each features two effects engines, true stereo, and sonic worlds that shouldn't be this affordable.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/valeton-vds-series-guitar/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Far Beyond & Non-Existent: Wipers’ Youth Of America Revisited",
-   "take": "Wipers would have been huge if they hadn't asked so many questions. John Calvert writes about an essential punk album from 45 years ago On Portland Punk Live At The Earth 10-29-79, a live-on-the-night document of local bands released warts'n'all by Wipers' Greg Sage on his own label, Trap, Sage can…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/opinion-and-essays/anniversary/wipers-youth-of-america-review/"
+   "source": "KVR Audio",
+   "take": "DirektDSP's Polygraph tracks chords, bends and re-plucks from electric guitar and converts them to MIDI, with a lead mode that supports MPE. It runs on Windows, macOS and Linux and costs €129.99 until 31 December, then €199.99.",
+   "title": "Polygraph: polyphonic guitar to MIDI in real time",
+   "url": "https://www.kvraudio.com/news/direktdsp-releases-polygraph---real-time-audio-to-midi-plugin-for-windows-macos-linux-au-clap-and-vst3-69718"
   }
- ]
+ ],
+ "key": "2026-11-11",
+ "label": "Wed 11 Nov 2026",
+ "lead": "Cornell researchers report the first detections of bowhead whale calls on an existing fibre-optic telecom cable in Alaska, turning internet infrastructure into a hydrophone array. Free tools had a strong week, led by Morpheral Machines' Desense, an instrument made from GSM bursts, mains hum and modem noise. Ableton opened a public beta of Live 13 with a microtonal drum synth and a tape-style granular looper. Wayne McGregor announced a dance-and-installation show for Kraftwerk Berlin built around a soundscape that keeps recomposing itself.",
+ "listen": {
+  "artist": "Hugh Le Caine",
+  "url": "https://en.wikipedia.org/wiki/Hugh_Le_Caine",
+  "why": "A short piece of musique concrète built from the sound of a single drop of water. Le Caine, a Canadian physicist and instrument builder, made it with his own invention, the Special Purpose Tape Recorder (later renamed the Multi-track). To gather material he recorded water drops falling from an eyedropper into a metal wastebasket for thirty minutes. It is one of the most frequently played examples of the genre; asked about the title, he said it was written by a drip.",
+  "work": "Dripsody",
+  "year": "1955"
+ },
+ "photo": {
+  "alt": "A bowhead whale swims through blue water toward ice.",
+  "credit": "Vicki Beaver, Alaska Fisheries Science Center, NOAA Fisheries",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Bowhead_Whale_NOAA.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Bowhead_Whale_NOAA.jpg",
+  "title": "Bowhead whale, photographed by NOAA Fisheries (2011)"
+ },
+ "poem": {
+  "author": "William Wordsworth",
+  "lang": "English",
+  "note": "Written in 1805 and first published in 1807 in Poems, in Two Volumes. Wordsworth said it was suggested by a sentence in a friend's manuscript account of a tour in Scotland; the poem is in the public domain.",
+  "source": {
+   "label": "poets.org (Academy of American Poets), public-domain text",
+   "url": "https://poets.org/poem/solitary-reaper"
+  },
+  "text": "Behold her, single in the field,\nYon solitary Highland Lass!\nReaping and singing by herself;\nStop here, or gently pass!\nAlone she cuts and binds the grain,\nAnd sings a melancholy strain;\nO listen! for the Vale profound\nIs overflowing with the sound.\n\nNo Nightingale did ever chaunt\nMore welcome notes to weary bands\nOf travellers in some shady haunt,\nAmong Arabian sands:\nA voice so thrilling ne'er was heard\nIn spring-time from the Cuckoo-bird,\nBreaking the silence of the seas\nAmong the farthest Hebrides.\n\nWill no one tell me what she sings?—\nPerhaps the plaintive numbers flow\nFor old, unhappy, far-off things,\nAnd battles long ago:\nOr is it some more humble lay,\nFamiliar matter of to-day?\nSome natural sorrow, loss, or pain,\nThat has been, and may be again?\n\nWhate'er the theme, the Maiden sang\nAs if her song could have no ending;\nI saw her singing at her work,\nAnd o'er the sickle bending;—\nI listen'd, motionless and still;\nAnd, as I mounted up the hill,\nThe music in my heart I bore,\nLong after it was heard no more.",
+  "title": "The Solitary Reaper",
+  "work": "Poems, in Two Volumes",
+  "year": "1807"
+ },
+ "radar": [
+  {
+   "date": "2026-12-31",
+   "note": "Music, papers and installations for the New York City Electroacoustic Music Festival, 15–21 June 2027; submission is free but accepted works pay a registration fee.",
+   "title": "NYCEMF 2027 submissions close",
+   "url": "https://nycemf.org/"
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Group show at Centre Paris Anim' Jacques Bravo, 15–27 February 2027, open to sound and all other media; free to apply, costs may apply if selected.",
+   "title": "QIANKUN 2027 open call, Paris",
+   "url": "https://www.asso-ede.com/pages/qiankun-2027-open-call.html"
+  },
+  {
+   "date": "2027-02-01",
+   "note": "Fixed-media works (stereo to 8 channels) for the Electroacoustic Music Studies conference at Peking University, 24–27 June 2027, theme 'The Nature of Electroacoustic Music'.",
+   "title": "EMS27 call for works",
+   "url": "http://www.ems-network.org/ems27/Works.html"
+  },
+  {
+   "date": "2027-04-23",
+   "note": "Choreography, installation and generative sound at Kraftwerk Berlin, 24 April – 6 June 2027.",
+   "title": "Wayne McGregor: Second Natures opens",
+   "url": "https://www.e-flux.com/announcements/6788540/wayne-mcgregorsecond-natures"
+  }
+ ],
+ "range": "6 – 11 November 2026",
+ "seed": {
+  "by": "Walter Murch",
+  "kind": "quote",
+  "note": "Walter Murch is an American film editor and sound designer, known for his sound work on films including The Conversation and Apocalypse Now.\n\nThe line comes from a long interview with the Danish film journal 16:9, published on 12 September 2018, in which Murch talks about sound design, his early career and the ways a film can use silence.",
+  "source": {
+   "label": "16:9 — Interview with Walter Murch (2018)",
+   "url": "https://16-9.dk/2018/09/interview-with-walter-murch/"
+  },
+  "text": "Film is really the only art form that can use silence in such a creative way.",
+  "work": "\"Unsung Heroes and Silent Pioneers: An Interview with Sound Designer Walter Murch\", interviewed by Andreas Halskov, 16:9",
+  "year": "2018"
+ }
 }

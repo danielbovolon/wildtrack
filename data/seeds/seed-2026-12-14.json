@@ -1,271 +1,281 @@
 {
- "key": "2026-12-14",
- "label": "Mon 14 Dec 2026",
- "range": "11 December – 14 December 2026",
- "generated": "2026-12-14T23:52:14+01:00",
- "auto": true,
- "seed": {
-  "kind": "photo",
-  "text": "BCA catedral 7",
-  "note": "Baracoa : Catedral Nuestra Señora de la Asunción, 8 church bells",
-  "photo": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/BCA_catedral_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:BCA_catedral_7.jpg",
-   "title": "BCA catedral 7",
-   "alt": "Baracoa : Catedral Nuestra Señora de la Asunción, 8 church bells",
-   "credit": "Sarang",
-   "licence": "Public domain",
-   "category": "Church bells"
-  },
-  "quoted": true,
-  "source": {
-   "label": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/File:BCA_catedral_7.jpg"
-  }
- },
- "photo": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/BCA_catedral_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "page": "https://commons.wikimedia.org/wiki/File:BCA_catedral_7.jpg",
-  "title": "BCA catedral 7",
-  "alt": "Baracoa : Catedral Nuestra Señora de la Asunción, 8 church bells",
-  "credit": "Sarang",
-  "licence": "Public domain",
-  "category": "Church bells"
- },
- "poem": {
-  "title": "To --",
-  "author": "Percy Bysshe Shelley",
-  "lang": "English",
-  "text": "Yet look on me--take not thine eyes away,\nWhich feed upon the love within mine own,\nWhich is indeed but the reflected ray\nOf thine own beauty from my spirit thrown.\nYet speak to me--thy voice is as the tone\nOf my heart's echo, and I think I hear\nThat thou yet lovest me; yet thou alone\nLike one before a mirror, without care\nOf aught but thine own features, imaged there;\n\nAnd yet I wear out life in watching thee;\nA toil so sweet at times, and thou indeed\nArt kind when I am sick, and pity me...",
-  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
-  "source": {
-   "label": "PoetryDB",
-   "url": "https://poetrydb.org/title/To%20--/author,title,lines"
-  }
- },
- "listen": {
-  "artist": "Jon Hassell",
-  "work": "Fourth World, Vol. 1: Possible Musics",
-  "why": "Fourth World, Vol. 1: Possible Musics is an album by Jon Hassell and Brian Eno, released in 1980 by Editions EG, an imprint label of E.G. Records.",
-  "url": "https://en.wikipedia.org/wiki/Fourth_World%2C_Vol._1%3A_Possible_Musics",
-  "quoted": true,
-  "year": "1980"
- },
  "crossover": {
-  "field": "Writing",
-  "title": "Onomatopoeia",
-  "body": "Onomatopoeia is a type of word, or the process of creating a word, that phonetically imitates, resembles, or suggests a sound that it refers to. Common onomatopoeias in English include animal noises such as oink, meow, roar, and chirp, among various other noise-based verbs and nouns such as beep, simmer, or hiccup. Among the many words that likely began as onomatopoeias but whose original expressive iconicity goes unrecognized by modern speakers, examples include fanfare, pigeon, and cough.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Onomatopoeia",
-  "quoted": true
+  "body": "In a study published in Cell on 30 March 2023, a Tel Aviv University team led by Lilach Hadany and Yossi Yovel recorded tomato and tobacco plants with ultrasonic microphones, first in an acoustic box and then in a greenhouse. Plants that were dehydrated or had cut stems emitted airborne clicks, around 30 to 50 an hour for a stressed plant, while unstressed plants were almost silent; corn, wheat, grape and cactus also made sounds under stress. The clicks are above human hearing but about as loud as normal conversation and detectable from over a metre away. The researchers suggest cavitation, air bubbles forming and bursting in the plant's water-conducting vessels, as the source, and a machine-learning model could tell dehydration from cutting by the sounds.",
+  "field": "Botany",
+  "source": "EurekAlert! (Cell Press)",
+  "title": "Stressed plants click in ultrasound",
+  "url": "https://www.eurekalert.org/news-releases/983739"
  },
- "headline": "New across the crafts",
- "lead": "20 new stories from 9 sources over the last 72 hours, including Production Expert, Synthtopia, Synth Anatomy, Bedroom Producers Blog, Gearnews and 4 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-12-14T07:20:00+01:00",
+ "headline": "Rooms, caves and tides heard live",
  "items": [
   {
+   "cat": "film",
+   "date": "2026-12-11",
+   "deep": "The opening builds the arrival at a club in stages: approaching the venue, passing the queue, climbing the stairs, entering the room, each step raising anticipation. When the main character returns to the same scene ten years later, Hay used an improv loop group of people who know New York nightlife to make the room sound colder and less welcoming.\n\nTwo lessons carry over to any location-based work. First, the dirt in a real recording (reverb, crosstalk, distorted voices) can be the point, not a problem to fix. Second, a loop group directed for attitude, not just for words, can change the emotional temperature of a space while the picture stays the same.",
+   "free": true,
+   "signal": 3,
+   "source": "Meet Me at Crafty",
+   "take": "For Jordan Firstman's A24 film Club Kid, re-recording mixer Andy Hay and sound designer, supervising sound editor and mixer John Warrin describe how they built the film's clubs. Recordings made in real clubs were mixed with ambiences from the shooting locations. Warrin kept room reverb, indistinct chatter and tinny shouting over loud music rather than cleaning them up.",
+   "title": "Club Kid: building a nightlife world in sound",
+   "url": "https://atcrafty.substack.com/p/club-kid-sound-design-creates-nightlife-world-interview-jordan-firstman"
+  },
+  {
    "cat": "nature",
-   "signal": 2,
-   "auto": true,
    "date": "2026-12-14",
-   "title": "Diamonds aren’t forever at eight times the speed of sound",
-   "take": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact.",
-   "source": "ScienceDaily (acoustics)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm"
+   "deep": "The bats arrived about three to four hours after sunset and left before sunrise. The behaviour matches autumn swarming, known from Europe and North America but rarely documented in Australia; mate-finding is one possible reason, but the purpose is still unknown. The team now plans to follow individual bats with Bluetooth tags that iPhones can detect, and is asking for donated old phones.\n\nFor field recordists it is a clear case of an unattended recorder leading to a discovery: the first sign was not a sighting but a change in the calls. It also suggests that particular caves may matter more for these gatherings than was thought, which gives long-term acoustic monitoring a conservation role.",
+   "free": true,
+   "signal": 3,
+   "source": "Scimex (Murdoch University)",
+   "take": "Murdoch University PhD candidate Kelly Sheldrick left a bat detector at Mammoth Cave near Margaret River, Western Australia, and later found a surge of social calls in autumn. Four nights of monitoring in March 2026 with acoustic detectors, thermal cameras and infrared video showed groups of more than 60 chocolate wattled bats clustering, chasing and calling. The paper is in Australian Mammalogy.",
+   "title": "A cave full of swarming bats, found by a detector",
+   "url": "https://www.scimex.org/newsfeed/researchers-uncover-mysterious-bat-raves-in-margaret-river-cave"
   },
   {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Free Physically-Modeled Concert Piano, Resonant Grand, For Mac & Windows",
-   "take": "Resonant Grand is a free Windows and macOS virtual concert piano, using real-time physical modelling, 18 presets, adjustable microphones and detailed controls for shaping its response.… Read More Free Physically-Modeled Concert Piano, Resonant Grand, For Mac & Windows",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/14/free-physically-modeled-concert-piano-resonant-grand-for-mac-windows/",
-   "free": true
+   "cat": "art",
+   "date": "2026-12-11",
+   "deep": "The piece draws on John Latham's unrealised sculpture Big Breather (1972–73) and turns tide tables into a slow public clock. The sound happens only at the turning points of the tide, so most of the time the work is silent, and its rhythm follows the moon rather than gallery hours.\n\nFor landscape and installation work, it is a simple, strong model: one sound, a live environmental data source, and a schedule set by the place rather than the artist. The other artists in the show are Linhuei Chen, Anders Davidsen, Marie Hanlon, Billy Kenrick, Laure Prouvost and Yo-E Ryou.",
+   "free": true,
+   "signal": 3,
+   "source": "e-flux",
+   "take": "Tidal Flows at The Glucksman, University College Cork, runs from 28 November 2026 to 11 April 2027, curated by Fiona Kearney and Katie O'Grady. In Christopher Steenson's sound installation inhale, exhale (oi-io) (2023/26), live tidal data from five coastal locations in Ireland and the UK trigger a resonant sound at high and low tide, inside and outside the building.",
+   "title": "Tidal Flows: a building that sounds the tide",
+   "url": "https://www.e-flux.com/announcements/6788402/tidal-flows"
   },
   {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "AUM 1.5: Kymatica’s brilliant audio mixer app now supports MIDI clock receive",
-   "take": "Kymatica AUM 1.5: the new update of the brilliant audio mixer and plugin hub for iOS now supports MIDI clock receive. For many years, the iPad has been my hub for live performances. The iPad [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/kymatica-aum-1-5-kymatica-s-brilliant-audio-mixer-now-supports-midi-clock-receive.html"
-  },
-  {
-   "cat": "film",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Sound Radix POWAIR 2 Review - Delta Duck, Mastering Grade Limiter, And More",
-   "take": "For those who know, Sound Radix’s dynamics toolkit has become nothing short of indispensable. With a number of new innovations and improvements, the company’s extensive mixing and mastering mecca promises even more to cement its modern classic status. We explore the new features.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/sound-radix-powair-2-review-delta-duck-mastering-grade-limiter-and-more"
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "The Best Punk Music of 2026",
-   "take": "Breaking down the most crucial punk albums and EPs released in 2026. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/best-of-2026/the-best-punk-music-of-2026"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Blend two guitar cabinets for FREE with fedDSP’s loadNgo",
-   "take": "loadNgo is fedDSP’s new free cabinet IR processor, with two slots for blending cabinet sounds. We’ve covered the developer’s SHI saturation pedal earlier this year. loadNgo covers more ground, though.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Supercritical Redshift 6: 2.0 Firmware Update Brings Delta Wave DCO Engine",
-   "take": "The Supercritical Redshift 6 gets a new update to 2.0, which introduces a new Delta Wave DCO Engine!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/supercritical-redshift-6-from-modular-to-desktop/"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Sony FX5 X-OCN Recording Times – How Much 16-Bit RAW Fits on a 960GB Card in LT, C1 and C2",
-   "take": "Sony FX5 X-OCN recording times on a 960GB card: minutes of 16-bit RAW in LT, C1 and C2 for every imager mode from 24p to 59.94p.",
-   "source": "CineD",
-   "url": "https://www.cined.com/sony-fx5-x-ocn-recording-times-how-much-16-bit-raw-fits-on-a-960gb-card-in-lt-c1-and-c2/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "A Close Approach Shines Light on Nearby Asteroids",
-   "take": "Astronomers are currently tracking tens of thousands of near-Earth objects (NEOs), and while none of them pose a threat to the planet so far as we know, it’s still a …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/13/a-close-approach-shines-light-on-nearby-asteroids/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Boberg 700 Brings Back Rare Buchla 700 As Software",
-   "take": "Boberg 700 recreates Don Buchla’s 1987 digital synthesizer as a macOS instrument for modern Macs, with FM synthesis, Chebyshev waveshaping, multitimbral controls and a complex sequencer system.… Read More Boberg 700 Brings Back Rare Buchla 700 As Software",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/14/boberg-700-brings-back-rare-buchla-700-as-software/"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Roland Jupiter-08 review: Jupiter-8 in mini boutique format, but with drawbacks",
-   "take": "Review: The Roland Jupiter-08 brings the Jupiter-8 to the Boutique format, with more voices and capabilities—but also a fair share of drawbacks. In October 2015, Roland released the first three synthesizers in its Boutique series [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/roland-jupiter-08-review-jupiter-8-in-mini-boutique-format-but-with-drawbacks.html"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Dreamtonics Adds 4 New Solo Strings To Instrument X With Orchestral Strings Collection 2",
-   "take": "Dreamtonics has announced Orchestral Strings Collection 2, a set of four new solo string instruments for its Instrument X neural acoustic modelling platform.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/dreamtonics-adds-4-new-solo-strings-to-instrument-x-with-orchestral-strings-collection-2"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "The Best Jazz of 2026",
-   "take": "Our guide to the year’s crucial jazz LPs. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/best-of-2026/the-best-jazz-of-2026"
+   "cat": "art",
+   "date": "2026-12-09",
+   "deep": "In from here to ear the birds' movements and the visitors' presence shape a composition that never repeats, so the musician is replaced by a system of living beings and amplified objects.\n\nHe argues that music need not start with a musician or an instrument, and can come from everyday objects, natural processes and people moving through a room. He also talks about music that asks for slower listening, naming Morton Feldman, Debussy and Ravel. For anyone building generative or ecological installations, it is a rare first-hand account of method from one of the field's key figures.",
+   "free": true,
+   "signal": 3,
+   "source": "designboom",
+   "take": "designboom's listening series interviews the French artist Céleste Boursier-Mougenot, who lives in Sète, trained as a composer and has made sound installations since the 1990s. He discusses from here to ear, in which live birds land on amplified electric guitars, and clinamen, on view at Onassis Mandra in Athens until 3 January 2027.",
+   "title": "Céleste Boursier-Mougenot on listening",
+   "url": "https://www.designboom.com/art/designboom-listens-celeste-boursier-mougenot-art-listening-interview/"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "VORLAN brings FM, wavetables, and granular sampling together in a FREE synth",
-   "take": "AdHd Audio Tools’ new hybrid synthesizer VORLAN is available as a free download, with optional donations. It combines classic oscillator waveforms with wavetable, granular, and six-operator FM synthesis.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Best Samplers, Grooveboxes and Drum Machines of 2026: Our Top 5",
-   "take": "With several fantastic new releases, 2026 was a great year for groove machines! We check out the best samplers, grooveboxes, and drum machines of the year.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/best-samplers-grooveboxes-drum-machines-2026/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "DWGS-8000 Turns the M-VAVE FM-1 Into A DW-8000-Style Synth",
-   "take": "Conte Audio Lab’s free DWGS-8000 firmware transforms the M-VAVE FM-1 into an eight-voice digital-waveform synth, with 512 programs, an arpeggiator, Euclidean sequencing and a browser-based editor.… Read More DWGS-8000 Turns the M-VAVE FM-1 Into A DW-8000-Style Synth",
+   "date": "2026-12-13",
+   "free": false,
+   "signal": 2,
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/14/dwgs-8000-turns-the-m-vave-fm-1-into-a-dw-8000-style-synth/"
+   "take": "Thorwegian, an independent designer in Norway, makes Noaidi: an FPGA generates the sound at 96 kHz and an ESP32 handles MIDI and voice allocation. Each of 32 voices has eight detuned oscillator elements with two state-variable filters each. Firmware, FPGA engine and PCB designs are open, with hardware under CERN-OHL-S v2; a €20 deposit goes towards an estimated €80, shipping planned for 22 February 2027, not to the US.",
+   "title": "Noaidi: an open-hardware 32-voice FPGA synth",
+   "url": "https://www.synthtopia.com/content/2026/12/13/noaidi-is-an-open-hardware-32-voice-fpga-synthesizer-first-look/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Supercritical Redshift 6: desktop analog polysynth gets Delta Wave DCO engine in firmware 2.0",
-   "take": "Supercritical Redshift 6: the innovative Delta Wave DCO engine in firmware 2.0 takes the polysynth into an all-new dimension of analog synthesis. When Supercritical Synthesizers announced the Redshift 6 in 2024, the synth community was [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/supercritical-redshift-6-desktop-analog-poly-synth-with-demon-core-and-mpe.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Level Mirror Level-Matches Before And After Any Plugin Chain, Free Until 10 January",
-   "take": "Tokyomeltdown announced Level Mirror today, a pair of plugins that lets engineers compare the sound before and after a plugin or chain at the same level. It deals with a familiar mixing trap: a plugin that adds a decibel or two tends to sound better simply because it's louder.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/level-mirror-level-matches-before-and-after-any-plugin-chain-free-until-10-january",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Bogren Digital adds a FREE edition of Eloy Drums with two playable kits",
-   "take": "Two acoustic drum kits and more than 25 grooves are included in Eloy Drums Free, the new free edition of Bogren Digital’s signature drum plugin. You get selections from both CasaGrande and CasaGroove, and the current plugin runs without Kontakt.",
+   "date": "2026-12-13",
+   "free": true,
+   "signal": 2,
    "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/",
-   "free": true
+   "take": "Version 0.5.5 of RiverFlux Audio's Relic bundle adds RF-37, a tape machine modelled on a 1960s valve studio recorder, and RF-3A, a solid-state optical leveling amplifier. The free bundle now has 22 plugins in VST3 and CLAP on all platforms, AAX on Windows and Mac and AU on Mac, for Windows 10+, macOS 10.13+ and Linux. Enter 0 at the Gumroad checkout.",
+   "title": "RiverFlux Relic grows to 22 free effects",
+   "url": "https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-11",
+   "free": true,
+   "signal": 2,
+   "source": "Gearnews",
+   "take": "Stefan Wyeth's column covers ways to keep a drone alive: delay lines of slightly different lengths that drift apart (the SOMA Cosmos uses prime-number lengths), two identical oscillators phasing in and out, and layered LFO, random and chaos modulation. He names UVI Drone, SOMA Cosmos and Befaco Oneiroi as tools, but the methods work with almost any source and a DAW.",
+   "title": "Building drones that keep moving",
+   "url": "https://www.gearnews.com/creating-drones-synth/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
+   "date": "2026-12-11",
+   "free": true,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "The Reverbophone is a large, movable plate-reverb microphone: room sound sets a tensioned plate vibrating and two microphones on the plate capture it, so the room's response is recorded with the performance. Mike Longo of Expanding Sound recorded one with a vintage house piano at Oak Street Studios on Long Island and made two free instruments for Ableton Live.",
+   "title": "Free Live instruments from a Reverbophone",
+   "url": "https://www.synthtopia.com/content/2026/12/11/free-ableton-instruments-capture-the-sound-of-the-rare-reverbophone/"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-12",
+   "free": true,
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Credited to Branko Neskov, c.a.s., AAFmonger reads AAF, Premiere or FCP7 XML and OpenTimelineIO, matches each clip to its original production polyWAV and builds a Pro Tools session that points at the source files without copying them. It needs macOS 13 or later and Pro Tools 2025.06 or later for session building. It is free with no sign-up; the article advises XML or OTIO over Premiere's AAF, which can lose track-to-channel mapping.",
+   "title": "AAFmonger: a free AAF-to-Pro Tools conform tool",
+   "url": "https://www.production-expert.com/production-expert-1/aafmonger-aaf-to-pro-tools-session-free-tool-from-loudness-films"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-11",
+   "free": false,
+   "signal": 2,
+   "source": "University of Amsterdam, Institute of Physics",
+   "take": "In [aiskju:b], light movements measured by neutrino detectors are mapped one-to-one onto loudspeakers but greatly slowed down; spheres change colour and pitch with the measured energy. The German artist and composer works with Nikhef. It runs at the Muziekgebouw, Amsterdam, from 6 to 31 January 2027, daily from 16:00 to 23:00, and appears to be ticketed.",
+   "title": "Tim Otto Roth's neutrino speaker orchestra",
+   "url": "https://iop.uva.nl/news/2026/aiskjub-cosmic-speaker-orchestra"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-10",
+   "free": false,
+   "signal": 2,
+   "source": "e-flux",
+   "take": "F.O.O.L._Falling Out of Love: 2007–2027, curated by Elena Magini, runs at MACRO in Rome until 14 February 2027 across seven environments designed by Fosbury Architecture. Its new four-channel installation has four performers reinterpret Arvo Pärt's a cappella Solfeggio (1963), turning its rising progression into a slow descent; it is Sciarroni's first work made for the camera.",
+   "title": "Alessandro Sciarroni's retrospective at MACRO Rome",
+   "url": "https://www.e-flux.com/announcements/6788488/alessandro-sciarronif-o-o-l-falling-out-of-love-2007-2027martino-gamper-and-francis-upritchardquasi-familiare"
+  },
+  {
+   "cat": "access",
+   "date": "2026-12-07",
+   "free": true,
+   "signal": 2,
+   "source": "Hearing Health & Technology Matters",
+   "take": "A Nature Medicine trial led from Shanghai Jiao Tong University treated one ear of eight people aged 1 to 28 with OTOF-related deafness, at 10 µL per ear against 30–240 µL in earlier trials. Mean click ABR thresholds fell from 94.4 to 41.3 dB nHL at 26 weeks, and pure-tone average from 91.9 to 58.4 dB HL. There were no dose-limiting toxicities, but the trial was small, uncontrolled and short.",
+   "title": "Low-dose gene therapy restores much hearing in OTOF deafness",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/hearing-loss-gene-therapy-low-dose-otof/"
+  },
+  {
+   "cat": "calls",
    "date": "2026-12-14",
-   "title": "How to Use Outboard Gear for Beginners: Hardware Made Easy",
-   "take": "Using hardware with your DAW can be confusing at first. Outboard gear for beginners covers important aspects of working with outboard gear.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/how-to-use-outboard-gear-for-beginners/"
+   "free": true,
+   "signal": 2,
+   "source": "MANIFEST:IO (application form)",
+   "take": "TimeLab and 3AM:ENERGY, with Catalyst – Institute for Creative Arts and Technology and the University of Greenwich, call for work on encoding and decoding, with an emphasis on spatial sound and sonic practice. Editions are in London in April and Berlin in June 2027, dates to be confirmed. Free for independent artists (€25 university-affiliated, €75 studios); no artist fees, but space, tech support and documentation. Deadline 15 January 2027, 23:59 CET.",
+   "title": "MANIFEST:IO 2027: spatial sound in London and Berlin",
+   "url": "https://tally.so/r/1WVBQM"
+  },
+  {
+   "cat": "field",
+   "date": "2026-12-08",
+   "free": true,
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Free v12 firmware for the 833, 888 and Scorpio adds Mix Automation, which stores every fader and pan move inside the recorded WAV so the production mix can be revised later in the free Wave Agent X. It also adds Viviana Cloud VC2 uploads, background copying to a USB stick, custom Dante and USB output names and USB timecode jam to an Astral Mini Plus.",
+   "title": "Sound Devices v12 records fader and pan moves",
+   "url": "https://www.production-expert.com/production-expert-1/sound-devices-8-series-v12-firmware-records-fader-and-pan-moves-so-production-mixes-can-be-revised"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-12-13",
+   "free": true,
+   "signal": 1,
+   "source": "Voice Over Herald",
+   "take": "ElevenLabs released Impact Album, Vol. 1 on 11 December, partly recorded in Studio Three at Abbey Road, with seven musicians who lost their voices to MND, ALS or brain surgery, or, in Abdi Omar's case, never had one because of cerebral palsy. Voices were rebuilt from old recordings with the Eleven v4 model; speech and language therapist Richard Cave of UCL leads the healthcare side.",
+   "title": "Seven musicians sing again with clones of their voices",
+   "url": "https://www.voiceoverherald.com/elevenlabs-impact-album-restored-voices-clones-own-recordings/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-11",
+   "free": false,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Patchyard has more than 100 modules, including granular, wavetable and VA oscillators, a comb resonator, Euclidean sequencers, 24 CV-modulatable effects and test-equipment modules, plus a host module that loads VST and AU plugins with eight CV inputs. Desktop beta €59 introductory (€129 regular), iOS $19.99.",
+   "title": "AudioThing Patchyard, a modular environment that hosts plugins",
+   "url": "https://synthanatomy.com/2026/12/audiothing-patchyard-packs-15-years-of-dsp-experience-in-a-modular-synth.html"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-10",
+   "free": true,
+   "signal": 1,
+   "source": "BrightSurf (University of Geneva)",
+   "take": "University of Geneva researchers led by Manuela Filippa published GIVE, 360 spontaneous vocalisations from babies aged 0–12 months recorded at home and analysed with 88 acoustic parameters. 79 adults, parents or not, judged the emotional tone correctly from pitch, intensity and spectrum, more easily from about six months. The paper is in Developmental Science.",
+   "title": "An open database of infant emotional vocalisations",
+   "url": "https://www.brightsurf.com/news/LRDYJM58/a-database-for-studying-babies-communication.html"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-10",
+   "free": false,
+   "signal": 1,
+   "source": "e-flux",
+   "take": "The Room of Your Own Making at the Museum of Contemporary Art Zagreb shows about 60 works until 2 May 2027, including Voice Piece for Soprano (1961), Cut Piece (1964) and instruction works from Grapefruit (1964). A symposium and film programme run with the Subversive Film Festival.",
+   "title": "Yoko Ono's instruction and voice works in Zagreb",
+   "url": "https://www.e-flux.com/announcements/6788822/yoko-onothe-room-of-your-own-making"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-01-12",
+   "free": true,
+   "signal": 1,
+   "source": "CEC conference list (Leigh Landy)",
+   "take": "Organised Sound vol. 32/3, due December 2027 from Cambridge University Press and coordinated by Manuella Blackburn and Adam Stanovic, invites articles on art and craft in electroacoustic music. There is no submission fee mentioned; it is academic and unpaid. Deadline 15 January 2027.",
+   "title": "Organised Sound: Art and Craft in Electroacoustic Music",
+   "url": "https://groups.google.com/g/cec-conference/c/R9o-XRhyVYs"
   }
- ]
+ ],
+ "key": "2026-12-14",
+ "label": "Mon 14 Dec 2026",
+ "lead": "Club Kid's sound team explained how they kept real club recordings messy and used a loop group to turn the same party cold a decade later. Researchers in Western Australia found autumn swarming in chocolate wattled bats after a detector left in a cave caught a surge of social calls. In Cork, a sound installation driven by live tide data sounds at every high and low tide, and Céleste Boursier-Mougenot talked about listening and his birds-on-guitars work. On the tools side, an open-hardware 32-voice FPGA synth and a 22-plugin free bundle stood out.",
+ "listen": {
+  "artist": "Alvin Lucier",
+  "url": "https://en.wikipedia.org/wiki/Music_on_a_Long_Thin_Wire",
+  "why": "A wire is stretched across a large room and clamped to tables at each end; its ends are connected to the speaker terminals of a power amplifier driven by a sine-wave oscillator, and a magnet straddles the wire at one end. Contact microphones under wooden bridges pick up the wire's vibration and send it to a stereo system, and changes in the oscillator's frequency and level produce slides, frequency shifts and beats. In 1979 it ran at the Winrock Shopping Center in Albuquerque and was broadcast without interruption for five days on KUNM.",
+  "work": "Music on a Long Thin Wire",
+  "year": "1977"
+ },
+ "photo": {
+  "alt": "The Singing Ringing Tree on Crown Point above Burnley: a sculpture about three metres tall made of stacked galvanised steel pipes, curving like a wind-bent tree on open moorland.",
+  "credit": "via Wikimedia Commons (originally posted to Flickr)",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Singing_Ringing_Tree.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Singing_Ringing_Tree.jpg",
+  "title": "Singing Ringing Tree, Crown Point, Burnley"
+ },
+ "poem": {
+  "author": "Giacomo Leopardi",
+  "lang": "Italian",
+  "note": "Leopardi wrote this 15-line poem in Recanati in 1819, the first of his Idilli; the complete poem is shown, as printed by the LiederNet Archive. Leopardi died in 1837 and the text is in the public domain. LiederNet lists a public-domain English translation by Frederick Townsend (1887), not reproduced here.",
+  "source": {
+   "label": "The LiederNet Archive: Leopardi, L'infinito",
+   "url": "https://www.lieder.net/lieder/get_text.html?TextId=10076"
+  },
+  "text": "Sempre caro mi fu quest'ermo colle,\nE questa siepe, che da tanta parte\nDell'ultimo orizzonte il guardo esclude.\nMa sedendo e mirando, interminati\nSpazi di là da quella, e sovrumani\nSilenzi, e profondissima quiete\nIo nel pensier mi fingo; ove per poco\nIl cor non si spaura. - E come il vento\nOdo stormir tra queste piante, io quello\nInfinito silenzio a questa voce\nVo comparando: e mi sovvien l'eterno,\nE le morte stagioni, e la presente\nE viva, e il suon di lei. Così tra questa\nImmensità s'annega il pensier mio,\nE il naufragar m'è dolce in questo mare.",
+  "title": "L'infinito",
+  "work": "Canti"
+ },
+ "radar": [
+  {
+   "date": "2027-01-06",
+   "note": "Tim Otto Roth's neutrino-driven speaker installation runs daily until 31 January.",
+   "title": "[aiskju:b] opens at the Muziekgebouw, Amsterdam",
+   "url": "https://iop.uva.nl/news/2026/aiskjub-cosmic-speaker-orchestra"
+  },
+  {
+   "date": "2027-01-15",
+   "note": "Both calls close on 15 January 2027.",
+   "title": "MANIFEST:IO and Organised Sound deadlines",
+   "url": "https://tally.so/r/1WVBQM"
+  },
+  {
+   "note": "Retrospective with a four-channel installation on Arvo Pärt's Solfeggio.",
+   "title": "Alessandro Sciarroni at MACRO, Rome",
+   "url": "https://www.e-flux.com/announcements/6788488/alessandro-sciarronif-o-o-l-falling-out-of-love-2007-2027martino-gamper-and-francis-upritchardquasi-familiare",
+   "when": "Until 14 Feb 2027"
+  },
+  {
+   "note": "Christopher Steenson's tide-driven sound sounds at every high and low tide.",
+   "title": "Tidal Flows, The Glucksman, Cork",
+   "url": "https://www.e-flux.com/announcements/6788402/tidal-flows",
+   "when": "Until 11 Apr 2027"
+  }
+ ],
+ "range": "7–14 December 2026",
+ "seed": {
+  "kind": "photo",
+  "note": "The Singing Ringing Tree is a wind-powered sound sculpture on Crown Point, in the Pennine hills overlooking Burnley, Lancashire. It was designed by the architects Mike Tonkin and Anna Liu of Tonkin Liu and completed in 2006. It is about 3 metres tall and is built from pipes of galvanised steel. Some pipes are mainly structural or visual; others are cut across their width so that the wind sounds them.\n\nThe pipes were tuned by their length and by holes added to their undersides, and the wind produces a slightly discordant, penetrating choral sound across several octaves. It is one of four Panopticons, landmarks commissioned by the East Lancashire Environmental Arts Network as part of an arts and regeneration project. In 2007 it won a RIBA National Award for architectural excellence.",
+  "photo": {
+   "alt": "The Singing Ringing Tree on Crown Point above Burnley: a sculpture about three metres tall made of stacked galvanised steel pipes, curving like a wind-bent tree on open moorland.",
+   "credit": "via Wikimedia Commons (originally posted to Flickr)",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Singing_Ringing_Tree.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Singing_Ringing_Tree.jpg",
+   "title": "Singing Ringing Tree, Crown Point, Burnley"
+  },
+  "source": {
+   "label": "Wikipedia: Singing Ringing Tree (sculpture)",
+   "url": "https://en.wikipedia.org/wiki/Singing_Ringing_Tree_(sculpture)"
+  },
+  "text": "The Singing Ringing Tree, Crown Point, Burnley"
+ }
 }

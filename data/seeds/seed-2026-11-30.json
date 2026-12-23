@@ -1,290 +1,264 @@
 {
- "key": "2026-11-30",
- "label": "Mon 30 Nov 2026",
- "range": "27 November – 30 November 2026",
- "generated": "2026-11-30T18:03:41+01:00",
- "auto": true,
- "seed": {
-  "kind": "concept",
-  "text": "Precedence effect",
-  "note": "The precedence effect or law of the first wavefront is a binaural psychoacoustical effect concerning sound reflection and the perception of echoes. When two versions of the same sound presented are separated by a sufficiently short time delay, listeners perceive a single auditory event; its perceived spatial location is dominated by the location of the first-arriving sound. The lagging sound does also affect the perceived location; however, its effect is mostly suppressed by the first-arriving sound.",
-  "quoted": true,
-  "source": {
-   "label": "Wikipedia: Precedence effect",
-   "url": "https://en.wikipedia.org/wiki/Precedence_effect"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2015_NAMM_Show_-_DSC00330_%2816369891992%29.jpg/1920px-2015_NAMM_Show_-_DSC00330_%2816369891992%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:2015_NAMM_Show_-_DSC00330_(16369891992).jpg",
-  "title": "2015 NAMM Show - DSC00330 (16369891992)",
-  "alt": "DSC00330",
-  "credit": "Pete Brown from Gambrills, MD, USA",
-  "licence": "CC BY 2.0",
-  "category": "Modular synthesizers"
- },
- "listen": {
-  "artist": "Steve Reich",
-  "work": "Music for 18 Musicians",
-  "why": "Music for 18 Musicians is a work of minimalist music by Steve Reich. The composition is organized in 11 sections, each based on a single chord. It was composed iteratively, developed in rehearsals with an ensemble, between 1974 and 1976.",
-  "url": "https://en.wikipedia.org/wiki/Music_for_18_Musicians",
-  "quoted": true,
-  "year": "1976"
- },
  "crossover": {
-  "field": "Animation",
-  "title": "Mickey Mousing",
-  "body": "In animation and film, \"Mickey Mousing\" is a film technique that syncs the accompanying music with the actions on screen, \"Matching movement to music\", or \"The exact segmentation of the music analogue to the picture.\" The term comes from the early and mid-production Walt Disney films, where the music almost completely works to mimic the animated motions of the characters. Mickey Mousing may use music to \"reinforce an action by mimicking its rhythm exactly. Frequently used in the 1930s and 1940s, especially by Max Steiner, it is somewhat out of favor today, at least in serious films, because of overuse. However, it can still be effective if used imaginatively\".",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Mickey_Mousing",
-  "quoted": true
+  "body": "For Expo '70 in Osaka, Experiments in Art and Technology (E.A.T.), led by Billy Klüver and Robert Whitman with a team that included David Tudor, Robert Breer and Forrest Myers, turned a corporate pavilion into a performance space. It opened on 18 March 1970. Fujiko Nakaya wrapped the dome in a fog sculpture made from pure water, a Mylar mirror held by vacuum filled the interior, and Tudor's sound system routed up to 32 inputs among 37 speakers, either sweeping sound from speaker to speaker in set patterns or surrounding listeners from all sides. Pepsi ended E.A.T.'s involvement little more than a month after opening.",
+  "field": "Exhibition design",
+  "source": "IEEE Spectrum (W. Patrick McCray, 2020)",
+  "title": "E.A.T.'s Pepsi Pavilion, Osaka 1970",
+  "url": "https://spectrum.ieee.org/when-artists-engineers-and-pepsico-collaborated-then-clashed-at-the-1970-worlds-fair"
  },
- "headline": "New across the crafts",
- "lead": "24 new stories from 10 sources over the last 72 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 5 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-30T07:30:00+01:00",
+ "headline": "Birdsong, gannets and listening rooms",
  "items": [
   {
-   "cat": "music",
+   "cat": "nature",
+   "date": "2026-11-27",
+   "deep": "Across species, birdsong showed small pitch steps, an evenly spaced beat and a lengthened final note, and this held whether or not a species learns its song. Taken as a whole, birdsong sat closer to human speech than to human singing. One difference stood out: birds often got louder in the middle of a phrase, which human voices tend not to do.\n\nThe study rests on an open archive of field recordings made largely by volunteers. For composers and recordists, it gives measured evidence about shared structure between bird and human vocal sound, which bears on how we edit, slow down or pitch-shift birdsong and why some treatments sound speech-like.",
+   "free": false,
+   "signal": 3,
+   "source": "Earth.com",
+   "take": "A McGill University team led by Logan James and Jon Sakata analysed more than 74,500 sounds from around 5,900 songs in the xeno-canto archive, covering 367 bird species, and compared them with speech and singing in 52 languages. The study is published in Science.",
+   "title": "Birdsong follows some of the same rules as human speech",
+   "url": "https://www.earth.com/animals/birdsong-has-more-in-common-with-human-speech-than-scientists-expected/"
+  },
+  {
+   "cat": "field",
+   "date": "2026-11-25",
+   "deep": "Gannets spent an average of 68 minutes a day near ships, at least 22 of them near vessels that did not appear on AIS, the automatic identification system ships use to broadcast their position. At least 32 per cent of the vessel sound the birds recorded came from ships AIS did not detect, and the authors estimate the true share could be close to 57 per cent.\n\nThe birds act as mobile field recordists, carrying microphones where no person or fixed hydrophone could. The study shows audio as evidence: the recordings reveal human noise that official data leaves out, and the method links acoustic ecology with fisheries monitoring.",
+   "free": false,
+   "signal": 3,
+   "source": "Gizmodo",
+   "take": "University of Oxford researchers led by Jonathan Rutter fitted miniature audio recorders and GPS trackers to northern gannets, Balearic shearwaters and Westland petrels in the North Atlantic, the Mediterranean and the South Pacific. The results are published in Science Advances.",
+   "title": "Seabirds wearing recorders hear ships that tracking misses",
+   "url": "https://gizmodo.com/seabirds-with-audio-recorders-are-hunting-down-unseen-ships-and-finding-more-than-expected-2000845306"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-24",
+   "deep": "The show also includes Max Cooper with Masanobu Hiraoka, Elsewhere in India's Resonance Continuum, and a sound system built from a discarded car by Temporary Pleasure with TREKKIE TRAX. Evelyn Glennie contributes work on vibration felt through the body, Miyu Hosoi her own voice in spatial audio, Ei Wada instruments made from obsolete appliances, alongside Holly Herndon and Yuri Suzuki.\n\nIt is a broad museum survey of current sound practice in one place. Sensing Streams in particular works with the same invisible electromagnetic fields that recordists capture with induction coils, turning environmental data into a listening space.",
+   "free": false,
+   "signal": 3,
+   "source": "Fashion Headline",
+   "take": "A group exhibition on sound runs at MoN Takanawa: The Museum of Narratives in Tokyo's Takanawa Gateway City from 20 November 2026 to 22 March 2027. Works include Ryuichi Sakamoto and Daito Manabe's Sensing Streams, which turns environmental data such as electromagnetic waves into sound and light.",
+   "title": "Feel the Sound opens at MoN Takanawa, Tokyo",
+   "url": "https://www.fashion-headline.com/en/article/488206"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-11-27",
+   "deep": "The conversation covers how Albrechtsen worked with a director who sets high standards for the soundscape of his films, and how sound carries the presence of dark magic that the picture does not show. It also covers running a sound editing team spread across several countries.\n\nHorror is the genre where sound design does most of the storytelling, and Albrechtsen is one of the most thoughtful European practitioners. The episode is useful for anyone thinking about remote team workflows as well as about the craft of building dread through sound.",
+   "free": true,
+   "signal": 3,
+   "source": "Tonebenders",
+   "take": "Tonebenders episode 386 is a long interview with supervising sound editor and sound designer Peter Albrechtsen, recorded in his Copenhagen studio, about Lee Cronin's horror film The Mummy. The podcast is free.",
+   "title": "Peter Albrechtsen on the sound of The Mummy",
+   "url": "https://tonebenderspodcast.com/386-the-mummy-with-peter-albretchsen/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-27",
+   "free": false,
    "signal": 2,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Feel like screaming? Crying? Shouting for joy? Free Obliterate 2 understands",
-   "take": "Newfangled Audio's all-destruction Obliterate was a free, rage-worthy gem. Now it's back in an all-new version to suit \"a broader palette of emotions,\" with new forms of Obliteration, noise-generating Desecration, modulation, and a tunable reverb called Divination. We feel it all, Newfangled.",
+   "source": "Podnews",
+   "take": "AudioUK's Audio Production Awards were presented on 26 November at BFI Southbank in London. Sound Design went to Phoebe McIndoe, Jude Shapiro and Will Fitzpatrick of Peanut & Crumb for The Story of Ronnie Biggs in BBC Radio 5 Live's Gangster, and Audio Drama to Celia de Wolff and Chloe Sackur of Almost Tangible for 400strangers.",
+   "title": "Audio Production Awards 2026 winners",
+   "url": "https://podnews.net/press-release/apas-2026-winners"
+  },
+  {
+   "cat": "film",
+   "date": "2026-11-23",
+   "free": true,
+   "signal": 2,
+   "source": "SoundWorks Collection",
+   "take": "A SoundWorks Collection featurette looks at the sound of Laika's stop-motion feature Wildwood, directed by Travis Knight, with sound by Goldcrest Post. Supervising sound editors Luke Gentry and Ben Meechan describe outsized coyote footsteps and growls and battle sound that follows the main character's point of view; in stop-motion every sound is built from scratch.",
+   "title": "Building the sound of Laika's Wildwood",
+   "url": "https://soundworkscollection.com/posts/the-sound-of-wildwood"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-23",
+   "free": false,
+   "signal": 2,
+   "source": "Nature Methods",
+   "take": "A Nature Methods News & Views piece by Amanda Navine and Patrick Hart discusses a new method by Lapp and colleagues that groups song detections by individual bird, using both the song and where it was recorded. Researchers can then follow the same birds across years from passive acoustic monitoring, without catching or tagging them.",
+   "title": "Telling individual birds apart in long soundscape recordings",
+   "url": "https://www.nature.com/articles/s41592-026-03406-1"
+  },
+  {
+   "cat": "access",
+   "date": "2026-11-23",
+   "free": false,
+   "signal": 2,
+   "source": "News-Medical",
+   "take": "Researchers at OHSU, with Linköping, Michigan and Washington universities, measured vibration at the apex of the guinea-pig cochlea using denoised optical coherence tomography. Low-frequency vibrations appeared at distant points, often moving in sync, which challenges the place-code model behind current cochlear implants; the authors suggest implants may need more complex stimulation, though the work has not been tested in humans.",
+   "title": "Low-frequency hearing may not follow the place code",
+   "url": "https://news-medical.net/news/20261123/New-inner-ear-discovery-could-inspire-better-future-cochlear-implants.aspx"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-28",
+   "free": false,
+   "signal": 2,
+   "source": "Synth Anatomy",
+   "take": "DataMind Audio's Zeelay gives each of up to 16 voices four delay lines that can morph between a resonator tuned to the played note and a tempo-synced echo. The lines feed each other in normal or inverted phase, each with its own filter and limiter; with one voice it also works as an effect on incoming audio. It costs $34 at launch, then $49 (VST, VST3, AU).",
+   "title": "Zeelay builds a synth from cross-feedback delays",
+   "url": "https://synthanatomy.com/2026/11/datamind-audio-zeelay-a-synthesizer-plugin-built-around-cross-feedback-delays.html"
+  },
+  {
+   "cat": "music",
+   "date": "2026-11-26",
+   "free": false,
+   "signal": 2,
+   "source": "designboom",
+   "take": "Milan composer Thomas Feriero, as Challenging Conditions, released three works paired with mycelium objects by the Paris studio Aléa Work. One piece, a physically modelled jazz ensemble, played for two weeks in a rented Paris room while the mycelium grew; another runs discarded sketches through cassette and pedals until only texture remains; a third comes from a small rule-based programming language he wrote.",
+   "title": "Thomas Feriero grows music with mycelium",
+   "url": "https://www.designboom.com/art/sound-fungi-material-experimentation-thomas-feriero-music-project-challenging-conditions-hidden-mountain-alea-work-interview/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-10-12",
+   "free": true,
+   "signal": 2,
+   "source": "Cities and Memory",
+   "take": "Participants are allocated one recording from a database of almost 200 field recordings and make a 2–20 minute piece that includes it, processed or not. No AI may be used in the music or the text. The deadline is 13 December 2026 at 23:59; no fee is mentioned.",
+   "title": "Cities and Memory Autumn Project: deadline 13 December",
+   "url": "https://citiesandmemory.com/2026/10/autumn-project-2026/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-27",
+   "free": false,
+   "signal": 1,
+   "source": "RadioToday",
+   "take": "About 600 letters, postcards and envelopes sent by East German listeners to Radio Luxembourg were intercepted by the Stasi and never delivered. They hold song requests, chart votes and autograph requests. Curator Michael Teupel's Forbidden Waves project will show a selection at Luxembourg City Library on 13 April 2027.",
+   "title": "Stasi kept East German letters to Radio Luxembourg",
+   "url": "https://radiotoday.co.uk/2026/11/stasi-files-reveal-radio-luxembourg-listeners-letters/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-25",
+   "free": false,
+   "signal": 1,
+   "source": "designboom",
+   "take": "designboom's Miami Art Week guide lists several sound pieces. Sarah Meyohas's Phase Transition turns the movement of ferrofluid into sound at Art Basel Miami Beach, 4–6 December; Christopher Joshua Benton's A Lore Supreme uses recorded conversation and sound from local DJs and musicians on Faena Beach, 1–6 December; José Carlos Martinat's kinetic speaker sculpture Manifestos plays historic art manifestos at El Espacio 23 until 14 August 2027.",
+   "title": "Sound works at Miami Art Week",
+   "url": "https://www.designboom.com/art/designboom-guide-design-miami-art-basel-2026/"
+  },
+  {
+   "cat": "design",
+   "date": "2026-11-25",
+   "free": true,
+   "signal": 1,
+   "source": "designboom",
+   "take": "In designboom's listening series, designer Yuri Suzuki talks about sound as a material for shaping public space and bringing people together. He discusses projects including Sonic Playground, OTOTNOMORI – Sound Forest and Arborhythm.",
+   "title": "Yuri Suzuki on sound as a material for space",
+   "url": "https://www.designboom.com/art/designboom-listens-yuri-suzuki-many-dimensions-sound-interview/"
+  },
+  {
+   "cat": "space",
+   "date": "2026-11-27",
+   "free": true,
+   "signal": 1,
+   "source": "designboom",
+   "take": "A historical review traces room-scale kinetic environments from Le Mouvement at Galerie Denise René in 1955 through GRAV's labyrinth, ZERO's Light Room and Gianni Colombo's Spazio elastico to the Pepsi Pavilion at Expo '70 in Osaka. It also covers Nicolas Schöffer's 1961 tower in Liège, whose movements were coordinated electronically with light and sound.",
+   "title": "Rooms that move: mid-century kinetic environments",
+   "url": "https://www.designboom.com/art/review-midcentury-kinetic-environments-artist-rooms-moving-machines/"
+  },
+  {
+   "cat": "design",
+   "date": "2026-11-27",
+   "free": false,
+   "signal": 1,
+   "source": "CreativeApplications.Net",
+   "take": "The design studio FIELD has started New Conditions, a twice-yearly publication. The first issue, Human First, includes research on responsive sound in hospitality, with a digital edition that adds sound and moving image. The print run is 500 copies at £20, shipping from mid-December.",
+   "title": "FIELD launches New Conditions",
+   "url": "https://www.creativeapplications.net/news/new-conditions-human-first/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-25",
+   "free": false,
+   "signal": 1,
    "source": "CDM",
-   "url": "https://cdm.link/free-obliterate-2/",
-   "free": true
+   "take": "Danish maker Keybird Instruments has started shipping the L1, a crowdfunded four-octave acoustic piano weighing 39 kg. Options include a softer felt and add-on MIDI and Helpinstill pickups. It costs €3,750 including VAT.",
+   "title": "Keybird L1, a four-octave acoustic piano",
+   "url": "https://cdm.link/the-gentle-sounds-of-a-tiny-acoustic-piano-from-denmark/"
   },
   {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Get Excite Audio’s Bloom Palette Object Lite found-sound instrument for FREE",
-   "take": "Signing up for Plugin Boutique’s Beat Challenge gets you Bloom Palette Object Lite for free. It’s a sample-based instrument from Excite Audio built around everyday objects, percussion, and acoustic instruments.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/30/excite-audios-bloom-palette-object-lite/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "DataMind Audio Zeelay Turns Cross-Feedback Delay Lines Into A Playable Synth",
-   "take": "DataMind Audio Zeelay turns four cross-connected delay lines per voice into a playable instrument, morphing between tempo-synced echoes and tuned resonators with up to 16-voice polyphony.… Read More DataMind Audio Zeelay Turns Cross-Feedback Delay Lines Into A Playable Synth",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/30/datamind-audio-zeelay-cross-feedback-delay-synth/"
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "The Hopes and Fears of “Bethlehem”",
-   "take": "Born out of a Christmas spent in mourning, a collaboration between a Palestinian choirmaster and three Lebanese experimental musicians draws on centuries of sacred music to give voice to collective grief. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/features/the-hopes-and-fears-of-bethlehem"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Behringer shuts down its German development center after 37 Years",
-   "take": "According to employees, Behringer is shutting down its development center in Germany (Wing…) after 37 years. Over the past few months, Behringer has made numerous announcements about open-source projects and new product releases. But it’s [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Waves Rogue Modules: 6 Analogue-Modelled Processors And A Rack To Chain Them",
-   "take": "Waves has released Rogue Modules, a collection of six analogue-modelled processors plus Rogue Rack, a modular host for chaining them together. The set draws on rare and overlooked hardware, from 1970s console modules to vintage sampler converters and bucket-brigade delays.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/waves-rogue-modules-6-analogue-modelled-processors-and-a-rack-to-chain-them"
-  },
-  {
-   "cat": "synthesis",
+   "cat": "calls",
+   "date": "2026-10-16",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "The Best Compact Analog Mixers for Your Studio",
-   "take": "Running out of inputs on your interface? We're checking out the best compact analog mixers for expanding your music production setup.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/best-compact-analog-mixers-live/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Teardown: Audiovox MVX-450",
-   "take": "The modern smartphone is a wonder of engineering — perhaps the ultimate demonstration of not only the incredible economies of scale, but of miniaturization. A computing device capable of going …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/30/teardown-audiovox-mvx-450/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Zoom H6essential Firmware 4.0 Released – Multitrack Mode With Overdub, Punch-In and 32-Bit Float Mixdown",
-   "take": "Zoom has released firmware 4.0 for the H6essential, and it adds the feature owners asked for most: a multitrack recording (MTR) mode with overdubbing, punch-in/out, file import and a stereo mixdown.",
-   "source": "CineD",
-   "url": "https://www.cined.com/zoom-h6essential-firmware-4-0-released-multitrack-mode-with-overdub-punch-in-and-32-bit-float-mixdown/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "The Strange World Of… Throwing Muses",
-   "take": "Kristin Hersh talks to Lottie Brazier about 40 years of Throwing Muses, the flood that reconfigured a guitar pedal and which of her songs are actually real.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/interviews/strange-world-of/throwing-muses-best-music/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Mullret Intros Polyfray 8-Voice Textural Synthesizer",
-   "take": "Mullret Polyfray is an eight-voice macOS synthesizer combining dual oscillators and organic sample sources with stacked modulation, fragmentation, tape, distortion and spatial effects.… Read More Mullret Intros Polyfray 8-Voice Textural Synthesizer",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/30/mullret-intros-polyfray-8-voice-textural-synthesizer/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "The Crow Hill Company releases GUM, a plugin with 128 free instruments",
-   "take": "The Crow Hill Company has released GUM, a plugin containing 128 free instruments. The Crow Hill Company (Pedal Bass, Harmonic Piano, and Vintage String Synth) is back with another freebie, and this one’s been a few years in the making.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/",
-   "free": true
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Dead Moon Rising",
-   "take": "The legacy of the celebrated Portland rock band remains undimmed. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/lists/dead-moon-rising"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Audient Discontinues The ASP800 Eight-Channel Mic Preamp After 11 Years",
-   "take": "Audient has announced that it has discontinued the ASP800 eight-channel microphone preamp, and production has ended. Launched in 2015, the 1U unit combined eight channels of Audient's console mic preamp design and an ADAT output in one rack space, becoming a common way to expand an interface's…",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/audient-discontinues-the-asp800-eight-channel-mic-preamp-after-11-years"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Sonicware ELZ_1 core is available now: the ELZ_1 multi-engine synth in a compact synth",
-   "take": "Sonicware ELZ_1 core brings the colorful multi-engine of the ELZ_1 Play into a more compact desktop instrument: available now Update: the new Sonicware ELZ_1 core is available now Many hardware synthesizers, such as the MicroFreak [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/sonicware-elz-1-core-the-elz_1-multi-engine-synth-gets-a-compact-desktop-version.html"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Death By Audio Mini Fuzz War: The Fattest Fuzz Gets the Tiniest Box",
-   "take": "Death by Audio has launched the Mini Fuzz War, a shrunk edition of their famous fuzz pedal. It sounds just as mean.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/death-by-audio-mini-fuzz-war-guitar/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Rotating String Instrument",
-   "take": "What do you get when you cross a bicycle wheel with a harp? If you’re lucky, something like [Keizo Ishibashi]’s new, as-yet-unnamed rotating stringed instrument, which you can hear in action …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/30/rotating-string-instrument/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Anton Anishchanka – Imšara",
-   "take": "Anton Anishchanka Imšara In the wetlands of Belarus, Anton Anishchanka finds a sensibility almost like jazz IMŠARA by Anton Anishchanka The marshes have their own soundscape.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/anton-anishchanka-imsara-review/"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Fracture Sounds releases Blueprint: String Chords, a FREE chamber strings ensemble for Kontakt Player",
-   "take": "Developer Fracture Sounds has released Blueprint: String Chords, a free chamber string ensemble for Kontakt Player. The Blueprint series has already given us many excellent instruments, including Alt Woodwind Ensemble, Gentle Brass, and more.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/30/fracture-sounds-blueprint-string-chords/",
-   "free": true
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Saba Lou, “Nothing But Love”",
-   "take": "The Berlin-based artist summons flashes of early-2010s twee with quirky lyrics and a willingness to play. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/saba-lou-nothing-but-love"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "The Synth Palace Combines Nine Vintage-Inspired Synths In One Plugin",
-   "take": "Synth Palace’s free plugin combines nine vintage-inspired synthesizers with layering, keyboard splits, a tempo-synced MIDI idea generator, 250 presets and an integrated effects rack.… Read More The Synth Palace Combines Nine Vintage-Inspired Synths In One Plugin",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/30/the-synth-palace-combines-nine-vintage-inspired-synths-in-one-plugin/"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "How To Stay Employable In The Audio Industry",
-   "take": "How to keep getting rehired in audio when budgets shrink and new talent keeps arriving. Steal the three habits one business owner has relied on for decades.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/how-to-stay-employable-in-the-audio-industry"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-29",
-   "title": "Mach Devices MD-7: the hackable synth you control with two rotating discs is now available",
-   "take": "Mach Devices MD-7 is now available: a new pocket, hackable hardware synthesizer you control with two rotating discs. At the end of July, Hong Kong-based startup Mach Devices announced the MD-7 synthesizer, which uses two [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/mach-devices-md-7-motorized-synthesizer-with-hackable-engine.html"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Sonicware ELZ_1 core – Now Available!",
-   "take": "Sonicware's ELZ_1 core is now available on a larger scale than before. Is it time to take this tiny desktop powerhouse more seriously?",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/sonicware-elz_1-core-synths/"
+   "source": "Europa Creativa (Italian desk)",
+   "take": "Associations, foundations and other legal entities in Creative Europe countries can apply to host artists, music included. Hosts receive €50 per resident per day; residents get a €30 daily allowance and a travel grant of €400, or €800 for 5,000 km or more. The deadline is 18 January 2027, with residencies from 12 April 2027.",
+   "title": "Culture Moves Europe residency hosts: deadline 18 January",
+   "url": "https://europacreativa.cultura.gov.it/riapre-azione-di-residenze-di-culture-moves-europe/"
   }
- ]
+ ],
+ "key": "2026-11-30",
+ "label": "Mon 30 Nov 2026",
+ "lead": "A study in Science compares birdsong from 367 species with human speech and finds shared rules of rhythm and pitch. Oxford researchers put audio recorders on seabirds and heard ships missing from official tracking data. In Tokyo, a museum survey of sound art opened with work by Ryuichi Sakamoto and Daito Manabe, Evelyn Glennie and Yuri Suzuki. Peter Albrechtsen talked through the horror sound of The Mummy on Tonebenders.",
+ "listen": {
+  "artist": "Laurie Spiegel",
+  "url": "https://factmag.com/2012/07/06/laurie-spiegels-synth-opus-the-expanding-universe-to-get-massively-expanded-reissue",
+  "why": "Laurie Spiegel's first LP, made between 1974 and 1977 at Bell Laboratories on GROOVE, the computer-controlled analogue synthesis system built by Max Mathews and F. R. Moore. Every track on the record is based on a single electronic sound source. Unseen Worlds reissued it in 2012, expanding the original four pieces to 19 tracks from the same period.",
+  "work": "The Expanding Universe",
+  "year": "1980"
+ },
+ "photo": {
+  "alt": "Northern gannets crowded on the rock of Bass Rock in the Firth of Forth, Scotland, one of the largest gannet colonies in the world.",
+  "credit": "via Wikimedia Commons",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bass_Rock_bird_sanctuary.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bass_Rock_bird_sanctuary.jpg",
+  "title": "Gannets on Bass Rock, Firth of Forth"
+ },
+ "poem": {
+  "author": "Giosuè Carducci",
+  "lang": "Italian",
+  "note": "Poem LVIII of Carducci's Rime nuove, dated 8 December 1883 in the Liber Liber edition; the complete poem is shown. Carducci died in 1907 and the text is in the public domain.",
+  "source": {
+   "label": "Liber Liber: Giosuè Carducci, Rime nuove (PDF)",
+   "url": "https://linux.studenti.polito.it/static_resources/liberliber/biblioteca/c/carducci/rime_nuove/pdf/rime_n_p.pdf"
+  },
+  "text": "La nebbia a gl’irti colli\nPiovigginando sale,\nE sotto il maestrale\nUrla e biancheggia il mar;\n\nMa per le vie del borgo\nDal ribollir de’ tini\nVa l’aspro odor de i vini\nL’anime a rallegrar.\n\nGira su’ ceppi accesi\nLo spiedo scoppiettando:\nSta il cacciator fischiando\nSu l’uscio a rimirar\n\nTra le rossastre nubi\nStormi d’uccelli neri,\nCom’esuli pensieri,\nNel vespero migrar.",
+  "title": "San Martino",
+  "work": "Rime nuove",
+  "year": "1883"
+ },
+ "radar": [
+  {
+   "date": "2026-12-04",
+   "note": "Runs 4–6 December, with Sarah Meyohas's ferrofluid sound installation Phase Transition in the Zero 10 sector.",
+   "title": "Art Basel Miami Beach",
+   "url": "https://www.designboom.com/art/designboom-guide-design-miami-art-basel-2026/"
+  },
+  {
+   "date": "2026-12-13",
+   "note": "Remix one allocated field recording into a 2–20 minute piece.",
+   "title": "Cities and Memory Autumn Project deadline",
+   "url": "https://citiesandmemory.com/2026/10/autumn-project-2026/"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "Runs 22–31 January 2027 under the theme Process…ing.",
+   "title": "CTM Festival 2027, Berlin",
+   "url": "https://www.ctm-festival.de/news/ctm-2027-festival-save-the-date"
+  },
+  {
+   "date": "2027-02-01",
+   "note": "Electroacoustic works for the June 2027 conference at Peking University.",
+   "title": "EMS27 call for works deadline",
+   "url": "http://www.ems-network.org/ems27/Works.html"
+  }
+ ],
+ "range": "23–30 Nov 2026",
+ "seed": {
+  "kind": "concept",
+  "note": "The acoustic niche hypothesis (ANH) describes how animals in an undisturbed habitat share the sound spectrum. Species shift their calls in frequency and in time so that they do not mask each other, much as species divide food or space in the ecological idea of niche partitioning. Observed frequency differences among insects, birds and frogs are cited in support.\n\nThe idea comes from Bernie Krause, the American musician and soundscape ecologist, who published \"The Niche Hypothesis\" in The Soundscape Newsletter in 1993. It was an early form of his term biophony, the combined sound of all sound-producing organisms in a habitat at one moment, which he set beside geophony (non-biological natural sound) and anthropophony (human-made sound).",
+  "source": {
+   "label": "Wikipedia: Soundscape ecology",
+   "url": "https://en.wikipedia.org/wiki/Soundscape_ecology"
+  },
+  "text": "Acoustic niche hypothesis"
+ }
 }

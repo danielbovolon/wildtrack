@@ -1,253 +1,292 @@
 {
- "key": "2026-11-16",
- "label": "Mon 16 Nov 2026",
- "range": "13 November – 16 November 2026",
- "generated": "2026-11-16T14:45:30+01:00",
- "auto": true,
- "seed": {
-  "kind": "word",
-  "text": "estruendo",
-  "lang": "Spanish",
-  "note": "Spanish noun. Wiktionary gives: (1) bang (2) racket , din , roar",
-  "quoted": true,
-  "source": {
-   "label": "Wiktionary: estruendo",
-   "url": "https://en.wiktionary.org/wiki/estruendo#Spanish"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ear_Trumpet_Louth.jpg/1920px-Ear_Trumpet_Louth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Ear_Trumpet_Louth.jpg",
-  "title": "Ear Trumpet Louth",
-  "alt": "Ear trumpet belonging to Miss Grantham of Louth, Louth Museum.",
-  "credit": "Catlemur",
-  "licence": "CC BY-SA 4.0",
-  "category": "Ear trumpets"
- },
- "poem": {
-  "title": "Mithridates",
-  "author": "Ralph Waldo Emerson",
-  "lang": "English",
-  "text": "I cannot spare water or wine,\nTobacco-leaf, or poppy, or rose;\nFrom the earth-poles to the Line,\nAll between that works or grows,\nEvery thing is kin of mine.\n\nGive me agates for my meat,\nGive me cantharids to eat,\nFrom air and ocean bring me foods,\nFrom all zones and altitudes.\n\nFrom all natures, sharp and slimy,\nSalt and basalt, wild and tame,\nTree, and lichen, ape, sea-lion,\nBird and reptile be my game.\n\nIvy for my fillet band,\nBlinding dogwood in my hand,\nHemlock for my sherbet cull me,\nAnd the prussic juice to lull me,\nSwing me in the upas boughs,\nVampire-fanned, when I carouse.\n\nToo long shut in strait and few,\nThinly dieted on dew,\nI will use the world, and sift it,\nTo a thousand humors shift it,\nAs you spin a cherry.\nO doleful ghosts, and goblins merry,\nO all you virtues, methods, mights;\nMeans, appliances, delights;\nReputed wrongs, and braggart rights;\nSmug routine, and things allowed;\nMinorities, things under cloud!\nHither! take me, use me, fill me,\nVein and artery, though ye kill me;\nGod! I will not be an owl,\nBut sun me in the Capitol.",
-  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
-  "source": {
-   "label": "PoetryDB",
-   "url": "https://poetrydb.org/title/Mithridates/author,title,lines"
-  }
- },
- "listen": {
-  "artist": "Karlheinz Stockhausen",
-  "work": "Gesang der Jünglinge",
-  "why": "Gesang der Jünglinge is an electronic music work by Karlheinz Stockhausen. It was realized in 1955–56 at the Westdeutscher Rundfunk studio in Cologne and is Work Number 8 in the composer's catalog. The vocal parts were supplied by 12-year-old Josef Protschka.",
-  "url": "https://en.wikipedia.org/wiki/Gesang_der_J%C3%BCnglinge",
-  "quoted": true,
-  "year": "1956"
- },
  "crossover": {
-  "field": "Architecture",
-  "title": "Architectural acoustics",
-  "body": "Architectural acoustics is the science and engineering of achieving a good sound within a building and is a branch of acoustical engineering. The first application of modern scientific methods to architectural acoustics was carried out by the American physicist Wallace Sabine in the Fogg Museum lecture room. He applied his newfound knowledge to the design of Symphony Hall, Boston.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Architectural_acoustics",
-  "quoted": true
+  "body": "Ringing Rocks County Park in Bucks County, Pennsylvania, holds a field of boulders that ring like bells when struck with a hammer. In 1965 Lafayette College geologist Richard Faas took some of the rocks to his lab and found that a strike produces a series of tones below the range of human hearing; the audible ring comes from the interaction of those tones. His tests did not identify the physical mechanism. Current explanations point to the density of the rock combined with high internal stress, so that the boulders behave somewhat like a tensioned string.",
+  "field": "Geology",
+  "source": "Wikipedia: Ringing rocks",
+  "title": "The Ringing Rocks of Upper Black Eddy",
+  "url": "https://en.wikipedia.org/wiki/Ringing_rocks"
  },
- "headline": "New across the crafts",
- "lead": "19 new stories from 7 sources over the last 72 hours, including Production Expert, Synthtopia, Synth Anatomy, Bedroom Producers Blog, Gearnews and 2 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-16T06:55:00+01:00",
+ "headline": "Listening stations under the sea",
  "items": [
   {
-   "cat": "radio",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Physicists defy expectations by controlling the magnetic heart of a single atom",
-   "take": "Scientists have unexpectedly discovered how to control the magnetic spin inside a single atom's nucleus using radio waves, overturning previous assumptions about atomic behavior.",
-   "source": "ScienceDaily (acoustics)",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261114202232.htm"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "GullDSP Phathom is a FREE bass preamp and distortion plugin for Windows",
-   "take": "GullDSP offers Phathom, a free and open-source bass guitar preamp plugin for Windows, designed for fuzzy, growling, and clanky modern bass tones. We previously covered the developer’s Circulate phase smearing plugin.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/16/gulldsp-phathom/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Apogee Symphony I/O MK I Revived For Modern Macs By Free Open-Source Drivers",
-   "take": "Independent developer Daniel Raffel has released free, open-source drivers and a replacement control app for Apogee’s original Symphony I/O, after Apogee gave him access to its legacy source code. Apogee’s support for the 2010 interface ended with macOS 14 Sonoma.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/apogee-symphony-i/o-mk-i-revived-for-modern-macs-by-free-open-source-drivers",
-   "free": true
+   "cat": "field",
+   "date": "2026-11-12",
+   "deep": "The network is run by the Sarasota Dolphin Research Program at Brookfield Zoo Chicago, with the site built by Loggerhead Instruments. A machine-learning tool proposes whistle matches, which researchers then check by hand, and the public interface lets anyone listen to the bay in real time.\n\nFor a field recordist this is both a resource and a model. It is a long-running, fixed-position underwater recording project with an identified cast of callers, and it shows one way to present a large bioacoustic archive so that non-specialists can navigate it by place and by individual animal.",
+   "free": true,
+   "signal": 3,
+   "source": "EurekAlert! (Brookfield Zoo Chicago)",
+   "take": "The Sarasota Bay Listening Network streams underwater sound from hydrophones at 20 shore-based stations. Its archive holds more than 500,000 hours recorded since 2017. Visitors can listen live, browse a map of the bay and read profiles of over 100 dolphins identified by their signature whistles.",
+   "title": "Sarasota Bay's hydrophone network goes public",
+   "url": "https://www.eurekalert.org/news-releases/1151750"
   },
   {
    "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Lifeforms Voltage Lab V: Pittsburgh Modular’s West-Coast semi-modular synth as a plugin (iPadOS)",
-   "take": "Lifeforms Voltage Lab V is an emulation of Pittsburgh Modular’s West Coast semi-modular Synthesizer from 2019, available as an iPadOS AUv3 plugin. Pittsburgh Modular recently released the Microvolt 3901 plugin—an emulation of their Microvolt 3900 [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/lifeforms-voltage-lab-v-pittsburgh-modulars-west-coast-semi-modular-synth-as-a-plugin-ipados.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Deluge 1.3 ‘Derbyshire’ Firmware Hands-On Demo",
-   "take": "The Deluge Community Firmware 1.3 “Derbyshire” update adds expanded modulation, new effects, a substantially enhanced arpeggiator, pattern saving and improved MIDI/CV control.… Read More Deluge 1.3 ‘Derbyshire’ Firmware Hands-On Demo",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/15/deluge-1-3-derbyshire-firmware-hands-on-demo/"
-  },
-  {
-   "cat": "visual",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Edu Request - livius koehn",
-   "take": "Derivative Username dino030 Full name livius koehn Academic email livius.koehn@student.htw-berlin.d> Address Hufelandstraße 11 City Berlin State / Province Berlin Zip code 10407 Country Germany Phone number 017645614945 Educational Institution HTW Phone Number of Educational Institution +49 30…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-livius-koehn/75739"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "A Complete Gig-Ready Guitar Rig Under €1,000: Guitar, Amp, and Everything Else You Need to Plug and Play",
-   "take": "Looking to step it up and play shows regularly? Then you might need a gig-ready guitar rig. Check out these suggestions for under 1,000 euros.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/gig-ready-guitar-rig-under-1000-guitar/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "In Session Audio offers Dyad: Solo Kalimba FREE for Kontakt Player",
-   "take": "In Session Audio is offering Dyad: Solo Kalimba, a kalimba sample library for the free Kontakt Player, as a free download through November 25. We’ve previously covered their Fruit Shake giveaways, which focused on sequenced shaker performances.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/16/dyal-solo-kalimba/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "INSEKTIQ TONIQ Converts Audio To MIDI Inside Pro Tools Using ARA 2",
-   "take": "INSEKTIQ has announced TONIQ, an audio-to-MIDI plugin that works directly on clips in the Pro Tools timeline through ARA 2. It converts chords, vocals, drums and full mixes to MIDI on the computer, and the free version has no length limit or watermark.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/insektiq-toniq-converts-audio-to-midi-inside-pro-tools-using-ara-2"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Steve Duda’s Free Shrub Brings Serum Wavetable Synthesizer To The M-VAVE FM-1",
-   "take": "Xfer Records developer Steve Duda has released Shrub, a free, stripped-down version of Serum designed for the M-VAVE FM-1.",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/15/steve-dudas-free-shrub-brings-serum-wavetable-synthesizer-to-the-m-vave-fm-1/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "The Signal Supply Gigantic: a former NI employee reimagines the OG Massive synth",
-   "take": "The Signal Supply Gigantic, by a former NI employee, reimagines the OG Massive synth with a new modern UI, features, and more. At the end of October, Native Instruments released the Massive XL Synthesizer, while [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/the-signal-supply-gigantic-a-former-ni-employee-reinvents-the-og-massive-synth.html"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Edu Request - Ed Triplett",
-   "take": "Derivative Username EdTriplett Full name Ed Triplett Academic email edward.triplett@duke.edu Address 411 North English Hill Lane City Hillsborough State / Province NC Zip code 27278 Country United States Phone number 4105337974 Educational Institution Duke University Phone Number of Educational…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-ed-triplett/75738"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Xfer Records Shrub: Serum for Free?!",
-   "take": "Xfer Records Shrub is a free version of Serum that runs in your DAW as a VST and also the M-Wave FM-1. But is this really Serum? Like really?",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/xfer-records-shrub-serum-synth/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Soundtrap adds VST instrument support and partners with Arturia",
-   "take": "Soundtrap has added VST instrument support to its cloud-based music production platform, with Arturia’s Pigments synth and Efx MOTIONS joining the launch. The update lets producers bring virtual instruments into their Soundtrap projects alongside third-party effects.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/16/soundtrap-arturia-partnership/"
-  },
-  {
-   "cat": "access",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "How To Get A Professional Hearing Assessment: A Practical Guide for Audio Engineers",
-   "take": "In our article on tinnitus, we discussed the importance of audio professionals getting regular hearing tests. In this article, we look in much greater detail at what we need from a hearing test as audio professionals and how to find and ask for the right kind of tests and care.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/how-to-get-a-professional-hearing-assessment-a-practical-guide-for-audio-engineers"
-  },
-  {
-   "cat": "sounddesign",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "AudioThing & Hainbach Release Seconds, A 48-Band Spectral Sound Design Effect",
-   "take": "AudioThing and experimental musician Hainbach have released Seconds, a spectral sound design plugin built around 48 bandpass filters.",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/14/audiothing-hainbach-release-seconds-a-48-band-spectral-sound-design-effect/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-14",
-   "title": "Fred’s Lab Octane: an 8-in/8-out TRS MIDI interface with open-source hardware and firmware",
-   "take": "Fred’s Lab Octane is a new, freely configurable 8-in/8-out TRS MIDI interface with open-source hardware and firmware, now on Kickstarter More compact synthesizers and electronic music products now use 3.5mm TRS MIDI. To connect them [...]",
+   "deep": "With the Rotary Exciter, motor speed, distance from the strings and the instrument's tuning shape the tone, which makes it a sustain source for drones. The Resonator turns the whole body of an instrument into a speaker for any audio signal; a 007W version fits surfaces up to 45 mm thick, so it is not limited to guitars. Prices are €120 for the 006 and €200 for the 007, and both are available now.\n\nBoth devices sit in the tradition of prepared instruments and surface transducers: they let you excite real objects and record their resonance rather than synthesise it. That is useful for Foley-like textures, installation work and live electroacoustic setups.",
+   "free": false,
+   "signal": 3,
+   "source": "Sound On Sound",
+   "take": "ADDAC System released two clamp-on devices. The ADDAC006 Rotary Exciter clamps to a guitar neck and uses a 7000 RPM brushless motor to create a rotating magnetic field that sets the strings moving. The ADDAC007 Resonator clamps to a headstock or surface and drives it with modular or line-level audio.",
+   "title": "ADDAC's clamp-on exciters drive strings and surfaces",
+   "url": "https://www.soundonsound.com/news/rotary-exciter-resonator-clamps-addac-system"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-15",
+   "deep": "Like its analog sibling Chromaplane, Haloplane turns electromagnetic induction into the playing interface: sound lives in the fields and the coils pick it up as you move them. Material can be recorded through the built-in microphone or line input, field rotation (with CV input) moves sounds between fields, and a browser app works over WiFi. In USB audio mode it can route seven tracks from a computer through the fields.\n\nThe instrument was unveiled at Superbooth 2026; Synth Anatomy updated its article on 15 November with the pre-order and pricing information. Passpartout Duo are Nicoletta Favari and Christopher Salvito.",
+   "free": false,
+   "signal": 3,
    "source": "Synth Anatomy",
+   "take": "KOMA Elektronik's Haloplane, made with Passpartout Duo, is played by moving handheld pickup coils over seven electromagnetic fields. Each field holds up to four seconds of audio or a wavetable. Batch 4 pre-orders are open at 550 euros on KOMA's site, with shipping planned from early 2027.",
+   "title": "KOMA's Haloplane opens pre-orders",
+   "url": "https://synthanatomy.com/2026/11/koma-elektronik-haloplane-an-electromagnetic-micro-loop-sampler-with-passpartout-duo.html"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-12",
+   "deep": "The update also adds MPE (MIDI Polyphonic Expression) support, Windows improvements and a stem separator that splits audio into up to six stems, included in every version of Pro Tools including the free Intro.\n\nFor post sound, the practical change is that sound-effects libraries such as Pro Sound Effects and Soundly now sit inside the edit session itself. MPE support opens Pro Tools to expressive controllers, which matters for performed sound design rather than drawn automation.",
+   "free": false,
+   "signal": 3,
+   "source": "Mix",
+   "take": "Avid's Pro Tools 2026.11 introduces Extensions, a plug-in format that works across a whole session rather than on one track, opened from the Edit window. Launch partners include Pro Sound Effects, Soundly, Forte and Pibox, and the Splice and SoundFlow integrations become Extensions too.",
+   "title": "Pro Tools 2026.11 adds session-wide Extensions",
+   "url": "https://www.mixonline.com/technology/news-products/avid-pro-tools-2026-11-introduces-extensions"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-12",
+   "free": true,
+   "signal": 2,
+   "source": "St. Thomas Source",
+   "take": "University of the Virgin Islands researchers use NOAA-funded autonomous gliders carrying hydrophones that dive to 1,000 m and run for months. Graduate student Keiley Gregory has detected humpback, sperm and minke whales, plus Cuvier's and Gervais' beaked whales and pygmy or dwarf sperm whales.",
+   "title": "Gliders with hydrophones find rare whales off the Virgin Islands",
+   "url": "https://stthomassource.com/content/2026/11/12/uvis-underwater-robots-are-listening-to-marine-mammals"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-12",
+   "free": true,
+   "signal": 2,
+   "source": "Nature World News",
+   "take": "Cornell-affiliated researchers used distributed acoustic sensing, which reads tiny changes in light sent through existing fibre-optic cable, to record bowhead whale calls. The report calls it a proof of concept that still needs validation and cannot yet give population counts.",
+   "title": "Undersea internet cable used to hear bowhead whales",
+   "url": "https://www.natureworldnews.com/articles/73816/20261112/internet-cables-may-give-scientists-new-way-listen-whales.htm"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-14",
+   "free": false,
+   "signal": 2,
+   "source": "Synth Anatomy",
+   "take": "Fred's Lab and Sourcebox made Octane, an 8-in/8-out TRS MIDI interface with open-source hardware and firmware written in Rust. A web editor handles routing, merging, filtering, splits, remapping and velocity curves. The Kickstarter runs until 17 November, from 99 euros as a kit.",
+   "title": "Fred's Lab Octane: an open-source MIDI patchbay",
    "url": "https://synthanatomy.com/2026/11/freds-lab-octane-an-8-in-8-out-trs-midi-interface-with-open-source-hardware-and-firmware.html"
   },
   {
-   "cat": "visual",
+   "cat": "music",
+   "date": "2026-11-11",
+   "free": false,
+   "signal": 2,
+   "source": "Mix",
+   "take": "Spitfire Audio's Eternity, its third library with Eric Whitacre, was recorded in the same sessions and on the same machines as his Decca album Eternity in an Hour. It uses his synths, choral writing, his family's upright piano and dissolved choral vocals, with over 200 presets.",
+   "title": "Spitfire records a library alongside Whitacre's album",
+   "url": "https://www.mixonline.com/technology/news-products/spitfire-audios-eternity-marks-a-live-album-first"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-13",
+   "free": true,
+   "signal": 2,
+   "source": "Podnews",
+   "take": "WNYC Studios named Molly Webster co-host of Radiolab alongside Latif Nasser, succeeding Lulu Miller, who stays on as a correspondent. Webster joined the show in 2012. The change comes ahead of Radiolab's 25th anniversary, with celebrations starting in January 2027.",
+   "title": "Molly Webster becomes Radiolab co-host",
+   "url": "https://podnews.net/press-release/molly-webster-radiolab"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-11",
+   "free": true,
+   "signal": 2,
+   "source": "Bandcamp Daily",
+   "take": "Bandcamp Daily traces Triple R from its 1976 start, linked to RMIT, through open training for anyone who turned up and the radiothons it pioneered after funding cuts. The feature profiles alumni who went on to run labels such as Chapter Music and Efficient Space.",
+   "title": "Melbourne's 3RRR turns fifty",
+   "url": "https://daily.bandcamp.com/features/3rrr-50th-anniversary-feature"
+  },
+  {
+   "cat": "access",
+   "date": "2026-11-13",
+   "free": false,
+   "signal": 2,
+   "source": "The Hearing Review",
+   "take": "Sensing Sound, a bilingual permanent exhibit at The Health Museum in Houston made with Unlikely Collaborators, opens on 21 November. It has five sensory zones with soundscapes, auditory illusions, voice and vibration experiments, and recorded stories from nearly 20 Houstonians. Entry is free on Thursday afternoons.",
+   "title": "Houston museum opens a permanent exhibit on hearing",
+   "url": "https://hearingreview.com/inside-hearing/events/houstons-health-museum-opens-permanent-exhibit-exploring-the-science-of-sound-perception"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-02",
+   "free": true,
+   "signal": 2,
+   "source": "Sound and Music",
+   "take": "A year-long residency with the east London ensemble through 2027: composers rehearse and perform with the group, write new music for an end-of-year concert and are mentored by music director Lucia Švecová. No application fee is listed. Deadline 30 November 2026.",
+   "title": "CoMA London Ensemble: composers in residence 2027",
+   "url": "https://soundandmusic.org/opportunities/listing/coma-london-ensemble-composers-in-residence-2027/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-09-26",
+   "free": false,
+   "signal": 2,
+   "source": "DEGEM",
+   "take": "Ise-Shima Art Company's 2027 competition for pop and media music accepts computer, film and game music and lists sound design among its judging criteria. Entry costs 5,000 yen per work, rising later. Deadline 31 January 2027, 23:59 GMT.",
+   "title": "ISAC competition judges sound design in media music",
+   "url": "https://www.degem.de/degem-news-fwd-zwei-kompositionsausschreibungen-2027-elektronische-musik-und-klanggestaltung/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-09",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Edu Request - Ava Muntner",
-   "take": "Derivative Username asm1104 Full name Ava Muntner Academic email muntner@umich.edu Address 128 Baker Hill Road City Great Neck State / Province New York Zip code 11023 Country United States Phone number 5163178176 Educational Institution University of Michigan - Ann Arbor Phone Number of…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-ava-muntner/75734"
+   "source": "Envirobites",
+   "take": "A JASA study tested 13 submerged juvenile Kemp's ridley sea turtles with tones from 50 to 1600 Hz and found lower thresholds than earlier work, with peak sensitivity at 300 Hz. The authors flag shipping, drilling and vessel noise as a concern.",
+   "title": "Kemp's ridley turtles hear more than expected",
+   "url": "https://envirobites.org/2026/11/09/stop-the-noise-kemps-ridley-sea-turtle-can-hear-more-than-you-think/"
   },
   {
    "cat": "synthesis",
+   "date": "2026-11-13",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "The 5 Virtual Analogue Synths That Kick Started a Revolution",
-   "take": "We look at 5 of the pioneering synthesizers that blazed the trail for virtual analogue technology and how they stack up today.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/5-virtual-analogue-revolution-synths/"
+   "source": "Synthtopia",
+   "take": "A dual-channel analog effects box built around PT2399 delays with four feedback paths that can self-oscillate into drones, plus CV inputs and outputs. Suggested price is 420 euros before VAT.",
+   "title": "Body Synths Laboratory: feedback as a synth",
+   "url": "https://www.synthtopia.com/content/2026/11/13/body-synths-laboratory-combines-dual-channel-effects-with-analog-feedback-synthesis/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-11",
+   "free": true,
+   "signal": 1,
+   "source": "Mix",
+   "take": "PSP Audioware released a free EQ modelled on classic British console designs, with shelves, a high-pass filter, a mid bell band and PSP's saturation algorithm.",
+   "title": "PSP ClassicQlite, a free console-style EQ",
+   "url": "https://www.mixonline.com/technology/news-products/psp-audioware-releases-free-plug-in"
+  },
+  {
+   "cat": "design",
+   "date": "2026-11-12",
+   "free": false,
+   "signal": 1,
+   "source": "designboom",
+   "take": "The MDR-3R revives the headphones that shipped with the original TPS-L2 Walkman: slim silver headband, 23 mm driver, blue and orange foam pads, now wired over USB-C. Sony also revives the original box and manual design.",
+   "title": "Sony reissues the 1979 Walkman headphones",
+   "url": "https://www.designboom.com/technology/sony-1979-walkman-headphones-retro-foam-ear-pads-mdr-3r/"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-11-13",
+   "free": true,
+   "signal": 1,
+   "source": "GlobeNewswire (Forge/LDI)",
+   "take": "Public-vote winners include the theatre production Les Années 60, with sound design by Nicolas Lemperier, and Empire at Sea for immersive experience. Winners are recognised at LDI in Las Vegas, 2–8 December.",
+   "title": "Live Design awards name 2026 winners",
+   "url": "https://www.globenewswire.com/news-release/2026/11/13/3402884/0/en/forge-s-ldi-and-live-design-announce-the-2026-excellence-in-live-design-award-winners.html"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-12",
+   "free": true,
+   "signal": 1,
+   "source": "No Proscenium",
+   "take": "No Proscenium reviews Juan Manuel Ramal's Tears of Nature in Los Angeles (to 29 November), which uses sound and projection to move visitors from media saturation through darkness and silence toward light. The reviewer found it incomplete and wanted more active sound and lighting.",
+   "title": "Tears of Nature: sound paces a warehouse installation",
+   "url": "https://www.noproscenium.com/immersive-review-rundown-for-11-12-26/"
+  },
+  {
+   "cat": "access",
+   "date": "2026-11-14",
+   "free": true,
+   "signal": 1,
+   "source": "EurekAlert! (KAIST)",
+   "take": "A KAIST system using a diffusion language model first reads words with clear lip movements, then uses them as context for unclear ones, reaching a 19.4% word error rate on LRS3. The team names noisy settings and deaf and hard-of-hearing users as applications.",
+   "title": "KAIST lip-reading model decodes clear words first",
+   "url": "https://www.eurekalert.org/news-releases/1151777"
   }
- ]
+ ],
+ "key": "2026-11-16",
+ "label": "Mon 16 Nov 2026",
+ "lead": "Marine listening led a quiet week. A hydrophone network in Sarasota Bay opened its live streams and whistle archive to the public, Virgin Islands researchers are logging rare beaked whales with gliders, and Cornell-linked scientists recorded bowhead calls on undersea internet cable. In the studio, ADDAC released clamp-on exciters that turn guitars and surfaces into resonators, KOMA opened pre-orders for its electromagnetic sampler Haloplane, and Pro Tools gained a session-wide Extensions format with sound-library partners.",
+ "listen": {
+  "artist": "Ellen Fullman",
+  "url": "https://www.xirecords.org/109.shtml",
+  "why": "Fullman began building her Long String Instrument in her Brooklyn studio in 1981: about eighty metal strings, around eighty feet long and tuned in just intonation, which players sound by walking along them and stroking the strings with rosin-coated fingers so they vibrate lengthwise. Body Music was released on XI Records, the CD label of Experimental Intermedia run by Phill Niblock, and is built from the drones and overtones of that instrument.",
+  "work": "Body Music",
+  "year": "1993"
+ },
+ "photo": {
+  "alt": "Inside Luray Caverns in Virginia, at the Great Stalacpipe Organ, whose sounding stones are stalactites hanging from the cave ceiling.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Luray_Caverns_-_%22Stalacpipe_Organ%22_(8041033392).jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Luray_Caverns_-_%22Stalacpipe_Organ%22_(8041033392).jpg",
+  "title": "Luray Caverns, \"Stalacpipe Organ\""
+ },
+ "poem": {
+  "author": "Gustavo Adolfo Bécquer",
+  "lang": "Spanish",
+  "note": "From Bécquer's Rimas, first published in 1871, the year after his death. The Spanish text follows E. W. Olmsted's edition (Legends, Tales and Poems, 1907) on Project Gutenberg, which spells \"obscuro\"; both the original and the 1891 Carnes translation are in the public domain.",
+  "source": {
+   "label": "Project Gutenberg #10814: Bécquer, Legends, Tales and Poems (ed. Olmsted)",
+   "url": "https://www.gutenberg.org/ebooks/10814"
+  },
+  "text": "Del salón en el ángulo obscuro,\nDe su dueño tal vez olvidada,\nSilenciosa y cubierta de polvo\nVeíase el arpa.\n\n¡Cuánta nota dormía en sus cuerdas,\nComo el pájaro duerme en las ramas,\nEsperando la mano de nieve\nQue sabe arrancarlas!\n\n¡Ay! pensé; ¡cuántas veces el genio\nAsí duerme en el fondo del alma,\nY una voz, como Lázaro, espera\nQue le diga: «Levántate y anda!»",
+  "title": "Rima VII (Del salón en el ángulo obscuro)",
+  "translation": "In the dark corner of the drawing-room,\nForgotten by its mistress long ago,\nSilent, cover’d with dust there in the gloom\nThe old harp lies.\n\nHow many notes slept in those strings half-dead\nAnd waited for her fingers, white as snow.\nTo wake them into throbbing life, that fled\nAway in sighs!\n\nAh me! thought I, how oft sleeps genius thus\nDeep in the soul, hoping eternally\nA voice will say, as He to Lazarus,\n“Arise and walk.”—Ah me!",
+  "translator": "Mason Carnes (Poems of Gustavo Adolfo Becquer, Kegan Paul, Trench, Trübner & Co., 1891; via poets.org)",
+  "work": "Rimas",
+  "year": "1871"
+ },
+ "radar": [
+  {
+   "date": "2026-11-17",
+   "note": "Last day to back the open-source MIDI router at campaign prices.",
+   "title": "Fred's Lab Octane Kickstarter ends",
+   "url": "https://synthanatomy.com/2026/11/freds-lab-octane-an-8-in-8-out-trs-midi-interface-with-open-source-hardware-and-firmware.html"
+  },
+  {
+   "date": "2026-11-21",
+   "note": "Permanent bilingual exhibit on sound perception at The Health Museum.",
+   "title": "Sensing Sound opens, Houston",
+   "url": "https://hearingreview.com/inside-hearing/events/houstons-health-museum-opens-permanent-exhibit-exploring-the-science-of-sound-perception"
+  },
+  {
+   "date": "2026-11-30",
+   "note": "Year-long 2027 residency with the CoMA London Ensemble.",
+   "title": "Deadline: CoMA London composers in residence",
+   "url": "https://soundandmusic.org/opportunities/listing/coma-london-ensemble-composers-in-residence-2027/"
+  },
+  {
+   "note": "Live design trade show where the 2026 Live Design awards are presented.",
+   "title": "LDI, Las Vegas",
+   "url": "https://www.globenewswire.com/news-release/2026/11/13/3402884/0/en/forge-s-ldi-and-live-design-announce-the-2026-excellence-in-live-design-award-winners.html",
+   "when": "2–8 Dec 2026"
+  }
+ ],
+ "range": "9–16 Nov 2026",
+ "seed": {
+  "kind": "photo",
+  "note": "The Great Stalacpipe Organ is a lithophone built inside Luray Caverns in Virginia. Leland W. Sprinkle designed and installed it over three years, completing it in 1956. He searched the caverns for stalactites that sounded suitable and shaved them to produce specific notes.\n\nEach stalactite has its own solenoid-driven rubber mallet. A key on the organ console triggers that mallet, so the player strikes the stalactites from a keyboard. The console was built by Klann Organ Supply of Waynesboro, Virginia.",
+  "photo": {
+   "alt": "Inside Luray Caverns in Virginia, at the Great Stalacpipe Organ, whose sounding stones are stalactites hanging from the cave ceiling.",
+   "credit": "via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Luray_Caverns_-_%22Stalacpipe_Organ%22_(8041033392).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Luray_Caverns_-_%22Stalacpipe_Organ%22_(8041033392).jpg",
+   "title": "Luray Caverns, \"Stalacpipe Organ\""
+  },
+  "source": {
+   "label": "Wikipedia: Great Stalacpipe Organ",
+   "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ"
+  },
+  "text": "The Great Stalacpipe Organ, Luray Caverns, Virginia"
+ }
 }

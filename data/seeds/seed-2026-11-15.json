@@ -1,196 +1,296 @@
 {
- "key": "2026-11-15",
- "label": "Sun 15 Nov 2026",
- "range": "13 November – 15 November 2026",
- "generated": "2026-11-15T13:49:37+01:00",
- "auto": true,
- "seed": {
-  "kind": "concept",
-  "text": "Critical band",
-  "note": "In audiology and psychoacoustics the concept of critical bands, introduced by Harvey Fletcher in 1933 and refined in 1940, describes the frequency bandwidth of the \"auditory filter\" created by the cochlea, the sense organ of hearing within the inner ear. Roughly, the critical band is the band of audio frequencies within which a second tone will interfere with the perception of the first tone by auditory masking.",
-  "quoted": true,
-  "source": {
-   "label": "Wikipedia: Critical band",
-   "url": "https://en.wikipedia.org/wiki/Critical_band"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Child_receiving_medical_care_with_doctor_using_ultrasound_device_in_a_medical_setting.jpg/1920px-Child_receiving_medical_care_with_doctor_using_ultrasound_device_in_a_medical_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Child_receiving_medical_care_with_doctor_using_ultrasound_device_in_a_medical_setting.jpg",
-  "title": "Child receiving medical care with doctor using ultrasound device in a medical setting",
-  "alt": "A child sits on an examination bed while a doctor uses an ultrasound device on her arm. The room has medical equipment and the child holds a stuffed toy.",
-  "credit": "Shixart1985",
-  "licence": "CC BY 2.0",
-  "category": "Ultrasound"
- },
- "listen": {
-  "artist": "Raymond Scott",
-  "work": "Soothing Sounds for Baby",
-  "why": "Soothing Sounds for Baby (1964) is a three-volume set of ambient electronic music by American composer, musician, and inventor Raymond Scott. Scott originally intended to lull infants to sleep with the music, but later generations have found value in the music for its minimalist aspects, often comparing it to the works of Brian Eno, Kraftwerk and Tangerine Dream.",
-  "url": "https://en.wikipedia.org/wiki/Soothing_Sounds_for_Baby",
-  "quoted": true
- },
  "crossover": {
-  "field": "Writing",
-  "title": "Sound poetry",
-  "body": "Sound poetry is an artistic form bridging literary and musical composition, in which the phonetic aspects of human speech are foregrounded instead of more conventional semantic and syntactic values; \"verse without words\". By definition, sound poetry is intended primarily for performance.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Sound_poetry",
-  "quoted": true
+  "body": "Rez (2001) was developed by United Game Artists, a Sega studio led by Tetsuya Mizuguchi. Its working title, Project K, was a homage to Wassily Kandinsky, and the team took his ideas about synesthesia as a main inspiration. Each time the player hits an enemy, the impact sound is synced to the background track and adds a musical layer to the level. The team quantised these notes so that they land on the beat however imprecise the player's timing. Hits could also be felt through controller vibration, and for the PS2 version Mizuguchi's team built an extra vibrating controller, the Trance Vibrator.",
+  "field": "Game design",
+  "source": "Wikipedia: Rez (video game)",
+  "title": "Rez: shots that play on the beat",
+  "url": "https://en.wikipedia.org/wiki/Rez_(video_game)"
  },
- "headline": "New across the crafts",
- "lead": "15 new stories from 5 sources over the last 48 hours, including Synthtopia, Synth Anatomy, Gearnews, Derivative, Hackaday. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-15T06:55:00+01:00",
+ "headline": "Inner hearing, open hardware, one recording",
  "items": [
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "Imaginando Colapso: an additive Synthesizer straight out of an atomic lab – now for iPadOS",
-   "take": "Imaginando Colapso is an atomic additive Synthesizer plugin for macOS and Windows that turns the light of chemical elements into evolving sounds. Update: now also for iPadOS at an introductory price of $ 19.99. DRC, [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/imaginando-colapso-an-additive-synthesizer-straight-out-of-an-atomic-lab.html"
+   "cat": "film",
+   "date": "2026-11-14",
+   "deep": "Tuner is a strong recent case of point-of-view sound design. Earlier coverage in What Hi-Fi? described how the mix turns muffled after a fire alarm, with a ringing that stays in the foreground, and how small pitch differences in the clicks of a safe lock are cut like percussion and placed precisely across the soundfield.\n\nBurn's previous credits include The Zone of Interest and Hamnet. Here the soundtrack follows what one person can bear to hear rather than what a neutral microphone would record. The interview itself is audio only, with no transcript.",
+   "free": false,
+   "signal": 3,
+   "source": "Awards Radar",
+   "take": "Awards Radar published an audio interview with sound designer Johnnie Burn and director Daniel Roher about Tuner. The film follows a young piano tuner who drifts into safe-cracking; it played Telluride, TIFF and Sundance and is now streaming. Its lead has hyperacusis, a condition Burn once had himself.",
+   "title": "Johnnie Burn on Tuner, a film mixed from inside a character's ears",
+   "url": "https://awardsradar.com/2026/11/14/interview-talking-tuner-with-sound-designer-johnnie-burn-and-filmmaker-daniel-roher/"
   },
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-14",
-   "title": "Yamaha Updates VOCALOID With More Expressive AI Singing, Five New Voicebanks",
-   "take": "Yamaha has released VOCALOID7, the latest version of its singing voice synthesis software, featuring a second-generation AI engine, new vocal expression controls, improved Cubase integration and five new voicebanks.… Read More Yamaha Updates VOCALOID With More Expressive AI Singing, Five New…",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/14/yamaha-updates-vocaloid-with-more-expressive-ai-singing-five-new-voicebanks/"
+   "cat": "music",
+   "date": "2026-11-12",
+   "deep": "The piece is a working method for keeping grit in a mix. Spiker pushes pedals and hardware into distortion and drives the Overstayer hard on purpose; with no meters on it, he works by ear. Daniel Davies, Carpenter's collaborator, says the aim is to evoke a feeling rather than to be technically perfect.\n\nFor horror scoring and sound design the takeaway is concrete: the early scores serve as the reference, and the summing chain is where character is added. The interview photo dates from July 2026; this is the third part of a series.",
+   "free": false,
+   "signal": 3,
+   "source": "Mix",
+   "take": "Mix's cover story on Music by John Carpenter, Part III talks to engineer John Spiker, who mixed the album Cathedral and the Halloween remake scores. He kept the odd frequency balance of Carpenter's early scores instead of polishing it. He sums outside Pro Tools through an API The Box II, an Overstayer Modular Channel with no metering and two Pultec EQP-1As on the master bus.",
+   "title": "Keeping the chaos in John Carpenter's mixes",
+   "url": "https://www.mixonline.com/recording/music-production/cover-story-music-by-john-carpenter-part-iii"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-13",
+   "deep": "It hosts VST3 and VST2 instruments and effects built for 64-bit ARM Linux, with a bridge for 32-bit ARM plugins. It loads SFZ, MPC keygroups and expansions, EXS24, SoundFont and DecentSampler. Each track has a six-slot chain drawn from 41 effects, plus four send buses, a step sequencer with parameter locks, ratchets and trig conditions, and a four-loop looper. It exports WAV mixdowns, stems and MIDI and has MIDI clock, MTC and CV clock out.\n\nIt arrives in the same week as Akai's own MPC plugin SDK, Behringer's open firmware kit for the AQ64L and Xfer's free Shrub for the M-Vave FM-1: cheap hardware is becoming a platform that users reprogram.",
+   "free": true,
+   "signal": 3,
+   "source": "Synth Anatomy",
+   "take": "Melodee is free, open-source groovebox firmware for the Akai MPC Sample by the developer Keremimo, released as v0.1.0 on GitHub. It runs from a microSD card without changing the original firmware. It gives 16 tracks, each holding a kit, a sampled instrument, a VST instrument or MIDI.",
+   "title": "Melodee turns the MPC Sample into a Linux plugin host",
+   "url": "https://synthanatomy.com/2026/11/melodee-a-custom-mpc-sample-groovebox-firmware-with-vst-support.html"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-12",
+   "deep": "At night the team used acoustic attraction, a looped recording of the bird's call, with spotlights pointed straight up; by day they laid bait and fish oil on the sea. The only known recording of the call came to light through conversations with Gau Island residents. The species has 16 land records and 22 at-sea records since 1855; there has been no confirmed land sighting since 2012 and none at sea since 2023.\n\nFor field recordists the story shows how much a single archived recording can be worth: here it was the main survey tool for a species almost nobody has heard.",
+   "free": false,
+   "signal": 3,
+   "source": "EurekAlert! (National Geographic Pristine Seas)",
+   "take": "A ten-day National Geographic Pristine Seas expedition off Gau Island, Fiji, in May 2025 found no verified sign of the Fiji petrel, a seabird with fewer than 50 individuals thought to remain. The team worked with BirdLife International and NatureFiji-MareqetiViti. The paper is in Bird Conservation International.",
+   "title": "One recording, and no Fiji petrel",
+   "url": "https://www.eurekalert.org/news-releases/1151609"
   },
   {
    "cat": "space",
+   "date": "2026-11-13",
+   "free": false,
    "signal": 2,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "An MP3 Player, Implemented As A Factorio Blueprint",
-   "take": "Factorio is a factory simulation game that leads its players into many happy hours of building ever more complex factories, but it comes with a snag. Its built-in music is …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/15/an-mp3-player-implemented-as-a-factorio-blueprint/"
+   "source": "ProSoundWeb",
+   "take": "Void Acoustics installed a permanent five-way system based on its Incubus design at Avalon Hollywood. For the SIDEPIECE block party outside the club in October there was no stage PA: eight loudspeaker positions faced inward around the crowd to limit spill into the neighbourhood. Areal's processing upmixed ordinary stereo DJ sets across the eight channels.",
+   "title": "A block party with eight speakers facing inward",
+   "url": "https://www.prosoundweb.com/void-acoustics-installs-systems-at-avalon-hollywood-sidepiece-block-party/"
   },
   {
-   "cat": "visual",
+   "cat": "nature",
+   "date": "2026-11-12",
+   "free": false,
    "signal": 2,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "Edu Request - junho song",
-   "take": "Derivative Username junmae Full name junho song Academic email junmae72@cau.ac.kr Address 동호로 11길 84 City seoul Capital Metropolitan City State / Province seoul Capital Metropolitan City Zip code 04599 Country south korea Phone number 821063421071 Educational Institution chung-ang university Phone…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-junho-song/75725"
+   "source": "St. John Source",
+   "take": "University of the Virgin Islands researchers fly six-foot gliders with hydrophones that run for months and dive to 1,000 m, funded by NOAA Fisheries. Detections include ten of Cuvier's beaked whales and five of Gervais' beaked whales. A graduate student is checking nearly 50,000 spectrograms by hand; a detector built for the northeastern US works less well here, partly because humpback calls differ by region.",
+   "title": "Hydrophone gliders find beaked whales off the Virgin Islands",
+   "url": "https://stjohnsource.com/2026/11/12/uvis-underwater-robots-are-listening-to-marine-mammals/"
   },
   {
    "cat": "tools",
+   "date": "2026-11-13",
+   "free": true,
    "signal": 2,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "Purpl, Plenitude, Sublime: Free Plugins of the Week",
-   "take": "This week’s roundup of the best free plugins brings you two free synths and a strong contender for best reverb of the year: Purpl, Plenitude, Sublime.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/purpl-plenitude-sublime-free-plugins/",
-   "free": true
+   "source": "Synth Anatomy",
+   "take": "Steve Duda's Shrub, an 8-voice wavetable synth written for the M-Vave FM-1, now runs as a free plugin and standalone on macOS, Windows and Linux. It has two wavetable oscillators, a shared stereo filter, three envelopes, four drawable LFOs, Lorenz and Rössler chaos modulators and ten effects. Duda notes it runs the FM-1's bytecode, so it is not fully optimised for desktop.",
+   "title": "Xfer releases Shrub, a free 'little Serum', for desktop",
+   "url": "https://synthanatomy.com/2026/11/xfer-record-shrub-little-serum-as-a-free-plugin-for-mac-linux-and-windows.html"
   },
   {
    "cat": "synthesis",
+   "date": "2026-11-13",
+   "free": false,
    "signal": 2,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "KOMA Elektronik Haloplane: an electromagnetic micro-loop sampler and synth: ready to pre-order",
-   "take": "KOMA Elektronik Haloplane is a new electromagnetic micro-loop sampler and wavetable synth made with Passpartout Duo. Available for pre-order! Superbooth 2026 saw the unveiling of a great deal of new gear. Tucked away in the [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/koma-elektronik-haloplane-an-electromagnetic-micro-loop-sampler-with-passpartout-duo.html"
+   "source": "Synthtopia",
+   "take": "Spitfire Audio's Eternity library is built from the sources of Whitacre's album Eternity in an Hour. The synths, centred on a SOMA Lyra-8 and a Ciat-Lonbarde Sidrax Organ, were recorded at Studio Helsinki. A Ludwig & Co upright in Whitacre's family since 1903 has five processed chains, and choir recorded at AIR Lyndhurst Hall was granulated and stretched until syllables became textures. $231 introductory until 8 Dec.",
+   "title": "Eric Whitacre's Eternity: Lyra-8, an heirloom piano and granulated choir",
+   "url": "https://www.synthtopia.com/content/2026/11/13/spitfire-audio-releases-eric-whitacre-eternity-combining-analog-synths-piano-and-processed-choir/"
   },
   {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-14",
-   "title": "Cinescapes Pro Turns iPhone and iPad Into Cinematic Ambient Instruments",
-   "take": "Cinescapes Pro is a generative instrument for ambient music, sound design and film scoring. Its iOS release adapts the desktop instrument for mobile use, with a free three-scene version and optional full unlock.… Read More Cinescapes Pro Turns iPhone and iPad Into Cinematic Ambient Instruments",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/14/cinescapes-pro-turns-iphone-and-ipad-into-cinematic-ambient-instruments/"
+   "cat": "access",
+   "date": "2026-11-10",
+   "free": false,
+   "signal": 2,
+   "source": "TV Tech",
+   "take": "From 13 November Apple TV offers ASL and BSL interpretation on selected titles, starting with Being Heumann, a film about disability rights activist Judy Heumann. Viewers switch it on with a button during playback. Apple says Deaf and native signers designed and tested the interpretation for each film; Daniel Durant directed it for Being Heumann.",
+   "title": "Apple TV adds sign-language interpretation as a viewing layer",
+   "url": "https://www.tvtechnology.com/platform/streaming/apple-tv-to-debut-sign-language-option"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-11-10",
+   "free": true,
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Soundly's free extension for Pro Tools 2026.11 sends sounds to the timeline with handles, can drop single segments of multi-variation files onto markers, and sums channels automatically. Its natural-language search lets editors describe a sound in plain English, and Find Similar works from a clip on the timeline. The AI only finds existing recordings; it does not generate audio.",
+   "title": "Soundly searches effects from inside the Pro Tools timeline",
+   "url": "https://www.production-expert.com/production-expert-1/soundly-makes-ai-sound-design-that-professionals-should-love"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "Reverse Engineer that USB Device in Style",
-   "take": "Proprietary device drivers, dedicated applications, and their ilk are the bane of the open-source hacker. If only we could snoop on every device out there, recording the “secret” USB transactions …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/15/reverse-engineer-that-usb-device-in-style/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "Edu Request - Romain",
-   "take": "Derivative Username GN.motion Full name Romain Academic email gn.romain@gmail.com Address 13 rue Poullain Duparc City Rennes State / Province Brittany (Ille-et-Vilaine) Zip code 35000 Country France Phone number +33 7 56 89 98 16 Educational Institution LISAA School of Art & Design Rennes…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-romain/75724"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-14",
-   "title": "maggots for brains: Why do I Actually Like this 2026 Song?",
-   "take": "maggots for brains is one of Olivia Rodrigo's latest hits. Usually, I'd hate this kind of music. But as a guitarist, there's actually a lot to like.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/maggots-for-brains-why-do-i-like-this-song/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "Bastl Instruments 1999: the Neo Trinity mod hub gets an expansion to the MIDI world",
-   "take": "Bastl Instruments 1999 is a new expander for the Neo Trinity, integrating the flexible 6-channel modulation hub into your MIDI setup. In early 2024, Bastl Instruments released the Neo Trinity module, a versatile modulation hub [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/bastl-instruments-1999-the-neo-trinity-mod-hub-gets-an-expansion-to-the-midi-world.html"
-  },
-  {
-   "cat": "field",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-14",
-   "title": "Living Sky Combines Convolution Reverb, 3D Positioning & Modulation For Immersive Audio",
-   "take": "MNTRA's Living Sky combines GPU-powered convolution processing, 3D sound positioning and recordings of real acoustic spaces in a spatial mixing and reverb environment supporting stereo, binaural, surround and Ambisonics formats.… Read More Living Sky Combines Convolution Reverb, 3D Positioning &…",
+   "free": false,
+   "signal": 2,
    "source": "Synthtopia",
+   "take": "Canadian developer MNTRA's Living Sky runs hundreds of convolutions on the GPU for up to 64 positioned sources. It ships with more than 120 spatial responses captured at real locations plus virtual spaces modelled by Lese Audio. Outputs range from stereo and binaural to Atmos-compatible layouts and fifth-order Ambisonics. $799, with a limited 30-day trial.",
+   "title": "Living Sky: real captured spaces as an immersive reverb",
    "url": "https://www.synthtopia.com/content/2026/11/14/living-sky-combines-convolution-reverb-3d-positioning-modulation-for-immersive-audio/"
   },
   {
-   "cat": "visual",
+   "cat": "synthesis",
+   "date": "2026-11-12",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "Edu Request - Brennan Whitfield",
-   "take": "Derivative Username swixxballs Full name Brennan Whitfield Academic email bwhitfield11@gmail.com Address 605 South Buckner Street City Derby State / Province Kansas Zip code 67037 Country United States Phone number 3164691679 Educational Institution Wichita State University Phone Number of…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-brennan-whitfield/75723"
+   "source": "Synthtopia",
+   "take": "Native Instruments' Vertikal samples the roughly 4.5 m upright piano in Saal 3, Frahm's Berlin studio, played from a balcony and recorded with the room. It comes as two instruments, Pure and Felt, with NI's Particles 2.0 generative engine. Developed with Galaxy Instruments; $149.",
+   "title": "Nils Frahm's 4.5-metre vertical piano as a Kontakt instrument",
+   "url": "https://www.synthtopia.com/content/2026/11/12/vertikal-captures-nils-frahms-monumental-piano-in-a-new-kontakt-instrument/"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "DIVINER: Occult Synth Firmware for the Cardputer",
-   "take": "We see some strange software around these parts, but this is probably the strangest. DIVINER is a firmware for the M5 Cardputer, which is an interesting device in its own …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/14/diviner-occult-synth-firmware-for-the-cardputer/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-13",
-   "title": "Audient iD Desktop Range: Enhanced with DSP and Monitor Correction",
-   "take": "It's a late drop! The new fully-featured 3rd-generation Audient iD Desktop range is here with four audio interfaces to replace the old ones.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/audient-id-desktop-range-studio/"
+   "free": true,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "Behringer calls its new 8×8 RGB pad controller an open hardware platform and has published a developer kit, example firmware, hardware documentation and flashing tools on GitHub. The kit is free; price and release date of the controller are not announced.",
+   "title": "Behringer opens the AQ64L pad controller to custom firmware",
+   "url": "https://www.synthtopia.com/content/2026/11/13/behringer-opens-new-aq64l-64-pad-midi-controller-to-custom-firmware/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-11-13",
+   "free": false,
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Source Elements added a real-time downmixer to its Source-Nexus Review plugin for 5.1 up to 9.1.6 sessions, with plain fold-down, binaural and Apple Spatial modes and an A/B toggle. Clients listen in a browser. The article stresses it is a review tool for channel-based mixes, not for signing off Atmos headphone deliverables.",
+   "title": "Source-Nexus folds surround mixes down for remote clients",
+   "url": "https://www.production-expert.com/production-expert-1/remote-surround-review-source-nexus-downmix-session"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-13",
+   "free": false,
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Quiet Art's WaveRider v5 adds a Dialog Mode that uses neural speech detection to tell speech from breaths, noise and room tone, so level does not rise in the gaps between phrases. It also arrives as VST and AU. $199, with discounted upgrades until 30 Nov.",
+   "title": "WaveRider 5 stops riding up breaths and room tone",
+   "url": "https://www.production-expert.com/production-expert-1/quiet-art-waverider-v5-adds-dialog-mode-and-vst/au-support"
+  },
+  {
+   "cat": "design",
+   "date": "2026-11-12",
+   "free": false,
+   "signal": 1,
+   "source": "designboom",
+   "take": "The MDR-3R recreates the MDR-3 that shipped with the first Walkman: 38 g, the original 23 mm driver retuned, and blue and orange foam pads, now with a USB-C cable and in-line mic. Packaging copies the original. Listed for November; no price given.",
+   "title": "Sony revives the 1979 Walkman headphones",
+   "url": "https://www.designboom.com/technology/sony-1979-walkman-headphones-retro-foam-ear-pads-mdr-3r/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-14",
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "The free Linux DAW Qtractor gains a clip editor and a Clip/Audio/Tools menu with gain, panning, normalise, time-stretch, pitch-shift and reverse on whole files or regions. The Vee One Suite synths move to 1.5.2. GPL-2.0 or later.",
+   "title": "Qtractor 1.7 adds a basic audio clip editor",
+   "url": "https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-0-and-vee-one-suite-to-v1-5-2-for-linux-69826"
+  },
+  {
+   "cat": "visual",
+   "date": "2026-11-11",
+   "free": true,
+   "signal": 1,
+   "source": "Derivative",
+   "take": "A post on Derivative's community site catalogues 26 community tools and creators for TouchDesigner, including five servers that connect AI agents to it. It is kept as a living page, with a 2027 series of comparisons and interviews planned. Useful for anyone building audio-reactive visuals.",
+   "title": "A map of TouchDesigner's community tools",
+   "url": "https://derivative.ca/community-post/mapping-touchdesigner-tooling-explosion-community-tools-scan-and-start-deep-dive-2027"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-12-12",
+   "free": true,
+   "signal": 1,
+   "source": "ADACHI Tomomi",
+   "take": "The Kanazawa International Experimental Music Festival's Tomorrow Belongs to the Dreamer Prize accepts recordings of 3 seconds to 17 minutes, up to seven per artist, with no fee and no eligibility limits. Selected pieces play at the festival, 4–7 March 2027; first prize is 11,111 yen. Deadline 12 December 2026.",
+   "title": "Kanazawa festival wants field recordings made in your dream",
+   "url": "https://www.adachitomomi.com/opencallkemf2027/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-12-31",
+   "free": true,
+   "signal": 1,
+   "source": "TEAMS (Google Form)",
+   "take": "The Thai ElectroAcoustic Music Society's call takes fixed electroacoustic works including ambisonics, instruments with electronics, live electronic sets and video with sound. No fee is mentioned. Deadline 31 December 2026, 23:59 AoE; the form still names an April 2026 date, likely left from last year.",
+   "title": "TagTEAMS 2027, SuperColliding Spaces, Bangkok",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSffgkt4VVielPe079YN4vwmo64YqYY6S3NGMao9dV-nS8QkJQ/viewform"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-12-11",
+   "free": true,
+   "signal": 1,
+   "source": "On the Move",
+   "take": "Cove Park in Scotland offers residencies of two weeks to three months between May 2027 and December 2028, paying £775 a week plus travel and materials. Open to artists in all forms based in Scotland, the UK or Central and South America, and diaspora artists. Deadline 11 December 2026.",
+   "title": "Cove Park residencies 2027–2028",
+   "url": "https://on-the-move.org/news/cove-park-residency-2027-2028-artists-scotland-uk-central-and-south-america-and-diasporas-uk"
   }
- ]
+ ],
+ "key": "2026-11-15",
+ "label": "Sun 15 Nov 2026",
+ "lead": "Johnnie Burn discussed Tuner, a film whose mix is built from inside a lead character with hyperacusis. Mix magazine detailed how John Spiker keeps John Carpenter's music rough by summing through hardware he drives hard. Free firmware turned Akai's MPC Sample into a 16-track Linux plugin host, and Behringer and Xfer joined the open-hardware push. A ten-day search for the Fiji petrel relied on the only known recording of its call.",
+ "listen": {
+  "artist": "Walter Ruttmann",
+  "url": "https://en.wikipedia.org/wiki/Walter_Ruttmann",
+  "why": "Berlin Radio Hour commissioned the piece from the filmmaker Walter Ruttmann in 1928, and it was presented on 13 June 1930. Ruttmann recorded the sounds of Berlin streets with a film camera but no images, using the Tri-Ergon optical sound-on-film process, before magnetic tape existed. The result is a montage of sound clips, a film with sound only, and is often cited as an early forerunner of musique concrète and the radio sound collage.",
+  "work": "Wochenende (Weekend)",
+  "year": "1930"
+ },
+ "photo": {
+  "alt": "A Nagra IV-S portable reel-to-reel tape recorder.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Nagra_IV-S_(AES_124).jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Nagra_IV-S_(AES_124).jpg",
+  "title": "Nagra IV-S portable tape recorder"
+ },
+ "poem": {
+  "author": "Percy Bysshe Shelley",
+  "lang": "English",
+  "note": "Published after Shelley's death in Posthumous Poems (1824), edited by Mary Shelley, under the title \"To ——\". The text follows Representative Poetry Online; other editions print \"memory;\" and \"heap'd\". Public domain.",
+  "source": {
+   "label": "Representative Poetry Online (University of Toronto)",
+   "url": "https://rpo.library.utoronto.ca/content/music-when-soft-voices-die"
+  },
+  "text": "Music, when soft voices die,\nVibrates in the memory—\nOdours, when sweet violets sicken,\nLive within the sense they quicken.\n\nRose leaves, when the rose is dead,\nAre heaped for the belovèd's bed;\nAnd so thy thoughts, when thou art gone,\nLove itself shall slumber on.",
+  "title": "Music, when soft voices die (To ——)",
+  "work": "Posthumous Poems, ed. Mary Shelley",
+  "year": "1824"
+ },
+ "radar": [
+  {
+   "date": "2026-11-20",
+   "note": "The Barbican's sound exhibition opens in Japan with 12 spaces, including Ryuichi Sakamoto and Daito Manabe, Evelyn Glennie, Yuri Suzuki and Ei Wada; until 22 March 2027.",
+   "title": "Feel the Sound, MoN Takanawa, Tokyo",
+   "url": "https://www.haveagood-holiday.com/en/articles/mon-takanawa-feel-the-sound-exhibition-2026"
+  },
+  {
+   "date": "2026-11-20",
+   "note": "The 49th Huddersfield Contemporary Music Festival runs 20–29 November with more than 70 premieres.",
+   "title": "hcmf// 2026, Huddersfield",
+   "url": "https://hcmf.co.uk/hcmf-2026-now-on-sale/"
+  },
+  {
+   "date": "2026-11-26",
+   "note": "Exhibition at Triennale Milano until 7 March 2027.",
+   "title": "Soundwalk Collective & Patti Smith, Correspondences, Triennale Milano",
+   "url": "https://triennale.org/en/events/correspondences-soundwalk-patti-smith"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "CTM runs 22–31 January 2027 under the theme Process...ing.",
+   "title": "CTM 2027, Berlin",
+   "url": "https://ra.co/news/86029"
+  }
+ ],
+ "range": "8–15 Nov 2026",
+ "seed": {
+  "by": "Robert Bresson",
+  "kind": "quote",
+  "note": "Robert Bresson (1901–1999) was a French film director. Notes sur le cinématographe, published in 1975, is a book of short aphorisms he wrote over several decades about his method, including a group of notes on sound and hearing.\n\nThis line is one of those notes. filmsound.org reproduces the sound notes in English under the heading \"Sight and Hearing\", crediting the anthology Film Sound: Theory and Practice (p. 149).",
+  "source": {
+   "label": "filmsound.org: Robert Bresson's Notes on Sound",
+   "url": "https://www.filmsound.org/articles/bresson.htm"
+  },
+  "text": "The ear goes more toward the within, the eye toward the outer.",
+  "work": "Notes on the Cinematographer (Notes sur le cinématographe)",
+  "year": "1975"
+ }
 }

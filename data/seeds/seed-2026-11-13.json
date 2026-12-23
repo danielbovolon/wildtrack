@@ -1,289 +1,271 @@
 {
- "key": "2026-11-13",
- "label": "Fri 13 Nov 2026",
- "range": "11 November – 13 November 2026",
- "generated": "2026-11-13T14:12:18+01:00",
- "auto": true,
- "seed": {
-  "kind": "word",
-  "text": "murmure",
-  "lang": "French",
-  "note": "French noun. Wiktionary gives: (1) murmur",
-  "quoted": true,
-  "source": {
-   "label": "Wiktionary: murmure",
-   "url": "https://en.wiktionary.org/wiki/murmure#French"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/A_hydrophone_node_%2813466196874%29.jpg/1920px-A_hydrophone_node_%2813466196874%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:A_hydrophone_node_(13466196874).jpg",
-  "title": "A hydrophone node (13466196874)",
-  "alt": "A hydrophone node",
-  "credit": "The Official CTBTO Photostream",
-  "licence": "CC BY 2.0",
-  "category": "Hydrophones"
- },
- "listen": {
-  "artist": "Traditional (Sardinia)",
-  "work": "Cantu a tenore",
-  "why": "The cantu a tenòre is a style of polyphonic folk singing characteristic of the island of Sardinia, particularly the region of Barbagia, though some other Sardinian sub-regions bear examples of such tradition.",
-  "url": "https://en.wikipedia.org/wiki/Cantu_a_tenore",
-  "quoted": true
- },
  "crossover": {
-  "field": "Choreography",
-  "title": "Labanotation",
-  "body": "Labanotation is a system for analyzing and recording human movement, invented by Austro-Hungarian choreographer and dancer Rudolf von Laban, who developed his notation on movements in the 1920s.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Labanotation",
-  "quoted": true
+  "body": "Harry Bertoia, the sculptor who designed the wire Diamond chair for Knoll, began making sounding sculptures of tall vertical rods on flat bases; he described the first as an accident, when he struck a rod he meant to bend. He turned an old barn in Pennsylvania into a concert space holding about 100 of these Sonambient sculptures, played them in concerts and released eleven albums, all titled Sonambient, reissued as a box set in 2015.",
+  "field": "Sculpture and furniture design",
+  "source": "Wikipedia: Harry Bertoia",
+  "title": "Harry Bertoia's Sonambient barn",
+  "url": "https://en.wikipedia.org/wiki/Harry_Bertoia"
  },
- "headline": "New across the crafts",
- "lead": "24 new stories from 10 sources over the last 48 hours, including Production Expert, Synthtopia, Synth Anatomy, Bedroom Producers Blog, Gearnews and 5 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-13T07:20:00+01:00",
+ "headline": "One voice out of the crowd",
  "items": [
   {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "DZTL8 releases Merg, a FREE stereo-to-mono plugin for macOS and Windows",
-   "take": "DZTL8 has released Merg, a free stereo-to-mono utility plugin for macOS and Windows that lets you adjust how much of each channel makes it into the mono mix.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/13/dztl8-merg/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Studio Subscription Cost Tracker for Audio Pros - Find Out How Much You Are Spending",
-   "take": "Our calculator totals your DAW, plugin and cloud subscriptions in one place. See your true monthly and yearly spend.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/what-does-your-studio-software-really-cost"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Patchwerk Turns The M-VAVE FM-1 Into A Modular Synthesizer",
-   "take": "Patchwerk is a modular synthesizer firmware project for the M-VAVE FM-1, adding more than 80 modules, including oscillators, filters, samplers, sequencers and effects, along with a browser-based editor and emulator.… Read More Patchwerk Turns The M-VAVE FM-1 Into A Modular Synthesizer",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/12/patchwerk-turns-the-m-vave-fm-1-into-a-modular-synthesizer/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Melodee: a custom MPC Sample groovebox firmware with VST support",
-   "take": "Melodee by Keremimo is a new custom firmware that turns the Akai MPC Sample into a 16-track groovebox with VST3 plugins, running from a microSD card. Yesterday, Akai took a major step toward an open [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/melodee-a-custom-mpc-sample-groovebox-firmware-with-vst-support.html"
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
+   "cat": "nature",
    "date": "2026-11-12",
-   "title": "The Best Latin Music on Bandcamp, October 2026",
-   "take": "Punk cumbia, experimental ambient from 1980s Mexico, and more highlights from October's Latin releases. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/best-latin/the-best-latin-music-on-bandcamp-october-2026"
+   "deep": "The team worked with four mothers and 135 usable heart recordings, so the sample is small. The point is the method: instead of watching where an animal turns, they read recognition straight from the body while the mother hears one voice among many. The calls of an unfamiliar adult male also raised heart rate, which the authors could not explain.\n\nFor anyone working with listening, this is a measurable case of picking one source out of a dense colony, the animal version of today's seed. It also shows that a change of call type, from begging to echolocation, can carry more weight for the listener than the sound's loudness or proximity.",
+   "free": true,
+   "signal": 3,
+   "source": "Earth.com",
+   "take": "A study in Frontiers in Ethology led by Kazuki Yoshino-Hashizawa (Doshisha University) measured the heart rate of Japanese house bat mothers while playing back calls. Their own pups' isolation calls raised a resting rate of 200–300 bpm by about 70 bpm; the echolocation calls of their month-old pups raised it by about 130 bpm at peak.",
+   "title": "A bat mother's heart jumps at her own pup's voice",
+   "url": "https://www.earth.com/animals/a-mother-bats-heart-actually-beats-faster-the-second-she-hears-her-own-baby-calling-in-a-crowded-colony/"
   },
   {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "UK Cultural Organisations Call on Andy Burnham to Address EU Touring Issues",
-   "take": "Artists have faced visa issues, increased transportation costs and more since the UK's exit from the European Union Over 300 live music and cultural organisations have signed an open letter calling on Prime Minister Andy Burnham to address continued issues that UK artists face when touring…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/news/uk-cultural-organisations-call-on-andy-burnham-to-address-eu-touring-issues/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Nikon Z30 Wonder Lantern Mod Adds Higher Bitrates – 200 Mbps 4K, 25-Minute Slow Motion, Photo Zebras",
-   "take": "Wonder Lantern is an experimental firmware mod for the Nikon Z30 that raises bitrates to up to 200 Mbps in 4K and 108 Mbps in Full HD, extends slow-motion recording from 3 to 25 minutes and adds zebras, a date stamp and custom aspect ratios.",
-   "source": "CineD",
-   "url": "https://www.cined.com/nikon-z30-wonder-lantern-mod-adds-higher-bitrates-200-mbps-4k-25-minute-slow-motion-photo-zebras/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Edu Request - Katy Simson",
-   "take": "Derivative Username EKH Full name Katy Simson Academic email eleahawakaty@gmail.com Address Herzogenburgerstrasse 36 City St.Poelten State / Province Lower Austria Zip code 3100 Country Austria Phone number +436706508268 Educational Institution USTP Phone Number of Educational Institution 02742…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-katy-simson/75713"
+   "cat": "access",
+   "date": "2026-11-11",
+   "deep": "The audience receives the show's audio on receivers, while people with compatible hearing aids or cochlear implants stream it directly. Michael's own hearing aids get a separate feed that works as an in-ear monitor, so the same broadcast infrastructure serves both the house and the performer.\n\nAuracast is usually discussed as an add-on for assistive listening. Here it is the main delivery channel, built into the sound design from the start, with a named sound designer working on it. It is a practical reference for installation and performance work where the mix travels to each listener's ears rather than to the room.",
+   "free": false,
+   "signal": 3,
+   "source": "Hearing Health & Technology Matters",
+   "take": "Love Me, written and performed by the Deaf comedian Drew Michael, runs at SoHo Playhouse in New York until 22 November. According to Listen Technologies and Ampetronic, it is the first US theatrical production to use Auracast as its primary audio delivery, through their Auri system. Daniel Kluger designed the sound; Deaf West Theatre is one of the producers.",
+   "title": "A New York play sends its main audio over Auracast",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/auri-drew-michael"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Drum Replacement Tools: New Sound, Same Feel",
-   "take": "We check out some essential drum replacement tools that can save the day when you're working with recordings captured in less-than-ideal spaces.",
+   "date": "2026-11-12",
+   "deep": "The MARF is a control-voltage instrument whose stages can be accessed out of order, and the opening sound of the Reading Rainbow theme came from it. No price or specifications for the recreation have been published. The museum also holds a recreation of Horelick's 1983 studio, with a Buchla 200, Fairlight CMI, Oberheim Four-Voice and an Ampex MM-1000.\n\nNon-sequential function generation is a different way of thinking about sequencing: a set of shaped stages you can jump between rather than a row of steps. The event is also offered as a livestream, and CDM embeds a video of Suzanne Ciani explaining how she uses the MARF.",
+   "free": false,
+   "signal": 3,
+   "source": "CDM",
+   "take": "Steve Horelick, who wrote the Reading Rainbow music with Janet Weir, is performing with a prototype of an official Buchla recreation of Don Buchla's Multiple Arbitrary Function Generator (MARF), due at the start of 2027. The concert at the Museum of Music Technology near Philadelphia premieres Butterfly in the Cosmos, a quadraphonic structured improvisation, with Clive Smith on processed guitar and Kevin Farrell on electric cello.",
+   "title": "Buchla's MARF returns, played by the Reading Rainbow composer",
+   "url": "https://cdm.link/reading-rainbow-buchla-marf-steve-horelick/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-11",
+   "deep": "Wild chimpanzees used the raspberry almost only during social grooming. Juveniles raised together in the sanctuary used it in a wider range of situations. When an adult joined one sanctuary group, that group's use became more consistent and came to resemble the newcomer's.\n\nThe authors read this as a signal convention: the sound is the same everywhere, but what it is for is learned socially and can be passed on. It is a useful frame for sound work in general, where the same sound can carry different meanings depending on the group and context that uses it.",
+   "free": true,
+   "signal": 3,
+   "source": "University of Warwick via EuropaWire",
+   "take": "A PNAS paper led by Antoine Valet, with Catherine Crockford, Roman Wittig and Richard Moore (University of Warwick), studied raspberry calls from 91 chimpanzees in eight communities: four wild groups in Taï National Park, Ivory Coast, and four peer-raised groups at Tacugama sanctuary, Sierra Leone.",
+   "title": "Chimpanzees share conventions for what a call means",
+   "url": "https://news.europawire.eu/university-of-warwick-research-finds-chimpanzees-learn-shared-conventions-for-raspberry-calls/eu-press-release/2026/11/11/14/06/07/187266/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-09",
+   "free": true,
+   "signal": 2,
+   "source": "Turn On The News (Substack)",
+   "take": "Tom Roe's monthly radio-art show features Anamaya Farthing-Kohl, whose radiophonic performances at Museo Experimental Eco in Mexico City use transmitters mounted on large wheeled rocks with antennae made from plumbing parts, broadcast on Radio FM 108 and Radio Nopal. The episode also plays Gudinni Cortina, a 102-track Numbers Stations compilation, Jeremy Young's Schubert Tides and a Negativland remaster.",
+   "title": "The Radio Art Hour 040: transmitters on wheeled rocks",
+   "url": "https://tomroeradio.substack.com/p/the-radio-art-hour-040-anamaya-farthing"
+  },
+  {
+   "cat": "field",
+   "date": "2026-11-12",
+   "free": true,
+   "signal": 2,
+   "source": "Cities and Memory",
+   "take": "The field-recording project has redesigned its global map of more than 8,000 sounds after a community survey: pins now cluster, and you can search by artist or recordist and filter by project. Sanctuary, made with Edmund de Waal, goes online on 24 November with a free installation in Oxford until 29 November; the Autumn Project remix call closes on 13 December.",
+   "title": "Cities and Memory rebuilds its sound map",
+   "url": "https://citiesandmemory.substack.com/p/new-sound-map-launches-plus-three"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-10",
+   "free": false,
+   "signal": 2,
+   "source": "Synth Anatomy",
+   "take": "A patchable dual-channel effect with no oscillators. Each channel has CV-controlled gain, a PT2399 delay, a resonant low/high-pass filter and clipping; four feedback paths turn it into a no-input feedback generator and stereo drone instrument. A global LFO/AD, a trigger input and four CV outputs complete it. Available now at €420 excluding VAT.",
+   "title": "Body Synths Laboratory: an FX box that feeds back into a drone synth",
+   "url": "https://synthanatomy.com/2026/11/body-synths-laboratory-a-dual-fx-box-with-a-feedback-synth-twist.html"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-12",
+   "free": false,
+   "signal": 2,
    "source": "Gearnews",
-   "url": "https://www.gearnews.com/drum-replacement-tools-studio/"
+   "take": "Evan Mezeske's 3D physical-modelling synth, where instruments are built as mass-spring sculptures, gets its first major update since leaving beta in June. New are string and tube resonators, breath input through a virtual mouthpiece, bow, mallet and plectrum models, new spring types and the Modulosphere, a sphere that drifts through the scene and alters what it touches. $99 on the developer's site.",
+   "title": "Anukari 1.1 adds strings, tubes and breath",
+   "url": "https://www.gearnews.com/anukari-synthesizer/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Watch That Sound: Your Own Chladni Plate",
-   "take": "What if you could see sound? A Chladni plate uses a speaker and small particles, like sand, to give you a visual representation of sound, and [CrazyScience] shows you how …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/12/watch-that-sound-your-own-chladni-plate/"
+   "date": "2026-11-11",
+   "free": true,
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "Sunfish Software's free plugin slows audio down to quarter speed, replays the last few seconds up to 32 times slower without changing pitch, and adds wow, flutter, cassette wear, hiss and a long reverb with freeze. It runs on Mac, Windows and Linux (VST3, AU, standalone); a free account is needed to activate it.",
+   "title": "FANDUST: free slow, stretch and freeze",
+   "url": "https://bedroomproducersblog.com/2026/11/11/sunfish-software-fandust/"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Konstrukt 1.2 Combines MIDI Sequencing, AUv3 Instruments And Modular Audio Routing",
-   "take": "Konstrukt combines customizable performance interfaces, MIDI processing, sequencing, sound generation, third-party plugin hosting and audio routing within a single environment.… Read More Konstrukt 1.2 Combines MIDI Sequencing, AUv3 Instruments And Modular Audio Routing",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/12/konstrukt-1-2-combines-midi-sequencing-auv3-instruments-and-modular-audio-routing/"
+   "cat": "access",
+   "date": "2026-11-09",
+   "free": false,
+   "signal": 2,
+   "source": "Audio Developer Conference",
+   "take": "The Audio Developer Conference held a three-hour session on accessible music technology with speakers from Sound Without Sight/RNIB, Drake Music, OSARA (the open-source accessibility extension for REAPER), Roland, the MIDI Association and oeksound. Topics included the Kellycaster guitar and MIDI Assistive Text, a proposal for MIDI 2.0 hardware to send text to screen readers.",
+   "title": "ADC panel on accessible audio tools",
+   "url": "https://conference.audio.dev/session/2026/accessible-audio-tech/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-11-10",
+   "free": true,
+   "signal": 2,
+   "source": "A Sound Effect",
+   "take": "A Sound Effect's seasonal sale is on. The Sounds of NASCAR by Gene Chaban Audio is a free download this week without signup, and Sound Ex Machina's Quadcopters (192 recordings of five sizes of RC drones at 24-bit/96 kHz) is down from $80 to $8. Orders over $59 add a free library of your choice.",
+   "title": "Black November sale and a free NASCAR library",
+   "url": "https://www.asoundeffect.com/sale/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-12",
-   "title": "AI is turning Apple’s app review process into a nightmare for developers",
-   "take": "The surge of AI-generated apps is overwhelming Apple’s app review process, leaving developers caught in the crossfire – two examples among many. A flood of new iOS apps has emerged over the last few months. [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/ai-is-turning-apples-app-review-process-into-a-nightmare-for-developers.html"
+   "free": false,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Herman puts 'contour' processors in each feedback line of its reverb network and adds four models that react to the perceived intensity of the input. Bloom and some processors accept MIDI, so the reverb can be played while it runs. $55, AAX, AU and VST3.",
+   "title": "Lese Herman: a reverb shaped inside its feedback loop",
+   "url": "https://www.kvraudio.com/news/lese-releases-herman-iterative-reverb-plugin-vst3-au-and-aax-69782"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-12",
+   "free": false,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "MB Big Biznis' qkit can capture the last 1 to 192 seconds of input after the fact, holds up to 32 loops per instance and can be controlled over OSC with a TouchOSC template. €69 excluding VAT, VST3 and AU.",
+   "title": "qkit: a looper that is always recording",
+   "url": "https://www.kvraudio.com/news/mb-big-biznis-releases-qkit---always-recording-looper-plugin-au-and-vst3-69772"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-12",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Void Enemy's virtual analog synth has three oscillators with per-oscillator tuning, pan and distortion, a sub that can bypass the filter, a six-slot mod matrix and built-in effects. No account needed; VST3 and standalone on Mac and Windows, AU on Mac.",
+   "title": "Plenitude: a free three-oscillator synth",
+   "url": "https://bedroomproducersblog.com/2026/11/12/void-enemy-plenitude/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-06",
+   "free": true,
+   "signal": 1,
+   "source": "EurekAlert! (Dartmouth)",
+   "take": "Dartmouth researchers measured how closely two speakers' meaning aligns over a conversation. When that alignment rose and fell in a 1/f 'pink noise' pattern, people enjoyed the conversation more; the pattern also appeared in speed dates and two-host podcasts. Published in Science Advances.",
+   "title": "Pink noise in conversation predicts enjoyment",
+   "url": "https://www.eurekalert.org/news-releases/1150090"
   },
   {
    "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Audient iD MKIII First Look 2026: RoomTune and Smart Gain",
-   "take": "The third generation of Audient’s well-loved iD audio interfaces is here. With some exclusive sweeteners that cannot be found anywhere else, here we explore iD MKIII for anyone looking for desktop audio production done better.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/audient-id-mkiii-first-look-2026-roomtune-and-smart-gain"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Freakshow Industries releases Dicksmasher with FREE download option",
-   "take": "No Freakshow Industries release comes without a certain level of implied danger. This time, with Dicksmasher, we get an explicit warning that this weaponised distortion is “unsafe for use,” and confirmation that safety is just an illusion.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/12/freakshow-industries-dicksmasher/",
-   "free": true
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "What Twisted Teens Listen to on Bandcamp",
-   "take": "\"There's always people in every genre, even the worst shit ever, that are the apex real thing.\" Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/big-ups/twisted-teens-big-ups"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "The Strange World of… Suzanne Ciani",
-   "take": "In her eightieth year, during her first ever trip to Scotland to close Sonica festival in Glasgow, electronic music pioneer Suzanne Ciani looks back on her career with Claire Sawers.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/interviews/strange-world-of/suzanne-ciani-best-music/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Edu Request - Carl Wiraeus",
-   "take": "Derivative Username Jugendkulturarbeit Full name Carl Wiraeus Academic email c.wiraeus@jugendkulturarbeit.eu Address Weiße Rose 1 City Oldenburg State / Province Niedersachsen Zip code 26123 Country Germany Phone number +49 15783281801 Educational Institution Jugendkulturarbeit e.V.",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-carl-wiraeus/75712"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Behringer AQ64L: Open-Source Clip Launcher With 64 Pads – How Much Will it Cost?",
-   "take": "Behringer has announced the AQ64L, an AKAI APC-like clip launcher controller. It’s open source too!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/behringer-aq64l-synth/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Anukari 1.1 Adds Resonating Strings, Breath Excitation, More Than 1,000 Presets",
-   "take": "The unusual 3D physics-based synthesizer adds resonating strings, membranes, tubes and bells, along with new excitation models, expanded sound-design tools and more than 1,000 factory presets.… Read More Anukari 1.1 Adds Resonating Strings, Breath Excitation, More Than 1,000 Presets",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/12/anukari-1-1-adds-resonating-strings-breath-excitation-more-than-1000-presets/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Akai MPC OS 3.10.1 brings MPC Plugin SDK for custom instrument and FX plugins",
-   "take": "Akai MPC OS 3.10.1 introduces the new MPC Plugin SDK, a development kit that lets users create custom instrument and FX plugins. On October 28, Akai announced it is making its MPC Sample hardware sampler [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/akai-mpc-os-3-10-1-brings-mpc-plugin-sdk-for-custom-instrument-and-fx-plugins.html"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Various Artists, “La Ola Nocturna: Experimental Songs and Deviant Pop from the Spanish ’80s”",
-   "take": "Shedding light on Spain’s ’80s underground, this compilation is 75 minutes of straight-up wonder. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/various-artists-la-ola-nocturna-experimental-songs-and-deviant-pop-from-the-spanish-80s-review"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-11",
-   "title": "Sunfish Software releases FANDUST, a FREE lo-fi plugin with a Windows 98 GUI",
-   "take": "Sunfish Software has released FANDUST, a free lo-fi effect for slowing down, detuning, and wearing out audio on macOS, Windows, and Linux. I’m a sucker for anything with a vintage Windows GUI, and FANDUST goes all in on the Windows 98 look.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/11/sunfish-software-fandust/",
-   "free": true
+   "free": false,
+   "signal": 1,
+   "source": "CineD",
+   "take": "Adobe's update adds generative tools that build soundscapes from the picture and sound effects from text prompts, using paid credits. Less noticed are the editing features: Crosstalk separates overlapping speakers into stems, iXML metadata from location recorders shows in the timeline, and waveforms draw live while recording.",
+   "title": "Premiere 27.0 adds generated ambience and speaker separation",
+   "url": "https://www.cined.com/adobe-premiere-27-0-released-color-mode-ai-assistant-panel-and-generative-audio-tools/"
   },
   {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Edu Request - yi moro",
-   "take": "Derivative Username edumoro Full name yi moro Academic email dablo3537@jnu.ac.kr Address 11, Jangdong-ro City dongu State / Province gwangju Zip code 61413 Country south korea Phone number 01031903537 Educational Institution Chonnam National University Phone Number of Educational Institution…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-yi-moro/75711"
+   "cat": "calls",
+   "free": true,
+   "signal": 2,
+   "source": "On the Move",
+   "take": "The EU mobility grant funds 7 to 60 day projects with a partner in another Creative Europe country, for artists in sectors including music. It pays €85 a day plus €400 or €800 travel, with top-ups for green travel and accessibility. Rolling deadlines: 30 November, then monthly to 30 April 2027.",
+   "title": "Culture Moves Europe: next deadline 30 November",
+   "url": "https://on-the-move.org/news/culture-moves-europe-call-individual-mobility-2026-2027"
   },
   {
-   "cat": "tools",
+   "cat": "calls",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "AKAI MPC 3.10.1 Update: Make Your Own MPC Plugins!",
-   "take": "With AKAI MPC 3.10.1 you can now officially build instrument and effect plugins for the MPC line.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/akai-mpc-3-synth/"
+   "source": "On the Move",
+   "take": "Residencies in Italy, Spain, Portugal, Germany, the Netherlands or remote during 2027 for emerging and mid-career artists working with digital or analogue media and archives. €5,000 artist fee. Deadline 7 December 2026.",
+   "title": "ARCHAIVE residencies on AI and cultural memory",
+   "url": "https://on-the-move.org/news/archaive-residency-ai-and-cultural-memory-2027-germany-italy-netherlands-portugal-spain-remote"
+  },
+  {
+   "cat": "calls",
+   "free": true,
+   "signal": 1,
+   "source": "On the Move",
+   "take": "The arboretum and research forest in Kentucky invites visual and mixed-media artists, including those working with sound, for 6 to 8 weeks with US$2,500. Deadline 30 November 2026.",
+   "title": "Bernheim Forest artist residency 2027",
+   "url": "https://on-the-move.org/news/bernheim-arboretum-and-research-forest-artist-residence-programme-2027-usa"
   }
- ]
+ ],
+ "key": "2026-11-13",
+ "label": "Fri 13 Nov 2026",
+ "lead": "Two studies this week look at how animals pick out and learn sounds: bat mothers whose heart rate jumps at their own pup's call, and chimpanzees whose call meanings spread as social conventions. In New York, a play is the first in the US to send its main audio over Auracast. Buchla is recreating Don Buchla's MARF, debuted live by the Reading Rainbow composer. Among tools, a feedback drone box, a physical-modelling update and several free plugins.",
+ "listen": {
+  "artist": "Delia Derbyshire and Barry Bermange",
+  "url": "https://en.wikipedia.org/wiki/Inventions_for_Radio",
+  "why": "The first of four Inventions for Radio, broadcast on the BBC Third Programme on 5 January 1964. Bermange recorded ordinary people describing their dreams in the first person on a portable Fi-Cord tape recorder; Derbyshire, at the BBC Radiophonic Workshop, edited the voices into five movements and set them against oscillator-generated sound and musique concrète techniques. Her contribution was rarely credited at the time.",
+  "work": "The Dreams (Inventions for Radio)",
+  "year": "1964"
+ },
+ "photo": {
+  "alt": "A dense cluster of greater mouse-eared bats (Myotis myotis) hanging together in a roost.",
+  "credit": "Mnolf",
+  "licence": "CC BY-SA 2.0 / GFDL",
+  "page": "https://commons.wikimedia.org/wiki/File:Myotis_myotis,_nursery_roost.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Myotis_myotis,_nursery_roost.jpg",
+  "title": "Nursery colony of greater mouse-eared bats, Walchsee, Tirol (20 August 2005)"
+ },
+ "poem": {
+  "author": "John Keats",
+  "lang": "en",
+  "note": "A sonnet first published in Keats's Poems (C. & J. Ollier, 1817). The text is in the public domain.",
+  "source": {
+   "label": "poets.org",
+   "url": "https://poets.org/poem/grasshopper-and-cricket"
+  },
+  "text": "The poetry of earth is never dead:\n  When all the birds are faint with the hot sun,\n  And hide in cooling trees, a voice will run\nFrom hedge to hedge about the new-mown mead;\nThat is the Grasshopper's—he takes the lead\n  In summer luxury,—he has never done\n  With his delights; for when tired out with fun\nHe rests at ease beneath some pleasant weed.\nThe poetry of earth is ceasing never:\n  On a lone winter evening, when the frost\n    Has wrought a silence, from the stove there shrills\nThe Cricket's song, in warmth increasing ever,\n  And seems to one in drowsiness half lost,\n    The Grasshopper's among some grassy hills.",
+  "title": "On the Grasshopper and Cricket",
+  "work": "Poems",
+  "year": "1817"
+ },
+ "radar": [
+  {
+   "date": "2026-11-24",
+   "note": "Cities and Memory and Edmund de Waal's sound work goes online, with a free installation at the Schwarzman Centre until 29 November.",
+   "title": "Sanctuary, Oxford",
+   "url": "https://citiesandmemory.substack.com/p/new-sound-map-launches-plus-three"
+  },
+  {
+   "date": "2026-11-24",
+   "note": "An interactive exhibition in Berlin puts musical instruments in dialogue with sculpture, until 7 March 2027.",
+   "title": "Sound Bodies at the Bode-Museum",
+   "url": "https://www.smb.museum/en/press/press-releases/detail/museumsinsel-berlin-bode-museum-klangkoerper-24112026-732027/"
+  },
+  {
+   "date": "2026-11-26",
+   "note": "Correspondences opens at Triennale Milano: field recordings with Smith's poetry as an audiovisual installation, until 7 March 2027.",
+   "title": "Soundwalk Collective & Patti Smith, Milan",
+   "url": "https://triennale.org/en/events/correspondences-soundwalk-patti-smith"
+  },
+  {
+   "date": "2026-11-30",
+   "note": "Next monthly deadline for EU mobility grants of 7–60 days.",
+   "title": "Culture Moves Europe deadline",
+   "url": "https://on-the-move.org/news/culture-moves-europe-call-individual-mobility-2026-2027"
+  }
+ ],
+ "range": "6–13 Nov 2026",
+ "seed": {
+  "kind": "concept",
+  "note": "The cocktail party effect is the brain's ability to focus attention on one stimulus, usually a voice, while excluding others from conscious awareness, as when a guest follows a single conversation in a noisy room. Colin Cherry first defined it as 'the cocktail party problem' in 1953, in 'Some Experiments on the Recognition of Speech, with One and with Two Ears' in the Journal of the Acoustical Society of America.\n\nCherry developed the shadowing task: listeners heard a different message in each ear and repeated one aloud. Separation depended on the speaker's sex, the direction of the sound, pitch and rate of speech, and listeners still noticed their own name in the ignored channel. The effect works best with two ears, through sound localisation, better-ear listening and binaural unmasking.",
+  "source": {
+   "label": "Wikipedia: Cocktail party effect",
+   "url": "https://en.wikipedia.org/wiki/Cocktail_party_effect"
+  },
+  "text": "The cocktail party effect"
+ }
 }

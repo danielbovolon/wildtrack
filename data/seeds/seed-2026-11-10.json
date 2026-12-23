@@ -1,301 +1,295 @@
 {
- "key": "2026-11-10",
- "label": "Tue 10 Nov 2026",
- "range": "8 November – 10 November 2026",
- "generated": "2026-11-10T14:34:16+01:00",
- "auto": true,
- "seed": {
-  "kind": "word",
-  "text": "Rascheln",
-  "lang": "German",
-  "note": "German noun. Wiktionary gives: (1) rustle ( A soft crackling sound similar to the movement of leaves. )",
-  "quoted": true,
-  "source": {
-   "label": "Wiktionary: Rascheln",
-   "url": "https://en.wiktionary.org/wiki/Rascheln#German"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/At_Museo_de_Artesania_Iberoamerica_2023_007.jpg/1920px-At_Museo_de_Artesania_Iberoamerica_2023_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:At_Museo_de_Artesania_Iberoamerica_2023_007.jpg",
-  "title": "At Museo de Artesania Iberoamerica 2023 007",
-  "alt": "At Museo de Artesania Iberoamerica 2023 007",
-  "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
-  "licence": "CC BY-SA 4.0",
-  "category": "Harps"
- },
- "poem": {
-  "title": "To Sophia [Miss Stacey]",
-  "author": "Percy Bysshe Shelley",
-  "lang": "English",
-  "text": "Thou art fair, and few are fairer\nOf the Nymphs of earth or ocean;\nThey are robes that fit the wearer--\nThose soft limbs of thine, whose motion\nEver falls and shifts and glances\nAs the life within them dances.\n\nThy deep eyes, a double Planet,\nGaze the wisest into madness\nWith soft clear fire,--the winds that fan it\nAre those thoughts of tender gladness\nWhich, like zephyrs on the billow,\nMake thy gentle soul their pillow.\n\nIf, whatever face thou paintest\nIn those eyes, grows pale with pleasure,\nIf the fainting soul is faintest\nWhen it hears thy harp's wild measure,\nWonder not that when thou speakest\nOf the weak my heart is weakest.\n\nAs dew beneath the wind of morning,\nAs the sea which whirlwinds waken,\nAs the birds at thunder's warning,\nAs aught mute yet deeply shaken,\nAs one who feels an unseen spirit\nIs my heart when thine is near it.",
-  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
-  "source": {
-   "label": "PoetryDB",
-   "url": "https://poetrydb.org/title/To%20Sophia%20%5BMiss%20Stacey%5D/author,title,lines"
-  }
- },
- "listen": {
-  "artist": "Harry Partch",
-  "work": "Delusion of the Fury",
-  "why": "Delusion of the Fury is a stage play by the American composer Harry Partch that is based on a Japanese Noh drama.",
-  "url": "https://en.wikipedia.org/wiki/Delusion_of_the_Fury",
-  "quoted": true
- },
  "crossover": {
-  "field": "Horology",
-  "title": "The Westminster Quarters",
-  "body": "The Westminster Quarters, from its use at the Palace of Westminster, is a melody used by a set of four quarter bells to mark each quarter-hour. It is also known as the Westminster Chimes, Cambridge Quarters, or Cambridge Chimes, from its place of origin, the Church of St Mary the Great, Cambridge.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Westminster_Quarters",
-  "quoted": true
+  "body": "The EU Environmental Noise Directive (2002/49/EC, in force since July 2002) requires member states to make strategic noise maps for agglomerations of more than 100,000 people and for major roads, railways and airports, and to review them at least every five years. Exposure is described with two indicators, Lden for overall annoyance and Lnight for sleep disturbance, and reported in 5 dB bands from 55 dB Lden and 50 dB Lnight. The directive sets reporting thresholds rather than limit values. Its action plans must also aim to protect 'quiet areas', defined in towns by a noise level set by each member state and in open country as places undisturbed by traffic, industry or recreation, which makes quiet a planning category that can be mapped and defended.",
+  "field": "Law and public policy",
+  "source": "EUR-Lex and European Environment Agency",
+  "title": "Quiet areas in EU noise law",
+  "url": "https://eur-lex.europa.eu/eli/dir/2002/49/oj/eng"
  },
- "headline": "New across the crafts",
- "lead": "24 new stories from 11 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 6 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-10T06:50:44+01:00",
+ "headline": "Noise reshapes most species studied",
  "items": [
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Ableton Live 13 hands-on: ARA 2, Drum Synth, new effects, more",
-   "take": "Ableton Live 13 is now in limited public beta. That includes a lot of what you've asked for, like multi-band Racks, overhauled preset navigation, and ARA 2 support for tools like Melodyne.",
-   "source": "CDM",
-   "url": "https://cdm.link/ableton-live-13-hands-on-whats-new/"
+   "cat": "games",
+   "date": "2026-11-05",
+   "deep": "Lucas Pierrot, Tazio Schiesari and Alex Golunga describe a chain that runs from prop recording to synthesis to the engine. Pierrot's own voice, recorded on a Sanken CO-100k and reshaped through its formants, became the voice of the Board. Large events are rendered as Ambisonics in Wwise, with the order chosen per sound: gravity shifts use 3rd-order renders, diffuse ambiences can stay at 1st order.\n\nThe mix is built around priority. Enemy sounds are split into Critical and Non-Critical buses, and the team wrote its own early-reflection and multiband dynamic-EQ plug-ins so that dialogue carves space out of ambience and music. It is a useful case study for anyone turning field and prop recordings into a coherent, readable game mix.",
+   "free": true,
+   "signal": 3,
+   "source": "A Sound Effect",
+   "take": "A Sound Effect interviews Remedy's audio team on CONTROL Resonant. The Aberrant weapon starts from recorded metal objects such as blades, crowbars and magnets, blended with feedback loops, additive and modal synthesis. Glaive swings combine an Aztec death whistle with a violin bow.",
+   "title": "How CONTROL Resonant makes ordinary sounds strange",
+   "url": "https://www.asoundeffect.com/control-resonant-game-audio/"
   },
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "New Album, Classical Tonto, Features ‘Switched On’ Classics Played On Stevie Wonder’s Monster Synth",
-   "take": "Synthesist Rich Aucoin has released a new album, Classical Tonto, featuring 'switched on' style arrangements of classical music, played on one of the most famous synthesizers of all time. … Read More New Album, Classical Tonto, Features ‘Switched On’ Classics Played On Stevie Wonder’s Monster Synth",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/10/new-album-classical-tonto-features-switched-on-classics-played-on-stevie-wonders-monster-synth/"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Fuse Audio Labs releases Amber Drive, a FREE British guitar amp plugin",
-   "take": "Fuse Audio Labs has released Amber Drive, a free British-style guitar amp plugin for macOS and Windows. I love Fuse Audio Labs’ software, and we’ve covered several of their freebies, including VREV-666 Spring Reverb and the VPRE-72 vintage tube preamp.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/10/fuse-audio-labs-amber-drive/",
-   "free": true
+   "cat": "nature",
+   "date": "2026-11-06",
+   "deep": "According to ThePrint's report, the effects reach reproduction, immune function and survival: mortality rose by up to 138% and overall fitness fell by 27% across the studies. Predators exposed to noise hunted more than 150% harder but succeeded about 25% less often. Other coverage names Hansjoerg Kunc and Rouven Schmidt of Queen's University Belfast as the researchers.\n\nThe authors argue that noise should be treated as a conservation threat alongside habitat loss and chemical pollution, and that quiet places should be protected on purpose. For field recordists and acoustic ecologists this is strong, citable evidence for work on quiet sites and soundscape change, and for grant applications that make that case.",
+   "free": false,
+   "signal": 3,
+   "source": "ThePrint",
+   "take": "A review in Science, 'Echoes of the Anthropocene', pools more than 200 experimental studies on 177 land and water species. Human-made noise changed biological traits in about 80% of them. The authors call for low-noise zones and acoustic refuges.",
+   "title": "Noise changes the biology of most species studied",
+   "url": "https://theprint.in/science/human-noise-pollution-is-harming-80-of-species-studied-find-scientists/3092379/"
   },
   {
    "cat": "film",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Soundbar Reality Check: How Your Immersive Mix Sounds At Home",
-   "take": "If you’re mixing in Dolby Atmos, your work is far more likely to be heard on a living-room soundbar than on anything resembling a calibrated 7.1.4 studio.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/soundbar-reality-check-how-your-immersive-mix-sounds-at-home"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Audio Damage Sandbender: a modern FM synth (desktop/iOS) that puts playability first",
-   "take": "Audio Damage Sandbender is a new modern 4-operator FM Synthesizer plugin for macOS, Linux, Windows, and iOS that puts playability first. Alongside additive synthesis, 2026 was also a big year for FM synthesis. A whole [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/audio-damage-sandbender-a-modern-fm-synth-plugin-desktop-ios-that-puts-playability-first.html"
+   "date": "2026-11-04",
+   "deep": "Takeuchi describes the first mix of the Narukami operation as a traffic jam: dialogue, effects and music all pushed forward at once. The team went back to Godzilla Minus One as a reference, then pulled the music back, brought effects forward and lowered the overall level in places to make the contrast between human and kaiju scenes larger.\n\nInoue designed Ghidorah around the idea that it sings fear, giving the three heads a melodic cry with harmony between them. The interview is a frank account of a blockbuster mix that did not work at first, and of fixing it through restraint and contrast rather than more level.",
+   "free": false,
+   "signal": 3,
+   "source": "MobileSyrup",
+   "take": "MobileSyrup talks to the VFX and sound team of Godzilla Minus Zero. Mixer Hisafumi Takeuchi says the first pass of one battle sequence felt very busy and congested. Sound designer Natusko Inoue built King Ghidorah's voice from scratch.",
+   "title": "Resetting a congested Godzilla mix",
+   "url": "https://mobilesyrup.com/2026/11/04/godzilla-minus-zero-vfx-sound-interview/"
   },
   {
    "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Underground Medicine #8: The Problematic Genius of Sockeye",
-   "take": "“None of this music is any good, but it sure fucking beats any goddamn thing Green Day ever recorded.” Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/underground-medicine/underground-medicine-8-sockeye"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Instagram Edits for Mac Released – Multi-Track Timeline, LUT Import and Watermark-Free 4K Export",
-   "take": "Instagram has released Edits for Mac, a free desktop version of its video editing app. The first desktop build adds a multi-track timeline with keyframes and audio waveforms, color wheels, curves, Log conversions and LUT import, plus custom keyboard shortcuts and an MCP connection for AI agents.",
-   "source": "CineD",
-   "url": "https://www.cined.com/instagram-edits-for-mac-released-multi-track-timeline-lut-import-and-watermark-free-4k-export/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Have You Ever Heard Of the Lobo MAX-80?",
-   "take": "[Adrian Black]’s enthusiasm is palpable as he shows off something truly unusual: a Lobo MAX-80 computer from 1982. To call this machine rare would be an understatement, as the company …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/10/have-you-ever-heard-of-the-lobo-max-80/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Claire Cronin – The Bruise",
-   "take": "Claire Cronin The Bruise The folk horror Sandy Denny sees the horror of it all all too clearly The Bruise by Claire Cronin “Female singer songwriter” is a designation packed full of dated assumptions male singer songwriters have not had to contend with since the 60s.",
+   "date": "2026-11-03",
+   "deep": "Sarah Angliss gives the keynote, which includes the first public demonstration since the mid-1980s of Oram's digital code, recovered from one of her floppy disks. Afromerm and Abi Asisa perform. The Quietus feature collects how artists across generations relate to Oram's work, from the Oramics drawn-sound machine to her writing on sound.\n\nOram co-founded the BBC Radiophonic Workshop in 1958 and left to build her own studio at Tower Folly in Kent. Hearing her later digital code run again is rare access to a part of her output that is far less known than Oramics, and the event is a good reason to revisit how one composer designed her own instruments.",
+   "free": true,
+   "signal": 3,
    "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/claire-cronin-the-bruise-review/"
+   "take": "The Quietus marks Daphne Oram's centenary with reflections from nine artists, including Annea Lockwood, Hannah Peel and Shiva Feshareki. The centenary programme closes with a day of talks, workshops and performances at the National Science and Media Museum, Bradford, on 21 November. Entry is free with booking.",
+   "title": "Daphne Oram at 100 in Bradford",
+   "url": "https://thequietus.com/news/daphne-oram-at-100-bradford-influence-hannah-peel-annea-lockwood/"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Fender Japan F-Hole Telecaster Thinline is back: Same literal F-hole, new specs",
-   "take": "The F-Hole Telecaster Thinline models are back! Literal F-Hole, HH variants, and a very beautiful Indigo model!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/fender-japan-f-hole-telecaster-thinline-guitar/"
+   "date": "2026-11-09",
+   "free": true,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "François Chabloz has released Oxo Synth2, a free, MIT-licensed recreation of Daichi Laboratory's freeware Synth1, unaffiliated with Daichi. He rebuilt it by measuring the original's output and kept its parameters and interface; it loads .sy1 patches. It runs as VST3/AU on macOS 14+ and AUv3 on iPadOS 17+, with Windows in development.",
+   "title": "Oxo Synth2 rebuilds Synth1 as open source",
+   "url": "https://www.synthtopia.com/content/2026/11/09/oxo-synth2-revives-classic-synth1-as-a-free-open-source-software-synthesizer/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-08",
+   "free": false,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "Morpheral Machines, founded by Renoise creator Eduard Müller, released The Swarm. Each note is a flock of up to 24 'boids', each running its own wavetable oscillator as it moves across a 2D grid of single-cycle waves. Attractors and predators steer or break the flock, and flock behaviour can be routed as modulation. VST3/CLAP on Windows, macOS and Linux; $59 introductory until 30 November, then $79.",
+   "title": "The Swarm drives wavetables with a flock",
+   "url": "https://www.synthtopia.com/content/2026/11/08/morpheral-machines-introduces-the-swarm-a-new-approach-to-wavetable-synthesis/"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-11-09",
+   "free": false,
+   "signal": 2,
+   "source": "Broadway News",
+   "take": "Broadway News looks at how sound designers including Gareth Owen, Paul Arditti and Cody Spencer use spatial audio, a practice still without a settled name. Once very expensive, it is now built into common systems and software. On Stranger Things: The First Shadow, Arditti uses a directional system so creature sounds seem to come from the creature itself in a house of more than 1,600 seats.",
+   "title": "Broadway's 3D soundscapes",
+   "url": "https://www.broadwaynews.com/why-and-how-sound-designers-are-creating-3d-soundscapes-on-broadway/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-05",
+   "free": false,
+   "signal": 2,
+   "source": "Art-Vibes",
+   "take": "Sound artist Yuri Suzuki opens a solo show at Osh Gallery, Pentagram's London space, from 10 November to 7 January 2027. Five dioramas prototype acoustic and spatial experiences based on fairground rides such as roller coasters, bumper cars and sound carousels. Models, prototype soundtracks and archive material from his 2011 Margate residency are also shown.",
+   "title": "Yuri Suzuki's Onomatopia in London",
+   "url": "https://www.art-vibes.com/art/yuri-suzuki-onomatopia-osh-gallery/"
   },
   {
    "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Edu Request - ALBAN FOCANT",
-   "take": "Derivative Username Elfoc16 Full name ALBAN FOCANT Academic email alban.focantgayat@gmail.com Address 25 rue de la liberté City Oeuilly State / Province France Zip code 51480 Country France Phone number 0649636727 Educational Institution Ecole de design nantes atlantique Phone Number of Educational…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-alban-focant/75669"
+   "date": "2026-11-05",
+   "free": true,
+   "signal": 2,
+   "source": "ZERO",
+   "take": "The 16th Video Sound Art festival, titled 'Preferiremmo andare fuori strada', runs 19–22 November in Milan's Lodi-Corvetto area. Installations, performances and screenings take place at Fondazione Galleria Milano, the old Bonvini 1909 print shop and the Piscina Mincio pool. Artists include Meriem Bennani, Thomas Hirschhorn, Uriel Orlow and Michele Di Stefano. Entry is free.",
+   "title": "Video Sound Art festival in Milan",
+   "url": "https://zero.eu/en/news/la-nuova-edizione-di-video-sound-art/"
+  },
+  {
+   "cat": "games",
+   "date": "2026-11-06",
+   "free": false,
+   "signal": 2,
+   "source": "Game Developer",
+   "take": "SAG-AFTRA has introduced the Pre-Funding Pitch Interactive Media Agreement, covering union actors on vertical slices and demos used to pitch games to publishers. Projects with more than 30% of initial funding secured, and games for commercial release, are excluded. Game Developer suggests it may also steer studios away from AI voices in early development.",
+   "title": "A union agreement for game pitch demos",
+   "url": "https://www.gamedeveloper.com/production/sag-aftra-introduces-new-process-for-using-actors-in-game-pitches"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-09",
+   "free": true,
+   "signal": 2,
+   "source": "EurekAlert! (University of Zurich)",
+   "take": "Researchers describe Scaphokogia huachafo, an extinct pygmy sperm whale from Peru's Pisco Formation, about 6 million years old and 2.7 m long. Its skull shows the most extreme facial asymmetry known in any cetacean, with both bony nostrils on the left. In toothed whales this asymmetry is tied to the soft forehead structures that make echolocation sounds; the team thinks it scanned soft seabed for prey.",
+   "title": "A fossil whale with a lopsided sonar skull",
+   "url": "https://www.eurekalert.org/news-releases/1151087"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-10-26",
+   "free": false,
+   "signal": 2,
+   "source": "MA/IN",
+   "take": "The 11th MA/IN festival (Castrignano de' Greci, Lecce and Potenza, August–October 2027) is open for acousmatic, mixed, audiovisual, live performance and sound and media art works, one per author. Selected works may also be shown at Artescienza in Rome and AGON in Milan. Entry requires a €20 membership donation to LOXOSconcept. Deadline: 30 November 2026.",
+   "title": "MA/IN 2027 calls for electroacoustic works",
+   "url": "https://www.mainfest.it/en/call27/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-10-13",
+   "free": false,
+   "signal": 2,
+   "source": "Montpellier 2028",
+   "take": "Montpellier 2028 offers an eight-week residency, January to April 2027, at the Abbaye d'Aniane and across the Hérault valley, for a sensitive portrait of what is seen, heard and remembered there. It is open to visual and sound artists of any age and country, alone or as a duo, with €6,000 per artist and housing. Deadline: 16 November 2026.",
+   "title": "A paid listening residency in the Hérault valley",
+   "url": "https://www.montpellier2028.eu/en/appel-a-candidatures-residence-une-vallee-vivante-evocation-sensible-de-la-vallee-de-lherault/"
   },
   {
    "cat": "tools",
+   "date": "2026-11-08",
+   "free": false,
    "signal": 1,
-   "auto": true,
+   "source": "Bedroom Producers Blog",
+   "take": "Tech Audio's Shrapnel is a 2D physics sandbox: you place walls and obstacles, set gravity and launch particles, and each collision can fire MIDI, samples, grains or slices of live audio. Each obstacle holds up to eight sound layers chosen by particle size, colour and speed. Plug-in and standalone for macOS and Windows, $49.",
+   "title": "Shrapnel turns collisions into sound",
+   "url": "https://bedroomproducersblog.com/2026/11/08/tech-audio-shrapnel/"
+  },
+  {
+   "cat": "tools",
    "date": "2026-11-09",
-   "title": "Logic Pro 13 gets touch right, but stumbles on “intelligent assistant”",
-   "take": "Look past Logic Pro 13's new dark Liquid Glass theme and updated browser, and you'll find Apple focused on two core technologies, touch and \"intelligence\" -- and two very different upgrades.",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Pulsar Modular's free Q BIT crushes down to 2 bits and 2 kHz. Its Time Hold plays part of each slice and freezes the rest until the next one, tempo-synced or free, and it includes SP-1200, M.93 and ZX Spectrum 128 models. Builds for macOS, Windows, Linux (VST3/LV2) and iOS; the desktop licence key is renewed online.",
+   "title": "Q BIT: a free bitcrusher that freezes slices",
+   "url": "https://bedroomproducersblog.com/2026/11/09/pulsar-modular-qbit/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-03",
+   "free": true,
+   "signal": 1,
    "source": "CDM",
-   "url": "https://cdm.link/logic-pro-13-touch-and-intelligence/"
+   "take": "Daniel Schürmann of the open-source DJ software Mixxx proposes official embedded builds for cheap open hardware and DIY devices, merging existing forks into one codebase. CDM points to a DIY controller, a Raspberry Pi setup and a modded Denon unit already running Mixxx, and argues for open track metadata. Mixxx turns 25 this year.",
+   "title": "Mixxx on bare metal",
+   "url": "https://cdm.link/mixxx-could-unlock-free-and-open-standalone-djing/"
   },
   {
-   "cat": "tools",
+   "cat": "music",
+   "date": "2026-11-04",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "noshigeSound releases noshige73 LITE, a FREE 1073-style EQ for macOS and Windows",
-   "take": "noshigeSound has released noshige73, a 1073-style console EQ with a free LITE version for macOS and Windows. Before you continue reading, note that this plugin is very CPU-heavy. Using a GPU can reduce the load, but if that’s not your style, feel free to skip this one.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/10/noshigesound-noshige73-lite/",
-   "free": true
+   "source": "CDM",
+   "take": "Vernacular pairs Jlin's compositions 'Vernacular', 'LC3' and 'Carbon 12' with works by David Longstreth and Philip Glass, played by Chicago's Third Coast Percussion. CDM hears her chopped, interlocking electronic rhythms carried over into acoustic percussion. The album is on Bandcamp and the group is touring it.",
+   "title": "Jlin writes for Third Coast Percussion",
+   "url": "https://cdm.link/productions-gone-live-as-jlin-joins-third-coast-percussion-on-vernacular/"
   },
   {
-   "cat": "synthesis",
+   "cat": "radio",
+   "date": "2026-11-06",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Embodme Erae 2 MPE touch controller: firmware 2.1.0 turns it into an expressive sequencer",
-   "take": "Embodme Erae 2 is an MPE touch controller with fully customizable layouts: firmware 2.1.0 turns it into an expressive multi-track sequencer. At the start of the year, Embodme first introduced the “Erae Sound” section in [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/embodme-erae-ii-redesigned-mpe-touch-controller-for-the-modular-world.html"
+   "source": "Podnews",
+   "take": "The winners were announced at Kings Place, London. Great Days Out on the Bus from Buxton took Independent Podcast of the Year; War Hall won Best Arts & Culture and Best Music. Spooky Story Time won Best Fiction and The Secret Life of Songs Best Limited Series.",
+   "title": "Independent Podcast Awards 2026",
+   "url": "https://podnews.net/press-release/independent-podcasts-awards-26-winners"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
+   "cat": "nature",
    "date": "2026-11-09",
-   "title": "What’s All The Hype About The M-Vave FM-1?",
-   "take": "The M-Vave FM-1 is evolving beyond its original design, as independent developers use custom firmware and AI-assisted coding to create entirely new instruments.… Read More What’s All The Hype About The M-Vave FM-1?",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/09/155951/"
+   "free": false,
+   "signal": 1,
+   "source": "Euronews",
+   "take": "Euronews surveys AI tools for animal vocalisations, including Earth Species Project's NatureLM-audio, a zebra-finch call generator built with McGill, DolphinGemma and Project CETI. Pattern-finding is advancing, but meaning is still far off. The piece warns that broadcasting AI-made calls into wild populations could disturb them.",
+   "title": "Can AI translate animal sound?",
+   "url": "https://www.euronews.com/2026/11/09/could-artificial-intelligence-help-us-talk-with-animals-one-day"
   },
   {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
+   "cat": "access",
    "date": "2026-11-09",
-   "title": "ClipMap Review: Is This The Multi-Session Pro Tools Fix?",
-   "take": "ClipMap from Sparks Audio seeks to solve the issue of Pro Tools only allowing one session to be open at a time. ClipMap reads .ptx sessions directly, allowing you to browse, audition, and retrieve material and import it into your currently open session in Pro Tools.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/clipmap-review-is-this-the-multi-session-pro-tools-fix"
+   "free": false,
+   "signal": 1,
+   "source": "PR Newswire",
+   "take": "OpenHear BM420, an open-ear bone-conduction hearing aid from Shokz-affiliated ShokzHear, was named a CES 2027 Innovation Awards honoree. It needs professional fitting but no surgery, and goes on sale in the US from 20 November through hearing centres and ENT clinics. CTA notes it did not test the submitted claims.",
+   "title": "A bone-conduction hearing aid at CES",
+   "url": "https://prnewswire.com/news-releases/openhear-bm420-named-a-ces-2027-innovation-awards-honoree-302933652.html"
   },
   {
-   "cat": "tools",
+   "cat": "calls",
+   "date": "2026-10-12",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Hacking the Sidekick in 2026",
-   "take": "The early 2000s saw a Cambrian Explosion of form factors for mobile devices, and one of the most feature-rich phones of the time was the Danger Hiptop, better known as …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/10/hacking-the-sidekick-in-2026/"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Deity PR-2ii Pocket Recorder Released – Dual-ADC Preamp, IP54 Sealing, and WAV File Recovery",
-   "take": "Deity has released the PR-2ii, the second generation of its PR-2 pocket recorder, the small two-AA box that many sound recordists hide on talent as a backup for their wireless.",
-   "source": "CineD",
-   "url": "https://www.cined.com/deity-pr-2ii-pocket-recorder-released-dual-adc-preamp-ip54-sealing-and-wav-file-recovery/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Point Attributes",
-   "take": "Point Attributes are Attributes on Points in a SOP . Normally items are located spatially by XYZ values. To differentiate texture coordinate space from XYZ space, the labels U and V are used instead of X and Y.",
-   "source": "Derivative",
-   "url": "https://derivative.ca/solr/point-attributes"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "The Best Tape Delay Pedal of 2027: Get the Vibe of Echoplex and Space Echo on your Board!",
-   "take": "The best tape delay pedal gets you close to the wonderfully wobbly sound of studio legends like Echoplex or Space Echo. Check out or suggestions!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/best-tape-delay-pedal-guitar/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "DW-303 by DJW Audio emulates the TB-303 for FREE",
-   "take": "DJW Audio has released DW-303, a free, open-source TB-303-style bass synthesizer and step sequencer for macOS, Windows, and Linux. DW-303 recreates the original 303’s oscillator, filter, envelopes, and amplifier stages.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/10/djw-audio-dw-303/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Shik S32: high-res performance MIDI controller with CV option – shipping now",
-   "take": "Shik S32 is a new 32-high-resolution knob MIDI controller with MIDI effects and an optional MIDI-to-CV expansion – ready for pre-order Update: the first batch is shipping now, and you can pre-order one from the [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/shik-s32-high-res-performance-midi-controller-with-optional-cv-expansion.html"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Aurally Sound Prism: Drums Converts Drum Recordings Into Editable HTML",
-   "take": "Aurally Sound’s Prism: Drums converts recorded drum performances into editable MIDI, recognizing nine drum components and providing built-in editing and sampling tools.… Read More Aurally Sound Prism: Drums Converts Drum Recordings Into Editable HTML",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/09/aurally-sound-prism-drums-converts-drum-recordings-into-editable-html/"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "I Vibe Coded Something, But I'd Never Sell It",
-   "take": "It seems everyone is vibe coding right now, and Russ is no exception. Two weeks of vibe coding produced a publishing back end at version 221. Here's why audio professionals should think hard before selling what they build.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/i-vibe-coded-something-but-id-never-sell-it"
+   "source": "Cities and Memory",
+   "take": "Cities and Memory's autumn project invites artists to rework one field recording from its archive into a piece of 2 to 20 minutes that includes the original. AI is not allowed. Express interest by email first. Deadline: 13 December 2026.",
+   "title": "Cities and Memory: remix a field recording",
+   "url": "https://citiesandmemory.com/2026/10/autumn-project-2026/"
   }
- ]
+ ],
+ "key": "2026-11-10",
+ "label": "Tue 10 Nov 2026",
+ "lead": "A review in Science finds that human-made noise changed the biology of about 80% of the 177 species studied, and its authors call for protected quiet zones. In games, Remedy explained how CONTROL Resonant turns recorded metal into synthesis and Ambisonics, and the Godzilla Minus Zero team described resetting a mix that was too dense. Daphne Oram's centenary closes in Bradford on 21 November with her digital code run in public. Two Italian and French calls for sound artists close this month.",
+ "listen": {
+  "artist": "Louis and Bebe Barron",
+  "url": "https://en.wikipedia.org/wiki/Bebe_and_Louis_Barron",
+  "why": "Often described as the first completely electronic film score. Louis Barron built his own circuits following the equations in Norbert Wiener's Cybernetics, drove them until they produced bleeps, whirs, throbs and screeches, and relied heavily on ring modulation; the couple then shaped the recordings with reverb, delay, filters and tape manipulation. Because of a dispute with the musicians' union the film credited them with 'electronic tonalities', and the soundtrack album only appeared in 1976, on their own Planet Records label.",
+  "work": "Forbidden Planet",
+  "year": "1956"
+ },
+ "photo": {
+  "alt": "A grove of quaking aspens with pale trunks and yellow autumn leaves in Fishlake National Forest, Utah. The trees of Pando share a single root system.",
+  "credit": "J Zapell (USDA Forest Service)",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:FallPando02.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/FallPando02.jpg",
+  "title": "Pando, a quaking aspen grove in autumn, Fishlake National Forest, Utah"
+ },
+ "poem": {
+  "author": "W. B. Yeats",
+  "lang": "English",
+  "note": "Yeats wrote the poem in 1888; it was first published in The National Observer in 1890 and collected in 1892. Yeats died in 1939, so the poem is in the public domain.",
+  "source": {
+   "label": "Wikisource",
+   "url": "https://en.wikisource.org/wiki/The_Lake_Isle_of_Innisfree"
+  },
+  "text": "I will arise and go now, and go to Innisfree,\nAnd a small cabin build there, of clay and wattles made:\nNine bean-rows will I have there, a hive for the honey-bee,\nAnd live alone in the bee-loud glade.\n\nAnd I shall have some peace there, for peace comes dropping slow,\nDropping from the veils of the morning to where the cricket sings;\nThere midnight's all a glimmer, and noon a purple glow,\nAnd evening full of the linnet's wings.\n\nI will arise and go now, for always night and day\nI hear lake water lapping with low sounds by the shore;\nWhile I stand on the roadway, or on the pavements grey,\nI hear it in the deep heart's core.",
+  "title": "The Lake Isle of Innisfree",
+  "work": "The National Observer; collected in The Countess Kathleen and Various Legends and Lyrics (1892)",
+  "year": "1890"
+ },
+ "radar": [
+  {
+   "date": "2026-11-18",
+   "note": "Free two-day conference on film, game and music sound at Sonic College, UC SYD, Denmark, 18–19 November.",
+   "title": "Sonic Days, Kolding",
+   "url": "https://www.soundonsound.com/news/sonic-days-2026"
+  },
+  {
+   "date": "2026-11-21",
+   "note": "Talks, workshops and performances at the National Science and Media Museum; free with booking.",
+   "title": "Daphne Oram at 100, Bradford",
+   "url": "https://thequietus.com/news/daphne-oram-at-100-bradford-influence-hannah-peel-annea-lockwood/"
+  },
+  {
+   "date": "2026-11-30",
+   "note": "Call for acousmatic, mixed, audiovisual, live and installation works closes.",
+   "title": "MA/IN 2027 deadline",
+   "url": "https://www.mainfest.it/en/call27/"
+  },
+  {
+   "date": "2026-12-01",
+   "note": "Transmission art and spatial sound residencies with a $1,000 stipend; applications close 11:59 p.m. EST.",
+   "title": "Wave Farm residencies deadline",
+   "url": "https://wavefarm.org/ta/residencies"
+  }
+ ],
+ "range": "3 – 10 November 2026",
+ "seed": {
+  "kind": "word",
+  "lang": "English (from Latin)",
+  "note": "Merriam-Webster defines susurrus as \"a whispering or rustling sound\". The word comes directly from Latin susurrus, meaning a hum or whisper; the dictionary gives 1826 as its first known use in English in this sense.\n\nThe Latin word is itself imitative, its doubled s-sounds echoing what it names. Today's photograph shows quaking aspens, a tree known for this sound: their flattened leaf stalks let the leaves twist and tremble in the slightest wind.",
+  "source": {
+   "label": "Merriam-Webster: susurrus",
+   "url": "https://www.merriam-webster.com/dictionary/susurrus"
+  },
+  "text": "susurrus"
+ }
 }

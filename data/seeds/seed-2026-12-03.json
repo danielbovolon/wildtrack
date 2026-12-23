@@ -1,290 +1,299 @@
 {
- "key": "2026-12-03",
- "label": "Thu 3 Dec 2026",
- "range": "1 December – 3 December 2026",
- "generated": "2026-12-03T06:11:05+01:00",
- "auto": true,
- "seed": {
-  "kind": "concept",
-  "text": "Glitch",
-  "note": "Glitch is a genre of experimental electronic music that emerged in the 1990s, distinguished by the deliberate use of glitches in audio media and other sonic artifacts. The genre takes its sounds from malfunctions in recording equipment and digital electronics, and its practitioners work from a philosophical position that treats errors and failures as compositional material rather than problems to be corrected. In Computer Music Journal, composer and writer Kim Cascone classified glitch as a subgenre of electronica and used the term post-digital to describe the glitch aesthetic.",
-  "quoted": true,
-  "source": {
-   "label": "Wikipedia: Glitch (music)",
-   "url": "https://en.wikipedia.org/wiki/Glitch_(music)"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/165_Museu_de_la_M%C3%BAsica%2C_gamelan.jpg/1920px-165_Museu_de_la_M%C3%BAsica%2C_gamelan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:165_Museu_de_la_M%C3%BAsica,_gamelan.jpg",
-  "title": "165 Museu de la Música, gamelan",
-  "alt": "Fotografies fetes durant el Backstage pass al Museu de la Música de Barcelona, el 21-11-2013",
-  "credit": "Enfo",
-  "licence": "CC BY-SA 3.0",
-  "category": "Gamelan"
- },
- "listen": {
-  "artist": "Conlon Nancarrow",
-  "work": "Studies for Player Piano",
-  "why": "The Studies for Player Piano is a series of 49 études for player piano by American composer Conlon Nancarrow. Often exploring complex rhythmic variations beyond the ability of a human pianist, these compositions are some of the best-known and celebrated compositions by Nancarrow, even though they are generally not considered a set of compositions, but rather individual compositions that were given the same title and status. The dates of composition are unknown, but approximate ranges have been given according to best evidence.",
-  "url": "https://en.wikipedia.org/wiki/Studies_for_Player_Piano_(Nancarrow)",
-  "quoted": true
- },
  "crossover": {
-  "field": "Bioacoustics",
-  "title": "Bioacoustics",
-  "body": "Bioacoustics is a cross-disciplinary science that combines biology and acoustics. Usually, it refers to the investigation of sound production, dispersion and reception in animals. This involves neurophysiological and anatomical basis of sound production and detection, and relation of acoustic signals to the medium they disperse through. The findings provide clues about the evolution of acoustic mechanisms, and from that, the evolution of animals that employ them.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Bioacoustics",
-  "quoted": true
+  "body": "Bell metal is a bronze with more tin than most, roughly four parts copper to one of tin (about 78% copper, 22% tin); founders work in a range of about 20 to 26% tin. More tin makes the alloy more rigid and more resonant and lengthens the decay of the struck note, but alloys above about 25% tin become brittle and prone to cracking. Bells are cast mouth-down in a two-part mould, deliberately thicker than needed, and then tuned on a vertical lathe, since metal can only be removed: a bell's frequency rises with the square of its thickness and falls with its diameter. The same family of alloys is used for cymbals and for the hot-forged gongs and metallophones of the Indonesian gamelan.",
+  "field": "Metallurgy",
+  "source": "Wikipedia, “Bell metal” and “Bellfounding”",
+  "title": "Bell metal: tin for ring, at the cost of brittleness",
+  "url": "https://en.wikipedia.org/wiki/Bell_metal"
  },
- "headline": "New across the crafts",
- "lead": "24 new stories from 12 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 7 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-12-03T06:52:00+01:00",
+ "headline": "A beehive in the cinema",
  "items": [
   {
-   "cat": "games",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Arcade Dreams documents 100 years of machines and culture; streaming now",
-   "take": "From the earliest, fascinating mechanical delights of the early 1900s to the legends of pinball and video game cabinets to the latest technology and culture, Arcade Dreams is the ambitious history of the world gaming needs right now.",
-   "source": "CDM",
-   "url": "https://cdm.link/arcade-dreams-documentary/"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Sinevibes Malfunction v3: a filter plugin that circuit bends your sounds",
-   "take": "Sinevibes Malfunction v3 is a new experimental filter plugin for macOS, Linux, and Windows that sonically circuit-bends your sounds. Many electronic musicians enjoy circuit bending old digital keyboards, children’s toys, and other electronic devices. This [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/sinevibes-malfunction-v3-a-filter-plugin-that-circuit-bends-your-sounds.html"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Sequential Take 5 Review: An Underrated Analog Polysynth?",
-   "take": "NTCK revisits Sequential’s Take 5, explaining why creating original sounds won them over after the factory presets failed to impress. The video explores the synth’s oscillators, filter, effects, sequencing and modulation.… Read More Sequential Take 5 Review: An Underrated Analog Polysynth?",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/02/sequential-take-5-review-an-underrated-analog-polysynth/"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Godlike Loops releases Loft Piano, a FREE upright piano plugin for macOS and Windows",
-   "take": "Developer Godlike Loops has released Loft Piano, a free upright piano plugin for macOS and Windows. We’ve been on a good run with free pianos over the last couple of months. In October, The Crow Hill Company gave us 100 Year Old Piano as part of the free Vaults series.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/02/godlike-loops-loft-piano/",
-   "free": true
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "The Tape Label Report, November 2026",
-   "take": "5 tape labels to know and love from November. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/tape-label-report/the-tape-label-report-november-2026"
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Assigning A Track To More Than One Output In Pro Tools",
-   "take": "You don't need a send to feed one track to two places in Pro Tools. With a simple modifier key shortcut, a track can be routed to any number of outputs or buses simultaneously. In this article we look at how this works plus when you might opt to use a send instead.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/assigning-a-track-to-more-than-one-output-in-pro-tools"
-  },
-  {
-   "cat": "stage",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "MIDI Glove Makes Gestures Into Music",
-   "take": "Musical instruments come in all shapes and sizes but [sneak-thief]’s Sneaky Gestures V2 has got to be one of the most unobtrusive, least imposing and– dare we say it?– sneakiest …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/02/midi-glove-makes-gestures-into-music/"
+   "cat": "art",
+   "date": "2026-12-01",
+   "deep": "The system combined the cinema's 5.1 rig with eight Martin Audio FlexPoint FP6 loudspeakers on stage, ten microphones and two TiMax SoundHub units, which place sources through a delay matrix. TiMax's Robin Whittaker and sound designer Hamish Bamford built the spatial design. Voices were also sent into the building's stairwell, used as a live reverb chamber, picked up with a crossed microphone pair and returned to the room.\n\nThe piece joins three things that are usually separate: a live field source, an acoustic instrument ensemble and object-based spatialisation in an ordinary cinema. Using the building itself as an echo chamber is an old studio technique applied live. For anyone working with field recordings in performance, it is a documented case of streaming a living source rather than playing back a recording.",
+   "free": false,
+   "signal": 3,
+   "source": "ProSoundWeb",
+   "take": "Artist Wolfgang Buttress gave three performances of TO BE at the Broadway cinema in Nottingham, during The Hive, a one-day festival about bees. Sound from a hive at Nottingham Trent University was streamed live and positioned around the audience with TiMax, while the Karman Line Collective played alongside.",
+   "title": "50,000 bees moved through a cinema in TO BE",
+   "url": "https://www.prosoundweb.com/timax-puts-50000-bees-in-the-room-for-to-be-performances-in-england/"
   },
   {
    "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "‘You Can Shut Your Eyes, but You Can’t Shut Your Ears’: Watch Our Sound Roundtable Break Down the Best Audio Storytelling of 2026",
-   "take": "Artists from movies of every size sat down to discuss an art form that can make or break a film.",
-   "source": "IndieWire (craft)",
-   "url": "https://www.indiewire.com/features/craft/indiewire-craft-roundtables-sound-panel-watch-1235232616/"
+   "date": "2026-12-01",
+   "deep": "The locations included the Segerstrom Center, the Newman Scoring Stage and the Biltmore's Gold Room. Playback operator Noah Hubbell sometimes cued only two bars at a time so the music could follow the actors' timing, and a hybrid playback approach was used for a final duet. For the ballroom and funeral scenes, microphones were hidden under performers and behind background actors, with around six mics in the audience for perspective. Supervising sound editor David Acord describes moving from production sound into pre-recorded score in the memory sequences.\n\nMorrow's rule is to record as much as possible as an option for post. Mapping rooms with impulse responses while on location, rather than guessing later with a library reverb, is a habit that transfers directly to field and concert recording.",
+   "free": false,
+   "signal": 3,
+   "source": "The Credits (Motion Picture Association)",
+   "take": "Production sound mixer Steven Morrow describes recording Behemoth!, which opens on 4 December, in more than two dozen real locations in Boston, Chicago, Dallas and Los Angeles. The team captured impulse responses of each music venue and recorded much of the music live during the shoot.",
+   "title": "Recording Behemoth! in real rooms",
+   "url": "https://www.motionpictures.org/2026/12/how-sound-mixer-steven-morrow-used-los-angeles-to-find-the-sound-and-soul-of-pedro-pascals-behemoth/"
   },
   {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Undead Labs links up with Star Wars: Galactic Racer publisher Secret Mode to release State of Decay 3",
-   "take": "State of Decay 3, the former Xbox Game Studios title, will now be published by Secret Mode with an Early Access launch in March.",
-   "source": "Game Developer",
-   "url": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode"
+   "cat": "nature",
+   "date": "2026-11-30",
+   "deep": "The textbook model, from Georg von Békésy's Nobel-winning work, is the place code: each frequency peaks at its own position along the basilar membrane. At the apex, where low frequencies are handled, the new measurements show something less tidy. The authors say this does not overturn von Békésy but points to additional mechanisms for low pitches.\n\nThey suggest the result could inform cochlear implant design, since implants rely on the place code to assign frequencies to electrodes. For anyone who works with sub-bass, drones or very low tones, it is a reminder that hearing at the bottom of the range still works in ways that are not fully understood.",
+   "free": true,
+   "signal": 3,
+   "source": "ScienceDaily (Oregon Health & Science University)",
+   "take": "A team at Oregon Health & Science University used optical coherence tomography with a new noise-filtering method to measure vibration in guinea pig cochleae. Low-frequency sounds made widely separated parts of the cochlea vibrate at nearly the same time. The study is published in Science Advances.",
+   "title": "Low frequencies break the cochlea's place rule",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
+   "cat": "sounddesign",
+   "date": "2026-12-01",
+   "free": true,
+   "signal": 2,
+   "source": "Tonebenders Podcast",
+   "take": "Episode 387 of Tonebenders talks to the sound team of Simon Stone's Elsinore: supervising sound editor Danny Sheehan, dialogue editor Alexey Kuznetsov, sound designer Paul Carter and re-recording mixers Filipe Pereira and Paul Cotterell. They discuss carrying large emotions in a dialogue-heavy film with very little music, and how Stone's approach changed the way they prepared their tracks.",
+   "title": "Tonebenders on Elsinore and the difficulty of quiet films",
+   "url": "https://tonebenderspodcast.com/387-elsinore-how-quiet-films-are-actually-the-hard-ones/"
+  },
+  {
+   "cat": "nature",
    "date": "2026-12-02",
-   "title": "Analog Modeling Plugins: Hardware Sound with Software Flexibility",
-   "take": "Analog modeling plugins are easily the most popular type of audio plugins you will find today, with recreated circuit behavior and classic interfaces.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/analog-modeling-plugins-studio/"
+   "free": true,
+   "signal": 2,
+   "source": "EurekAlert! (NTNU)",
+   "take": "NTNU researchers played a 22-hour recording of North Sea wind-farm noise through an underwater speaker in Hopavågen bay, Norway, at 106 dB near the speaker and 94 dB a few metres away. Growth measured by chlorophyll b rose by 369% and 521%, and diatom growth by 70% and 81%. Zooplankton grazing did not change significantly within the 22 hours; the mechanism is still unknown. The paper is in Scientific Reports.",
+   "title": "Wind-farm noise sped up phytoplankton growth",
+   "url": "https://www.eurekalert.org/news-releases/1154157"
   },
   {
    "cat": "field",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "DaVinci Resolve 21.2.1 Released – Blackmagic Ambisonic Microphone Support, 2,048 Audio Buses and Panasonic V-Log for RW2",
-   "take": "Blackmagic Design has released DaVinci Resolve 21.2.1, a point update that prepares the software for the Blackmagic Ambisonic Microphone. Both editions now handle up to 2,048 audio bus channels and read Panasonic V-Gamut and V-Log in RW2 raw stills.",
-   "source": "CineD",
-   "url": "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Lael Neale – As Killers Do",
-   "take": "Lael Neale As Killers Do The American musician's latest keeps the sound light, even when the vibe is dark As Killers Do by Lael Neale It feels like Lael Neale is trying to throw us off the trail from the outset of As Killers Do.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/lael-neale-as-killers-do-review/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Roostbox Is A Free iOS Groovebox That Plays Like A Retro Arcade Game",
-   "take": "Roostbox is a free iPhone and iPad groovebox that turns touch gestures into looping performances. It includes two kits, Euclidean and Turing sequencers, motion recording, effects and a free AUv3 plugin.… Read More Roostbox Is A Free iOS Groovebox That Plays Like A Retro Arcade Game",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/02/roostbox-is-a-free-ios-groovebox-that-plays-like-a-retro-arcade-game/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Xfer Records Shrub: little Serum for FM-1 now has a drum synth, supports 16 voices, USB host, and more",
-   "take": "Xfer Records Shrub is a stripped-down version of Serum v1 for the M-VAVE FM-1: recent firmware updates added support a drum synth, up to 16 voices, USB host, and more. Firmware 1.56: it now also [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/xfer-records-shrub-serum-for-m-vave-fm-1-before-gta-6.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "OD Examer is a FREE plugin and hardware analyzer for Windows, macOS, and Linux",
-   "take": "OD Examer lets you see what your audio plugins are doing and compare two of them in the same graph. It’s from Ohlhorst Digital and is a free standalone analysis app for Windows, macOS, and Linux, available via newsletter signup.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/02/od-examer/",
-   "free": true
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Various Artists, “Sound City Joburg: South Africa’s Township Soul 1969-1981”",
-   "take": "Analog Africa celebrates the shape-shifting grooves—and indomitable spirit—of Johannesburg's townships under apartheid. Read full story on the Bandcamp Daily .",
+   "date": "2026-12-01",
+   "free": false,
+   "signal": 2,
    "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/various-artists-sound-city-joburg-south-africas-township-soul-1969-1981-review"
+   "take": "Minsk field recordist Anton Anishchanka recorded in four Belarusian wetlands, including Palessie and Yelnya, across a full year, and collected local songs and stories. Birds, frogs, water and insects are left largely untreated, in dialogue with improvised woodwinds, bass clarinet, piano, drums and electronics. One track uses an archival recording of three singers, one of whom sang the same song again about 40 years later.",
+   "title": "IMŠARA: Belarusian wetlands in four seasons",
+   "url": "https://daily.bandcamp.com/album-of-the-day/anton-anishchanka-imsara-review"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Budget Synth Build Simplifies Sound Theory",
-   "take": "Many a hacker has picked up a musical instrument, and the crossover between Music and Geekdom is well known. Still, a Peek or a Poke into music theory has the …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Carter Burwell Scored ‘Wild Horse Nine’ Like a Modern-Day Western",
-   "take": "The composer tells IndieWire about reuniting with Martin McDonough to explore surprisingly innocent CIA assassins and Easter Island.",
-   "source": "IndieWire (craft)",
-   "url": "https://www.indiewire.com/features/craft/carter-burwell-scoring-wild-horse-nine-1235230821/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Synergy for ASYX and A6, Plus Something for the Weeknd – Sounds and Presets",
-   "take": "This week we've got sounds for rejuvenated analogue classics with sounds for ASYX and A6, plus digital classics by Roland and more!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/synergy-for-asyx-a6-sounds-presets/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Sample Uses AI-Powered Search To Find Sounds In Your Sample Library",
-   "take": "Sample is a Mac and Windows app that searches your sample library using plain-English descriptions and audio similarity. It analyzes files locally, finds complementary sounds and sends results straight to your DAW.… Read More Sample Uses AI-Powered Search To Find Sounds In Your Sample Library",
+   "date": "2026-12-01",
+   "free": true,
+   "signal": 2,
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/02/sample-uses-ai-powered-search-to-find-sounds-in-your-sample-library/"
+   "take": "Silicon Antiques released three free synths: Mellt FM-1, a seven-operator FM synth whose operators can read wavetables; Tant KS-2, a Karplus-Strong plucked string with modulatable pick position; and Tonnau WT-3, a wavetable synth. Modulation is routed with pins, as on the EMS VCS3, each with its own positive or negative depth; two of them add a second matrix and a per-note Morph between the two. AU, VST3 and standalone, Apple Silicon only.",
+   "title": "Three free synths with a VCS3-style pin matrix",
+   "url": "https://www.synthtopia.com/content/2026/12/01/silicon-antiques-intros-three-free-synths-with-vcs3-style-pin-matrix-modulation/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
+   "date": "2026-12-01",
+   "free": true,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "Daniel Breysel's Riemann Synth takes the tuning of its supersaw voices from the nontrivial zeros of the Riemann zeta function, and uses prime numbers elsewhere in sound generation and effects. It runs as a plugin on macOS and Windows and in the browser without an account. The code is GPL-3.0 on GitHub; Synthtopia notes that the mathematical claim behind the project is disputed.",
+   "title": "Riemann Synth tunes itself from the zeta function",
+   "url": "https://www.synthtopia.com/content/2026/12/01/riemann-synth-is-a-free-open-source-instrument-inspired-by-prime-numbers/"
+  },
+  {
+   "cat": "space",
+   "date": "2026-11-27",
+   "free": true,
+   "signal": 2,
+   "source": "Dublin InQuirer",
+   "take": "Sven Anderson's Continuous Drift, made in 2015 with Dublin City Council for Meeting House Square, let visitors choose sound works on their phones to play through speakers in four umbrella canopies. Equipment failed, the internet link was cut when the supplier closed, and the umbrellas have been out of action since damage in May 2023. Anderson says it could be switched back on next year with new hardware, software and a maintenance plan; the council had not responded.",
+   "title": "Dublin's silent sound installation may return",
+   "url": "https://dublininquirer.com/silent-for-years-a-sound-installation-in-meeting-house-square-could-come-back-to-life-next-year-artist-says"
+  },
+  {
+   "cat": "radio",
    "date": "2026-12-02",
-   "title": "Get 2B Played Music’s SlimVerb 2 reverb plugin FREE with code SLIM2FREE",
-   "take": "The original SlimVerb was already free in the past, and now SlimVerb 2, 2B Played Music’s updated stereo reverb, is free with the code SLIM2FREE. Its regular price is €59.99.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/02/slimverb-2-free/",
-   "free": true
+   "free": false,
+   "signal": 2,
+   "source": "Voice Over Herald",
+   "take": "Equity members approved the new film and TV agreement with Pact by 98% on a 66% turnout. It requires 48 hours' notice before a scan, separate payment for creating and using digital replicas, and limits on selling AI training data to third parties. Self-tapes get written rules for the first time, and the deal covers voice work such as animation and narration on productions budgeted from 1 January 2027.",
+   "title": "UK performers ratify the Equity–Pact deal",
+   "url": "https://www.voiceoverherald.com/equity-pact-deal-accepted-98-percent-ai-protections-voiceover/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-21",
+   "free": true,
+   "signal": 2,
+   "source": "Regional Cultural Centre",
+   "take": "The Regional Cultural Centre in Letterkenny offers residencies of at least five days in its sound studio for electronic musicians, composers, producers and sound artists based anywhere. Residents receive a fee of €500–€1,000 and free studio access through 2027, subject to availability; travel and accommodation are not covered. Deadline 10 January 2027, 10pm, by email.",
+   "title": "RCC Sound Studio Residencies 2027, Donegal",
+   "url": "https://regionalculturalcentre.com/open-call-rcc-sound-studio-residencies-2027/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-12-11",
+   "free": true,
+   "signal": 1,
+   "source": "Land Tirol",
+   "take": "bilding in Innsbruck invites artists, architects and collectives to propose participatory projects with children and young people for May 2027, in empty or public spaces in Tyrol or South Tyrol. €20,000 is shared across ten projects, developed with bilding from January to March. Deadline 11 December 2026: a PDF portfolio of up to 11 pages.",
+   "title": "YUKUMAY 2027: projects with young people in Tyrol and South Tyrol",
+   "url": "https://www.tirol.gv.at/fileadmin/themen/kunst-kultur/abteilung/Ausschreibungen/YUKUMAY_Ausschreibung_2027.pdf"
+  },
+  {
+   "cat": "film",
+   "date": "2026-11-29",
+   "free": true,
+   "signal": 1,
+   "source": "SoundWorks Collection",
+   "take": "SoundWorks Collection's video looks at the action scenes of Destin Daniel Cretton's film, with supervising sound editors Katy Wood and Jack Whittaker, re-recording mixers Onnalee Blank and Greg P. Russell, and Foley by Gary A. Hecker among others. The soundscape is built from New York street noise, sirens and rushing air.",
+   "title": "Spider-Man: Brand New Day sound breakdown",
+   "url": "https://soundworkscollection.com/posts/spiderman-brand-new-day-sound-breakdown"
+  },
+  {
+   "cat": "field",
+   "date": "2026-12-02",
+   "free": true,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "The app records WAV, AIFF, CAF or M4A in mono or stereo up to 32-bit float, and up to 192 kHz with suitable external hardware. It supports external mics and USB interfaces, lets you choose the built-in mics' polar pattern, and adds filters, peak-hold meters, take markers and background recording. Free to download; a one-time in-app purchase unlocks everything.",
+   "title": "Field Recorder Pro for iPhone and iPad",
+   "url": "https://www.synthtopia.com/content/2026/12/02/field-recorder-pro-turns-iphone-into-a-flexible-field-recording-tool/"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-02",
-   "title": "u-he Tyrell Pro: the popular free synth plugin Tyrell N6 gets a big brother",
-   "take": "u-he Tyrell Pro will be the big brother of the popular free Synthesizer plugin Tyrell N6; beta testing is starting soon. One of the most popular free Synthesizer plugins is the u-he Tyrell N6, which [...]",
+   "free": true,
+   "signal": 1,
    "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html",
-   "free": true
+   "take": "u-he announced Tyrell Pro, a rewrite of its free Tyrell N6 with newer modelling that loads 99% of N6 presets. A free public beta runs for one to two months from December, with downloads in a KVR forum thread; the finished synth will be paid. Tyrell N6 stays free and is due a free update.",
+   "title": "u-he opens a public beta of Tyrell Pro",
+   "url": "https://synthanatomy.com/2026/12/u-he-tyrell-pro-the-popular-free-synth-plugin-tyrell-n6-gets-a-big-brother.html"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-30",
+   "free": false,
+   "signal": 1,
+   "source": "CDM",
+   "take": "Sonic Bloom's Max for Live toolbox includes ChaosMod with 12 pseudo-chaotic equations, a Euclidean LFO, a gesture recorder and Trigger Mod, which uses transients in audio to drive random generation. It can also send CV to modular hardware. It costs €39.99.",
+   "title": "Modulators Plus: chaos and gesture for Live and CV",
+   "url": "https://cdm.link/modulators-plus/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-01",
+   "free": true,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "LiveKeyTools' StageLoop auto-samples MIDI-controlled synths and plugins, finds loop points with crossfades and builds multisamples with key ranges and velocity layers. It exports to Decent Sampler, Logic Sampler, Nord and Yamaha MONTAGE. A free version covers single-sample editing and WAV export; Pro is €29. Apple Silicon Macs.",
+   "title": "StageLoop builds multisamples from your hardware",
+   "url": "https://www.synthtopia.com/content/2026/12/01/stageloop-automates-sampling-building-multisample-libraries/"
+  },
+  {
+   "cat": "visual",
+   "date": "2026-11-26",
+   "free": true,
+   "signal": 1,
+   "source": "Derivative community",
+   "take": "A community developer released a C++ Custom CHOP for TouchDesigner on Windows that runs FFTW3 or Intel oneMKL on a worker thread. It offers log, Mel, ERB, Bark and Chroma frequency scales, equal-loudness weighting and attack/release ballistics, with code on GitHub. Useful for audio-reactive visuals that need finer analysis than the stock tools.",
+   "title": "A faster FFT CHOP for TouchDesigner",
+   "url": "https://derivative.ca/community-post/asset/fft-custom-chop-c-pluginbuilderv2/75796"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-02",
+   "free": false,
+   "signal": 1,
+   "source": "Freeyork",
+   "take": "Boesky Gallery shows Sarah Meyohas's Phase Transition (2026), in which synthesizers built into mesh pedestals turn the movement of ferrofluid sculptures into sound. The fair's public days are 4–6 December at the Miami Beach Convention Center.",
+   "title": "Ferrofluid sculptures that play synths at Art Basel Miami Beach",
+   "url": "https://freeyork.org/art/art-basel-miami-beach/"
   },
   {
    "cat": "stage",
+   "date": "2026-11-28",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Acoustic Guitar Amps: Which One Is Right For You?",
-   "take": "The best acoustic guitar amps will make you sound great, whether it's while busking, at home, or on stage. Let's check out our picks!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/best-acoustic-guitar-amps-guitar-1/"
+   "source": "transmediale",
+   "take": "The 40th transmediale, on the theme groundstates, runs 28–31 January 2027 in Berlin. The programme includes viola he's live coding as conducting, elekhlekha's participatory sound laboratory Surrounded, Arif Kornweitz's lecture performance Operational Sounds, and a keynote drawing on rocket-launch recordings.",
+   "title": "transmediale 2027 programme takes shape",
+   "url": "https://transmediale.de/en/2027/news/saturday-festival-programme"
   },
   {
-   "cat": "music",
+   "cat": "calls",
+   "date": "2026-12-08",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "How ‘La Bola Negra’ Crafts a Love (and a Sadness) That Lives Across Time",
-   "take": "Watch composer Raül Refree, casting directors Eva Leira and Yolanda Serrano, hair designer Pablo Morillas, and makeup designer Mariló Osuna of 'La Bola Negra' tell IndieWire about carrying an epic love story across timelines and beyond imagination.",
-   "source": "IndieWire (craft)",
-   "url": "https://www.indiewire.com/craft-considerations/la-bola-negra-craft-considerations-score-casting-makeup-1235231826/"
+   "source": "California Arts Council listing",
+   "take": "The CURRENTS art and technology festival (11–20 June 2027) accepts international entries, with an Audio Experiences category alongside multimedia performance and installation. Entry costs $30, or $25 each for several. Deadline 8 December 2026.",
+   "title": "CURRENTS 2027 open call, Santa Fe",
+   "url": "https://arts.ca.gov/collective/parallel-studios-inc-248-4-open-call-for-currents-2027-art-tech-festival/"
   }
- ]
+ ],
+ "key": "2026-12-03",
+ "label": "Thu 3 Dec 2026",
+ "lead": "Wolfgang Buttress streamed a live beehive into a Nottingham cinema and moved the sound of about 50,000 bees through the audience. Behemoth! shows how far production sound can go when music is recorded on set in rooms mapped with impulse responses. Two studies changed small certainties: low frequencies excite widely separated parts of the cochlea at nearly the same time, and wind-farm noise sped up phytoplankton growth in a Norwegian bay. On the tool side, several free synths arrived, one of them built on a VCS3-style pin matrix.",
+ "listen": {
+  "artist": "Tōru Takemitsu",
+  "url": "https://en.wikipedia.org/wiki/November_Steps",
+  "why": "A work for biwa, shakuhachi and Western orchestra, commissioned by the New York Philharmonic for its 125th anniversary and first performed in November 1967 under Seiji Ozawa. Takemitsu described it as a set of eleven variations and took the title from danmono, where dan means step. Instead of blending the two traditions he set them side by side: the orchestra's percussive string effects answer the plucked biwa, and string clusters and glissandi answer the breath sounds of the shakuhachi.",
+  "work": "November Steps",
+  "year": "1967"
+ },
+ "photo": {
+  "alt": "The Tsar Bell, a huge bronze bell displayed on a stone pedestal in the Moscow Kremlin.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Tsar_Bell,_the_largest_of_the_world_(19777634070).jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Tsar_Bell,_the_largest_of_the_world_(19777634070).jpg",
+  "title": "Tsar Bell, the largest of the world"
+ },
+ "poem": {
+  "author": "Carl Sandburg",
+  "lang": "English",
+  "note": "First published in Sandburg's collection Chicago Poems (1916); poets.org marks it as public domain. Sandburg later said he wrote it as an “American haiku” after seeing fog over Chicago harbour while walking through Grant Park.",
+  "source": {
+   "label": "Poets.org (Academy of American Poets); background from Wikipedia, “Fog (poem)”",
+   "url": "https://poets.org/poem/fog"
+  },
+  "text": "The fog comes\non little cat feet.\n\nIt sits looking\nover harbor and city\non silent haunches\nand then moves on.",
+  "title": "Fog",
+  "work": "Chicago Poems",
+  "year": "1916"
+ },
+ "radar": [
+  {
+   "date": "2026-12-11",
+   "note": "Funded participatory projects with young people, open to spaces in Tyrol and South Tyrol.",
+   "title": "YUKUMAY 2027 deadline",
+   "url": "https://www.tirol.gv.at/fileadmin/themen/kunst-kultur/abteilung/Ausschreibungen/YUKUMAY_Ausschreibung_2027.pdf"
+  },
+  {
+   "date": "2027-01-10",
+   "note": "Paid sound-studio residencies in Letterkenny, open to artists based anywhere.",
+   "title": "RCC Sound Studio Residencies deadline",
+   "url": "https://regionalculturalcentre.com/open-call-rcc-sound-studio-residencies-2027/"
+  },
+  {
+   "note": "Debut exhibition including a site-specific sound installation.",
+   "title": "Li Yong Xiang at Kunsthalle Basel",
+   "url": "https://www.e-flux.com/announcements/6788688/program-2027",
+   "when": "22 Jan – 18 Apr 2027"
+  },
+  {
+   "note": "40th edition at silent green, alongside CTM.",
+   "title": "transmediale 2027, Berlin",
+   "url": "https://transmediale.de/en/2027/news/saturday-festival-programme",
+   "when": "28–31 Jan 2027"
+  }
+ ],
+ "range": "26 Nov – 3 Dec 2026",
+ "seed": {
+  "kind": "photo",
+  "note": "The Tsar Bell is a bronze bell in the Moscow Kremlin, commissioned by Empress Anna Ivanovna and cast by the Moscow founders Ivan Motorin and his son Mikhail. The first casting attempt failed; Ivan died in August 1735 and Mikhail completed a successful second casting on 25 November 1735 (Old Style). Wikipedia gives its weight as 201,924 kg, its height as 6.14 m and its diameter as 6.6 m.\n\nIn the Kremlin fire of 29 May 1737, while the bell was still in its casting pit, guards threw cold water on the hot metal. It developed eleven cracks and a large slab broke away. The bell stayed in the pit for a century until the architect Auguste de Montferrand raised it onto a stone pedestal in 1836. It has never been hung or rung.",
+  "photo": {
+   "alt": "The Tsar Bell, a huge bronze bell displayed on a stone pedestal in the Moscow Kremlin.",
+   "credit": "via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Tsar_Bell,_the_largest_of_the_world_(19777634070).jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Tsar_Bell,_the_largest_of_the_world_(19777634070).jpg",
+   "title": "Tsar Bell, the largest of the world"
+  },
+  "source": {
+   "label": "Wikipedia, “Tsar Bell”",
+   "url": "https://en.wikipedia.org/wiki/Tsar_Bell"
+  },
+  "text": "The Tsar Bell, Moscow Kremlin"
+ }
 }

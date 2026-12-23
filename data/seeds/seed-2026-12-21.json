@@ -1,221 +1,274 @@
 {
- "key": "2026-12-21",
- "label": "Mon 21 Dec 2026",
- "range": "18 December – 21 December 2026",
- "generated": "2026-12-21T14:10:23+01:00",
- "auto": true,
- "seed": {
-  "kind": "concept",
-  "text": "Indeterminacy",
-  "note": "Indeterminacy is a composing approach in which some aspects of a musical work are left open to chance or to the interpreter's free choice. John Cage, a pioneer of indeterminacy, defined it as \"the ability of a piece to be performed in substantially different ways\".",
-  "quoted": true,
-  "source": {
-   "label": "Wikipedia: Indeterminacy (music)",
-   "url": "https://en.wikipedia.org/wiki/Indeterminacy_(music)"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Adjusting_the_hydrophone_array_cables_with_robotic_arms_%2813465850265%29.jpg/1920px-Adjusting_the_hydrophone_array_cables_with_robotic_arms_%2813465850265%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Adjusting_the_hydrophone_array_cables_with_robotic_arms_(13465850265).jpg",
-  "title": "Adjusting the hydrophone array cables with robotic arms (13465850265)",
-  "alt": "Adjusting the hydrophone array cables with robotic arms",
-  "credit": "The Official CTBTO Photostream",
-  "licence": "CC BY 2.0",
-  "category": "Hydrophones"
- },
- "listen": {
-  "artist": "Ron Grainer and Delia Derbyshire",
-  "work": "Doctor Who theme",
-  "why": "The Doctor Who theme music is the theme song of the science fiction programme Doctor Who. It was written by the Australian composer Ron Grainer and realised by Delia Derbyshire at the BBC Radiophonic Workshop in 1963, and was the first electronic music signature tune for television. It has been adapted and covered many times.",
-  "url": "https://en.wikipedia.org/wiki/Doctor_Who_theme_music",
-  "quoted": true,
-  "year": "1963"
- },
  "crossover": {
-  "field": "Choreography",
-  "title": "Labanotation",
-  "body": "Labanotation is a system for analyzing and recording human movement, invented by Austro-Hungarian choreographer and dancer Rudolf von Laban, who developed his notation on movements in the 1920s.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Labanotation",
-  "quoted": true
+  "body": "Voice warning systems speak alerts to aircrews: terrain, traffic, engine fire. The Convair B-58 Hustler carried recorded spoken warnings, voiced by Gina Drazin; later systems used voices such as Kim Crow's, Erica Lane's in the F-16 and Leslie Shook's in the F/A-18E/F, and pilots nicknamed the female voices 'Betty'. Choosing the voice became a human-factors question. A 1996 UK Defence Research Agency report said crews felt a female voice offered greater clarity; Edworthy and colleagues (2003) found the acoustic differences negligible but noted that a higher-pitched voice can carry a wider range of urgency; Arrabito (2009) found a male voice was identified fastest against simulated radio chatter. Modern Airbus jets use a male voice with a British RP accent for altitude call-outs.",
+  "field": "Aviation and human factors",
+  "source": "Wikipedia, Voice warning system",
+  "title": "The voice in the cockpit",
+  "url": "https://en.wikipedia.org/wiki/Voice_warning_system"
  },
- "headline": "New across the crafts",
- "lead": "17 new stories from 9 sources over the last 72 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 4 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-12-21T07:30:00+01:00",
+ "headline": "Rolling balls, a warming chorus",
  "items": [
   {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Watch an exploration of Push 3’s hidden sensing — and tech overwhelm",
-   "take": "What do investigations of the Push 3's sensors, reflections on nourishing creativity versus the latest tech, and The X-Files have in common? Watch this video essay to find out.",
-   "source": "CDM",
-   "url": "https://cdm.link/push-3-the-truth-is-out-there/"
+   "cat": "film",
+   "date": "2026-12-17",
+   "deep": "López built a custom library of balls rolling on varied surfaces, because the ball stands for acceptance or rejection in the story. Harrington often swaps in single syllables or consonants from ADR, and Cabrera chooses between ADR and production sound in the mix, by performance. The 1937 war is heard only around a military hospital: gunshots, prisoners' cries, vehicles and planes.\n\nThe snow has a voice, recorded by an actress in the cast. Early versions were pitched too low and distorted, and the team came back close to its first, more intelligible take. Faint resonant winds run through the film as a leitmotif until they become fully audible when the casino explodes. Raül Refree recorded the score before picture lock. The team is nominated for European Sound at the European Film Awards.",
+   "signal": 3,
+   "source": "People of Post",
+   "take": "People of Post spoke with the sound team of Los Javis' Lorca-based film La bola negra. Supervising sound editors Alejandro López and Anna Harrington and re-recording mixer Mayte Cabrera describe recording many balls on different surfaces for the film's central motif, and replacing ADR syllable by syllable.",
+   "title": "La bola negra: a library of rolling balls",
+   "url": "https://peopleofpost.com/sound/la-bola-negra-sound-harrington-lopez-cabrera/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-15",
+   "deep": "The recordings began in 2008. Before the Blob, a two-year Pacific marine heatwave, the chorus was not detected at these sites. It emerged by 2016, persisted for several years and then declined as the water cooled. The researchers do not yet know whether the population moved north or an existing population began to call under warmer conditions.\n\nFor anyone recording landscapes over time, this is a clear case of a long soundscape archive showing climate change: no single recording proves anything, but continuous listening across years does. It also shows the value of keeping and labelling long-term recordings, even of sounds whose source is still unknown.",
+   "free": true,
+   "signal": 3,
+   "source": "Acoustical Society of America",
+   "take": "At the Acoustical Society of America meeting in Baltimore, Ella Bea Kim (Scripps, now Woods Hole) showed nearly two decades of passive recordings from the Southern California Bight. A chorus from an unidentified fish 200–600 m down, centred on 440 Hz, appeared north of the Channel Islands only after the 2014 'Blob' heatwave.",
+   "title": "A deep-sea fish chorus that came with a heatwave",
+   "url": "https://acoustics.org/even-below-the-oceans-surface-heatwaves-affect-ecosystems-asa191/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-12-15",
+   "deep": "The call is for new transmedia projects; it names spatial composition (multichannel, Ambisonics, wave field synthesis), live coding, creative AI and cross-disciplinary performance among its themes. Residencies run 31 March–10 April, 22 June–3 July and 21 September–16 October 2027, with mentors including Thierry Coduys and Andrew Quinn.\n\nAccording to the full call, each participant receives €2,000 gross for development, production costs are covered up to €10,000 gross, and travel and shared accommodation are paid. Selected candidates pay an €80 fee after admission. Every member of the collective must meet the age limit on the deadline date, Sunday 17 January 2027.",
+   "signal": 3,
+   "source": "La Biennale di Venezia",
+   "take": "La Biennale di Venezia opened its call for collectives of artists under 30 from anywhere in the world. Two projects will be developed over three residency sessions in Venice and premiered at the 71st Festival of Contemporary Music, 2–16 October 2027.",
+   "title": "Biennale College Musica 2027, deadline 17 January",
+   "url": "https://www.labiennale.org/it/news/biennale-college-musica-2027-il-nuovo-bando-internazionale"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-20",
+   "deep": "The piece reads temperature, wind, gusts and cloud cover from Open-Meteo, warnings from the US National Weather Service, observations from aviation weather stations and bird records from eBird and other biodiversity datasets. Seasonal normals and sunrise and sunset times change the harmonic material and tuning over the year.\n\nListeners press 'Enable Signal' to start it, and two sliders set the balance between music and landscape visuals. It runs free in a browser. The article lists its data sources, which makes it a useful reference for place-specific installations that change with the weather outside.",
+   "free": true,
+   "signal": 3,
+   "source": "Synthtopia",
+   "take": "HAUTLLE's Plains Signal is a browser piece that turns conditions at Baker Wetlands in Lawrence, Kansas, into generative music and visuals. Weather, season, moon phase, storm warnings and bird sightings shape its harmony, tuning and image.",
+   "title": "Plains Signal: a wetland as an instrument",
+   "url": "https://www.synthtopia.com/content/2026/12/20/hautlle-plains-signal-generative-field-instrument/"
   },
   {
    "cat": "film",
+   "date": "2026-12-15",
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "An Audio Mixer For Final Cut Pro, And It's Free",
-   "take": "FCP Mixer Pro puts faders, VCAs, automation and sidechain ducking inside Final Cut Pro, free. See how the ducking works and what Mac you need to run it.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/i-built-a-mixer-for-final-cut-pro-and-its-free",
-   "free": true
+   "source": "Academy of Motion Picture Arts and Sciences",
+   "take": "The Academy named ten films for Best Sound: Behemoth!, Digger, Disclosure Day, Dune: Part Three, The Further Mis-Adventures of Cliff Booth, Michael, The Odyssey, Project Hail Mary, Spider-Man: Brand New Day and Tuner. Sound Branch members see excerpts on 8–10 January; nominations are announced on 21 January.",
+   "title": "The Oscar Sound shortlist",
+   "url": "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced"
   },
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Portable Synth Turns Android Phones Into A Four-Engine Pocket Studio",
-   "take": "Unfire Audio’s Portable Synth combines Analog, FM, Glass and Sample sound engines with a step sequencer and six-track recorder in an Android music-making app that works offline and exports WAV files.… Read More Portable Synth Turns Android Phones Into A Four-Engine Pocket Studio",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/20/portable-synth-turns-android-phones-into-a-four-engine-pocket-studio/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Audiothingies MicroMonsta 2 digital synth: firmware 3.1 brings more wavetables, two delays and more",
-   "take": "Audiothingies MicroMonsta 2: the popular French bi-timbral digital 3-oscillator Synthesizer just got another update: firmware 3.1 adds more + custom wavetables, two delays, and more. In early November, Audiothingies released firmware 3.0 for the MicroMonsta [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/audiothingies-micromonsta-2-desktop-dual-poly-digital-synthesizer.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-20",
-   "title": "Another chance to get Mastering The Mix’s £59 BASSROOM EQ for FREE",
-   "take": "Mastering The Mix’s £59 low-end EQ plugin, BASSROOM, is free again. To claim the plugin during the October giveaway, you had to trigger a pop-up on the REFERENCE product page. This time around, there’s a signup form right on the SEIDS giveaway page linked below.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/20/mastering-the-mix-bassroom-free-2/",
-   "free": true
-  },
-  {
-   "cat": "film",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Frame.io Upload Links Introduced – Freelancers and Clients Send Files Without an Account",
-   "take": "Frame.io has just added Upload Links, a way to collect footage, audio and documents from people who are not on your account. You create a link from a folder, send it out, and whatever the other side uploads lands right in that folder, with the folder structure intact.",
-   "source": "CineD",
-   "url": "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Sharing Your Music With the World Silently",
-   "take": "We get it. You like your music. You want everyone to hear how awesome it is. But walking around with your boombox blaring on a train or in an airport …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Templo Devices 4 Track: The Portastudio Reborn?",
-   "take": "The Templo Devices 4 Track is a portable multitrack recorder and looper inspired by the home recording revolution of the late 1970s and early 1980s.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/templo-devices-4-track-studio/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Kali Malone – Burning Song",
-   "take": "Kali Malone Burning Song Accompanied by Lucy Railton and Stephen O’Malley, Kali Malone settles into the organ loft at Bach's own church in Leipzig Burning Song by KALI MALONE A vast, swarming bellow of a thing out at sea, ‘Grieving Figure’ has all the hallmarks of a Kali Malone piece four times its…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/kali-malone-burning-song/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "KeySolutions Sounds Adds MPE To Traveler Synth And Releases Free KeyView Metering Plug-In",
-   "take": "KeySolutions Sounds Traveler 1.3 adds per-note MPE control, new presets and effects, while KeyView brings oscilloscope, loudness, stereo and VU metering tools to the company’s customers.… Read More KeySolutions Sounds Adds MPE To Traveler Synth And Releases Free KeyView Metering Plug-In",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/20/keysolutions-sounds-adds-mpe-to-traveler-synth-and-releases-free-keyview-metering-plug-in/",
-   "free": true
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-20",
-   "title": "Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders",
-   "take": "Templo Devices 4 Track is a new battery-powered multitrack recorder and looper inspired by the legendary vintage Portastudio devices. Even though we have all sorts of modern, high-resolution recording options available today, vintage recording equipment [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
+   "cat": "radio",
    "date": "2026-12-18",
-   "title": "Digital Digger is a FREE sampling app that splits songs into six stems",
-   "take": "With Digital Digger, you can isolate the vocals or an instrument in a song (whether it’s an audio file or a YouTube link), loop the section you want to sample, and save just that bit to your sample library. It’s a new free standalone sampling app for macOS and Windows that honestly blew me away.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/18/digital-digger-free/",
-   "free": true
+   "signal": 2,
+   "source": "Bar and Bench",
+   "take": "The Bombay High Court issued an interim order barring AI voice platforms and others from using Shreya Ghoshal's name, voice and likeness without consent. The judge wrote that a voice is as personal to a singer as her face, and ordered takedowns and the suspension of three domains. The next hearing is on 30 March 2027.",
+   "title": "A court treats a singer's voice as her own",
+   "url": "https://www.barandbench.com/news/voice-personal-to-singers-bombay-high-court-restrains-ai-use-of-shreya-ghoshals-voice-image"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-15",
+   "free": true,
+   "signal": 2,
+   "source": "Cornell Chronicle",
+   "take": "Cornell and the Mamirauá Institute placed underwater recorders in lakes and flooded forest in the Brazilian Amazon for a year. They verified more than 50,000 surfacing breaths of the pirarucu, an air-breathing giant fish, and used them to follow its movements with the floods. Most activity came at night.",
+   "title": "Counting giant fish by their breathing",
+   "url": "https://news.cornell.edu/stories/2026/12/underwater-recorders-help-track-giant-amazonian-fish"
+  },
+  {
+   "cat": "space",
+   "date": "2026-12-16",
+   "free": true,
+   "signal": 2,
+   "source": "Acoustical Society of America",
+   "take": "Braxton Boren analysed publicly posted recordings made near 23 data centres in residential areas. Most were dominated by low-frequency content and 20 had a persistent tone; for low hum, A-weighted readings can understate the level by roughly 10–40 dB, and he proposes a tonality penalty of about 5 dB.",
+   "title": "Data centre hum, and why dBA misses it",
+   "url": "https://acoustics.org/finding-answers-through-the-noise-analyzing-the-hum-of-data-centers-asa191/"
+  },
+  {
+   "cat": "space",
+   "date": "2026-12-17",
+   "signal": 2,
+   "source": "Sound Forums",
+   "take": "L-Acoustics launched Creative Studio, a network of studios where immersive work can be composed and approved in the same L-ISA format the venue will play. Founding members include DASDUR in Berlin and the creation studio at Puy du Fou. Members need at least five frontal and four surround speakers, L-ISA processing (the L-ISA Studio software is free) and a certified engineer.",
+   "title": "L-Acoustics opens a network of L-ISA studios",
+   "url": "https://soundforums.net/articles/loudspeakers/l-acoustics-creative-studio-launches-as-a-worldwide-network-extending-l-isa-immersive-production-to-the-earliest-stage-of-creation-259296/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Mac Classic Spends Two Years on a Hot Canadian Roof",
-   "take": "[John] over at CelGenStudios wanted to test just how well a vintage Macintosh could withstand the elements. So he put one on his roof for two years. The early Compact …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-20",
-   "title": "The Black Hole Sun Guitar Tone: How to Sound like Chris Cornell",
-   "take": "The Black Hole Sun guitar tone can be achieved with plugins, on a budget with gear, and by going all in. We'll show you how!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/the-black-hole-sun-guitar-tone-1/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Modular Fiasco Is a Node-Based Modular DAW & Plug-In (Sneak Preview)",
-   "take": "Modular Fiasco is a node-based modular audio environment that runs standalone or as a plug-in, combining sound sources, samplers, sequencers, effects and extensive modulation tools.… Read More Modular Fiasco Is a Node-Based Modular DAW & Plug-In (Sneak Preview)",
+   "date": "2026-12-19",
+   "free": true,
+   "signal": 2,
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/20/modular-fiasco-node-based-modular-daw-plugin/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-20",
-   "title": "1010music Bento multi-track sampler: firmware 1.7.7 adds per-track audio and MIDI FX and more",
-   "take": "1010music Bento is a portable, battery-powered creative multi-track sampler with granular and more: a new plugin SDK allows custom effects. In early December, 1010music released a beta version of its plugin SDK, which lets users [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/1010music-bento-flagship-multi-track-granular-sampler-and-groovebox.html"
+   "take": "Slime Green Beats' free Sunbleach follows the DAW playhead and degrades a mix bar by bar towards worn cassette: duller highs, wow and flutter, hiss, softer transients, narrower stereo. A Rewind control restores the clean sound over one to eight bars. It is Windows only (VST3 and standalone).",
+   "title": "Sunbleach ages a track as it plays",
+   "url": "https://www.synthtopia.com/content/2026/12/19/sunbleach-is-a-free-tape-effect-that-ages-tracks-as-they-play/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-18",
-   "title": "Mercurial Tones Blink audio-to-MIDI plugin is FREE through December 25",
-   "take": "If all you have left of an old project is a stereo mix, Blink can help you get some parts of it back as MIDI. Mercurial Tones is giving away its new audio-to-MIDI plugin through December 25th. After that, Blink will cost €49, but if you get it now, it’s yours to keep.",
+   "free": true,
+   "signal": 2,
    "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/18/mercurial-tones-blink-free/",
-   "free": true
+   "take": "Noiz Audio's free Micrograph is a granular time-stretcher that slows audio up to 32x without changing pitch, with adjustable grain length and overlap. The reviewer notes that the stretched output lags far behind the source, so bounces need a longer selection. Windows VST3 only for now.",
+   "title": "Micrograph stretches audio 32 times in real time",
+   "url": "https://bedroomproducersblog.com/2026/12/18/noiz-audio-micrograph/"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-15",
+   "signal": 2,
+   "source": "e-flux announcements",
+   "take": "Cricoteka in Kraków shows Ghosts and Landscapes, in which sets, props and sounds from two decades of Philippe Quesne and Vivarium Studio productions are recomposed as installations rather than reconstructions of the shows. Visitors walk through the stage as a diorama, with details such as a piano playing without a pianist. Until 28 February 2027.",
+   "title": "Philippe Quesne's stage worlds as installations",
+   "url": "https://www.e-flux.com/announcements/6788864/exhibition-programme-2027"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-16",
+   "free": true,
+   "signal": 2,
+   "source": "Audio Logs",
+   "take": "The Audio Logs podcast spends an hour and a half with four members of Fuse Games' audio team. They talk about turning Star Wars film sound into game-ready assets, designing new vehicles, recording props and unusual sources, and mixing a racing game.",
+   "title": "Star Wars: Galactic Racer's audio team",
+   "url": "https://rss.com/podcasts/audio-logs/3325465/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-12-16",
+   "signal": 1,
+   "source": "Voice Over Herald",
+   "take": "SAG-AFTRA members ratified the 2026 Netflix agreements by 96 per cent. Netflix's own dubbing contract is replaced by the union's Negotiated Dubbing Employers Agreement, and outside dubbing studios must either be covered by Netflix or sign a letter of adherence.",
+   "title": "Netflix dubbing moves under the SAG-AFTRA contract",
+   "url": "https://www.voiceoverherald.com/sag-aftra-ratifies-2026-netflix-agreements-dubbing-animation/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-15",
+   "signal": 1,
+   "source": "San Francisco Classical Voice",
+   "take": "A show at Mills College Art Museum in Oakland, curated by Tanya Zimbardo and rooted in Pauline Oliveros's work there, gathers Ellen Fullman's Long String Instrument, Laetitia Sonami's lady's glove, Walter Kitundu's Phonoharp and Cheryl E. Leonard's instruments from natural objects. 19 January to 9 May 2027.",
+   "title": "Material Frequencies: invented instruments at Mills",
+   "url": "https://www.sfcv.org/articles/preview/exhibition-celebrates-sound-art-and-bay-area-musical-innovation"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-18",
+   "signal": 1,
+   "source": "CLOT Magazine",
+   "take": "CLOT Magazine interviews the Tokyo and Paris-based composer about moving between solo piano, electronics, installation and opera, from the Vocaloid opera THE END to the android opera MIRROR with Shōmyō chant. He describes music as the design of time and space.",
+   "title": "Keiichiro Shibuya on designing time",
+   "url": "https://clotmag.com/interviews/keiichiro-shibuya-designing-time-music-memory-the-android-voice"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-20",
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Sonicbits' FMate puts every TX81Z voice parameter on one screen, with operator, envelope and algorithm displays, and sends changes to the hardware live. It manages banks and imports SysEx from related Yamaha FM modules. It makes no sound itself; Windows and macOS.",
+   "title": "A free editor for the Yamaha TX81Z",
+   "url": "https://kvraudio.com/news/sonicbits-releases-fmate-a-free-yamaha-tx81z-editor-librarian-70721"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-17",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Daniel Pompougnac's free Cocon is a modular host that loads 32-bit VST instruments and effects inside a 64-bit DAW, each in its own process, patched with virtual cables. It brings back old freeware that modern hosts no longer open. Windows only, VST3 and CLAP.",
+   "title": "Cocon runs old 32-bit plugins again",
+   "url": "https://bedroomproducersblog.com/2026/12/17/cocon-32-bit-converter/"
+  },
+  {
+   "cat": "access",
+   "date": "2026-12-17",
+   "free": true,
+   "signal": 1,
+   "source": "Acoustical Society of America",
+   "take": "A University of Colorado Boulder simulation found that altitude shifts hearing-aid output by up to about 5.7 dB near 3 kHz, less once ear-canal temperature is modelled. The effect on speech audibility was small, but the author argues altitude should be part of hearing-aid testing.",
+   "title": "Hearing aids at altitude",
+   "url": "https://acoustics.org/how-altitude-and-ear-canal-temperature-influence-hearing-aid-acoustics-asa191/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-12-15",
+   "signal": 1,
+   "source": "Sounding Future",
+   "take": "The French festival Supersonique invites new or existing fixed-media works for acousmonium or ambisonic playback: stereo, multichannel up to 25 minutes, or ambisonic up to 15 minutes. Open internationally with no age limit, one work per composer. Deadline 14 February 2027.",
+   "title": "Supersonique 2027 call for fixed-media works",
+   "url": "https://soundingfuture.com/whats-on/calls/supersonique-2027-call-for-works-a351a4"
   }
- ]
+ ],
+ "key": "2026-12-21",
+ "label": "Mon 21 Dec 2026",
+ "lead": "The sound team of La bola negra explained how they built a custom library of rolling balls, kept the 1937 war off screen and pared back the voice of the snow. Scripps and Woods Hole researchers reported a deep-sea fish chorus at 440 Hz that appeared off California after the 2014–2016 marine heatwave and faded as the water cooled. La Biennale di Venezia opened Biennale College Musica 2027 for young collectives working with spatial sound, with a deadline of 17 January. The Academy published its ten-film Sound shortlist, and an Indian court ordered AI platforms to stop cloning a singer's voice.",
+ "listen": {
+  "artist": "Midori Takada",
+  "url": "https://en.wikipedia.org/wiki/Midori_Takada",
+  "why": "The Japanese percussionist and composer recorded her first solo LP in three days in early 1983 for RCA in Tokyo, playing every part herself on marimba, gongs, bells, reed organ, ocarina, vibraphone, piano and blown Coca-Cola bottles. Takada has said she used no electronics; the pulsing, layered textures come from acoustic instruments played with great precision. The album was little known until a YouTube upload drew a large audience, and it was reissued on vinyl and CD in 2017.",
+  "work": "Through the Looking Glass",
+  "year": "1983"
+ },
+ "photo": {
+  "alt": "The village of Shirakawa-go in Gifu Prefecture, Japan, in deep snow, with steep thatched gasshō-zukuri farmhouses among snow-covered fields and mountains.",
+  "credit": "Raita Futo from Tokyo, Japan, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Winter_in_Shirakawa-go_(51815451686).jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Winter_in_Shirakawa-go_(51815451686).jpg",
+  "title": "Winter in Shirakawa-go (白川郷の冬), 10 January 2022"
+ },
+ "poem": {
+  "author": "Friedrich Hölderlin",
+  "lang": "German",
+  "note": "The complete poem, written around 1800–1803 and printed as one of the nine Nachtgesänge in Wilmans' Taschenbuch für das Jahr 1805. Hölderlin died in 1843; the poem is in the public domain.",
+  "source": {
+   "label": "Universität Wien, Institut für Germanistik (Prof. Eybl, Klassische Lyrik, Stunde 9)",
+   "url": "https://germanistik.univie.ac.at/fileadmin/user_upload/inst_germanistik/projekte/eybl/Folie_9_H%C3%B6lderlin_H%C3%A4lfte_des_Lebens.pdf"
+  },
+  "text": "Mit gelben Birnen hänget\nUnd voll mit wilden Rosen\nDas Land in den See,\nIhr holden Schwäne,\nUnd trunken von Küssen\nTunkt ihr das Haupt\nIns heilignüchterne Wasser.\n\nWeh mir, wo nehm’ ich, wenn\nEs Winter ist, die Blumen, und wo\nDen Sonnenschein,\nUnd Schatten der Erde?\nDie Mauern stehn\nSprachlos und kalt, im Winde\nKlirren die Fahnen.",
+  "title": "Hälfte des Lebens",
+  "work": "Nachtgesänge, in Taschenbuch für das Jahr 1805 (Wilmans, Frankfurt)",
+  "year": "1804"
+ },
+ "radar": [
+  {
+   "date": "2027-01-17",
+   "note": "Collectives of artists under 30; two projects produced for the Venice festival in October 2027.",
+   "title": "Biennale College Musica 2027 deadline",
+   "url": "https://www.labiennale.org/it/news/biennale-college-musica-2027-il-nuovo-bando-internazionale"
+  },
+  {
+   "date": "2027-01-19",
+   "note": "Sound art and invented instruments at Mills College Art Museum, until 9 May 2027.",
+   "title": "Material Frequencies opens in Oakland",
+   "url": "https://www.sfcv.org/articles/preview/exhibition-celebrates-sound-art-and-bay-area-musical-innovation"
+  },
+  {
+   "date": "2027-01-21",
+   "note": "Announced after the Sound Branch screenings of 8–10 January.",
+   "title": "Oscar nominations, including Best Sound",
+   "url": "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced"
+  },
+  {
+   "date": "2027-02-14",
+   "note": "Fixed-media works for acousmonium or ambisonic playback.",
+   "title": "Supersonique 2027 call deadline",
+   "url": "https://soundingfuture.com/whats-on/calls/supersonique-2027-call-for-works-a351a4"
+  }
+ ],
+ "range": "14–21 December 2026",
+ "seed": {
+  "kind": "word",
+  "lang": "Japanese",
+  "note": "Shinshin, written 深々 or 深深 (also 沈々), is used as a taru-adjective or as an adverb with to (しんしんと). Dictionaries based on JMdict give two senses: silent, especially of the passing of the night, and piercing, of cold. The usual example is 雪がしんしんと降り積もる, snow falling silently and piling up.\n\nIt is one of Japan's many mimetic words. Some of these imitate sounds (giongo); others, the gitaigo, describe a state or a manner, including silence itself. The character 深 on its own means deep.",
+  "source": {
+   "label": "Tangorin Japanese dictionary (JMdict), 深々 しんしん",
+   "url": "https://tangorin.com/words/1769080"
+  },
+  "text": "深々 (shinshin)"
+ }
 }

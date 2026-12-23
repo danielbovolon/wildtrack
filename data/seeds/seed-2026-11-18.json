@@ -1,287 +1,284 @@
 {
- "key": "2026-11-18",
- "label": "Wed 18 Nov 2026",
- "range": "16 November – 18 November 2026",
- "generated": "2026-11-18T15:12:35+01:00",
- "auto": true,
- "seed": {
-  "kind": "concept",
-  "text": "Live coding",
-  "note": "Live coding, sometimes referred to as on-the-fly programming, is a performing art form and creativity technique where source code is written in an improvised way, often for creating music, imagery, and light art; sometimes combining improvised dance, poetry, and kinds of performance outside the code itself. It is particularly prevalent in computer music, combining elements of human and algorithmic composition.",
-  "quoted": true,
-  "source": {
-   "label": "Wikipedia: Live coding",
-   "url": "https://en.wikipedia.org/wiki/Live_coding"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Rosales_Organ%2C_Opus_11.jpg/1920px-Rosales_Organ%2C_Opus_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Rosales_Organ,_Opus_11.jpg",
-  "title": "Rosales Organ, Opus 11",
-  "alt": "Rosales Organ, Opus 11, located at Trinity Episcopal Cathedral in Portland, Oregon. Constructed in 1986.",
-  "credit": "Aremyers",
-  "licence": "CC0",
-  "category": "Pipe organs"
- },
- "listen": {
-  "artist": "Aphex Twin",
-  "work": "Selected Ambient Works Volume II",
-  "why": "Selected Ambient Works Volume II is a studio album by the British electronic music artist and producer Aphex Twin. It was released on 7 March 1994 through Warp Records. Its title follows James's ambient techno debut Selected Ambient Works 85–92, but Volume II largely features purely ambient music.",
-  "url": "https://en.wikipedia.org/wiki/Selected_Ambient_Works_Volume_II",
-  "quoted": true,
-  "year": "1994"
- },
  "crossover": {
-  "field": "Psychology",
-  "title": "Earworms",
-  "body": "An earworm or brainworm, also described as sticky music or stuck song syndrome, is a catchy or memorable piece of music or saying that continuously occupies a person's mind even after it is no longer being played or spoken about. Involuntary Musical Imagery (INMI) is most common after earworms, but INMI as a label is not solely restricted to earworms; musical hallucinations also fall into this category, although they are not the same thing. Earworms are considered to be a common type of involuntary cognition. Some of the phrases often used to describe earworms include \"musical imagery repetition\" and \"involuntary musical imagery\".",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Earworm",
-  "quoted": true
+  "body": "Petra Blaisse (born London, 1955) started at the Stedelijk Museum in Amsterdam and founded the studio Inside Outside in 1991. Her large textile works treat curtains as part of a building: she did the finishes and curtains for OMA's Casa da Música in Porto (1999–2005), acoustic walls and curtains for the Mercedes-Benz Museum in Stuttgart, and an acoustic and view-filtering curtain for the lobby of the Rothschild Bank in London. In this work fabric controls how a room sounds as well as how it looks and how light enters it.",
+  "field": "Textile design",
+  "source": "Metalocus: review of Art Applied, Inside Outside / Petra Blaisse (Mack Books)",
+  "title": "Petra Blaisse's curtains as architecture and acoustics",
+  "url": "https://www.metalocus.es/en/news/much-more-fantastic-curtains-art-applied-inside-out-petra-blaisse"
  },
- "headline": "New across the crafts",
- "lead": "24 new stories from 11 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 6 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-18T08:10:00+01:00",
+ "headline": "Light microphones and breathing mountains",
  "items": [
   {
-   "cat": "stage",
-   "signal": 2,
-   "auto": true,
+   "cat": "film",
    "date": "2026-11-17",
-   "title": "Berlin’s largest electronic music venue, now a stage for debuting military AI",
-   "take": "Berlin Kraftwerk, the former power plant in Berlin Mitte associated with Tresor and Ohm, was the venue last week for Helsing's launch of new agentic technology, Clarity.",
-   "source": "CDM",
-   "url": "https://cdm.link/berlin-clarity-launch-at-kraftwerk/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Pikoto Four-Operator FM Groovebox For iOS, Android",
-   "take": "Pikoto is a new FM groovebox for iPhone, iPad and Android. It pairs a four-operator FM synth with a four-track step sequencer, inspired by the Elektron Digitone, OP-Z, Volca FM, and Akemie’s Castle, rolled into an interface drawn like a handheld game cartridge.",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/18/pikoto-four-operator-fm-groovebox-for-ios-android/"
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Track Pin In Pro Tools For Audio Post",
-   "take": "The larger a Pro Tools session gets, the more scrolling you inevitably have to do in order to locate the tracks you need to work on. This is especially a problem in large post-production sessions where track counts can easily run into the hundreds and beyond.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/track-pin-in-pro-tools-for-audio-post"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "AARMTEC ADEPT: a multi-playhead hardware MIDI/CV sequencer playground",
-   "take": "AARMTEC ADEPT, a multi-playhead hardware MIDI/CV sequencer playground with eleven different sequencer types, is now on Kickstarter: Hardware MIDI-to-CV sequencers are found in many studios. Most of them are based on sequencing notes in a [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/aarmtec-adept-a-multi-playhead-hardware-midi-cv-sequencer-playground.html"
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "MTHRBORD releases ACL2500, a FREE API 2500-style bus compressor",
-   "take": "MTHRBORD.STUDIO has released ACL2500, a free stereo VCA bus compressor for macOS and Windows, modeled from measurements and recordings of a real API 2500. The developer measured how the hardware responds across different threshold, ratio, attack, release, and knee settings.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/17/mthrbord-acl2500/",
-   "free": true
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "The Best Hip-Hop on Bandcamp, November 2026",
-   "take": "Our guide to the month’s crucial rap LPs. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/best-hip-hop/the-best-hip-hop-on-bandcamp-november-2026"
+   "deep": "The episode is a case study in using two of the most basic elements, wind and breath, as the storytelling layer rather than as background. As the climb progresses the wind changes character and breathing moves forward in the mix, so altitude and exhaustion are heard before they are seen or spoken.\n\nFor a field recordist this is a useful reference on how much narrative weight natural recordings can take when they are designed as a progression across a whole film, and on how close-miked body sounds such as breath can be pushed to the front without becoming a gimmick.",
+   "free": true,
+   "signal": 3,
+   "source": "Tonebenders Podcast",
+   "take": "Episode 385 of Tonebenders covers the film Tenzing with Tara Webb, Leah Katz, Robert MacKenzie and Justin Spasevski. The team explain how the sound carries key plot points: the mountain winds change and the characters' breathing grows louder as they climb Everest.",
+   "title": "Tonebenders on the sound of Tenzing",
+   "url": "https://tonebenderspodcast.com/385-tenzing/"
   },
   {
    "cat": "field",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Shure MV360: A Plug-and-Play Spatial Mic for Any Situation",
-   "take": "The Shure MV360 is a versatile ambisonic microphone for creators that delivers clarity and realism with a straightforward capture workflow.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/shure-mv360-tech/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "MFA, MA, and PhD Programs to Apply for by Early 2027",
-   "take": "A list of arts-related graduate programs to explore and apply to before deadlines close.",
-   "source": "Hyperallergic",
-   "url": "https://hyperallergic.com/mfa-ma-and-phd-programs-to-apply-for-by-early-2027/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Final Cut Pro 13 First Look – The MotionVFX Library Is Why I Am Subscribing to Apple Creator Studio",
-   "take": "Final Cut Pro 13 is out today, and I had early access to it before Apple’s embargo lifted. The headline is the full MotionVFX toolkit built right into the app: seven pro plug-ins for rotoscoping, tracking, flares and film looks, plus a library of thousands of templates and elements.",
-   "source": "CineD",
-   "url": "https://www.cined.com/final-cut-pro-13-first-look-the-motionvfx-library-is-why-i-am-subscribing-to-apple-creator-studio/"
-  },
-  {
-   "cat": "games",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "This year's video game Grammy nominations reveal Academy's potential favor against songs with vocals",
-   "take": "The Grammys are celebrating a suite of stellar video game soundtracks—but one indie dev says the academy rejected their score for being heavy on vocals.",
-   "source": "Game Developer",
-   "url": "https://www.gamedeveloper.com/audio/grammy-nominations-for-video-games-announced-unbeatable-developers-lament-the-preference-against-vocal-songs"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Edu Request - Ghinwa Yassine",
-   "take": "Derivative Username Ghinwa Full name Ghinwa Yassine Academic email info@ghinwayassine.com Address 3131 Main St City Vancouver State / Province BC Country Canada Phone number 6043969758 Educational Institution Emily Carr University of Art and Design Phone Number of Educational Institution (604)…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-ghinwa-yassine/75742"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "LinkEffekt Lets You Route Audio & MIDI Between iPhone, iPad & Mac",
-   "take": "LinkEffekt 2.1 expands its audio-routing system with MIDI controller sharing, virtual MIDI ports and MIDI clock distribution, connecting iPhone, iPad and Mac music setups with Ableton Link synchronization.… Read More LinkEffekt Lets You Route Audio & MIDI Between iPhone, iPad & Mac",
+   "date": "2026-11-16",
+   "deep": "Because the sensor is directional, you can isolate one light source and change the sound by where you aim it. Flickering LEDs, PWM-dimmed lamps and screens all modulate their output at audio or sub-audio rates, so a street at night becomes a field of hidden tones and rhythms.\n\nIt belongs to the same family as coil pickups and hydrophones: a cheap transducer that opens a part of the environment we cannot hear. It suits listening walks, site-specific recording and drone material built from the electrical life of a place.",
+   "free": false,
+   "signal": 3,
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/17/linkeffekt-lets-you-route-audio-midi-between-iphone-ipad-mac/"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Nektar Launches Impact GX49 And GX61 mk3 MIDI Controllers",
-   "take": "Nektar has today announced the Impact GX49 mk3 and Impact GX61 mk3, the third generation of its compact USB MIDI controller keyboards.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/nektar-launches-impact-gx49-and-gx61-mk3-midi-controllers"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Magerit Laniakea Pro: multi-engine polyphonic Synthesizer for standalone and Eurorack",
-   "take": "Magerit Laniakea Pro is a new multi-engine polyphonic Synthesizer that works as a battery-powered standalone instrument or as a Eurorack module. In 2022, the Spanish company Magerit released the digital Laniakea synth voice for Eurorack, [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/magerit-laniakea-pro-multi-engine-polyphonic-synthesizer-for-standalone-and-eurorack.html"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "zc devices releases thicket modular synth at a $99 intro price",
-   "take": "zc devices has released thicket, a polyphonic modular synthesizer for Windows, macOS, and Linux, with a $99 introductory price through November (regularly $159). We covered thicket’s free open beta back in October.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/17/zc-devices-thicket-2/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Pharaoh Overlord, “7”",
-   "take": "The Finnish band supplement their experimental metal with pop hooks and far-gone synths. Somehow, it works. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/pharaoh-overlord-7-review"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Epiphone Joe Bonamassa Skinnerburst: Another ’59 Les Paul Standard!",
-   "take": "New Epiphone Joe Bonamassa Skinnerburst '59 Les Paul Standard limited run signature model",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/epiphone-joe-bonamassa-skinnerburst/"
+   "take": "CLIP Sound and Music makes the Photon Smasher Nano, a compact directional sensor that turns changes in light intensity into audio instead of picking up air vibration. Pointed at bike lights, phone screens or arcade machines it produces pulses, drones and rhythms. Frazer Merrick demonstrated it on a listening walk through the Walton Pier arcade. It costs US$68.",
+   "title": "Photon Smasher Nano: a directional microphone for light",
+   "url": "https://www.synthtopia.com/content/2026/11/16/photon-smasher-nano-turns-light-into-sound/"
   },
   {
    "cat": "art",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-17",
-   "title": "Beer With a Painter: Ouattara Watts",
-   "take": "The Ivorian-born painter works only at night, when the veil with the spiritual realm is thinnest and the outside voices of the physical world are quietest.",
-   "source": "Hyperallergic",
-   "url": "https://hyperallergic.com/beer-with-a-painter-ouattara-watts/"
+   "deep": "Avital describes the sound as an almost invisible part of the work, the result of weeks of listening and composition, and calls listening the foundation of the project. Each house is lit with a slow light that suggests breathing, and the structures are designed to travel to other cities.\n\nIt is a public-space example of oral history turned into composed sound: voices edited into environments rather than presented as interviews. The installation runs a week, a short train trip from Bolzano.",
+   "free": true,
+   "signal": 3,
+   "source": "Artribune",
+   "take": "Yuval Avital and Fondazione Progetto Arca, which supports homeless people and refugees, have installed HOMES in Piazza della Scala, Milan, from 17 to 24 November. The six walk-through multisensory structures are built from conversations with more than 80 people and over 300 drawings; three carry soundscapes made from the interviewees' voices.",
+   "title": "Yuval Avital's HOMES: six houses of voices in Milan",
+   "url": "https://www.artribune.com/arti-visive/2026/11/yuval-avital-milano-homes-progetto-arca/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "DelaunayPOP Class",
-   "take": "This class inherits from the POP class . It references a specific Delaunay POP . Contents 1 Members 2 Methods 3 POP Class 3.1 Members 3.2 Methods 4 OP Class 4.1 Members 4.1.1 General 4.1.2 Parameters 4.1.3 Common Flags 4.1.4 Appearance 4.1.5 Connection 4.1.6 Cook Information 4.1.7 Type 4.2 Methods…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/solr/delaunaypop-class"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "SynthMaker Returns As A Modular Synthesis & Circuit Simulation Environment For Mac & Your Web Browser",
-   "take": "The creator of the original SynthMaker has introduced a new browser-based music environment combining modular synthesis, electronic circuit simulation, visual patching, code-based DSP development and music production.… Read More SynthMaker Returns As A Modular Synthesis & Circuit Simulation…",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/17/synthmaker-returns-as-a-modular-synthesis-circuit-simulation-environment-for-mac-your-web-browser/"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-17",
-   "title": "Eventide SplitEQ 2 Review: Does It Live Up To Its Claims?",
-   "take": "Five years ago, Eventide’s SplitEQ was unique for its ability to separate and sculpt the transient and tonal parts of a sound. With the latest version offering a raft of enhancements, here we call upon SplitEQ 2 to fix sounds in yet more ways that could leave conventional EQs far behind.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/eventide-spliteq-2-review-does-it-live-up-to-its-claims"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Taika Systems Photophore 2: the 100-oscillator swarm synth from 2014 returns to iOS",
-   "take": "Taika Systems Photophore 2 brings back its 2014 swarm Synthesizer to iOS, now with AUv3 support, a redesigned interface, an improved engine, and more. I’ve been active on the iOS platform for over 10 years, [...]",
+   "free": true,
+   "signal": 2,
    "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/taika-systems-photophore-2-the-100-oscillator-swarm-synth-from-2014-returns-to-ios.html"
+   "take": "David Hilowitz's free sampler now records MIDI-controlled hardware and maps the takes into a playable preset, flagging clipped samples. A graphical editor handles mapping, loop points, root notes and custom interfaces, so presets no longer need hand-edited text files. It runs as VST, VST3, AU and AAX on macOS, Windows and Linux.",
+   "title": "Decent Sampler adds a free auto-sampler and visual preset editor",
+   "url": "https://synthanatomy.com/2026/11/decent-sampler-makes-custom-instrument-building-easier-with-auto-sampler-preset-editor-more.html"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-11-17",
+   "free": true,
+   "signal": 2,
+   "source": "The Conversation, via Yahoo News Australia",
+   "take": "Christopher Boyd of Bond University traces Foley from Jack Foley, who joined Universal in 1914, to today. He cites John Roesch's remark that there are more astronauts than working Foley artists, and Ben Burtt's macaroni-and-cheese snakes in Raiders of the Lost Ark. A clear history piece to share with clients and students.",
+   "title": "Foley artists are rarer than astronauts",
+   "url": "https://au.news.yahoo.com/foley-artists-rarer-astronauts-yet-191144762.html"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-14",
+   "free": true,
+   "signal": 2,
+   "source": "Discover Wildlife (BBC Wildlife)",
+   "take": "University of Southern Denmark researchers led by Olga Filatova recorded Delle, a lone male bottlenose dolphin near Svendborgsund, for over two months in 2024 and logged about 10,000 sounds. Without knowing he was alone, the recordings could have been read as a group of several dolphins. The team suggests self-talk or sounds tied to his emotional state.",
+   "title": "A solitary dolphin that talks to itself",
+   "url": "https://discoverwildlife.com/animal-facts/marine-animals/chatty-delle-dolphin-baltic-sea"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-17",
+   "free": true,
+   "signal": 2,
+   "source": "Scientific American, via Yahoo News",
+   "take": "Daisy Yuhas surveys research on musicality in other species: Ronan the sea lion keeps a beat about 90 percent of the time in tests, Snowball the cockatoo has 14 documented dance moves, and palm cockatoos drum with sticks. Researchers argue different species hold different building blocks of music, but none holds all of them.",
+   "title": "What animals reveal about the origins of music",
+   "url": "https://www.yahoo.com/news/science/articles/animals-reveal-origins-music-110000151.html"
+  },
+  {
+   "cat": "field",
+   "date": "2026-11-16",
+   "free": false,
+   "signal": 2,
+   "source": "Various Small Flames",
+   "take": "Fiddler, sound artist and ecologist Courtney Werner sets improvised violin against field recordings from the exclusion zone of the Savannah River Site nuclear facility in South Carolina. The track titles are the grid cells where she installed acoustic wildlife monitors. The album is out on Thrill Jockey on 26 February 2027.",
+   "title": "Courtney Werner's Tritium Forests: violin and nuclear-site monitoring",
+   "url": "https://varioussmallflames.co.uk/2026/11/16/weekly-listening-november-2026-3"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-17",
+   "free": false,
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "Taika Systems' iOS synth moves up to 100 oscillators through a 3D space using flocking rules for cohesion, separation, speed and turbulence, so pitch and stereo position drift with the flock. Version 2 adds AUv3 and iPhone support. It costs US$7.99 until 30 November, then US$14.99.",
+   "title": "Photophore 2: a synth modelled on flocks",
+   "url": "https://www.kvraudio.com/news/taika-systems-releases-photophore-2-flock-synth-for-ios-with-auv3-and-iphone-support-69896"
   },
   {
    "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Vocal Pockets releases VIPA, a MIDI chord generator that uses images",
-   "take": "Vocal Pockets has released VIPA, a MIDI chord generator for macOS and Windows that uses pictures to suggest chords for your next track. The starting point in VIPA is a collection of images called Moodscapes.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/16/vocal-pockets-vipa/"
+   "date": "2026-11-17",
+   "free": true,
+   "signal": 2,
+   "source": "CDM",
+   "take": "Defence company Helsing launched its Clarity targeting platform at Kraftwerk Berlin, home of Berlin Atonal, on 11 November. The booking went through commercial rentals without consulting Tresor, OHM or Atonal; the head of sales took responsibility and apologised. Peter Kirn's opinion piece asks what cultural credibility such venues lend.",
+   "title": "Berlin's Kraftwerk hosted a military AI launch",
+   "url": "https://cdm.link/berlin-clarity-launch-at-kraftwerk/"
+  },
+  {
+   "cat": "games",
+   "date": "2026-11-17",
+   "free": true,
+   "signal": 2,
+   "source": "Game Developer",
+   "take": "The nominees for Best Score Soundtrack for Video Games are Avatar: Frontiers of Pandora – From the Ashes, 007: First Light, Ghost of Yōtei, Marvel's Wolverine and Star Wars: Zero Company. Unbeatable's developer says the Academy told them vocal songs are not what this category looks for, though the rules do not say so. The awards are on 7 February 2027.",
+   "title": "Game score Grammy nominees, and a rule nobody wrote down",
+   "url": "https://www.gamedeveloper.com/audio/grammy-nominations-for-video-games-announced-unbeatable-developers-lament-the-preference-against-vocal-songs"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-02",
+   "free": true,
+   "signal": 2,
+   "source": "Forum Wallis",
+   "take": "The XII Call for Acousmatic Works for Ars Electronica Forum Wallis is open until 31 December 2026. Selected pieces are diffused on the 16-channel acousmonium at MEbU, Münster/Goms, Switzerland, from 3 to 6 June 2027, performed by Simone Conforti (IRCAM) and UMS'nJIP. Results by 1 March 2027.",
+   "title": "Forum Wallis 2027: call for acousmatic works",
+   "url": "https://forumwallis.ch/programm-2027arselectronicaforumwallis.htm"
   },
   {
    "cat": "synthesis",
+   "date": "2026-11-17",
+   "free": false,
    "signal": 1,
-   "auto": true,
+   "source": "Synthtopia",
+   "take": "AARM's ADEPT is a standalone MIDI/CV sequencer with 12 tracks, each readable by three playheads with their own length, direction and clock division, so one pattern yields three related lines. It has 11 sequencer types. The Kickstarter early-bird price is US$325.",
+   "title": "ADEPT: a sequencer with three playheads per track",
+   "url": "https://www.synthtopia.com/content/2026/11/17/adept-turns-midi-sequencing-into-an-interconnected-musical-system/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-16",
+   "free": true,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Drey Andersson's Vitaleon is a GPLv3 fork of Matt Tytel's Vital for standalone MPCs, with three wavetable oscillators, a sampler, two filters and nine effects. It imports Vital content. It is a free alpha release.",
+   "title": "Vitaleon brings the open-source Vital synth to Akai MPCs",
+   "url": "https://synthanatomy.com/2026/11/drey-andersson-vitaleon-brings-the-free-vital-wavetable-synth-to-the-akai-mpc.html"
+  },
+  {
+   "cat": "music",
+   "date": "2026-11-16",
+   "free": false,
+   "signal": 1,
+   "source": "Bandcamp Daily",
+   "take": "Australian producer Phoebe Dubar (IKSRE) made a one-hour sound bath that follows water through solid, liquid and gas, layering bowls, percussion and voice over field recordings. Friends supplied the states she lacked: snow, hydrophone recordings from a Canadian lake and a recording from the source of the Ganges.",
+   "title": "IKSRE builds an album from water in three states",
+   "url": "https://daily.bandcamp.com/big-ups/iksre-big-ups"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-16",
+   "free": true,
+   "signal": 1,
+   "source": "Pink Loudspeaker (Sound Arts UK)",
+   "take": "The weekly listings cover Annea Lockwood at SARC Belfast, Chris Watson's Longshore Drift at Boundaries Festival in Sunderland, Ryoji Ikeda at 180 Studios and Tarek Atoui at Tate Modern. It also lists the BISA 2027 conference call, deadline 11 December 2026.",
+   "title": "Pink Loudspeaker #158: a week of sound art in the UK and Ireland",
+   "url": "https://pinkloudspeaker.substack.com/p/pink-loudspeaker-issue-158"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-11",
+   "free": true,
+   "signal": 1,
+   "source": "Bioengineer.org (on Frontiers in Ecology and Evolution)",
+   "take": "Researchers built finite-element models from CT scans of three sea lion heads to estimate hearing in both media. Peak transmission to the inner ear was about 3–10.5 kHz in air and 5–10 kHz underwater. The authors present it as a baseline for judging offshore industrial noise.",
+   "title": "Modelling how Australian sea lions hear in air and water",
+   "url": "https://bioengineer.org/biomechanical-head-models-estimate-underwater-and-aerial-hearing-in-australian-sea-lions/"
+  },
+  {
+   "cat": "calls",
    "date": "2026-11-18",
-   "title": "PRS Custom 24 Maple Burl: New Limited Run!",
-   "take": "PRS Custom 24 Maple Burl a highly limited run of only 300 guitars in three striking finishes!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/prs-custom-24-maple-burl-new-limited-run/"
+   "free": true,
+   "signal": 1,
+   "source": "Südtiroler Künstlerbund",
+   "take": "Two paid calls on the theme of textiles: an exhibition at SKB ARTES in Bolzano (May–October 2027) and a site-specific show at Karthaus in Schnals (18 July–18 August 2027). Interdisciplinary and performative work is welcome; the fee is €800 gross plus production money for site-specific work. Deadline 20 November 2026.",
+   "title": "Südtiroler Künstlerbund: Open Call TEXTILE closes 20 November",
+   "url": "https://www.kuenstlerbund.org/en/info/competitions/open-call-textile"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-18",
+   "free": true,
+   "signal": 1,
+   "source": "On the Move",
+   "take": "The European Hybrid Intelligence Network offers six residencies of about 12 months from February 2027, hosted by ZKM, LABoral, Kersnikova and others, with up to €25,000 each. Each pairs an artist with a scientist and a local field practitioner. Deadline 4 December 2026.",
+   "title": "Dirtly Lab residencies: artist, scientist and field practitioner",
+   "url": "https://on-the-move.org/news/european-hybrid-intelligence-network-dirtly-lab-residencies-2027-belgium-croatia-germany"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-18",
+   "free": false,
+   "signal": 1,
+   "source": "Aristotle University of Thessaloniki",
+   "take": "The 6th competition at Aristotle University of Thessaloniki accepts fixed-media electroacoustic works of 7–15 minutes, up to 8 channels, from composers of any age. Entry costs €15; prizes are €600, €400 and €300, with a concert in November 2027. Deadline 1 January 2027.",
+   "title": "Iannis Xenakis electronic music competition",
+   "url": "https://xenakis.web.auth.gr/rules/"
   }
- ]
+ ],
+ "key": "2026-11-18",
+ "label": "Wed 18 Nov 2026",
+ "lead": "Tonebenders talks to the Australian team behind Tenzing, where wind and breath carry the climb up Everest. A $68 directional light microphone turns screens and LEDs into field recordings. In Milan, Yuval Avital has built six walk-through houses whose soundscapes are made from the voices of more than 80 people. Science news ranges from a solitary Baltic dolphin talking to itself to a sea lion that keeps the beat.",
+ "listen": {
+  "artist": "Christina Kubisch",
+  "url": "https://christinakubisch.de/electrical-walks",
+  "why": "Kubisch began the Electrical Walks in 2003 as a series of public city walks. Listeners wear headphones with built-in coils that pick up electromagnetic fields and make them audible, guided by a map of the area that marks routes and electrical fields. The walks have been presented in cities around the world; it is an ongoing work; the 100th walk took place in Budapest in October 2026.",
+  "work": "Electrical Walks",
+  "year": "2003–"
+ },
+ "photo": {
+  "alt": "Looking straight up into the iron and glass dome of the Galleria Vittorio Emanuele II arcade in Milan, with decorated arches and painted lunettes around its base.",
+  "credit": "Dennis Hipp (Zepto)",
+  "licence": "CC0 1.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dome_View_Galleria_Vittorio_EmanueleII_Milan.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Dome_View_Galleria_Vittorio_EmanueleII_Milan.jpg",
+  "title": "Upward view of the glass dome, Galleria Vittorio Emanuele II, Milan"
+ },
+ "poem": {
+  "author": "Ezra Pound",
+  "lang": "English",
+  "note": "First published in Poetry magazine in April 1913 and reprinted in Lustra (Elkin Mathews, 1916); it recalls a moment in the Paris Métro at Concorde in 1912, and Pound said it was cut down from a thirty-line draft. Text as given by Representative Poetry Online; published before 1929, so it is in the public domain in the US.",
+  "source": {
+   "label": "Representative Poetry Online (University of Toronto)",
+   "url": "https://rpo.library.utoronto.ca/poems/station-metro"
+  },
+  "text": "The apparition of these faces in the crowd :\nPetals on a wet, black bough .",
+  "title": "In a Station of the Metro",
+  "work": "Contemporania, Poetry: A Magazine of Verse 2.1; reprinted in Lustra",
+  "year": "1913"
+ },
+ "radar": [
+  {
+   "date": "2026-11-20",
+   "note": "Proposals for the Bolzano and Karthaus textile exhibitions are due by email.",
+   "title": "SKB Open Call TEXTILE deadline",
+   "url": "https://www.kuenstlerbund.org/en/info/competitions/open-call-textile"
+  },
+  {
+   "date": "2026-11-20",
+   "note": "The Barbican's touring exhibition on sound and vibration opens at MoN Takanawa and runs to 22 March 2027.",
+   "title": "Feel the Sound opens in Tokyo",
+   "url": "https://lifestyle.middletownlifemagazine.com/story/824172/mon-takanawa-feel-the-sound-japan-premiere-confirmed-for-friday-november-20-2026/"
+  },
+  {
+   "date": "2026-12-04",
+   "note": "Applications for the six art-science-field residencies close.",
+   "title": "Dirtly Lab residencies deadline",
+   "url": "https://on-the-move.org/news/european-hybrid-intelligence-network-dirtly-lab-residencies-2027-belgium-croatia-germany"
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Last day to submit works for the 16-channel acousmonium in June 2027.",
+   "title": "Forum Wallis acousmatic call closes",
+   "url": "https://forumwallis.ch/programm-2027arselectronicaforumwallis.htm"
+  }
+ ],
+ "range": "11–18 Nov 2026",
+ "seed": {
+  "kind": "word",
+  "lang": "Italian",
+  "note": "Brusio is a masculine Italian noun (plural brusii, pronounced bru-SÌ-o) for the blended, continuous murmur made when many people speak quietly at once: the sound of a room before a meeting starts or of a crowd in an arcade. It differs from a single whisper (sussurro) because no one voice can be picked out.\n\nWiktionary marks the word as onomatopoeic and suggests a link to Middle High German brūsen, with the Italian suffix -io that also forms fruscio (rustle) and mormorio (murmur). English dictionaries usually render it as hubbub or buzz.",
+  "source": {
+   "label": "Daily Italian Words: The poetry of Italian sound words (Valentina Nicastro, 2026)",
+   "url": "https://dailyitalianwords.com/the-poetry-of-italian-sound-words/"
+  },
+  "text": "brusio"
+ }
 }

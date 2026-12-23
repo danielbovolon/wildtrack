@@ -1,159 +1,274 @@
 {
- "key": "2026-12-12",
- "label": "Sat 12 Dec 2026",
- "range": "10 December – 12 December 2026",
- "generated": "2026-12-12T21:51:21+01:00",
- "auto": true,
- "seed": {
-  "kind": "concept",
-  "text": "Physical modelling synthesis",
-  "note": "Physical modelling synthesis refers to sound synthesis methods in which the waveform of the sound to be generated is computed using a mathematical model, a set of equations and algorithms to simulate a physical source of sound, usually a musical instrument.",
-  "quoted": true,
-  "source": {
-   "label": "Wikipedia: Physical modelling synthesis",
-   "url": "https://en.wikipedia.org/wiki/Physical_modelling_synthesis"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/%28Pic._4%29_Three_bells.jpg/1920px-%28Pic._4%29_Three_bells.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:(Pic._4)_Three_bells.jpg",
-  "title": "(Pic. 4) Three bells",
-  "alt": "Слева направо: колокольчик без ручки, колокольчик с обычной ручкой, колокольчик с ручкой в виде фигурки человека",
-  "credit": "Larissa Franczek",
-  "licence": "CC BY-SA 4.0",
-  "category": "Bells"
- },
- "poem": {
-  "title": "A drop fell on the apple tree",
-  "author": "Emily Dickinson",
-  "lang": "English",
-  "text": "A drop fell on the apple tree,\nAnother on the roof;\nA half a dozen kissed the eaves,\nAnd made the gables laugh.\n\nA few went out to help the brook,\nThat went to help the sea.\nMyself conjectured, Were they pearls,\nWhat necklaces could be!\n\nThe dust replaced in hoisted roads,\nThe birds jocoser sung;\nThe sunshine threw his hat away,\nThe orchards spangles hung.\n\nThe breezes brought dejected lutes,\nAnd bathed them in the glee;\nThe East put out a single flag,\nAnd signed the fete away.",
-  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
-  "source": {
-   "label": "PoetryDB",
-   "url": "https://poetrydb.org/title/A%20drop%20fell%20on%20the%20apple%20tree/author,title,lines"
-  }
- },
- "listen": {
-  "artist": "Mort Garson",
-  "work": "Mother Earth's Plantasia",
-  "why": "Mother Earth's Plantasia is an electronic album by Mort Garson released in 1976.",
-  "url": "https://en.wikipedia.org/wiki/Mother_Earth's_Plantasia",
-  "quoted": true,
-  "year": "1976"
- },
  "crossover": {
-  "field": "Military history",
-  "title": "Sound ranging",
-  "body": "In land warfare, artillery sound ranging is a method of determining the coordinates of a hostile battery using data derived from the sound of its guns firing, so called target acquisition. The same methods can also be used to direct artillery fire at a position with known coordinates, so called fire control.",
+  "body": "Marian Zazeela (1940–2024) was an American light artist, calligrapher and painter. In the early 1960s she made light shows for the Theatre of Eternal Music, in which she also sang, using slides and coloured gels in slow dissolves; in 1965 she titled this work Ornamental Lightyears Tracery. From the late 1960s she and La Monte Young presented her light with his sustained music as long-term environments called Dream Houses, including a six-year Dia Art Foundation commission (1979–1985) and the Dream House at 275 Church Street in New York, open to the public since the early 1990s.",
+  "field": "Light art",
   "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Artillery_sound_ranging",
-  "quoted": true
+  "title": "Marian Zazeela and the Dream House",
+  "url": "https://en.wikipedia.org/wiki/Marian_Zazeela"
  },
- "headline": "New across the crafts",
- "lead": "10 new stories from 7 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Gearnews and 2 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-12-12T06:55:00+01:00",
+ "headline": "La Monte Young and sound as place",
  "items": [
   {
    "cat": "music",
+   "date": "2026-12-07",
+   "deep": "Young's work is built on long, sustained tones tuned in just intonation, from Composition 1960 #7, a single interval marked to be held for a long time, to The Well-Tuned Piano. Together with Zazeela's light he treated a sound as something you enter and live inside, not a piece that starts and ends.\n\nFor anyone working with drones, room resonance or installation, his career is a reference for duration and tuning as material. The Velvet Underground, Brian Eno and Sonic Youth all named him as an influence, and CDM has collected tributes and listening links from people he taught and influenced.",
+   "signal": 3,
+   "source": "Stereogum",
+   "take": "The composer died on Friday 4 December in the Tribeca apartment he had lived in since 1963, Stereogum reports, citing the New York Times. With Marian Zazeela he created the Dream House, a sound-and-light environment first shown in 1966. His Theatre of Eternal Music included John Cale before the Velvet Underground.",
+   "title": "La Monte Young dies at 91",
+   "url": "https://stereogum.com/2529644/minimalism-pioneer-la-monte-young-dead-at-91/news"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-07",
+   "deep": "Artists rehearse off-site with the festival's sound design team beforehand and spatialise their sets in Meyer's Spacemap Go, so each performance gets its own placement and movement in the room rather than a stereo spread. Stereogum's lineup also lists Stephen O'Malley, Sarah Davachi, Raven Chacon and Charmaine Lee.\n\nIt is a useful case of a concert system treated as part of the instrument. The workflow, where spatial design is prepared with each artist before the show, carries over directly to surround installation and multichannel live sets.",
+   "signal": 3,
+   "source": "Mix",
+   "take": "Powerhouse Arts in Brooklyn will host Maximum Sound, a four-night festival of heavy and experimental music, from 11 to 14 February 2027. Its Grand Hall gets a bespoke 12-channel Meyer Sound system with loudspeakers around and above the audience. Godspeed You! Black Emperor and Merzbow head the bill.",
+   "title": "Maximum Sound: a festival built on a 12-channel system",
+   "url": "https://www.mixonline.com/live-sound/venues/powerhouse-arts-plans-spatial-audio-heavy-music-fest"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-05",
+   "deep": "The show covers infrasonic vibration, acoustic exchange between species and audible traces of ecological change. One installation makes audible, in real time, the larvae feeding inside a taxidermied peacock.\n\nParavel comes from Harvard's Sensory Ethnography Lab, where field recording is treated as a primary way of knowing a place. Here that approach is scaled up to exhibition cinema, with contact, vibration and bioacoustic recording carrying the work. It is close in subject to landscape and climate installations that try to make slow or hidden change audible.",
+   "signal": 3,
+   "source": "mumok",
+   "take": "mumok in Vienna has opened the first major exhibition of the filmmaker and anthropologist Verena Paravel, running until 30 May 2027. It grows out of her research project Cosmofonia and deals with sounds beyond human hearing. The centrepiece is Strata (2026), a large projection and sound environment about life on and around Stromboli.",
+   "title": "Verena Paravel's Exuviae listens below hearing",
+   "url": "https://www.mumok.at/en/exhibitions/verena-paravel"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-15",
+   "deep": "Applicants choose one of four project strands: Healing Soundscapes (composing for waiting areas and operating rooms at the UKE hospital), the Snappi wireless speaker system, interactive sound sculptures, or live spatial audio effects with a performance component. Residents get the Production Lab, basic technical support and documentation.\n\nThe online form asks for a project description, a short novelty statement, a motivation letter, a PDF portfolio link and a workshop proposal for people in Hamburg. Results are due by 31 January. It suits spatial installation and tool-building projects that need lab time.",
+   "signal": 3,
+   "source": "ligeti zentrum",
+   "take": "The ligeti zentrum in Hamburg offers residencies from April to the end of June 2027 for artists and scientists of any nationality. It pays €1,200 net a month and provides accommodation in Hamburg and a workspace in Harburg. Applications close on 10 January 2027 at midnight CET.",
+   "title": "ligeti zentrum residency: Where Sound Shapes Space",
+   "url": "https://ligeti-zentrum.de/residency-2027"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-09",
    "signal": 2,
-   "auto": true,
+   "source": "Mix",
+   "take": "Mix's awards-season video series talks to supervising sound editor Richard King, re-recording mixers Ron Bartlett and Doug Hemphill, production mixer Gareth John and music editor Clint Bennett. For the final film they went back to the start and built a new palette of worlds, weapons, sand textures and sandworms. Timothy Muirhead of Tonebenders moderates.",
+   "title": "The sound team of Dune: Part Three",
+   "url": "https://www.mixonline.com/news/video-the-sound-of-dune-part-three-mix-sound-for-film-awards-season-2026"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-08",
+   "signal": 2,
+   "source": "Next Best Picture",
+   "take": "Johnnie Burn, who won an Oscar for The Zone of Interest, talks about Daniel Roher's Tuner. Its lead is a piano tuner with hyperacusis who uses his hearing to crack safes. The whole film is built around how this character hears, which makes it a case study in point-of-hearing sound design.",
+   "title": "Johnnie Burn on the sound of Tuner",
+   "url": "https://nextbestpicture.com/the-next-best-picture-podcast-interview-with-tuner-sound-designer-johnnie-burn/"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-10",
+   "signal": 2,
+   "source": "Mix",
+   "take": "Gary Rydstrom, Brian Chumney and Drew Kunin discuss Spielberg's Disclosure Day in the Mix series. The film starts with physical sound inside a pro-wrestling ring and only slowly reveals the sounds of an alien presence. It is a study in holding back the unfamiliar until the grounded world is established.",
+   "title": "Gary Rydstrom on Disclosure Day",
+   "url": "https://www.mixonline.com/news/video-the-sound-of-disclosure-day-mix-sound-for-film-awards-season-2026"
+  },
+  {
+   "cat": "music",
    "date": "2026-12-12",
-   "title": "Markus Guentner on memory, Moll Reworks, and slow computers",
-   "take": "“I never tried to make anyone feel melancholic, joyful or anything else. Everyone connects their own story to the music” – in two sentences, Markus Guentner suggests the source of both the popularity and mystery behind his music.",
+   "signal": 2,
    "source": "CDM",
+   "take": "Guentner made In Moll between 1997 and 2000 entirely in software on a slow PC, turning piano, string and guitar samples into pads. The original stems were lost in a drive crash, so the new In Moll Reworks were made by resampling the finished tracks. He also tried AI stem separation and found it problematic.",
+   "title": "Markus Guentner on In Moll and its reworks",
    "url": "https://cdm.link/markus-guentner-on-memory-moll-reworks-and-slow-computers/"
   },
   {
    "cat": "tools",
+   "date": "2026-12-10",
+   "free": true,
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "StudioPort lets you run VST3 and AU plugins on iOS",
-   "take": "StudioPort is a new app that lets you run desktop VST3 and AU plugins on iOS (iPhone/iPad) through code emulation. One of the primary advantages of using iOS over Android for mobile music production is [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/studioport-lets-you-run-vst3-and-au-plugins-on-ios.html"
+   "source": "Bedroom Producers Blog",
+   "take": "A free Max for Live device by tonfall. Incoming audio excites a virtual steel plate covered in sand; the plate rings in the project's key and scale, and the sand adds tones two octaves up. Three controls set resonance, decay (about 1.5 to 16 seconds) and the sand layer. It needs Live Suite or Max for Live.",
+   "title": "HIEKKA: a sand-covered plate reverb for Live",
+   "url": "https://bedroomproducersblog.com/2026/12/10/hiekka-ableton-reverb/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-12-09",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "BOOM Library's subscription update adds more than 1,900 sounds. It includes 80 granular designs made from paper, plastic, rubber, fabric and stone, 70 recordings of a snowmobile in a remote mountain village, and over 120 ambiences from subway stations, the Rijksmuseum and Greek and Turkish coasts.",
+   "title": "BOOM ONE adds granular designs and a snowmobile",
+   "url": "https://www.prosoundweb.com/boom-library-adds-granular-designs-field-recordings-to-boom-one/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-11",
+   "signal": 2,
+   "source": "EurekAlert",
+   "take": "University of Helsinki researchers report that Zanzibar's tree hyraxes differ from mainland animals in fur, skull and especially voice, including a loud call they named the chackle. The team also recorded the songs of island and mainland tree hyraxes for the first time. Fewer than 200 animals may remain.",
+   "title": "A new hyrax species, told apart by its call",
+   "url": "https://www.eurekalert.org/news-releases/1155592"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-07",
+   "signal": 2,
+   "source": "Phys.org",
+   "take": "University of Manitoba researchers used hydrophones in the Churchill River estuary during summer 2020, when pandemic limits kept boat traffic low, as a quiet baseline. Belugas called more by day and followed the tide up and down the estuary. The data is meant as a benchmark before planned port and shipping expansion.",
+   "title": "A quiet-year baseline for Churchill's belugas",
+   "url": "https://phys.org/news/2026-12-acoustic-baseline-churchill-beluga-population.html"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-10",
+   "signal": 2,
+   "source": "KeenGamer",
+   "take": "At The Game Awards in Los Angeles on 10 December, Grand Theft Auto VI won Best Audio Design and Best Score and Music. The other audio design nominees were Control Resonant, Resident Evil Requiem, Ace Combat 8 and Star Wars: Galactic Racer. The list is a ready reference for this year's game audio.",
+   "title": "GTA VI wins Best Audio Design at The Game Awards",
+   "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-winners-nominees-full-list/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-12-31",
+   "free": true,
+   "signal": 2,
+   "source": "Forum Wallis",
+   "take": "Ars Electronica Forum Wallis in Switzerland invites acousmatic works for its festival on 3–6 June 2027. There is no entry fee; 26 pieces will be performed and composers receive royalties and paid accommodation. The deadline is 31 December 2026; check format details in the call PDF.",
+   "title": "Forum Wallis 2027 call for acousmatic works",
+   "url": "https://forumwallis.ch/programm-2027arselectronicaforumwallis.htm"
+  },
+  {
+   "cat": "calls",
+   "date": "2027-01-01",
+   "signal": 2,
+   "source": "Aristotle University of Thessaloniki",
+   "take": "The sixth International Competition of Electronic Music Iannis Xenakis in Thessaloniki accepts one loudspeaker-only work per composer, 2 to 8 channels and 7 to 15 minutes. The fee is €15, prizes are €600, €400 and €300, and selected works are performed in November 2027. Deadline 1 January 2027.",
+   "title": "Iannis Xenakis electronic music competition",
+   "url": "https://xenakis.web.auth.gr/rules/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "A Synthtopia reader built a Max application that drives the Electribe ER-1 drum machine's parameters with NRPN messages from Ableton Live, playing it like a strange polysynth. No hardware modification is needed. The controller is sold for $19.",
+   "title": "Turning a Korg ER-1 into a polysynth with Max",
+   "url": "https://www.synthtopia.com/content/2026/12/11/how-to-turn-the-korg-electribe-er-1-into-a-twisted-polysynth/"
   },
   {
    "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "D’Orchestra Is A Free Crumar Performer String Machine Plugin",
-   "take": "Fangtooth Instruments’ free D’Orchestra recreates a vintage Crumar Performer string machine with 49 sampled keys, three blendable channels, extensive modulation and a built-in effects rack.… Read More D’Orchestra Is A Free Crumar Performer String Machine Plugin",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/12/dorchestra-is-a-free-crumar-performer-string-machine-plugin/",
-   "free": true
+   "date": "2026-12-09",
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Manifest Audio's suite turns data into MIDI, waveforms and effect modulation. Version 1.1 adds global temperature, sea ice, El Niño and earthquake data sets and a shared scale across plugins. The bundle costs $199; the article is sponsored by the developer.",
+   "title": "Sonification Tools 3 adds climate data",
+   "url": "https://bedroomproducersblog.com/2026/12/09/manifest-audio-sonification-tools/"
   },
   {
-   "cat": "film",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "AAFmonger: Free AAF to Pro Tools Conform Tool for 2026",
-   "take": "AAFmonger matches your edit to the original production recordings and builds a Pro Tools session directly from the source audio.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/aafmonger-aaf-to-pro-tools-session-free-tool-from-loudness-films",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "Christmas Guitar Gear Wishlist: 5 Dream Products I’d Love to Own",
-   "take": "This is my Christmas guitar gear wishlist. If money were no object, all of these products would be coming down my chimney on Christmas morning.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/christmas-guitar-gear-5-dream-products-id-love/"
+   "cat": "sounddesign",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "Rekkerd.org",
+   "take": "SoundMorph's largest electrical collection has 1,101 files, from small electrical textures and Foley to heavy discharges and designed sounds. It lists at $99, with a $29 launch price until 20 December.",
+   "title": "SoundMorph SPARK 2 electrical library",
+   "url": "https://rekkerd.org/soundmorph-launches-spark-2-electrical-sound-effects-library/"
   },
   {
    "cat": "radio",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "Baofeng DM-32 Radio Hacked Over-the-Air",
-   "take": "Your Baofeng DM-32 radio is just sitting there listening, when all of a sudden its LEDs start blinking, the screen displays “PWND” and it keys up the transmitter and leaves …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/"
+   "date": "2026-12-07",
+   "signal": 1,
+   "source": "ABC7 New York",
+   "take": "The Golden Globes' podcast category, in its second year, nominates This American Life alongside talk shows such as SmartLess and Good Hang with Amy Poehler. It is the first produced documentary-style audio show in the category. The ceremony is on 10 January 2027.",
+   "title": "This American Life among Golden Globes podcast nominees",
+   "url": "https://abc7ny.com/story/2027-golden-globes-every-nominee-film-television-podcast/20127867/"
   },
   {
-   "cat": "film",
+   "cat": "access",
+   "date": "2026-12-05",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "Ludwig Göransson Put Up Walls Inside ‘The Odyssey’ Score So It Would Sound Like Something We’ve Never Heard Before",
-   "take": "The composer tells IndieWire about going on his own musical odyssey to find ancient, resonant sounds.",
-   "source": "IndieWire (craft)",
-   "url": "https://www.indiewire.com/features/craft/ludwig-goransson-the-odyssey-score-interview-1235235658/"
+   "source": "Hearing Health & Technology Matters",
+   "take": "The Orka O1 Pro won Best Technology Design at the Wallpaper* China Design Awards. It combines Bose noise cancellation with hearing-aid processing to help with speech in noise and the boomy sound of one's own voice in a closed ear. Hearing tech is being judged here as consumer design.",
+   "title": "A hearing aid wins a design award",
+   "url": "https://hearinghealthmatters.org/hearing-technologies/2026/orka-china-design/"
   },
   {
-   "cat": "synthesis",
+   "cat": "calls",
+   "date": "2026-11-21",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "Carousel Is A Six-Voice Round-Robin Synthesizer Built Around Daisy Seed",
-   "take": "Laboratory 0 is developing Carousel, a six-voice round-robin hardware synthesizer built around Electrosmith Daisy Seed, with multitimbral MIDI, per-voice editing and one-button patch generation.… Read More Carousel Is A Six-Voice Round-Robin Synthesizer Built Around Daisy Seed",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/12/carousel-is-a-six-voice-round-robin-synthesizer-built-around-daisy-seed/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "Jam Pedals Zenotron Is a Multi-Effects Pedal Designed With Jamiroquai’s Matt Johnson",
-   "take": "Chorus, delay and distortion combine in Jam Pedals Zenotron, an analog multi-effects stompbox for guitars, synths and studio use.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/jam-pedals-zenotron-synth/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "Circuit Happy Introduces Missing Link Packs For Wireless Studio Sync",
-   "take": "Circuit Happy’s three Missing Link bundles combine its wireless Ableton Link desktop and Eurorack hardware to synchronize separate rigs, modular cases and hybrid studios, with a 15% saving over individual purchases.… Read More Circuit Happy Introduces Missing Link Packs For Wireless Studio Sync",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/12/circuit-happy-introduces-missing-link-packs-for-wireless-studio-sync/"
+   "source": "Regional Cultural Centre",
+   "take": "The Regional Cultural Centre in Letterkenny, Ireland, offers at least five studio days and an artist fee of €500 to €1,000 to electronic musicians and sound artists based anywhere. No finished piece is expected. Applications by email close on 10 January 2027 at 22:00.",
+   "title": "RCC Sound Studio Residencies 2027",
+   "url": "https://regionalculturalcentre.com/open-call-rcc-sound-studio-residencies-2027/"
   }
- ]
+ ],
+ "key": "2026-12-12",
+ "label": "Sat 12 Dec 2026",
+ "lead": "La Monte Young, the composer who made sustained tones and just intonation into a lifelong practice, has died at 91. Spatial sound featured in other news: a new Brooklyn festival is building a 12-channel Meyer system for heavy and experimental music, and Verena Paravel's mumok show in Vienna deals with sound beyond human hearing. Awards-season interviews opened up the sound of Dune: Part Three, Disclosure Day and Tuner. Several calls for multichannel and spatial work close between 31 December and 10 January.",
+ "listen": {
+  "artist": "Pauline Oliveros, Stuart Dempster and Panaiotis",
+  "url": "https://en.wikipedia.org/wiki/Deep_Listening_(album)",
+  "why": "The debut of the Deep Listening Band was recorded on 8 October 1988 inside the Fort Worden Cistern in Port Townsend, Washington, an empty water tank of about two million US gallons with a reverberation time of 45 seconds. Oliveros played accordion, Dempster trombone and didjeridu, and Panaiotis voice and electronics, with sustained tones that the space holds and blends. Al Swanson recorded it on location and edited it with Dempster in December 1988.",
+  "work": "Deep Listening",
+  "year": "1989"
+ },
+ "photo": {
+  "alt": "Tanpura maker Balasaheb Mirajkar tuning a tanpura, the long-necked drone lute of Indian classical music, before a concert in Sangli, Maharashtra.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Balasaheb_Mirajkar_tunes_his_tanpura_for_a_concert_in_Sangli.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/Balasaheb_Mirajkar_tunes_his_tanpura_for_a_concert_in_Sangli.jpg",
+  "title": "Balasaheb Mirajkar tunes his tanpura for a concert in Sangli"
+ },
+ "poem": {
+  "author": "Giosuè Carducci",
+  "lang": "Italian",
+  "note": "Written between January and March 1881 in elegiac couplets and collected in the Odi barbare. Carducci died in 1907, so the poem is in the public domain; the text follows the Liber Liber edition.",
+  "source": {
+   "label": "Liber Liber: Carducci, Odi barbare (PDF)",
+   "url": "https://linux.studenti.polito.it/static_resources/liberliber/biblioteca/c/carducci/odi_barbare/pdf/odi_ba_p.pdf"
+  },
+  "text": "Lenta fiocca la neve pe 'l cielo cinerëo: gridi,\nsuoni di vita piú non salgon da la città,\nnon d'erbaiola il grido o corrente rumore di carro,\nnon d'amor la canzon ilare e di gioventú.\nDa la torre di piazza roche per l'aere le ore\ngemon, come sospir d'un mondo lungi dal dí.\nPicchiano uccelli raminghi a' vetri appannati: gli amici\nspiriti reduci son, guardano e chiamano a me.\nIn breve, o cari, in breve - tu càlmati, indomito cuore -\ngiú al silenzio verrò, ne l'ombra riposerò.",
+  "title": "Nevicata",
+  "work": "Odi barbare",
+  "year": "1881"
+ },
+ "radar": [
+  {
+   "date": "2026-12-31",
+   "note": "Free entry, fixed-media works for the June 2027 festival in Switzerland.",
+   "title": "Forum Wallis acousmatic call closes",
+   "url": "https://forumwallis.ch/programm-2027arselectronicaforumwallis.htm"
+  },
+  {
+   "note": "Theme Process...ing, with a Spatial Audio Experimentation Lab and Alva Noto and Fennesz at Hamburger Bahnhof on 29 and 30 January.",
+   "title": "CTM Festival, Berlin",
+   "url": "https://www.ctm-festival.de/festival-2027/welcome",
+   "when": "22–31 Jan 2027"
+  },
+  {
+   "note": "Four nights on a 12-channel Meyer Sound system at Powerhouse Arts.",
+   "title": "Maximum Sound, Brooklyn",
+   "url": "https://www.mixonline.com/live-sound/venues/powerhouse-arts-plans-spatial-audio-heavy-music-fest",
+   "when": "11–14 Feb 2027"
+  },
+  {
+   "date": "2027-02-12",
+   "note": "Copenhagen Contemporary surveys women pioneers of installation art, with walk-in works of mist, heat, wind, sound and light.",
+   "title": "Inside Other Spaces opens in Copenhagen",
+   "url": "https://www.e-flux.com/announcements/6788703/program-2027"
+  }
+ ],
+ "range": "5 December – 12 December 2026",
+ "seed": {
+  "kind": "concept",
+  "note": "In music, a drone is a harmonic or monophonic effect in which a note or chord sounds continuously through most or all of a piece. The word also names the part of an instrument that makes the sustained sound, such as the drone pipes of a bagpipe, the drone strings of a hurdy-gurdy or the fifth string of a five-string banjo.\n\nIn Indian classical music the tanpura supplies the drone, and the sitar, sarod, sarangi and rudra veena carry drone strings of their own. Wikipedia's article notes that the sustained single tones in La Monte Young's music and in the work of many of his students qualify as drones, and that they gave the impetus for minimalism.",
+  "source": {
+   "label": "Wikipedia: Drone (music)",
+   "url": "https://en.wikipedia.org/wiki/Drone_(music)"
+  },
+  "text": "Drone"
+ }
 }

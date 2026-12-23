@@ -1,287 +1,287 @@
 {
- "key": "2026-11-14",
- "label": "Sat 14 Nov 2026",
- "range": "12 November – 14 November 2026",
- "generated": "2026-11-14T13:16:33+01:00",
- "auto": true,
- "seed": {
-  "kind": "photo",
-  "text": "A concert hall - Flickr - odako1",
-  "note": "w/ Nikon 1 V1 +11mm",
-  "photo": {
-   "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/A_concert_hall_-_Flickr_-_odako1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:A_concert_hall_-_Flickr_-_odako1.jpg",
-   "title": "A concert hall - Flickr - odako1",
-   "alt": "w/ Nikon 1 V1 +11mm",
-   "credit": "Koichi Oda",
-   "licence": "CC BY-SA 2.0",
-   "category": "Concert halls"
-  },
-  "quoted": true,
-  "source": {
-   "label": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/File:A_concert_hall_-_Flickr_-_odako1.jpg"
-  }
- },
- "photo": {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/A_concert_hall_-_Flickr_-_odako1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "page": "https://commons.wikimedia.org/wiki/File:A_concert_hall_-_Flickr_-_odako1.jpg",
-  "title": "A concert hall - Flickr - odako1",
-  "alt": "w/ Nikon 1 V1 +11mm",
-  "credit": "Koichi Oda",
-  "licence": "CC BY-SA 2.0",
-  "category": "Concert halls"
- },
- "listen": {
-  "artist": "Pierre Schaeffer and Pierre Henry",
-  "work": "Symphonie pour un homme seul",
-  "why": "Symphonie pour un homme seul is a musical composition by Pierre Schaeffer and Pierre Henry, composed in 1949–1950. It is an important early example of musique concrète.",
-  "url": "https://en.wikipedia.org/wiki/Symphonie_pour_un_homme_seul",
-  "quoted": true
- },
  "crossover": {
-  "field": "Product/UX",
-  "title": "The Macintosh startup chime",
-  "body": "The startup sequence for Apple's Macintosh computers includes hardware tests and diagnostics which can trigger the startup chimes, or other instances of success or failure or both of the startup routines.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Macintosh_startup",
-  "quoted": true
+  "body": "Roy Lichtenstein's 1963 diptych Whaam!, 1.7 by 4 metres, adapts an Irv Novick panel from DC's All-American Men of War No. 89 (1962). The word WHAAM! sits above the exploding plane in the right panel and works as the graphic equivalent of a sound effect. Lichtenstein made it yellow, where it was red in the comic and white in his sketch, which ties the word to the colour of the explosion. Tate bought the painting in 1966.",
+  "field": "Comics and pop art",
+  "source": "Wikipedia: Whaam!",
+  "title": "Whaam!: a sound effect as a painting",
+  "url": "https://en.wikipedia.org/wiki/Whaam!"
  },
- "headline": "New across the crafts",
- "lead": "23 new stories from 11 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 6 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-14T07:45:00+01:00",
+ "headline": "Tracking voices, taming long reverbs",
  "items": [
   {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Harps with flowers that bloom and more fanciful creations of Monique Evette",
-   "take": "If you don't know her work, computer scientist Monique \"Evette\" Byars has built spectacular, animated instruments, merging digital modeling and fabrication techniques. Flowers bloom. Guitars are reimagined as koi ponds. Sounds get transformed into wearable resin structures.",
-   "source": "CDM",
-   "url": "https://cdm.link/fanciful-creations-of-monique-evette/"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-14",
-   "title": "Is Protility The Best Free Utility Plugin In 2026?",
-   "take": "Mike came across Protility, a versatile tool for gain staging, stereo width control, and phase correction. Designed to streamline essential mix tasks, Protility helps producers achieve a clean, balanced, professional sound, and it struck him that Protility would replace the favourite utility plugin…",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/is-protility-the-best-free-utility-plugin-in-2026",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-14",
-   "title": "Behringer Opens New AQ64L 64-Pad MIDI Controller To Custom Firmware",
-   "take": "Behringer’s AQ64L is an 8×8 RGB clip-launch controller with dedicated Ableton Live and FL Studio integration. Music Tribe has also published a developer kit for creating and installing custom firmware.… Read More Behringer Opens New AQ64L 64-Pad MIDI Controller To Custom Firmware",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/13/behringer-opens-new-aq64l-64-pad-midi-controller-to-custom-firmware/"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Xfer Records Shrub: little Serum as a free plugin for mac, Linux and Windows",
-   "take": "Xfer Records Shrub is also a free mini Serum wavetable Synthesizer plugin for macOS, Linux, Windows, and hardware with a VST3 host. This evening, Steve Duda released the Shrub custom firmware for the M-VAVE FM-1 [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/xfer-record-shrub-little-serum-as-a-free-plugin-for-mac-linux-and-windows.html",
-   "free": true
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "The Tragic Life and Outsized Legacy of Bill Evans",
-   "take": "He was one of the 20th century's greatest jazz pianists, leaving behind a discography of essential recordings and live performances. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/lists/bill-evans-album-guide"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "StereoGhost releases PhaseKicker, an automatic kick-bass phase alignment plugin",
-   "take": "StereoGhost has released PhaseKicker, a plugin that automatically adjusts the phase relationship between your kick and bass on every kick hit. The Swiss developer is offering PhaseKicker for $35/€39 during its introductory sale, advertised to run until November 30, 2026.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/13/stereoghost-releases-phasekicker-an-automatic-kick-bass-phase-alignment-plugin/"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-14",
-   "title": "Reverse Engineering Score Perfect to Rescue its Files",
-   "take": "There are myriad challenges associated with data preservation – bit rot, loss of metadata, and hardware failures, among others – but one of the hardest is making sure that the …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/11/14/reverse-engineering-score-perfect-to-rescue-its-files/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-14",
-   "title": "Edu Request - Mohammad Reza Galehdaripoor",
-   "take": "Derivative Username ashkan.galehdari Full name Mohammad Reza Galehdaripoor Academic email ashkan.galehdaripoor@student.ahk.nl Address Roosje Vosstraat 51 City Amsterdam State / Province North Holland Zip code 1069 RA Country Netherlands Phone number +31 684087939 Educational Institution Amsterdamse…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-mohammad-reza-galehdaripoor/75716"
-  },
-  {
    "cat": "stage",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-14",
-   "title": "The Sadness of Things: The Life And Art Of Ryuichi Sakamoto",
-   "take": "The English publication of Ryuichi Sakamoto's memoir, Music Sets you Free, coincides with an exhition at Hamburger Bahnhof in Berlin. Together, they prove a fitting testament to one of the great musical minds of the twentieth century Portrait of Ryuichi Sakamoto © 2020 KAB Inc.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/culture/art/the-sadness-of-things-the-life-and-art-of-ryuichi-sakamoto/"
+   "date": "2026-11-11",
+   "deep": "Nothing is flown. Eight PA stacks hide under a net at the stage front, and small cube speakers inside the set act as localisation points so each voice seems to come from the actor. The tracking tags move that image with the performers, and the drive-in scene sends vehicle effects around the audience.\n\nThe constraint is the useful part: the team could not play loud but still had to reach 3,000 people. Object-based delay and level matrixing, rather than raw SPL, carries intelligibility and direction. It is a working model for outdoor theatre and site-specific pieces where neighbours set the limits.",
+   "free": false,
+   "signal": 3,
+   "source": "ProSoundWeb",
+   "take": "Audiopool's Youssef Iskander and Tom Strebel designed the sound for Grease at the Thunerseespiele, a 3,000-seat lakeside venue near homes with strict noise limits. A 64-channel TiMax SoundHub fed more than 40 outputs, with about 30 performers wearing TrackerD4 tags.",
+   "title": "TiMax tracks 30 voices for an open-air Grease",
+   "url": "https://www.prosoundweb.com/timax-shapes-sound-design-for-grease-at-thunerseespiele-in-switzerland/"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Iconic Synths: 10 Game-Changing Synthesizers",
-   "take": "These are the iconic synths that made the biggest impact on music - and how you can get their sound even today.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/iconic-synths-1/"
+   "cat": "space",
+   "date": "2026-11-11",
+   "deep": "Delay speakers (FP12) stood every 6 metres down the nave, four per side, so listeners further back got direct sound before the room's tail. Coverage was modelled in Martin Audio's DISPLAY 3 to keep energy off the roof and other hard reflective surfaces.\n\nThe approach is to feed the room as little as possible and give each listener a short, local direct path. The same logic applies to any very live space used for performance or installation: churches, tanks, industrial halls. The space's long decay stays audible, but it no longer smears the words.",
+   "free": false,
+   "signal": 3,
+   "source": "ProSoundWeb",
+   "take": "Liverpool Cathedral has about 13 seconds of natural reverberation. For the summer 2026 concert series, integrator dBS Solutions hung two six-element Martin Audio Wavefront Precision arrays on 6 m towers, with SXCF118 subs and FP8 front fills.",
+   "title": "Concerts against 13 seconds of reverb in Liverpool Cathedral",
+   "url": "https://www.prosoundweb.com/martin-audio-helps-address-acoustic-challenges-at-liverpool-cathedral-in-england/"
   },
   {
-   "cat": "radio",
-   "signal": 1,
-   "auto": true,
+   "cat": "tools",
+   "date": "2026-11-12",
+   "deep": "Patches are wired with virtual cables and can be edited on the device or in a browser emulator. Changes sync both ways over USB, and the emulator runs without the hardware, so you can try the whole system before buying anything. Installing needs desktop Chrome or Edge, and the installer can restore the original firmware.\n\nIt shows how far cheap mass-market hardware can be pushed by open firmware. A small keyboard becomes a self-contained patchable instrument you can take to a field session or a stage, with source code you can read and change.",
+   "free": true,
+   "signal": 3,
+   "source": "Synthtopia",
+   "take": "Matt Kuebrich's Patchwerk replaces the firmware of the low-cost M-Vave FM-1 keyboard with a modular environment of 85 modules for synthesis, effects, sequencing and sampling. It is free and GPL-3.0, now at version 1.0.3.",
+   "title": "Patchwerk: free modular firmware for the M-Vave FM-1",
+   "url": "https://www.synthtopia.com/content/2026/11/12/patchwerk-turns-the-m-vave-fm-1-into-a-modular-synthesizer/"
+  },
+  {
+   "cat": "field",
+   "date": "2026-11-11",
+   "free": false,
+   "signal": 2,
+   "source": "Avant Music News",
+   "take": "Successive Instants (Room40, 15 January 2027) collects eight gong improvisations recorded during a May 2026 residency at Bundanon, Australia. Hadžić listened to the site for a week before recording and kept each piece as a single take. Lawrence English mastered it. The same post announces OWA's Heavenbloc, built from city field recordings.",
+   "title": "Ira Hadžić records gongs after a week of listening",
+   "url": "https://avantmusicnews.com/2026/11/11/forthcoming-releases-from-room40-and-a-guide-to-saints/"
+  },
+  {
+   "cat": "games",
    "date": "2026-11-13",
-   "title": "Witcher 3 devs use AI to help Polish voice actor reprise role of Geralt after stroke",
-   "take": "After a stroke left him unable to do the voice of the Witcher series' main character anymore, Jacek Rozenek consented to using AI for Witcher 3's next expansion.",
+   "free": false,
+   "signal": 2,
    "source": "Game Developer",
+   "take": "CD Projekt Red is using Respeecher on Jacek Rozenek's new recordings for the Witcher 3 expansion Songs of the Past. A stroke made his voice lower and gruffer; the tool, trained on his earlier Witcher sessions, shifts new takes towards his old sound. Rozenek consented and was hired and paid, and the studio calls it an exception made for health reasons.",
+   "title": "Respeecher restores Geralt's Polish voice after a stroke",
    "url": "https://www.gamedeveloper.com/production/polish-voice-actor-for-geralt-returns-for-the-witcher-3-with-ai"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-14",
-   "title": "DJW Audio Intros DW-303, a Free Open-Source TB-303-Style Synthesizer",
-   "take": "DJW Audio's DW-303 is a free, open-source TB-303-style bass synthesizer featuring circuit-modeled sound generation, a 16-step sequencer, 64 patterns and support for multiple plugin formats and operating systems.… Read More DJW Audio Intros DW-303, a Free Open-Source TB-303-Style Synthesizer",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/13/djw-audio-intros-dw-303-a-free-open-source-tb-303-style-synthesizer/",
-   "free": true
+   "cat": "tools",
+   "date": "2026-11-12",
+   "free": true,
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "Kael Barba's CosmicSynth v0.1.0 loads waveform data from observatories such as LIGO and uses it to modulate pitch and filtering. It has five presets based on different astrophysical events, a live spectrogram and a visualiser. Free and open source, Windows VST3 only.",
+   "title": "CosmicSynth plays gravitational-wave data",
+   "url": "https://www.kvraudio.com/news/cosmicsynth-released---free-vst3-synthesizer-that-turns-gravitational-wave-physics-into-music-69786"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
+   "cat": "art",
    "date": "2026-11-13",
-   "title": "Xfer Records Shrub: the little “Serum” brother for M-VAVE FM-1 is available now (beta)",
-   "take": "Steve Duda of Xfer Records is working on Shrub, a stripped-down version of Serum for the M-VAVE FM-1 Synthesizer, available now: beta! At the end of October, Steve Duda of Xfer Records—the developer behind Serum—announced [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/xfer-records-shrub-serum-for-m-vave-fm-1-before-gta-6.html"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Surround Client Reviews Without the Room: Source-Nexus 2026",
-   "take": "Source Elements added a real-time surround downmixer to Source-Nexus Review in Source-Nexus Suite 1.6. In this article we look at why you might want to run a remote review session, and how Source-Nexus takes most of the work out of it.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/remote-surround-review-source-nexus-downmix-session"
+   "free": false,
+   "signal": 2,
+   "source": "CDM",
+   "take": "CDM profiles the New York computer scientist and maker, whose work includes a harp with blooming flowers, guitars reimagined as koi ponds and wearable resin pieces made from sound. Her earlier Python and NumPy project generateSTL turns audio into 3D-printable STL files; the code is on GitHub.",
+   "title": "Monique Evette Byars: harps, resin and sound as STL",
+   "url": "https://cdm.link/fanciful-creations-of-monique-evette/"
   },
   {
    "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Essential Releases, November 13, 2026",
-   "take": "Experimental dub, psychedelic pop, and more. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/essential-releases/essential-releases-november-13-2026"
+   "date": "2026-11-11",
+   "free": false,
+   "signal": 2,
+   "source": "Avant Music News",
+   "take": "Geophonics (Superior Viaduct, 27 November) uses cello feedback and a bass amplifier pressed against a grand piano to excite its strings into drones and overtones. One track, Soft Landing, adds an ARP 2500. The same round-up lists Otomo Yoshihide and Quentin Rollet's Flying Kaijus.",
+   "title": "Leila Bordreuil sets a piano ringing with cello feedback",
+   "url": "https://avantmusicnews.com/2026/11/11/newsbits-otomo-yoshihide-miriam-leo-eli-pina-magic-tuber-stringband-leila-bordreuil/"
   },
   {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Edu Request - Luna Jones",
-   "take": "Derivative Username Captivated Full name Luna Jones Academic email corehoof@gmail.com Address 4409 Guadalupe st., Apt 8 City Austin State / Province TX Zip code 78751 Country United States Phone number 5406563918 Educational Institution UT Austin Phone Number of Educational Institution 512-475-9400…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-luna-jones/75715"
+   "cat": "nature",
+   "date": "2026-11-12",
+   "free": false,
+   "signal": 2,
+   "source": "Bioengineer.org",
+   "take": "Shabangu and Yemane analysed passive acoustic recordings from 2014 to 2023 at Maud Rise, the Prince Edward Islands and four stations off South Africa. Calling by 11 species, nine cetaceans, the crabeater seal and a fish, tracked sun height, moon phase, moonlight and cloud cover. The paper is open access in Frontiers in Ecology and Evolution.",
+   "title": "Ocean calls follow the moon and clouds, not the clock",
+   "url": "https://bioengineer.org/moonlight-sunlight-and-clouds-predict-marine-animal-vocalizations-across-southern-oceans/"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
+   "cat": "tools",
    "date": "2026-11-13",
-   "title": "Solar Guitars Type H Guillotine Headless Multiscale Travel Guitars",
-   "take": "Solar Guitars launches two new Type H Guillotine Headless Multiscale Travel Guitars!",
+   "free": false,
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "Seconds is a bank of 48 bandpass filters tuned in whole-tone steps. The spectrum can be sequenced from MIDI, or one sound's spectrum frozen and imposed on another, with per-band ring modulation, odd/even panning, saturation and sample-rate reduction. $29 until 31 December, then $49.",
+   "title": "AudioThing Seconds, a spectral filter bank made with Hainbach",
+   "url": "https://www.kvraudio.com/news/audiothing-releases-seconds---spectral-sound-design-effect-plugin-69805"
+  },
+  {
+   "cat": "games",
+   "date": "2026-11-13",
+   "free": false,
+   "signal": 2,
+   "source": "TechRadar",
+   "take": "The Flight (Joe Henson and Alexis Smith) explain how they fitted their synth-and-acoustic sound to the classic Bond palette of brass, strings, jazz and guitar. They held back on quoting the famous themes and aimed for music that places the player inside Bond's world.",
+   "title": "Scoring 007 First Light between legacy and hybrid",
+   "url": "https://www.techradar.com/gaming/007-first-light-composers-explain-how-they-honoured-the-legacy-sound-of-bond-while-leaving-plenty-of-room-for-more-modern-elements"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-11-13",
+   "free": false,
+   "signal": 2,
+   "source": "Podnews",
+   "take": "WNYC Studios named Molly Webster co-host alongside Latif Nasser. She joined as an associate producer in 2012 and became the show's first senior correspondent in 2020. Lulu Miller moves to the kids' show Terrestrials but stays as a correspondent. Radiolab turns 25 in 2027.",
+   "title": "Molly Webster becomes Radiolab co-host",
+   "url": "https://podnews.net/press-release/molly-webster-radiolab"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-11",
+   "free": false,
+   "signal": 1,
    "source": "Gearnews",
-   "url": "https://www.gearnews.com/solar-guitars-type-h-guillotine/"
+   "take": "Universal Audio released a native Cooper Time Cube. The 1971 UREI original sent sound through a speaker into a coiled plastic tube and picked it up with a microphone at the other end, giving 14 and 16 ms delays. The plug-in extends this to 2.5 seconds with sync, ducking and wet EQ.",
+   "title": "UA models the garden-hose delay",
+   "url": "https://www.gearnews.com/universal-audio-cooper-time-cube-studio/"
   },
   {
    "cat": "synthesis",
+   "date": "2026-11-12",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-14",
-   "title": "Spitfire Audio Releases Eric Whitacre Eternity, Combining Analog Synths, Piano and Processed Choir",
-   "take": "Spitfire Audio's Eric Whitacre Eternity combines recordings of analog synthesizers, a historic family piano and heavily processed choir with more than 200 presets, dual-layer sound design and effects drawn from Whitacre's own studio setup.… Read More Spitfire Audio Releases Eric Whitacre Eternity,…",
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/13/spitfire-audio-releases-eric-whitacre-eternity-combining-analog-synths-piano-and-processed-choir/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "AudioThing Seconds: Hainbach’s new filter bank plugin lets you dig into the sonic unknown",
-   "take": "AudioThing Seconds: Hainbach’s new filter bank plugin uses per-band filtering and ring modulation to help you dig into the sonic unknown. The Berlin-based musician Hainbach has a strong fondness for filter banks. Together with Bram [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/audiothing-seconds-hainbachs-new-filter-bank-plugin-lets-you-dig-into-the-sonic-unknown.html"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Quiet Art WaveRider v5 Adds Dialog Mode And VST/AU Support",
-   "take": "Quiet Art has today announced WaveRider v5, a full overhaul of its long-running dialogue levelling plugin, alongside Dialog Mode, a neural speech detection feature that also comes to WaveRider TG v2 and LoudnessGracious v1.1.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/quiet-art-waverider-v5-adds-dialog-mode-and-vst/au-support"
+   "take": "inMusic put an MPC Plugin SDK on GitHub under the MIT licence: a C++ framework with templates, a host simulator and tools for touchscreen and Q-Link mapping. Its documentation covers generating plugins with AI coding assistants. It needs MPC OS 3.10.1 or later.",
+   "title": "Akai publishes an MPC plugin SDK",
+   "url": "https://www.synthtopia.com/content/2026/11/12/akai-opens-mpc-3-to-vibe-coding-with-latest-update/"
   },
   {
    "cat": "music",
+   "date": "2026-11-12",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Donwill & The Expert, “EXPERTISE”",
-   "take": "A rap scholar shows off the joy he finds in the craft. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/donwill-the-expert-expertise-review"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Edu Request - Benoît Mariot",
-   "take": "Derivative Username Bernuald Full name Benoît Mariot Academic email 1ben@bluewin.ch Address 13 chemin de la bergerie 1236 Cartigny City Genève State / Province Genève Country Suisse Phone number 079 898 19 79 Educational Institution Manufacture Phone Number of Educational Institution 21 557 41 60…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-beno%C3%AEt-mariot/75714"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Helpful Guitar Gear: 5 Accessories I Couldn’t Live Without",
-   "take": "Helpful guitar gear can be the make-or-break of any guitarist's setup. From capos to cloths, here's what I'd recommend to every player.",
    "source": "Gearnews",
-   "url": "https://www.gearnews.com/helpful-guitar-gear-5-accessories/"
+   "take": "Jean-Michel Jarre's Oxygene, recorded in his Paris apartment in 1976, has been remastered at Abbey Road from the original tapes for a 50th-anniversary edition with its first Dolby Atmos version. Out 20 November on vinyl, CD and Blu-ray.",
+   "title": "Oxygene at 50 gets a first Atmos mix",
+   "url": "https://www.gearnews.com/dreadbox-reissues-synth-journal/"
+  },
+  {
+   "cat": "access",
+   "date": "2026-11-13",
+   "free": false,
+   "signal": 1,
+   "source": "MusicRadar",
+   "take": "Drummer Roger Taylor, 66, said his tinnitus has been getting steadily worse and that he is following medical advice to stop. MusicRadar cites the RNID estimate that about one adult in seven has tinnitus.",
+   "title": "Duran Duran's Roger Taylor retires because of tinnitus",
+   "url": "https://www.musicradar.com/artists/drummers/duran-duran-drummer-roger-taylors-tinnitus-forces-him-to-quit-band-for-the-second-time"
+  },
+  {
+   "cat": "access",
+   "date": "2026-11-11",
+   "free": true,
+   "signal": 1,
+   "source": "Hearing Health & Technology Matters",
+   "take": "Sherri Smith's randomised trial at Duke, published in JAMA Otolaryngology, followed first-time users over 50 with mild to moderate loss. Two aids gave about 5% more self-reported benefit; both groups improved, and about 29% chose one aid in the end.",
+   "title": "One hearing aid or two: a trial in 275 adults",
+   "url": "https://hearinghealthmatters.org/thisweek/2026/evidence-one-or-two-hearing-aids/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-11-10",
+   "free": false,
+   "signal": 1,
+   "source": "A Sound Effect",
+   "take": "A Sound Effect's weekly round-up includes Forbidden Tonalities, 1950s sci-fi from simulated vacuum-tube circuits, Open Studio Post's Greek Walla, Atlas Sound Library's London Tube, drift cars and a 285-sound giant squishy ball.",
+   "title": "44 new SFX libraries, from tube sci-fi to Greek walla",
+   "url": "https://www.asoundeffect.com/44-new-sound-effects-libraries-sci-fi-drift-cars/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-30",
+   "free": true,
+   "signal": 1,
+   "source": "Sound and Music",
+   "take": "For disabled, Deaf and neurodivergent professional-level musicians based in the UK, aged 18 or over. Auditions are in Bristol on 16–17 February 2027. Deadline 30 November 2026, 10am.",
+   "title": "Paraorchestra musician callout",
+   "url": "https://soundandmusic.org/opportunities/listing/the-2026-paraorchestra-musician-callout-is-open-now/"
+  },
+  {
+   "cat": "calls",
+   "date": "2027-01-15",
+   "free": true,
+   "signal": 1,
+   "source": "CEC conference list",
+   "take": "Call for articles for issue 32/3, guest-edited by Manuella Blackburn and Adam Stanovic, on craft, tools, DIY ethics, mastery and how AI affects skill and authorship. Practice-based submissions are welcome. Deadline 15 January 2027.",
+   "title": "Organised Sound: Art and Craft in Electroacoustic Music",
+   "url": "https://groups.google.com/g/cec-conference/c/R9o-XRhyVYs"
+  },
+  {
+   "cat": "calls",
+   "date": "2027-02-01",
+   "free": true,
+   "signal": 1,
+   "source": "Bilkent University",
+   "take": "Bilkent University's symposium in Ankara (7–12 June 2027) asks for fixed-media works up to 12 minutes for 8+ channel 3D or Ambisonic systems with a binaural version, works for instrument and electronics, and talks or workshops. No fee. Deadline 1 February 2027.",
+   "title": "STREAMS 2027 wants 3D and Ambisonic works",
+   "url": "https://music.bilkent.edu.tr/streams/"
   }
- ]
+ ],
+ "key": "2026-11-14",
+ "label": "Sat 14 Nov 2026",
+ "lead": "Two live-sound case studies lead today. An outdoor Grease in Switzerland used performer tracking to localise voices under strict noise limits, and Liverpool Cathedral's 13-second reverb was handled with steered arrays and delay towers. A free firmware turns a cheap FM keyboard into an 85-module patchable synth. Elsewhere: gong takes recorded after a week of listening, a voice actor's post-stroke recordings adjusted with consent, and new calls for spatial work.",
+ "listen": {
+  "artist": "Pierre Henry",
+  "url": "https://brahms.ircam.fr/works/work/22177",
+  "why": "A fixed-media work in 25 short movements, about 47 minutes long, made at Pierre Henry's own studio and dedicated to the artist Arman. Its movements carry names such as Sommeil, Bâillement, Respiration, Ronflement and Mort. It premiered on 27 June 1963 at the Église Saint-Julien-le-Pauvre in Paris, and Maurice Béjart staged a ballet version in Brussels in 1964.",
+  "work": "Variations pour une porte et un soupir",
+  "year": "1963"
+ },
+ "photo": {
+  "alt": "A bamboo shishi-odoshi, or sōzu, in the garden of the Shisen-dō temple in Kyoto: a pivoting bamboo tube fed by a trickle of water.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Shisendo_Souzu.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Shisendo_Souzu.jpg",
+  "title": "The sōzu (shishi-odoshi) at Shisen-dō, Kyoto"
+ },
+ "poem": {
+  "author": "Guillaume Apollinaire",
+  "lang": "French",
+  "note": "Published in Apollinaire's collection Alcools (1913), which has almost no punctuation. Apollinaire died in 1918; the poem is in the public domain.",
+  "source": {
+   "label": "University of Pennsylvania, Writers House library: Apollinaire, Le pont Mirabeau (checked against Project Gutenberg eBook #15462, Alcools)",
+   "url": "https://writing.upenn.edu/library/images/Apollinaire_Mirabeau.html"
+  },
+  "text": "Sous le pont Mirabeau coule la Seine\nEt nos amours\nFaut-il qu'il m'en souvienne\nLa joie venait toujours après la peine\n\nVienne la nuit sonne l'heure\nLes jours s'en vont je demeure\n\nLes mains dans les mains restons face à face\nTandis que sous\nLe pont de nos bras passe\nDes éternels regards l'onde si lasse\n\nVienne la nuit sonne l'heure\nLes jours s'en vont je demeure\n\nL'amour s'en va comme cette eau courante\nL'amour s'en va\nComme la vie est lente\nEt comme l'Espérance est violente\n\nVienne la nuit sonne l'heure\nLes jours s'en vont je demeure\n\nPassent les jours et passent les semaines\nNi temps passé\nNi les amours reviennent\nSous le pont Mirabeau coule la Seine\n\nVienne la nuit sonne l'heure\nLes jours s'en vont je demeure",
+  "title": "Le Pont Mirabeau",
+  "work": "Alcools",
+  "year": "1913"
+ },
+ "radar": [
+  {
+   "date": "2026-11-27",
+   "note": "Fourth performance inside the Turbine Hall installation at Tate Modern, London.",
+   "title": "Tarek Atoui, Hold: live session with Nkisi and Mhamad Safa",
+   "url": "https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui"
+  },
+  {
+   "date": "2026-11-30",
+   "note": "10am deadline for disabled, Deaf and neurodivergent UK musicians.",
+   "title": "Paraorchestra callout closes",
+   "url": "https://soundandmusic.org/opportunities/listing/the-2026-paraorchestra-musician-callout-is-open-now/"
+  },
+  {
+   "date": "2027-01-15",
+   "note": "Articles on art and craft in electroacoustic music.",
+   "title": "Organised Sound 32/3 deadline",
+   "url": "https://groups.google.com/g/cec-conference/c/R9o-XRhyVYs"
+  }
+ ],
+ "range": "7–14 Nov 2026",
+ "seed": {
+  "kind": "word",
+  "lang": "Japanese",
+  "note": "Giongo are Japanese words that imitate sounds made by inanimate things, such as wind blowing or rain falling (zā-zā). Linguists group them with giseigo (擬声語), words for sounds made by living things, like a dog's bark (wan-wan), and with gitaigo (擬態語), words that depict states or manners that make no sound at all, such as shitoshito, for rain or snow falling quietly.\n\nThe Wikipedia article on Japanese sound symbolism notes that these divisions are not always kept and that gitaigo is often used as a broader label. This week Yuri Suzuki's Onomatopia, an exhibition of acoustic sound structures, is running at Osh Gallery in London.",
+  "source": {
+   "label": "Wikipedia: Japanese sound symbolism",
+   "url": "https://en.wikipedia.org/wiki/Japanese_sound_symbolism"
+  },
+  "text": "giongo (擬音語)"
+ }
 }

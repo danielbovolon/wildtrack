@@ -1,298 +1,242 @@
 {
- "key": "2026-12-08",
- "label": "Tue 8 Dec 2026",
- "range": "6 December – 8 December 2026",
- "generated": "2026-12-08T17:50:48+01:00",
- "auto": true,
- "seed": {
-  "kind": "photo",
-  "text": "Hohner Headquarters and Manufacturing Facility in Trossingen, Germany",
-  "note": "The headquarters and manufacturing facility of Hohner Musikinstrumente GmbH, located at Andreas-Koch-Straße 9 in Trossingen, Baden-Württemberg, Germany.",
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen%2C_Germany.jpg/1920px-Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen%2C_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen,_Germany.jpg",
-   "title": "Hohner Headquarters and Manufacturing Facility in Trossingen, Germany",
-   "alt": "The headquarters and manufacturing facility of Hohner Musikinstrumente GmbH, located at Andreas-Koch-Straße 9 in Trossingen, Baden-Württemberg, Germany.",
-   "credit": "ReyDelNorte27",
-   "licence": "CC BY-SA 4.0",
-   "category": "Accordions"
-  },
-  "quoted": true,
-  "source": {
-   "label": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/File:Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen,_Germany.jpg"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen%2C_Germany.jpg/1920px-Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen%2C_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:Hohner_Headquarters_and_Manufacturing_Facility_in_Trossingen,_Germany.jpg",
-  "title": "Hohner Headquarters and Manufacturing Facility in Trossingen, Germany",
-  "alt": "The headquarters and manufacturing facility of Hohner Musikinstrumente GmbH, located at Andreas-Koch-Straße 9 in Trossingen, Baden-Württemberg, Germany.",
-  "credit": "ReyDelNorte27",
-  "licence": "CC BY-SA 4.0",
-  "category": "Accordions"
- },
- "poem": {
-  "title": "To a Blackbird and His Mate Who Died in the Spring",
-  "author": "Joyce Kilmer",
-  "lang": "English",
-  "text": "(For Kenton)\n\nAn iron hand has stilled the throats\nThat throbbed with loud and rhythmic glee\nAnd dammed the flood of silver notes\nThat drenched the world in melody.\nThe blosmy apple boughs are yearning\nFor their wild choristers' returning,\nBut no swift wings flash through the tree.\nYe that were glad and fleet and strong,\nShall Silence take you in her net?\nAnd shall Death quell that radiant song\nWhose echo thrills the meadow yet?\nBurst the frail web about you clinging\nAnd charm Death's cruel heart with singing\nTill with strange tears his eyes are wet.\nThe scented morning of the year\nIs old and stale now ye are gone.\nNo friendly songs the children hear\nAmong the bushes on the lawn.\nWhen babies wander out a-Maying\nWill ye, their bards, afar be straying?\nUnhymned by you, what is the dawn?\nNay, since ye loved ye cannot die.\nAbove the stars is set your nest.\nThrough Heaven's fields ye sing and fly\nAnd in the trees of Heaven rest.\nAnd little children in their dreaming\nShall see your soft black plumage gleaming\nAnd smile, by your clear music blest.",
-  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
-  "source": {
-   "label": "PoetryDB",
-   "url": "https://poetrydb.org/title/To%20a%20Blackbird%20and%20His%20Mate%20Who%20Died%20in%20the%20Spring/author,title,lines"
-  }
- },
- "listen": {
-  "artist": "Koji Kondo",
-  "work": "Super Mario Bros. theme",
-  "why": "The Super Mario Bros. theme song, officially known as the \"Ground Theme\" or \"Ground BGM\", is a musical theme originally heard in World 1-1, the first stage of the 1985 Nintendo Entertainment System (NES) video game Super Mario Bros. It was one of six themes composed for the game by Nintendo sound designer Koji Kondo, who found it to be the most difficult track to compose for it.",
-  "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._theme",
-  "quoted": true,
-  "year": "1985"
- },
  "crossover": {
-  "field": "Museum and exhibition design",
-  "title": "The audio tour",
-  "body": "An audio tour or audio guide provides a recorded spoken commentary, normally through a handheld device, to a visitor attraction such as a museum or an exhibition. They are also available for self-guided tours of outdoor locations, or as a part of an organised tour. It provides background, context, and information on the things being viewed. Audio guides are often in multilingual versions and can be made available in different ways.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Audio_tour",
-  "quoted": true
+  "body": "Marian Zazeela (1940–2024) trained as a painter and from the early 1960s made calligraphic drawings and light works, among them 'Ornamental Lightyears Tracery', 'Still Light' and 'Magenta Day / Magenta Night'. She sang in the Theatre of Eternal Music and created its light shows, and from the late 1960s showed her light work with La Monte Young's sustained sine-wave music in long-term installations called Dream Houses. In the Dream House at 275 Church Street, New York, open since 1993, coloured filtered light and mobile sculptures share the rooms with Young's continuous electronic tones, so that sound and light are experienced together as one environment.",
+  "field": "Light art",
+  "source": "Wikipedia: Marian Zazeela",
+  "title": "Marian Zazeela: light as the other half of a drone",
+  "url": "https://en.wikipedia.org/wiki/Marian_Zazeela"
  },
- "headline": "New across the crafts",
- "lead": "23 new stories from 10 sources over the last 48 hours, including A Sound Effect, Production Expert, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 5 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-12-08T06:49:32+01:00",
+ "headline": "La Monte Young's long tone ends",
  "items": [
   {
-   "cat": "sounddesign",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "24 great new sound effects libraries: Combat cloth, thriller sounds, rally cars, glittering chimes & more",
-   "take": "Explore 24 new sound effects libraries, including combat cloth foley, thriller sounds, rally cars in an Australian forest, a stereo plugin, and more",
-   "source": "A Sound Effect",
-   "url": "https://www.asoundeffect.com/24-new-sound-effects-libraries-combat-cloth-rally-cars/"
+   "cat": "music",
+   "date": "2026-12-06",
+   "deep": "Young's work moved attention from melody to the inside of a sustained sound: beating, combination tones and the way a static drone changes as a listener moves. The Theatre of Eternal Music, with John Cale, Tony Conrad, Marian Zazeela and others, played amplified sustained tones in just intonation in the 1960s, and the Dream House on Church Street has run its continuous sine-wave and light environment since 1993.\n\nFor sound designers and electroacoustic performers his legacy is practical as well as historical. Long-duration pieces, rooms tuned as instruments, and tuning by whole-number ratios rather than equal temperament all trace back in part to him. Brian Eno called him 'the daddy of us all' in 1987.",
+   "free": false,
+   "signal": 3,
+   "source": "Synthtopia",
+   "take": "La Monte Young died at his home in New York on 4 December 2026, according to Jung Hee Choi of the MELA Foundation, which he co-founded. His 1958 Trio for Strings built music from long sustained tones. The Well-Tuned Piano, begun in 1964, and the Dream House with Marian Zazeela became landmarks of drone and just-intonation practice.",
+   "title": "La Monte Young dies at 91",
+   "url": "https://www.synthtopia.com/content/2026/12/06/la-monte-young-pioneer-of-minimalism-and-drone-music-has-died-at-91/"
   },
   {
    "cat": "nature",
-   "signal": 2,
-   "auto": true,
    "date": "2026-12-08",
-   "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-   "take": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements.",
-   "source": "ScienceDaily (acoustics)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm"
+   "deep": "The hydrophones recorded at 192 kHz, 24-bit, on a 29-minutes-on, 1-minute-off cycle, giving about 1,315 hours in 2,720 files from two sites about 2 km apart. The upstream site was most active around high and flood tide, while clicks at the deeper site near the port peaked at low tide. The authors could not separate the effect of the 7 September storm from that of the ship that entered the estuary on 8 September.\n\nThe paper, published in Frontiers in Mammal Science in August, is framed as a reference point before the Port of Churchill expands. It is a clear example of long-duration passive recording used as evidence, and its specification and duty cycle are useful benchmarks for anyone planning unattended underwater recording.",
+   "free": true,
+   "signal": 3,
+   "source": "Phys.org (paper in Frontiers in Mammal Science)",
+   "take": "University of Manitoba researchers, with Fisheries and Oceans Canada and Italy's CNR, recorded belugas in the Churchill River estuary with two moored hydrophones in August and September 2020. Calls were more frequent by day and varied with the tide. Activity dropped sharply in early September, when storms and a cargo ship arrived together.",
+   "title": "A sound baseline for Churchill's belugas",
+   "url": "https://phys.org/news/2026-12-acoustic-baseline-churchill-beluga-population.html"
   },
   {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "AudioDeluxe offers six FREE gift choices when you spend $10 or more",
-   "take": "I often find deals at AudioDeluxe that I don’t see in other plugin stores, so it’s definitely worth checking once in a while. This month, they are letting customers pick one of six free instruments and effects with any purchase of $10 or more, until December 31, 2026.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/08/audiodeluxe-gifts-december/",
-   "free": true
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Scotch Rolex, “崩れた記録 Kuzureta Kiroku”",
-   "take": "A dramatic departure for the typically irreverent producer, the album finds menace and majesty in its spartan arrangements. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/scotch-rolex-kuzureta-kiroku-review"
+   "cat": "art",
+   "date": "2026-12-03",
+   "deep": "Objects include a Berlin harp clock from 1764, an Edison phonograph from 1903, a wall-mounted Braun system designed by Dieter Rams in the 1960s, a 1970s Revox tape recorder, pocket recorders and Walkmans, and early-1990s sound software. Many are shown publicly for the first time, with loans from other museums and private collections. The show marks the 1877 phonograph, the 1887 gramophone and the 2006 founding of Spotify as reference points.\n\nFor anyone working with sound it is a compact history of how the listening situation itself has been designed, from mechanical playback to personal stereo to the stream. It runs through CTM in late January, and a guided tour, 'Record, Play, Listen', is set for 8 January 2027.",
+   "free": false,
+   "signal": 3,
+   "source": "Staatliches Institut für Musikforschung",
+   "take": "The Musikinstrumenten-Museum in Berlin opened 'Music on Demand' on 3 December; it runs from 4 December 2026 to 30 December 2027. It follows recording, distribution and listening from Edison's phonograph to streaming, including questions of copyright and fair pay. A bilingual catalogue is published by Nikolai Verlag.",
+   "title": "Berlin museum traces 150 years of listening",
+   "url": "https://www.simpk.de/en/music-on-demand.html"
   },
   {
    "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Drumboy Pro Firmware 1.10 Adds 10 Synth Engines & Expanded Routing",
-   "take": "Randomwaves Drumboy Pro firmware 1.10 adds ten sample-or-synth layers, five drum and five melodic engines, expanded routing, new effects and deeper sequencing to the open-source DIY drum machine.… Read More Drumboy Pro Firmware 1.10 Adds 10 Synth Engines & Expanded Routing",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/08/drumboy-pro-firmware-1-10-adds-10-synth-engines-expanded-routing/"
-  },
-  {
-   "cat": "space",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Kraxton Labs Session Architect Organises Music Multitracks And Post AAFs Into Mix-Ready Sessions",
-   "take": "Kraxton Labs has announced Session Architect, a macOS and Windows application that prepares sessions for mixing in both music and post-production. For music, it turns a folder of multitracks, stems, and MIDI into a sorted, named, and coloured session with the tempo map, meter, and key detected.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/kraxton-labs-session-architect-organises-music-multitracks-and-post-aafs-into-mix-ready-sessions-1"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Warsaw Wave Revolt: a Synthesizer plugin that is fast, easy, and flexible to patch",
-   "take": "Warsaw Wave Revolt is a new patchable Synthesizer plugin for macOS, Linux, and Windows with a focus on ease of use, speed, and flexibility I’ve lost count of how many new modular-style synthesizer plugins have [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/warsaw-wave-revolt-a-synthesizer-plugin-that-is-quick-easy-and-flexible-to-patch.html"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Bitwig Studio 6.2 Enters Public Beta!",
-   "take": "Now in public beta, Bitwig Studio 6.2 adds some powerful new features like Event Modulators, Stem Separation, ARA 2 support, and workflow improvements.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/bitwig-studio-6-studio/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Deity Sidus TC Sync 1.9 Released – Overlapping Audio Tracks, 6K and 8K XML Presets, and Improved Timecode Reading",
-   "take": "Deity Microphones has pushed out version 1.9 of Sidus TC Sync, its free desktop app that syncs your footage by timecode and builds the timeline before you even open DaVinci Resolve, Premiere Pro, or Final Cut Pro.",
-   "source": "CineD",
-   "url": "https://www.cined.com/deity-sidus-tc-sync-1-9-released-overlapping-audio-tracks-6k-and-8k-xml-presets-and-improved-timecode-reading/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Columnus Metallicus: The Best Heavy Metal of 2026",
-   "take": "From the rebirth of sludge and symphonic black metal to the post-Chat Pile surge in metallic noise rock, it’s been an excellent year for heavy music, says Kez Whelan, as he rounds up the scene’s 20 best LPs of 2026 Neurosis, photo by Bobby Cochran 2026 has been a very good year for metal, not just…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/tq-charts/columns-of-the-year/best-heavy-metal-albums-2026-review/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "BEAT Advent Calendar 2026 offers over €7,000 in music gear prizes",
-   "take": "Our friends at Beat magazine are back with the BEAT Advent Calendar 2026, offering over €7,000 in music gear prizes alongside free sound packs and discounts. All 24 doors are already open, so you can browse everything now.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/08/beat-advent-calendar-2026/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Other Notable Albums of 2026",
-   "take": "Our 2026 coverage continues with 20 more releases worthy of your time and attention. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/best-of-2026/other-notable-albums-of-2026"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "FM-1 Multiverse 1.0 Brings 12 New Audiovisual Instruments To M-VAVE FM-1",
-   "take": "Matias Gay’s free FM-1 Multiverse 1.0 combines 12 audiovisual instruments into two selectable firmware packages for the M-VAVE FM-1, with individual sounds, visuals, controls and GPL-licensed source code.… Read More FM-1 Multiverse 1.0 Brings 12 New Audiovisual Instruments To M-VAVE FM-1",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/08/fm-1-multiverse-1-0-brings-12-new-audiovisual-instruments-to-m-vave-fm-1/"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Sound Devices 8-Series v12 Firmware Records Fader And Pan Moves So Production Mixes Can Be Revised",
-   "take": "Sound Devices has released 8-Series v12.00, a major firmware update for its 833, 888 and Scorpio mixer-recorders, headlined by Mix Automation. With it enabled, every fader movement and pan adjustment made during a take is stored as automation data in the recorded WAV file.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/sound-devices-8-series-v12-firmware-records-fader-and-pan-moves-so-production-mixes-can-be-revised"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Behringer Mini Pops 7 is ready for pre-order (EU & US): clone of the Korg analog rhythm box",
-   "take": "Behringer Mini Pops 7 is ready for pre-order: the clone of the Korg analog rhythm box of the same name in the same RD-78 format. After Sweetwater opened pre-orders for the Behringer Mini Pops 7 [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/is-behringer-working-on-an-oxygene-korg-mini-pops-7-clone.html"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Roland n/vision: New Momo Müller Software Editor for the Wavetable Synth",
-   "take": "Momo Müller has released one of his popular software editors for the Roland n/vision. Control the wavetable synth from the comfort of your DAW!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/roland-n-vision-review-synth/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Various Artists – TELLUS: The Audio Cassette Magazine, Vol. 1",
-   "take": "Various Artists TELLUS: The Audio Cassette Magazine, Vol. 1 A compilation gathering short tracks from a tape cassette 'magazine' from early 80s Downtown New York provides an essential document of a vital scene, featuring tracks by Sonic Youth, Remko Scha, James Tenney and more TELLUS: The Audio…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/various-artists-tellus-the-audio-cassette-magazine-vol-1-review/"
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-06",
-   "title": "Motorola Signature 27 Camera and Video Features – Sony LYTIA L910 With LOFIC, 8K Recording, 200MP Periscope",
-   "take": "Motorola’s new flagship phone, the Signature 27, comes with a camera system that is clearly pitched at people who shoot, not only scroll.",
-   "source": "CineD",
-   "url": "https://www.cined.com/motorola-signature-27-camera-and-video-features-sony-lytia-l910-with-lofic-8k-recording-200mp-periscope/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "MPC 3 Beats upgrades Akai’s FREE beat-making DAW to 16 tracks",
-   "take": "I like MPC 3 Beats as a free beat-making DAW, and it’s cool that Akai upgraded the free version to support more tracks. You can now use up to 16 tracks, combining audio and MIDI. The original MPC Beats allowed eight MIDI tracks and two stereo audio tracks.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/08/mpc-3-beats/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Blue Lantern Intros Five New Modules For Euro & Moog Format That You Can Try Before You Buy",
-   "take": "Blue Lantern Modules has five new digital modules, spanning ambient synthesis, drums, speech, wavetables and techno. Each runs its own firmware that you can preview in a free browser demo.… Read More Blue Lantern Intros Five New Modules For Euro & Moog Format That You Can Try Before You Buy",
+   "free": false,
+   "signal": 2,
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/08/blue-lantern-intros-five-new-modules-for-euro-moog-format-that-you-can-try-before-you-buy/"
+   "take": "Aletebon's Centum is a software synth based on the EMS Synthi 100, with two 60×60 pin matrices for audio and control. A 'historical' mode models the original resistor network; a 'modern' mode simply sums signals. It has 12 oscillators, eight filters, two spring reverbs, an octave filter bank and Sequencer 256, and costs $49 for the first 100 copies, then $79.",
+   "title": "Centum models the EMS Synthi 100 pin matrix",
+   "url": "https://www.synthtopia.com/content/2026/12/06/aletebon-centum-brings-ems-synthi-100-style-pin-matrix-synthesis-to-mac-windows/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "zplane PEEL STEMS 2.1 Adds Individual Outputs For Each Separated Stem",
-   "take": "zplane has today announced PEEL STEMS 2.1, a free update to its real-time stem separation plugin that adds a separate audio output for each stem. Drums, Bass, Vocals and Other can now be routed to their own channels in DAWs that support multi-output effect plugins.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/zplane-peel-stems-21-adds-individual-outputs-for-each-separated-stem"
+   "date": "2026-12-04",
+   "free": true,
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "Acustica Audio released VISTA, a free standalone analyser for plugins and hardware run through an audio interface. It measures frequency response, harmonics and aliasing, compressor timing and reverb decay, and can sweep across frequency, level or a parameter. It exports graphs and JSON or CSV data, for Windows x64 and Apple Silicon Macs.",
+   "title": "Acustica VISTA measures plugins and outboard",
+   "url": "https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-06",
+   "free": true,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "Chisper is a free polyphonic wavetable synth that runs in a web browser with no install or account. It has two wavetable oscillators with a wavetable editor, 30 filter types, 64 modulation routes, a 32-bar piano roll and WAV export. The code is on GitHub under the PolyForm Noncommercial licence, which is source-available but bars commercial use.",
+   "title": "Chisper, a wavetable synth in the browser",
+   "url": "https://www.synthtopia.com/content/2026/12/06/chisper-is-a-free-wavetable-synth-that-runs-in-your-browser/"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-07",
+   "free": true,
+   "signal": 2,
+   "source": "Mix",
+   "take": "Mix's awards-season video series talks to supervising sound editor Craig Henighan, re-recording mixer Gary A. Rizzo and production sound mixer Willie Burton about Christopher Nolan's The Odyssey. The topics are wind, water and waves, Bronze Age weapons, the Cyclops, the Sirens and building a track to match IMAX images.",
+   "title": "The sound team of Nolan's The Odyssey",
+   "url": "https://www.mixonline.com/news/video-the-sound-of-the-odyssey-mix-sound-for-film-awards-season-2026"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-07",
+   "free": true,
+   "signal": 2,
+   "source": "Mix",
+   "take": "In the same Mix series, Gary Rydstrom, Brian Chumney and Drew Kunin discuss Spielberg's Disclosure Day. Rydstrom was re-recording mixer, sound designer and supervising sound editor. The talk covers the close sound of the opening in a wrestling ring and how the alien presence is revealed through sound.",
+   "title": "Rydstrom on the sound of Disclosure Day",
+   "url": "https://www.mixonline.com/news/video-the-sound-of-disclosure-day-mix-sound-for-film-awards-season-2026"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-06",
+   "free": false,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "Hainbach released Buchla Stories, an album made on several Buchla instruments, including a 1960s System 100 and six 200-series oscillators. He had a week to make it, against a day or two for his earlier Syn-Ket and Subharchord studies, and the result is fuller pieces that follow a narrative.",
+   "title": "Hainbach's Buchla Stories",
+   "url": "https://www.synthtopia.com/content/2026/12/06/hainbachs-buchla-stories/"
+  },
+  {
+   "cat": "access",
+   "date": "2026-12-03",
+   "free": false,
+   "signal": 2,
+   "source": "U.S. Access Board",
+   "take": "The U.S. Access Board held a webinar on assistive listening systems, from the ADA and ABA standards to emerging Auracast broadcast audio. Speakers were Andrew Bellavia of AuraFuturity, Timothy Creagan of the Access Board and Linda Kozma-Spytek of the Hearing Loss Association of America. The board usually posts recordings about ten days after the session.",
+   "title": "US Access Board on Auracast and assistive listening",
+   "url": "https://www.access-board.gov/webinars/2026/12/03/amplifying-access-from-established-solutions-to-emerging-technologies-in-assistive-listening/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-28",
+   "free": false,
+   "signal": 2,
+   "source": "Voice Over Herald",
+   "take": "The Australian Audio Awards add a Best Voiceover Artist category for 2027, in Commercials and Long Form Narrative divisions. Entries with an AI-cloned voice anywhere in the production are not eligible. Entries close on 11 March 2027 for work first broadcast or published between 10 March 2026 and 10 March 2027; the fee for this category is not stated.",
+   "title": "Australian Audio Awards add a human-only voice prize",
+   "url": "https://www.voiceoverherald.com/australian-audio-awards-2027-best-voiceover-artist-no-ai/"
   },
   {
    "cat": "synthesis",
+   "date": "2026-12-06",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Behringer Polivoks is ready for pre-order: clone of the vintage Soviet duophonic analog synth",
-   "take": "Behringer Polivoks, a clone of the vintage Soviet duophonic analog synth, made in collaboration with Vladimir Kuzmin (RIP), is now available for pre-order. At the end of October, Sonicstate spotted Behringer’s Polivoks clone/replica at Music [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/behringer-polivoks-new-duophonic-analog-synth-in-collaboration-with-vladimir-kuzmin.html"
+   "source": "KVR Audio",
+   "take": "Hora Music's Geco lets you lay out a VCV Rack 2 module panel and wire its controls and code blocks in a node graph, then export C++ and an SVG panel ready to compile. A free version is limited to 8HP modules; the full version costs €22.",
+   "title": "Geco builds VCV Rack modules from a node graph",
+   "url": "https://www.kvraudio.com/news/hora-music-releases-geco---editor-for-creating-vcv-rack-v2-plugins-70393"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-07",
+   "free": false,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "discoDSP updated OB-Xd to 4.3 with SSI2144, MS20 and Wasp filter models and screen-reader names for every control; the free version now has 4x oversampling. Retromulator 2.5 plays Nord Modular G1 and G2 patches natively.",
+   "title": "OB-Xd 4.3 adds filters and screen-reader labels",
+   "url": "https://www.kvraudio.com/news/discodsp-updates-ob-xd-to-4-3-retromulator-to-2-5-ted-8-to-1-6-and-more-70401"
   },
   {
    "cat": "synthesis",
+   "date": "2026-12-07",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Neve Elements: A Complete Recallable Analog Ecosystem",
-   "take": "The new Neve Elements and 8424E form a comprehensive recallable mixing system with a 24-channel console and 8-channel outboard processors.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/neve-elements-studio/"
+   "source": "Synthanatomy",
+   "take": "1010music released a beta SDK for writing custom track effects and performance effects for its Bento and blackbox 2 samplers. The beta SDK and firmware are shared through the company's Discord; MIDI effects and generators are listed as coming later.",
+   "title": "1010music opens Bento to developers",
+   "url": "https://synthanatomy.com/2026/12/1010music-bento-flagship-multi-track-granular-sampler-and-groovebox.html"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-02",
+   "free": false,
+   "signal": 1,
+   "source": "Digital Trends",
+   "take": "Researchers from Georgia Tech and Dolby described 'Audible World Models', which anchor sound sources to objects in AI-generated 3D scenes so the audio changes as the user moves. For isolated binaural sources they report a median direction error of about 3 degrees; dense mixtures of sources remain hard.",
+   "title": "Research ties sounds to objects in generated worlds",
+   "url": "https://digitaltrends.com/home-theater/dolby-is-working-on-audio-tech-to-make-in-game-sounds-more-realistic-and-movement-aware"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-01",
+   "free": false,
+   "signal": 1,
+   "source": "e-flux",
+   "take": "The e-flux Screening Room in Brooklyn presents six Fluxus event scores by Alison Knowles on 10 December. On 15 December it screens Han Mengyun's Dhikr, whose score was built from machine and domestic sounds recorded in Uzbekistan.",
+   "title": "Alison Knowles event scores live in Brooklyn",
+   "url": "https://www.e-flux.com/announcements/6788745/december-events"
   }
- ]
+ ],
+ "key": "2026-12-08",
+ "label": "Tue 8 Dec 2026",
+ "lead": "La Monte Young, the composer behind the Dream House and The Well-Tuned Piano, died in New York on 4 December at 91. A Manitoba team published a baseline of beluga calls in the Churchill River estuary before a planned port expansion. Berlin's Musical Instrument Museum opened a year-long exhibition on 150 years of recording and listening. Two free tools, a browser wavetable synth and a plugin and hardware analyser, stood out among new software.",
+ "listen": {
+  "artist": "La Monte Young",
+  "url": "https://en.wikipedia.org/wiki/The_Well-Tuned_Piano",
+  "why": "An improvised, evolving work for a retuned Bösendorfer Imperial piano that Young began in 1964 and kept developing for decades; performances usually ran five to six hours. The piano is tuned in a 7-limit just intonation built only on harmonics 2, 3, 4, 6 and 7, a tuning Young kept secret until Kyle Gann published it in 1993. This recording is the 25 October 1981 performance, about five hours long, released by Gramavision in 1987 on five CDs.",
+  "work": "The Well-Tuned Piano 81 X 25 (6:17:50 – 11:18:59 PM NYC)",
+  "year": "1981"
+ },
+ "photo": {
+  "alt": "The Indian singer Shubha Mudgal playing a tanpura, the long-necked drone lute of Indian classical music.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Shubha_Mudgal_in_playing_the_Tanpura_(2527339532).jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Shubha_Mudgal_in_playing_the_Tanpura_(2527339532).jpg",
+  "title": "Shubha Mudgal playing the tanpura"
+ },
+ "poem": {
+  "author": "Gerard Manley Hopkins",
+  "lang": "en",
+  "note": "Written in January 1866; the editor's notes record two autographs, the earlier dated 18–19 January 1866. Printed in full as No. 3 in the first edition of Hopkins's poems (1918), edited by Robert Bridges; the text is in the public domain.",
+  "source": {
+   "label": "Project Gutenberg: Poems of Gerard Manley Hopkins (eBook #22403)",
+   "url": "https://www.gutenberg.org/ebooks/22403"
+  },
+  "text": "Elected Silence, sing to me\nAnd beat upon my whorled ear,\nPipe me to pastures still and be\nThe music that I care to hear.\n\nShape nothing, lips; be lovely-dumb:\nIt is the shut, the curfew sent\nFrom there where all surrenders come\nWhich only makes you eloquent.\n\nBe shelled, eyes, with double dark\nAnd find the uncreated light:\nThis ruck and reel which you remark\nCoils, keeps, and teases simple sight.\n\nPalate, the hutch of tasty lust,\nDesire not to be rinsed with wine:\nThe can must be so sweet, the crust\nSo fresh that come in fasts divine!\n\nNostrils, your careless breath that spend\nUpon the stir and keep of pride,\nWhat relish shall the censers send\nAlong the sanctuary side!\n\nO feel-of-primrose hands, O feet\nThat want the yield of plushy sward,\nBut you shall walk the golden street\nAnd you unhouse and house the Lord.\n\nAnd, Poverty, be thou the bride\nAnd now the marriage feast begun,\nAnd lily-coloured clothes provide\nYour spouse not laboured-at nor spun.",
+  "title": "The Habit of Perfection",
+  "work": "Poems of Gerard Manley Hopkins, ed. Robert Bridges",
+  "year": "1918"
+ },
+ "radar": [
+  {
+   "date": "2026-12-10",
+   "note": "Best Audio Design nominees include CONTROL Resonant, GTA VI and Resident Evil Requiem; live from the Peacock Theater, Los Angeles.",
+   "title": "The Game Awards 2026",
+   "url": "https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Voting runs to 3 January; nominees are announced on 11 January and the ceremony is on 7 March 2027.",
+   "title": "MPSE Golden Reel nomination voting opens",
+   "url": "https://www.mpse.org/Current-Awards"
+  },
+  {
+   "note": "The 28th edition, themed 'Process…ing', runs alongside transmediale's 40th edition.",
+   "title": "CTM Festival 2027, Berlin",
+   "url": "https://www.ctm-festival.de/festival-2027/welcome",
+   "when": "22–31 Jan 2027"
+  },
+  {
+   "date": "2027-03-11",
+   "note": "Includes the new Best Voiceover Artist category, closed to AI-cloned voices.",
+   "title": "Australian Audio Awards entries close",
+   "url": "https://www.voiceoverherald.com/australian-audio-awards-2027-best-voiceover-artist-no-ai/"
+  }
+ ],
+ "range": "1–8 Dec 2026",
+ "seed": {
+  "kind": "concept",
+  "note": "Just intonation tunes each interval as a whole-number frequency ratio, so that it sounds without beats: the perfect fifth as 3:2, the major third as 5:4. A tuning is described by its 'limit', the highest prime number in its ratios; Pythagorean tuning is 3-limit, a scale with the 5:4 third is 5-limit. Ptolemy set out a just diatonic scale in his Harmonics in the second century AD.\n\nTwelve-tone equal temperament instead divides the octave into twelve identical steps of the twelfth root of 2, an irrational ratio, so every key is usable but only the octave is pure. In the 20th century Harry Partch, Lou Harrison, Ben Johnston, Terry Riley and La Monte Young built whole practices on just intonation; Young's Well-Tuned Piano uses a 7-limit tuning that leaves out the fifth harmonic.",
+  "source": {
+   "label": "Wikipedia: Just intonation",
+   "url": "https://en.wikipedia.org/wiki/Just_intonation"
+  },
+  "text": "Just intonation"
+ }
 }

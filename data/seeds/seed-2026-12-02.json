@@ -1,269 +1,293 @@
 {
- "key": "2026-12-02",
- "label": "Wed 2 Dec 2026",
- "range": "30 November – 2 December 2026",
- "generated": "2026-12-02T00:59:24+01:00",
- "auto": true,
- "seed": {
-  "kind": "photo",
-  "text": "A waterfall in kutani Taunsa",
-  "note": "#Nature # photography #kutani # waterfall #punjabpakistan",
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/A_waterfall_in_kutani_Taunsa.jpg/1920px-A_waterfall_in_kutani_Taunsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:A_waterfall_in_kutani_Taunsa.jpg",
-   "title": "A waterfall in kutani Taunsa",
-   "alt": "#Nature # photography #kutani # waterfall #punjabpakistan",
-   "credit": "Abdul5885",
-   "licence": "CC BY 4.0",
-   "category": "Waterfalls"
-  },
-  "quoted": true,
-  "source": {
-   "label": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/File:A_waterfall_in_kutani_Taunsa.jpg"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/A_waterfall_in_kutani_Taunsa.jpg/1920px-A_waterfall_in_kutani_Taunsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:A_waterfall_in_kutani_Taunsa.jpg",
-  "title": "A waterfall in kutani Taunsa",
-  "alt": "#Nature # photography #kutani # waterfall #punjabpakistan",
-  "credit": "Abdul5885",
-  "licence": "CC BY 4.0",
-  "category": "Waterfalls"
- },
- "listen": {
-  "artist": "Karlheinz Stockhausen",
-  "work": "Mikrophonie",
-  "why": "Mikrophonie is the title given by Karlheinz Stockhausen to two of his compositions, written in 1964 and 1965, in which \"normally inaudible vibrations ... are made audible by an active process of sound detection ; the microphone is used actively as a musical instrument, in contrast to its former passive function of reproducing sounds as faithfully as possible\".",
-  "url": "https://en.wikipedia.org/wiki/Mikrophonie_(Stockhausen)",
-  "quoted": true
- },
  "crossover": {
-  "field": "Theatre",
-  "title": "The thunder sheet",
-  "body": "A thunder sheet is a thin sheet of metal used to produce sound effects for musical or dramatic events. The device may be shaken, causing it to vibrate, or struck with a mallet. It is also known as a thunder machine, though this can also refer to a large drum used for a similar sound effect.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Thunder_sheet",
-  "quoted": true
+  "body": "A minute repeater is a watch that strikes the hours, quarters and minutes on demand, with small hammers hitting steel gongs coiled around the movement. Watchmakers tune the gongs by hand, filing them like the tines of an instrument, and choose materials with sound in mind: gold and platinum cases absorb more of the sound than steel or titanium. Audemars Piguet's Supersonnerie, introduced in 2015, came out of eight years of research with the Swiss Federal Institute of Technology Lausanne (EPFL); its case is built to stop sound being absorbed, and the company compares it to the body of a guitar. In its Calibre 1000 the gongs are fixed to a 0.6 mm sapphire membrane that acts as a soundboard.",
+  "field": "Horology",
+  "source": "Audemars Piguet, The art of chiming; Monochrome Watches",
+  "title": "Tuning the gongs of a minute repeater",
+  "url": "https://www.audemarspiguet.com/en/about/savoir-faire/chiming"
  },
- "headline": "New across the crafts",
- "lead": "21 new stories from 11 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 6 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-12-02T06:55:00+01:00",
+ "headline": "Hearing like a piano tuner",
  "items": [
   {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
+   "cat": "film",
    "date": "2026-12-01",
-   "title": "Let the sun shine: touring the wonders of Sól in the free Supermassive reverb",
-   "take": "Valhalla DSP's free Supermassive reverb/delay is the gift that keeps on giving. This year's edition just added a lush new Sól mode; it's inspired by 80s digital halls, but stretches those to their limits and non-repeating and organic.",
-   "source": "CDM",
-   "url": "https://cdm.link/free-supermassive-6/",
-   "free": true
+   "deep": "Burn designed separate soundscapes for Niki wearing earplugs, wearing ear defenders and with no protection, plus a fourth state after an injury. For research he spent a day with microphones taped to his ears recording everyday sounds, shadowed a piano tuner and tried cracking safes with a stethoscope. His own sensitivity dates from a bottle exploding near him as a teenager, after which he lived with heightened hearing for months.\n\nThe practical lessons are in the method. There was no real fire alarm on set; an assistant director cued Woodall instead, leaving the sound to be built in post. A fish-tank shooting was recorded at a firing range, following Jonathan Glazer's habit of recording things for real. The effects were blended into Bates's score, and the film is mixed in Dolby Atmos. Point-of-view sound here works as a system with rules, not a single effect.",
+   "free": false,
+   "signal": 3,
+   "source": "The Fifth Skill (from Deadline)",
+   "take": "Sound designer Johnnie Burn talked to Deadline about Daniel Roher's Tuner, in which Leo Woodall plays Niki, a piano tuner with acute hearing who is drawn into safe-cracking. Burn has hyperacusis himself and built the film around distinct states of Niki's hearing. The safe-crack 'ding' is a frying pan, tuned to fit Will Bates's score.",
+   "title": "Johnnie Burn on the hearing states of Tuner",
+   "url": "https://thefifthskill.com/tuner-sound-design-interview-with-johnnie-burn/"
   },
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Bob Moog Foundation Offers Three Eurorack Systems In 2026 Trifecta Raffle",
-   "take": "The Bob Moog Foundation’s 2026 Trifecta Eurorack Raffle offers three modular systems valued at more than $10,000 each, with proceeds supporting its educational, archival and museum programs.… Read More Bob Moog Foundation Offers Three Eurorack Systems In 2026 Trifecta Raffle",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/01/bob-moog-foundation-offers-three-eurorack-systems-in-2026-trifecta-raffle/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Headwind Lab PP-1: an OP-1 inspired groovebox for iOS and macOS",
-   "take": "Headwind Lab PP-1 is a new groovebox for iOS and macOS, heavily inspired by the concept and workflow of the Teenage Engineering OP-1. Many Synthesizer plugins are modeled after legendary vintage classics from manufacturers such [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/headwind-lab-pp-1-an-op-1-inspired-groovebox-for-ios-and-macos.html"
+   "cat": "space",
+   "date": "2026-11-30",
+   "deep": "The main hall is a modified shoebox: the room is shortened and the balconies are angled toward the stage. ArchDaily reports that surfaces were refined with 3D modelling and acoustic simulation, benchmarked against other international halls, including work in the Aalto University sound lab. Eckhard Kahle of Kahle Acoustics is quoted on the design.\n\nThe building covers about 15,300 m² and sits between Turku City Theatre and the WAM art museum, with 260 rooftop solar panels covering about a third of its yearly energy. For anyone working with rooms, it is a current case where acoustic modelling shaped the architecture itself, and where both acoustic firms are named and their work can be followed.",
+   "free": false,
+   "signal": 3,
+   "source": "ArchDaily",
+   "take": "PES-Architects' Fuuga opened on 18 November on the Aura River in Turku, as home of the Turku Philharmonic. It has a 1,342-seat concert hall and a 321-seat multipurpose hall, with acoustics by Akukon and Kahle Acoustics.",
+   "title": "Fuuga, Turku's new music centre",
+   "url": "https://www.archdaily.com/1189385/pes-architects-recently-opened-music-centre-fuuga-in-turku-photographed-by-marc-goodwin"
   },
   {
    "cat": "tools",
-   "signal": 2,
-   "auto": true,
    "date": "2026-12-01",
-   "title": "Is McDSP APB Worth It? Every Analogue Plugin Explained",
-   "take": "McDSP might be known for their decades in perfecting their plugin prowess, however APB is something entirely different. Offering multiple channels of true recallable analogue processing in one box, here we run through the available flavours and discover what you get for the ultimate in analogue…",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/is-mcdsp-apb-worth-it-every-analogue-plugin-explained"
+   "deep": "MetaSynth turns images into sound and sound into editable images. Its rooms include the Spectrum Synth for resynthesising audio as a picture, the Image Synth for painting scores, a sequencer, synths and samplers, an instrument library, filter and effects rooms, and Montage for arranging. It has been a niche but lasting tool for spectral sound design on the Mac.\n\nThe Windows version runs on Windows 10 and 11 with WASAPI audio; ASIO support is planned for a later release. For Windows users, it opens a way of working that is otherwise hard to find: drawing, smearing and filtering sound as an image, then hearing the result.",
+   "free": false,
+   "signal": 3,
+   "source": "KVR Audio",
+   "take": "U&I Software has released MetaSynth 2.0.5 for Windows, its first Windows version, which it says matches the macOS version feature for feature. It costs $299, the companion MIDI app Xx is $149, and there is a full 21-day trial.",
+   "title": "MetaSynth arrives on Windows",
+   "url": "https://www.kvraudio.com/news/u-and-i-software-releases-metasynth-for-windows-70285"
   },
   {
-   "cat": "stage",
-   "signal": 2,
-   "auto": true,
+   "cat": "radio",
    "date": "2026-12-01",
-   "title": "“Cuban Funk” Is A Myth. “Beat & Fantasia” Has the Receipts.",
-   "take": "A new compilation honors Cuba's musical rebels of the ’70s and ’80s, and the oft-overlooked movement they wrought. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/features/cuban-beat-and-fantasia-feature"
+   "free": false,
+   "signal": 2,
+   "source": "CineD",
+   "take": "Equity and Pact have agreed what CineD calls the first UK-wide collective deal on AI for film and TV performers, running from January 2027 to the end of 2029. Each use of a digital replica needs the performer's consent for that production and must be paid. The ballot closed on 30 November and the result was due on 2 December; it does not explicitly bar using performances to train AI.",
+   "title": "UK performers vote on AI replica rules",
+   "url": "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers/"
   },
   {
-   "cat": "synthesis",
+   "cat": "games",
+   "date": "2026-12-01",
+   "free": false,
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Sinnah 2.0 brings VST3 and native Apple Silicon support to NUSofting’s FREE synth",
-   "take": "A resonant delay network takes the place of a conventional resonant filter in Sinnah, NUSofting’s free hybrid synthesizer. Version 2.0 brings VST3 support for Windows and native AU and VST3 versions for Apple Silicon and Intel Macs.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/01/sinnah-2-0/",
-   "free": true
-  },
-  {
-   "cat": "film",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Grand Theft Auto VI soundtrack hits number one on the Billboard top 100, a game industry first",
-   "take": "Full of new songs from popular artists, the soundtrack achieves something no other video game album before has done.",
    "source": "Game Developer",
+   "take": "Grand Theft Auto VI: The Album debuted at No. 1 on the Billboard 200, the first video game soundtrack to do so, with 165,000 US equivalent units in its first week. It collects 34 previously unreleased songs written for the game. An older Carly Rae Jepsen song also entered the Hot 100 after appearing in an early mission.",
+   "title": "GTA VI soundtrack tops the Billboard 200",
    "url": "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "SUPERBOOTH 27: Ticket Presales Are Live Now!",
-   "take": "Superbooth 27 is back at the FEZ Berlin from May 6-8, 2027. All the news, rumours, announcements and videos about the synth festival in one place.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/superbooth-rolling-report-news-synthesizer/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "US Air Traffic Control Is Finally Phasing Out The Floppy",
-   "take": "It’s 2026, and somewhere in an American air traffic facility, someone is grabbing a 1.44 MB floppy disk, and slapping it into a drive to hear that familiar mechanical whirring …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/01/us-air-traffic-control-is-finally-phasing-out-the-floppy/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Sony BURANO Firmware 4.0 Coming in 2027 – X-OCN ST, Multi Camera System Control, and OpenTrackIO",
-   "take": "Sony has added firmware version 4.0 to the BURANO roadmap, and it targets the high end of production. According to Sony, the update arrives “from May 2027 or later” and brings X-OCN ST recording, control of the camera inside Sony’s Multi Camera System (MCS) through the MSU and the CNA-2, and…",
-   "source": "CineD",
-   "url": "https://www.cined.com/sony-burano-firmware-4-0-coming-2027-x-ocn-st-multi-camera-system-opentrackio/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "What the Western Music Press has got wrong about Afrobeats",
-   "take": "Mary Chiney talks us through a dramatic year for a genre which is doing better than ever domestically, while being declared dead and buried in the Western press Somewhere around May, the obituaries started.",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/opinion-and-essays/black-sky-thinking/afrobeats-2026/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "PP-1 Turns Your iPhone Into A Teenage Engineering OP-1 Inspired Pocket Studio",
-   "take": "Headwind Lab has introduced PP-1, a pocket music-making app that combines a synthesizer, drum machine and four-track tape recorder, with an interface \"heavily inspired\" by the Teenage Engineering OP-1. … Read More PP-1 Turns Your iPhone Into A Teenage Engineering OP-1 Inspired Pocket Studio",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/01/pp-1-turns-your-iphone-into-a-teenage-engineering-op-1-inspired-pocket-studio/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Uwyn LinnStrument brings Roger Linn’s expressive MIDI controller to iOS and macOS",
-   "take": "Uwyn LinnStrument is a new app that brings Roger Linn’s expressive MIDI controller to iOS and macOS. Synthesizers and virtual instruments are typically played on keyboards with black and white keys. Over the past decade, [...]",
+   "date": "2026-11-29",
+   "free": false,
+   "signal": 2,
    "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/uwyn-linnstrument-brings-roger-linn-s-expressive-midi-controller-to-ios-and-macos.html"
+   "take": "The MD-7 is a pocket synth that replaces knobs with two motorised haptic discs, which can give detents, virtual end stops and changing resistance. The discs can strum, arpeggiate or act as a turntable for a loaded WAV. The DSP engine, modulation matrix and sequencer are due on GitHub so users can modify them.",
+   "title": "Mach Devices MD-7 is played with motorised discs",
+   "url": "https://synthanatomy.com/2026/11/mach-devices-md-7-motorized-synthesizer-with-hackable-engine.html"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-30",
+   "free": false,
+   "signal": 2,
+   "source": "Synth Anatomy",
+   "take": "ALM's Bits Happen is a Eurorack wavetable oscillator with no CPU: a high-frequency analog VCO clocks through 512 waveforms stored on a replaceable EPROM. It has V/oct tracking, linear and exponential FM, hard sync, a sub-octave output and bit-tap trigger outputs.",
+   "title": "ALM Bits Happen clocks an EPROM with an analog VCO",
+   "url": "https://synthanatomy.com/2026/11/alm-bits-happen-a-digital-wavetable-oscillator-driven-by-an-analog-vco.html"
   },
   {
    "cat": "field",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Anton Anishchanka, “IMŠARA”",
-   "take": "The Minsk-based sound artist weaves together experimental jazz, field recordings, and ethnography to explore the social significance of the Belarusian wetlands. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/anton-anishchanka-imsara-review"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "BEADSCAPE CORE brings Mutable Instruments Beads to your DAW as a FREE granular effect",
-   "take": "Mutable Instruments’ Beads granular engine has made its way into a free DAW effect with BEADSCAPE CORE from Push and Groove. The plugin adapts the Eurorack module’s open-source DSP code to process incoming audio or a built-in wave oscillator.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/01/beadscape-core-free/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-30",
-   "title": "How NoiseWorks Complete Bundle Rescues Vocals Or Dialogue",
-   "take": "NoiseWorks Audio has brought its four plugins together in a single one-time purchase called the Complete Bundle. It combines VoiceAssist Advanced with GainAim, TranSplit and Enshape. In this article, Paul Maunder takes a look at what this bundle has to offer.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/how-noiseworks-complete-bundle-rescues-vocals-or-dialogue"
+   "free": true,
+   "signal": 2,
+   "source": "WFAE (from WUNC)",
+   "take": "The University of New Hampshire deployed a cabled acoustic and oceanographic observatory in August, linked to shore by fibre optic cable and carrying microphones, cameras and other sensors. Its main aim is studying the underwater sound environment of marine life, weather and human activity. It produces several terabytes a day, viewable on a public online dashboard.",
+   "title": "A cabled observatory streams the Gulf of Maine",
+   "url": "https://www.wfae.org/2026-11-30/atlantic-ocean-observatory-nc"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
+   "cat": "design",
    "date": "2026-12-01",
-   "title": "Guitar Journal: Ghost Frequency, $78 TONE3000 Pedal, & All Black Neural DSP",
-   "take": "Hungry Robot Ghost Frequency lo-fi pedal, TONE3000 $78 DIY Pedal, and limited All Black Neural DSP Quad Cortex and Nano Cortex",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/guitar-journal-ghost-frequency-78-tone3000-pedal-all-black-neural-dsp/"
+   "free": false,
+   "signal": 2,
+   "source": "The Gadgeteer",
+   "take": "IKEA's Kulturell is a corded Bluetooth speaker shaped like a curved wave, with a chrome-look finish, a perforated front and a dimmable light inside its arch. It stands upright or lies flat and can link with other IKEA speakers. It costs €69.99 and launches first in Europe.",
+   "title": "IKEA's Kulturell speaker by Johanna Jelinek",
+   "url": "https://the-gadgeteer.com/2026/12/01/ikea-kulturell-bendy-chrome-speaker/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-01",
+   "free": true,
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "Session Loops released PitchNet 1.0, a free and open-source editor for pitch in vocals and polyphonic audio, with per-note drift, vibrato, formant and sibilance control and a chord track for re-voicing. It offers a neural resynthesis engine and a classic DSP engine that needs no GPU. It supports ARA in Logic, Cubase and Studio One, and runs on Windows, macOS and Linux.",
+   "title": "PitchNet, a free open-source polyphonic pitch editor",
+   "url": "https://www.kvraudio.com/news/session-loops-releases-pitchnet-1-0-with-polyphonic-tuning-support-70298"
+  },
+  {
+   "cat": "calls",
+   "date": "2027-01-03",
+   "free": true,
+   "signal": 2,
+   "source": "Sound and Music",
+   "take": "Sound Maps pairs everyone who signs up with a partner elsewhere in the world to make a piece from a graphic score drawn from the maps of both places; sign-up is free, open to over-18s, and closes 3 January 2027. A separate fully funded residency on the Helford River in Cornwall, led by Tom Whitwell on 17–22 April 2027, takes applications until 24 January.",
+   "title": "Sound Maps duets and residency: deadlines 3 and 24 January",
+   "url": "https://soundandmusic.org/opportunities/listing/sound-maps-duets-make-a-piece-of-music-with-someone-in-another-part-of-the-world/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-09-24",
+   "free": true,
+   "signal": 2,
+   "source": "The Night With…",
+   "take": "Glasgow's The Night With… festival is calling for electroacoustic works, headphone sound art, experimental video where audio matters, and performance documentation, up to 30 minutes, for listening posts at The Engine Works on 27–28 February 2027. Existing works are welcome and no submission fee is mentioned. The deadline is 8 January 2027.",
+   "title": "The Night With… 2027 call: deadline 8 January",
+   "url": "https://thenightwith.com/2026/09/24/call-for-audio-and-audiovisual-works/"
+  },
+  {
+   "cat": "field",
+   "date": "2026-11-30",
+   "free": true,
+   "signal": 1,
+   "source": "CineD",
+   "take": "Free firmware 4.0 for the Zoom H6essential adds a multitrack mode with overdub, punch-in and out, file import and stereo mixdown. It records up to five 32-bit float tracks at once.",
+   "title": "Zoom H6essential gains a multitrack mode",
+   "url": "https://www.cined.com/zoom-h6essential-firmware-4-0-released-multitrack-mode-with-overdub-punch-in-and-32-bit-float-mixdown/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-01",
+   "free": true,
+   "signal": 1,
+   "source": "CDM",
+   "take": "Version 6.0.1 of the free Supermassive reverb and delay adds Sól, a mode with high initial echo density, a natural exponential decay and modulation that comes in late in the tail. CDM compares it to 1980s digital halls.",
+   "title": "Valhalla Supermassive adds the Sól mode",
+   "url": "https://cdm.link/free-supermassive-6/"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-01",
+   "free": false,
+   "signal": 1,
+   "source": "PC Gamer",
+   "take": "Asked whether indie developers should use AI voices to save money, Manor Lords creator Greg Styczeń said he hired voice actors through Fiverr while developing alone. He kept all of those recordings in the finished game.",
+   "title": "Manor Lords kept its early human voice actors",
+   "url": "https://www.pcgamer.com/games/city-builder/manor-lords-developer-reveals-that-he-doesnt-use-ai-voice-actors-because-theres-a-better-option-and-it-turned-out-really-well/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-11-30",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Excite Audio's Bloom Palette Object Lite offers 56 samples and 75 presets built from glass bottles, Velcro, ratchets, vibraphone and upright bass. It is free with sign-up to a Plugin Boutique challenge that asks for a track using at least one self-recorded sound.",
+   "title": "Bloom Palette Object Lite, a found-sound instrument",
+   "url": "https://bedroomproducersblog.com/2026/11/30/excite-audios-bloom-palette-object-lite/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-11-26",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Microspace is a free convolution reverb built from impulse responses of a 1980s Microverb II, with 16 modes and a Dirt control for bit and sample-rate reduction. It comes as VST3 and AU.",
+   "title": "BPB Microspace, a free reverb from 1980s impulses",
+   "url": "https://bedroomproducersblog.com/2026/11/26/bpb-microspace/"
   },
   {
    "cat": "music",
+   "date": "2026-11-26",
+   "free": false,
    "signal": 1,
-   "auto": true,
+   "source": "CDM",
+   "take": "Voyager 1 passed about 25.9 billion km from Earth in November, the distance light covers in 24 hours. It carries on the Golden Record an excerpt of Laurie Spiegel's computer realisation of Kepler's Harmonices Mundi.",
+   "title": "Laurie Spiegel's Kepler piece is a light-day away",
+   "url": "https://cdm.link/laurie-spiegel-in-space/"
+  },
+  {
+   "cat": "access",
+   "date": "2026-11-30",
+   "free": false,
+   "signal": 1,
+   "source": "HearingTracker",
+   "take": "Milan-based Amplifon now owns ReSound, Beltone and Jabra Enhance alongside its retail chains, combining hearing-aid shops and a manufacturer. GN keeps about 17% of Amplifon's capital, and the hearing-technology division stays in Ballerup, Denmark.",
+   "title": "Amplifon completes its takeover of GN Hearing",
+   "url": "https://www.hearingtracker.com/news/amplifon-completes-gn-hearing-acquisition-creating-globally-integrated-hearing-aid-retailer-manufacturer"
+  },
+  {
+   "cat": "radio",
    "date": "2026-12-01",
-   "title": "Defying Gravity: Asia Menor Interviewed",
-   "take": "Before the Chilean post-hardcore outliers fly, they have an awful lot to share with Cal Cashin. Band portraits by Nicolas Molina Vaho by Asia Menor “It’s just one battle after another,” Asia Menor frontman Jorge Scheuermann says, his deep voice accompanied by the din of the departure gate at…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/interviews/asia-minor-interview/"
+   "free": false,
+   "signal": 1,
+   "source": "Podnews",
+   "take": "Audioboom is acquiring the Mexico-based podcast studio Sonoro for up to US$29m. Apple launched Apple Podcasts Replay '26, its first listening year-in-review, alongside its Top Charts of 2026.",
+   "title": "Audioboom buys Sonoro; Apple Podcasts launches Replay",
+   "url": "https://podnews.net/latest"
   },
   {
    "cat": "synthesis",
+   "date": "2026-11-30",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Riemann Synth Is A Free Open-Source Instrument Inspired By Prime Numbers",
-   "take": "Riemann Synth is a free, open-source instrument that uses zeros of the Riemann zeta function to tune supersaw voices, with prime numbers also shaping parts of its sound engine.",
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/01/riemann-synth-is-a-free-open-source-instrument-inspired-by-prime-numbers/",
-   "free": true
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Sonicware ELZ_1 play 3.0: major free firmware update for the multi-engine synth",
-   "take": "Sonicware ELZ_1 play: major free firmware update 3.0 brings a redesigned preset browser, better menus, and more to the multi-engine synth. Update: If you haven’t heard yet, firmware version 3 has been available for download [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/sonicware-elz_1-play-3-0-major-firmware-update-for-the-multi-engine-synth.html",
-   "free": true
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Algoriddim djay Pro 6: Track Sense Breaks Songs Into Sections – And it’s Blisteringly Fast",
-   "take": "Version 6 of Algoriddim’s djay Pro arrives with a new feature called Track Sense, which analyzes and displays your music in sections.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/algoriddim-djay-pro-dj/"
+   "take": "Geert Bevin's LinnStrument app runs the hardware instrument's own firmware on iOS and macOS, so the expressive grid can be played on a touchscreen. It costs $9.99.",
+   "title": "The LinnStrument as an app",
+   "url": "https://www.synthtopia.com/content/2026/11/30/linnstrument-app-brings-expressive-instrument-to-ios-mac/"
   }
- ]
+ ],
+ "key": "2026-12-02",
+ "label": "Wed 2 Dec 2026",
+ "lead": "Johnnie Burn explained how he built the sound of Tuner around his own hyperacusis, with separate soundscapes for each state of the lead character's hearing. In Turku, the new Fuuga music centre opened with a 1,342-seat hall shaped by acoustic simulation from Akukon and Kahle Acoustics. MetaSynth, the image-to-sound and resynthesis program long tied to the Mac, is now on Windows. UK performers voted on new consent and pay rules for digital replicas, and several free tools arrived for reverb, granular-style found sound and polyphonic pitch editing.",
+ "listen": {
+  "artist": "Conlon Nancarrow",
+  "url": "https://en.wikipedia.org/wiki/Studies_for_Player_Piano",
+  "why": "Nancarrow, an American composer who moved to Mexico City in 1940, wrote around fifty studies that no pianist could play, punching each note into piano rolls by hand on a custom-built punching machine. He modified his two player pianos to widen their dynamic range and covered the hammers of one with leather and of the other with metal. Study No. 37 runs twelve melodic lines at once, each at a different tempo, with the tempos set in the ratios of a just-intoned chromatic scale; his complete player-piano output was released on Wergo in 1989–91.",
+  "work": "Studies for Player Piano",
+  "year": "1948–1992"
+ },
+ "photo": {
+  "alt": "Photograph of a piano tuner's tools: a tuning hammer (tuning lever), used to turn a piano's tuning pins, and mutes, used to silence strings while each one is tuned.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Piano_Tuning_Hammer_and_Mutes.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Piano_Tuning_Hammer_and_Mutes.jpg",
+  "title": "Piano tuning hammer and mutes"
+ },
+ "poem": {
+  "author": "Joseph von Eichendorff",
+  "lang": "German",
+  "note": "Eichendorff wrote this four-line poem in 1835; it was first published in 1838 in the Deutscher Musenalmanach, and in his Gedichte it is no. 7 of the section 'Sängerleben' (the title was then spelled 'Wünschelruthe'). The complete poem is shown; Eichendorff died in 1857 and the text is in the public domain.",
+  "source": {
+   "label": "Projekt Gutenberg: Joseph von Eichendorff, Gedichte",
+   "url": "https://projekt-gutenberg.org/authors/joseph-von-eichendorff/books/joseph-von-eichendorff-gedichte/chapter/35"
+  },
+  "text": "Schläft ein Lied in allen Dingen,\nDie da träumen fort und fort,\nUnd die Welt hebt an zu singen,\nTriffst du nur das Zauberwort.",
+  "title": "Wünschelrute",
+  "work": "Gedichte",
+  "year": "1838"
+ },
+ "radar": [
+  {
+   "note": "Audiovisual installation at 180 Studios.",
+   "title": "Ryoji Ikeda, data-cosm [n°1], London",
+   "url": "https://www.180studios.com/data-cosm",
+   "when": "until 20 Dec 2026"
+  },
+  {
+   "date": "2027-01-08",
+   "note": "Electroacoustic, headphone and audiovisual works for the Glasgow festival.",
+   "title": "The Night With… 2027 call closes",
+   "url": "https://thenightwith.com/2026/09/24/call-for-audio-and-audiovisual-works/"
+  },
+  {
+   "date": "2027-01-22",
+   "note": "Runs 22–31 January under the theme Process...ing, with a spatial audio lab.",
+   "title": "CTM Festival 2027 opens in Berlin",
+   "url": "https://www.ctm-festival.de/festival-2027/welcome"
+  },
+  {
+   "date": "2027-01-24",
+   "note": "Fully funded residency on the Helford River, Cornwall, 17–22 April 2027.",
+   "title": "Sound Maps residency deadline",
+   "url": "https://soundandmusic.org/opportunities/listing/sound-maps-duets-make-a-piece-of-music-with-someone-in-another-part-of-the-world/"
+  }
+ ],
+ "range": "25 Nov – 2 Dec 2026",
+ "seed": {
+  "kind": "word",
+  "lang": "German",
+  "note": "Stimmung is a German noun with two families of meaning. The DWDS dictionary lists it as a person's emotional state or mood; as the impression or aesthetic effect that a landscape, situation or work of art gives off; as the prevailing opinion of people on public events; and, in music, as the pitch of an instrument once it has been tuned.\n\nThe word comes from the verb stimmen (to tune, to be right), which in turn comes from Stimme (voice). The etymological dictionary on the same page dates the sense 'mood, inner disposition' to the 18th century, and the sense of atmosphere, especially of artworks and landscapes, to the 19th century, when the adjective stimmungsvoll also appears.",
+  "source": {
+   "label": "DWDS – Digitales Wörterbuch der deutschen Sprache: Stimmung",
+   "url": "https://www.dwds.de/wb/Stimmung"
+  },
+  "text": "Stimmung"
+ }
 }

@@ -1,138 +1,284 @@
 {
- "key": "2026-12-06",
- "label": "Sun 6 Dec 2026",
- "range": "4 December – 6 December 2026",
- "generated": "2026-12-06T15:29:33+01:00",
- "auto": true,
- "seed": {
-  "kind": "concept",
-  "text": "Microtonal music",
-  "note": "Microtonality is the use in music of microtones — intervals smaller than a semitone, also called \"microintervals\". It may also be extended to include any music using intervals not found in the customary Western tuning of twelve equal intervals per octave. In other words, a microtone may be thought of as a note that falls \"between the keys\" of a piano tuned in equal temperament.",
-  "quoted": true,
-  "source": {
-   "label": "Wikipedia: Microtonality",
-   "url": "https://en.wikipedia.org/wiki/Microtonality"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/3105_-_Firenze_-_Palazzo_Pitti_-_Giulio_Parigi%2C_Pavimento_%281627%29_-_Foto_Giovanni_Dall%27Orto%2C_28-Oct-2007.jpg/1920px-3105_-_Firenze_-_Palazzo_Pitti_-_Giulio_Parigi%2C_Pavimento_%281627%29_-_Foto_Giovanni_Dall%27Orto%2C_28-Oct-2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:3105_-_Firenze_-_Palazzo_Pitti_-_Giulio_Parigi,_Pavimento_(1627)_-_Foto_Giovanni_Dall%27Orto,_28-Oct-2007.jpg",
-  "title": "3105 - Firenze - Palazzo Pitti - Giulio Parigi, Pavimento (1627) - Foto Giovanni Dall'Orto, 28-Oct-2007",
-  "alt": "Relics of the 1627 Montelupo Fiorentino maiolica floor designed in 1627 by Giulio Parigi for the \"stove room\" in Palazzo Pitti in Florence , Italy. They are on display in the \"Sala della Tazza\" (Hall of the Cup).",
-  "credit": "G.dallorto",
-  "licence": "Attribution",
-  "category": "Sirens"
- },
- "listen": {
-  "artist": "Brian Eno",
-  "work": "Discreet Music",
-  "why": "Discreet Music is the fourth studio album by Brian Eno, and the first released under his full name. It is a minimalist work, with the A-side consisting of one 30-minute piece featuring synthesiser and tape delay. The B-side features three variations on Canon in D Major by Johann Pachelbel, performed by the Cockpit Ensemble and conducted by Gavin Bryars.",
-  "url": "https://en.wikipedia.org/wiki/Discreet_Music",
-  "quoted": true,
-  "year": "1975"
- },
  "crossover": {
-  "field": "Navigation",
-  "title": "The foghorn",
-  "body": "A foghorn or fog signal is a device that uses sound to warn vehicles of navigational hazards such as rocky coastlines, or boats of the presence of other vessels, in foggy conditions. The term is most often used in relation to marine transport. When visual navigation aids such as lighthouses are obscured, foghorns provide an audible warning of rock outcrops, shoals, headlands, or other dangers to shipping.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Foghorn",
-  "quoted": true
+  "body": "The hadrosaur Parasaurolophus had a long hollow crest containing air passages. Wiman proposed in 1931 that it worked as a resonating chamber, noting that its internal structure resembles that of a swan, and Weishampel estimated in 1981 that it could produce sounds between about 55 and 720 Hz. In the late 1990s researchers at Sandia National Laboratories built a digital acoustic model from CT scans of a well-preserved P. tubicen skull, found in 1995; its main air path resonates at around 30 Hz, and the complex sinus anatomy adds peaks and valleys to the sound. Palaeontologists still debate whether the crest served mainly for sound, for recognising members of the same species, or for several functions.",
+  "field": "Palaeontology",
+  "source": "Wikipedia, \"Parasaurolophus\"",
+  "title": "Rebuilding the call of Parasaurolophus",
+  "url": "https://en.wikipedia.org/wiki/Parasaurolophus"
  },
- "headline": "New across the crafts",
- "lead": "9 new stories from 5 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Gearnews, Hackaday. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-12-06T09:30:00+01:00",
+ "headline": "Directors on set, chips in code",
  "items": [
   {
-   "cat": "music",
+   "cat": "film",
+   "date": "2026-12-03",
+   "deep": "Most sound for picture is built after the edit. Here the director brought sound into the shoot itself, playing effects live on set, which changes how actors react and what the production mixer has to capture. The team also describes treating voices as instruments in the mix and moving perspective between the film's two worlds, using the surround field to widen one of them.\n\nThe piece is short and does not go into detail on the live effects, but it is a useful reference for anyone pitching on-set sound to a director, or planning a production where sound cues are part of the performance rather than added afterwards. King, Taylor and Burn are among the most experienced editors and mixers working in feature film.",
+   "free": true,
+   "signal": 3,
+   "source": "SoundWorks Collection",
+   "take": "SoundWorks Collection's short film on Alejandro González Iñárritu's Digger (Warner Bros.) talks to supervising sound editor Richard King, re-recording mixers Jon Taylor and Tony Lamberti, production mixer Lloyd Dudley and Johnnie Burn. The director took a hands-on approach, playing effects live during the shoot and trying several versions of a single sound. Cosmo Sheldrake wrote the music.",
+   "title": "The sound of Digger: Iñárritu played effects live on set",
+   "url": "https://soundworkscollection.com/posts/the-sound-of-digger"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-03",
+   "deep": "Rather than modelling the sound of these 1980s and 1990s units, the developers emulate the chips themselves, and in two cases run the original firmware. The result should behave like the hardware, including its grain, its quirks and its limited bandwidth, which is often what makes these reverbs useful for texture and space in sound design.\n\nThe catch is the ROM: the plugins ship without the original firmware files, which the user has to provide. With that in place, these are free, cross-platform versions of rack effects that were common in studios and post houses, and the Linux and CLAP builds make them usable in open-source setups too.",
+   "free": true,
+   "signal": 3,
+   "source": "Synth Anatomy",
+   "take": "The Usual Suspects released four free plugins: TRIPLEX (Roland SRV-330, SDE-330 and SDX-330), OL-3S (BOSS SE-70), DigiSpace (Roland RE-3) and CandyVerb (Roland DEP-5). DigiSpace and CandyVerb run the original firmware on an emulated MCS-96 processor. Users must supply the original ROM files. Formats are VST, VST3, AU, LV2 and CLAP on macOS, Windows and Linux.",
+   "title": "Free emulations of Roland and BOSS digital reverbs and delays",
+   "url": "https://synthanatomy.com/2026/12/the-usual-suspects-release-a-free-collection-of-roland-boss-effects-emulators.html"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-11-30",
+   "deep": "For field recordists, the practical point is the demo: upload a short clip and get back a labelled spectrogram and a downloadable table of detections, species and call types with confidence scores. That makes it a quick first pass on dawn-chorus or night recordings, with the usual caution that birds are covered better than other groups.\n\nThe model was trained on more than 30 soundscape datasets, citizen-science archives, synthetic scenes and pseudolabels. The blog gives no benchmark numbers yet, and no licence for the coming weights. Until those arrive, treat the output as a pointer to check by ear, not as identification.",
+   "free": true,
+   "signal": 3,
+   "source": "Earth Species Project",
+   "take": "Earth Species Project retrained its bioacoustics model on Qwen3.5-9B, adding a pathway that reads the spectrogram as an image. It finds vocalizations in time and frequency, identifies species, classifies call types and splits complex calls into units; birds are the best-supported group. A free Hugging Face demo takes up to 30 seconds of audio. Weights, code and documentation are due in the coming months.",
+   "title": "NatureLM-audio 2.0 labels species and call types",
+   "url": "https://earthspecies.org/2026/11/30/introducing-naturelm-audio-2-0-retrained-for-large-scale-animal-communication-research/"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-02",
+   "free": true,
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "As EU eases its rules, small shippers should worry more about USA (again)",
-   "take": "Despite initial worries, it's mostly good news now for dealing with packaging compliance in Europe. More on that -- but why a proposed Trump administration rule is more concerning, and how US readers may want to comment.",
-   "source": "CDM",
-   "url": "https://cdm.link/as-eu-eases-its-rules-small-shippers-should-worry-more-about-usa-again/"
+   "source": "SoundWorks Collection",
+   "take": "SoundWorks Collection talks to re-recording mixer Roberto Fernandez, supervising sound editor and mixer Damian Volpe and production mixer Erik H. Magnus about Bassam Tariq's film. Backgrounds were built from production and field recordings, including recordings made in mosques, to give a sense of community. The mix moves from intense action into quiet, drifting passages.",
+   "title": "Your Mother Your Mother Your Mother: backgrounds from mosque recordings",
+   "url": "https://soundworkscollection.com/posts/the-sound-of-your-mother-your-mother-your-mother"
   },
   {
    "cat": "synthesis",
+   "date": "2026-12-03",
+   "free": false,
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-06",
-   "title": "Chisper Is A Free Wavetable Synth That Runs In Your Browser",
-   "take": "Chisper is a free browser-based wavetable synthesizer with two oscillators, extensive modulation, built-in effects, a piano roll and a wavetable editor. It runs without installation or registration.… Read More Chisper Is A Free Wavetable Synth That Runs In Your Browser",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/06/chisper-is-a-free-wavetable-synth-that-runs-in-your-browser/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-06",
-   "title": "YouTube: Latest To End Payouts On AI-Generated Music - And Goes Further",
-   "take": "YouTube will stop paying out subscription money for tracks that are fully AI-generated and is adding an opt-in tool to detect cloned voices. In the past, the appeals process has often been the weak point.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/youtube-latest-to-take-aim-at-ai-generated-music"
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-06",
-   "title": "Mantra, Beadscape Core, Sinnah 2.0: Free Plugins of the Week",
-   "take": "Mantra is an LFO shaper and trance gate, Beadscape Core delivers Beads-style granular FX, and Sinnah 2.0 is a unique software synth: Free plugins of the week!",
    "source": "Gearnews",
-   "url": "https://www.gearnews.com/mantra-free-plugins/",
-   "free": true
-  },
-  {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "That’s Not My Forearm, It’s My Trackpad",
-   "take": "As personal technology progresses, so too must user interfaces evolve. EpiPad is an example of how unusual and interesting the early steps in experimental new directions can be. EpiPad is …read more",
-   "source": "Hackaday",
-   "url": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/"
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-06",
-   "title": "ASM Announces Hydrasynth Deluxe Oxygène 50th Anniversary Edition",
-   "take": "ASM and Jean-Michel Jarre are marking the 50th anniversary of Oxygène with a gold-finished Hydrasynth Deluxe, featuring 47 patches recreated from the original album and 10 sounds inspired by Équinoxe.… Read More ASM Announces Hydrasynth Deluxe Oxygène 50th Anniversary Edition",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/05/asm-announces-hydrasynth-deluxe-oxygene-50th-anniversary-edition/"
+   "take": "Erica Synths and Moritz Klein's EDU DIY Reverb is an all-analog module with no spring or plate: two bucket-brigade delay chips simulate a room. Controls cover room size, input gain, tone, decay and mix, with CV over decay and size, and mix and wet-only outputs. The instructions explain the circuit as you build it. €85 plus tax.",
+   "title": "Build an analog reverb from two BBD chips",
+   "url": "https://www.gearnews.com/bits-happen-synth-journal/"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-05",
-   "title": "FPGA Oscillators: The Speed of Sound",
-   "take": "Curious about how FPGA oscillators are different from other digital ones? Take a deep dive with us as we find out how speed affects sound.",
+   "free": true,
+   "signal": 2,
    "source": "Gearnews",
+   "take": "An explainer on oscillators built on FPGAs, which run at clock rates in the tens of megahertz rather than at audio sample rates, giving alias-free waveforms and clean audio-rate FM. Examples include Novation Peak and Summit, UDO's DDS synths, the discontinued Waldorf Kyra, XAOC Devices' Odessa additive module (up to 2,560 partials) and the DIY Tiny Synth on a Xilinx Artix-7.",
+   "title": "Why FPGA oscillators sound clean",
    "url": "https://www.gearnews.com/fpga-oscillators-synth/"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "Groove OS 3.0 Turns M-VAVE FM-1 Into A Standalone Groovebox, With Optional iPad Screen",
-   "take": "Groove OS 3.0 adds song mode and scene-based sequencing to the M-VAVE FM-1, alongside a free iPhone and iPad Studio app for mixing, effects and exporting songs.… Read More Groove OS 3.0 Turns M-VAVE FM-1 Into A Standalone Groovebox, With Optional iPad Screen",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/05/groove-os-3-0-turns-m-vave-fm-1-into-a-standalone-groovebox-with-optional-ipad-screen/"
+   "cat": "music",
+   "date": "2026-12-03",
+   "free": true,
+   "signal": 2,
+   "source": "Bandcamp Daily",
+   "take": "Bandcamp Daily's Album of the Day is Dawning (International Anthem), recorded live at the Land School, the Rebuild Foundation's Chicago base in a former elementary school. Locks sets samples, vocal fragments and record noise against a string quartet, which works as an equal voice and often drives the rhythm. The review describes the samples breaking up passages that sound classical.",
+   "title": "Damon Locks and D-Composed record Dawning in a former school",
+   "url": "https://daily.bandcamp.com/album-of-the-day/damon-locks-d-composed-dawning-review"
   },
   {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
+   "cat": "art",
+   "date": "2026-11-29",
+   "free": true,
+   "signal": 2,
+   "source": "VIENNA.AT",
+   "take": "Katia Engel's Hutan (Forest) compressed a full day of rainforest sound into eight hours at Halle G, MuseumsQuartier, co-produced with Tanzquartier Wien. The recordings were made in 2023 by the collective Points Of Listening in the Rungan and Gunung Lumut forests of Central Kalimantan. The work premiered in Berlin in 2023 and has toured Indonesia and Korea; the Vienna run ended on 29 November.",
+   "title": "Wien Modern: eight hours of Borneo rainforest",
+   "url": "https://www.vienna.at/wien-modern-laesst-in-urwaldklaenge-eintauchen/11619917"
+  },
+  {
+   "cat": "access",
+   "date": "2026-12-01",
+   "free": true,
+   "signal": 2,
+   "source": "Concordia University",
+   "take": "A Concordia study by Marie-Anick Savard, Mickael Deroche and Emily Coffey played piano music in one ear and trigger sounds in the other to 60 adults, half with misophonia, while measuring skin conductance, pupil dilation and heart rate. People with misophonia reacted more strongly, and attending to the music did not reduce the response. The study used standard trigger sounds, not each person's own. Published in the International Journal of Psychophysiology.",
+   "title": "Music does not calm the body's response to misophonia triggers",
+   "url": "https://concordia.ca/news/stories/2026/12/011/listening-to-music-may-not-ease-the-physiological-effects-of-misophonia-concordia-study-finds.html"
+  },
+  {
+   "cat": "calls",
    "date": "2026-12-04",
-   "title": "Winter Guitar Storage: 6 Ways to Keep Your Axe Gig Ready",
-   "take": "Winter guitar storage is vital for ensuring your instrument's playability and longevity. Stay tuned for how to avoid future fret buzz and heinous high action.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/winter-guitar-storage-6-ways-keep-your-axe-ready/"
+   "free": true,
+   "signal": 2,
+   "source": "e-flux",
+   "take": "Centre d'Art Contemporain Genève invites artists and philosophers to a fully funded, three-month online programme of lectures, seminars and mentoring. Tutors include Interspecifics (Paloma López and Leslie García), Formafantasma, McKenzie Wark and Lauren Lee McCarthy. No degree is required. Deadline: 31 December 2026.",
+   "title": "Agora 2027: online art and philosophy programme, deadline 31 Dec",
+   "url": "https://www.e-flux.com/announcements/6788748/call-for-applications-agora"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-02",
+   "free": true,
+   "signal": 1,
+   "source": "Audio Logs (RSS.com)",
+   "take": "The Audio Logs podcast talks to Jamie McMenamy and Blake Johnson of Insomniac Games for 75 minutes. Topics include balancing combat clarity against immersion, sound for heavy gore that still lets the mix breathe, and how audio helps the player feel like the character.",
+   "title": "Audio Logs on the sound of Marvel's Wolverine",
+   "url": "https://rss.com/podcasts/audio-logs/3325827"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-04",
+   "free": false,
+   "signal": 1,
+   "source": "Noisy Pixel",
+   "take": "The February 2027 issue of Sound & Recording Magazine, on sale in Japan on 24 December, carries an 80-page special made with Capcom's sound team. It covers footsteps, breathing, ambience and music used for tension, an interview on Requiem, production workshops and a tour of Capcom's recording facilities. Print, in Japanese.",
+   "title": "Japanese magazine devotes 80 pages to Resident Evil sound",
+   "url": "https://noisypixel.net/resident-evil-sound-recording-magazine-80-page-special-leon-grace-cover/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-12-05",
+   "free": true,
+   "signal": 1,
+   "source": "Voice Over Herald",
+   "take": "YouTube announced an opt-in tool on 4 December that lets artists find AI imitations of their singing voice. Fully AI-generated tracks lose subscription payouts but are not banned. A help-page note says some users can record a speaking-voice sample, though detection currently covers faces only.",
+   "title": "YouTube adds detection for AI copies of singing voices",
+   "url": "https://www.voiceoverherald.com/youtube-singing-voice-detection-speaking-voice-sample/"
+  },
+  {
+   "cat": "visual",
+   "date": "2026-12-05",
+   "free": true,
+   "signal": 1,
+   "source": "Gamescenes",
+   "take": "The ninth Domo Lleno festival ran 3–6 December in the Bogotá Planetarium dome, organised by Idartes. It premiered Miguel Ángel Escobar's fulldome video La fruta y la mierda y la flor en medio, one of four winners of the 2026 dome video-art grant, with a 7.1 mix by Pedro Gómez.",
+   "title": "Domo Lleno: fulldome audiovisual work in Bogotá's planetarium",
+   "url": "https://www.gamescenes.org/event-domo-lleno-2026-ninth-edition-3-6-december-2026-bogota-colombia/"
+  },
+  {
+   "cat": "visual",
+   "date": "2026-12-04",
+   "free": true,
+   "signal": 1,
+   "source": "Gizmodo Japan",
+   "take": "Gizmodo Japan reviews the 11th MUTEK.JP, held 20–23 November at MoN Takanawa after earlier editions in Shibuya, with more than 30 artists under the theme New Cycle!. The top pick is Max Cooper's 3D audiovisual set built on his album Feeling Is Structure, for which every audience member was given glasses. In Japanese.",
+   "title": "MUTEK.JP 2026 in review",
+   "url": "https://www.gizmodo.jp/article/mutek-jp-2026-best-acts/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-02",
+   "free": true,
+   "signal": 1,
+   "source": "Sound and Music",
+   "take": "Sound and Music and the Sainsbury Centre in Norwich launched SoundEscapes, short audio works of up to 60 seconds that each respond to an artwork in the collection or sculpture park. Contributors include Matthew Herbert with Momoko Gill and Ella Kay, Melanie Wilson, Fintan O'Hare, Elif Nur Karlıdağ and Lunatraktors. Commissions paid £1,000 plus up to £750 for production. Listen in the museum, on Smartify or online.",
+   "title": "SoundEscapes: 60-second audio works for museum objects",
+   "url": "https://soundandmusic.org/post/soundescapes-2026-discover-art-as-youve-never-heard-it-before/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-03",
+   "free": false,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Kymatika Sounds' Astra Fields, inspired by the SOMA Cosmos, runs up to four playheads out of sync, with ratios set by prime numbers or the golden ratio; heads can drift or reverse. It works as tape echo, flanger or micro-looper with loops over 20 seconds. $19 on desktop, $4.99 on iOS.",
+   "title": "Astra Fields: a drifting multi-head looper",
+   "url": "https://synthanatomy.com/2026/12/kymatika-sounds-astra-fields-an-ambient-looper-delay-plugin-inspired-by-the-soma-cosmos.html"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-02",
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Samba Godschynski's open-source Werckmeister compiles written scores to MIDI on Windows, Mac and Linux. Version 1.4.7 lets Lua scripts create and edit events on accompaniment tracks and adds a modval command to change mod arguments during a piece. A VS Code extension includes a piano-roll inspector.",
+   "title": "Werckmeister 1.4.7: scriptable sheet-music compiler",
+   "url": "https://www.kvraudio.com/news/samba-godschynski-updates-werckmeister-midi-compiler-to-v1-4-7-70342"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-30",
+   "free": true,
+   "signal": 1,
+   "source": "On the Move",
+   "take": "The Penang festival (6–15 August 2027) seeks work on the theme Adanya Bersama (Co-existence) between people, nature, cultures and traditions, in any genre including music and sound. Selected teams get travel, accommodation, local transport, venue and food covered. Deadline: 31 December 2026.",
+   "title": "George Town Festival 2027 open call, deadline 31 Dec",
+   "url": "https://on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-12-04",
+   "free": true,
+   "signal": 1,
+   "source": "UbiMus 2027",
+   "take": "The International Symposium on Ubiquitous Music meets on 10–11 May 2027 in Porto Seguro, Brazil, in hybrid form. It accepts papers, workshops and artistic works, including installations, performances and listening pieces under ten minutes. Registration is free. Submission deadline: 8 February 2027.",
+   "title": "UbiMus 2027 calls for papers and works, deadline 8 Feb",
+   "url": "https://ubimus2027.codigo.xyz/"
   }
- ]
+ ],
+ "key": "2026-12-06",
+ "label": "Sun 6 Dec 2026",
+ "lead": "Two SoundWorks Collection films this week show sound being shaped early: Alejandro González Iñárritu played effects live on the set of Digger, and the team behind Your Mother Your Mother Your Mother built its backgrounds from recordings made in mosques. The Usual Suspects released free chip-level emulations of classic Roland and BOSS reverbs and delays, and Gearnews explained why FPGA oscillators sound clean at audio-rate FM. Earth Species Project opened a free demo of NatureLM-audio 2.0, which labels species and call types in short recordings. Three open calls close on or after 31 December.",
+ "listen": {
+  "artist": "Hiroshi Yoshimura",
+  "url": "https://en.wikipedia.org/wiki/Music_for_Nine_Post_Cards",
+  "why": "Yoshimura's debut album, home-recorded on a keyboard and a Fender Rhodes. It was made for the then-new Hara Museum of Contemporary Art in Tokyo; the title refers to nine places in the building where he suggested the pieces be played. After visitors asked about it, it was released on Sound Process as the first entry in Satoshi Ashikawa's Wave Notation series, and reissued outside Japan by Empire of Signs in 2017.",
+  "work": "Music for Nine Post Cards",
+  "year": "1982"
+ },
+ "photo": {
+  "alt": "A Japanese garden corner with a stone basin, stepping stones and raked gravel. Under the stones near the stepping stone are the openings of two buried jars that ring when water drips into them.",
+  "credit": "Chris 73",
+  "licence": "CC BY-SA 3.0 / GFDL",
+  "page": "https://commons.wikimedia.org/wiki/File:DoubleSuikinkutsu_IwasakiCastle.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/DoubleSuikinkutsu_IwasakiCastle.jpg",
+  "title": "Double suikinkutsu at Iwasaki Castle, Nisshin, Aichi"
+ },
+ "poem": {
+  "author": "Wallace Stevens",
+  "lang": "English",
+  "note": "First published in Poetry magazine in October 1921 and collected in Harmonium (New York: Alfred A. Knopf, 1923), Stevens's first book. Complete poem; public domain (published before 1929; Stevens died in 1955).",
+  "source": {
+   "label": "Project Gutenberg, Harmonium (eBook #78743)",
+   "url": "https://www.gutenberg.org/ebooks/78743"
+  },
+  "text": "One must have a mind of winter\nTo regard the frost and the boughs\nOf the pine-trees crusted with snow;\n\nAnd have been cold a long time\nTo behold the junipers shagged with ice,\nThe spruces rough in the distant glitter\n\nOf the January sun; and not to think\nOf any misery in the sound of the wind,\nIn the sound of a few leaves,\n\nWhich is the sound of the land\nFull of the same wind\nThat is blowing in the same bare place\n\nFor the listener, who listens in the snow,\nAnd, nothing himself, beholds\nNothing that is not there and the nothing that is.",
+  "title": "The Snow Man",
+  "work": "Harmonium",
+  "year": "1921"
+ },
+ "radar": [
+  {
+   "date": "2026-12-31",
+   "note": "Both open calls close on 31 December 2026.",
+   "title": "Agora 2027 and George Town Festival deadlines",
+   "url": "https://www.e-flux.com/announcements/6788748/call-for-applications-agora"
+  },
+  {
+   "note": "The festival theme is Process...ing; Kali Malone's Burning Song is at the Gedächtniskirche on 25–26 January.",
+   "title": "CTM 2027, Berlin",
+   "url": "https://ra.co/news/86029",
+   "when": "22–31 Jan 2027"
+  },
+  {
+   "note": "Eight audiovisual works built on Stephan Crasneanscki's field recordings.",
+   "title": "Soundwalk Collective & Patti Smith, Correspondences, Triennale Milano",
+   "url": "https://hubemag.com/patti-smith-and-soundwalk-collective-take-their-audiovisual-dialogue-to-triennale-milano",
+   "when": "Until 7 Mar 2027"
+  },
+  {
+   "note": "A solo show of synthetic sound and architectural changes across the museum's second floor.",
+   "title": "Florian Hecker at Museion, Bolzano",
+   "url": "https://www.e-flux.com/announcements/6788276/exhibition-program-2027",
+   "when": "8 Jun – 14 Nov 2027"
+  }
+ ],
+ "range": "29 Nov – 6 Dec 2026",
+ "seed": {
+  "kind": "word",
+  "lang": "Japanese",
+  "note": "A common Japanese expression meaning to listen carefully, or to strain one's ears. It joins 耳 (mimi), ear, with 澄ます (sumasu), a verb whose basic sense is to clear or to make clear, as with still water. Read みみをすます.\n\nThe Digital Daijisen dictionary defines the relevant sense of 澄ます as setting aside other thoughts and concentrating attention on one thing, with 耳を澄まして聞く (to listen with the ears made clear) as its example. The Nihon Kokugo Daijiten records the same use with eyes as well as ears, citing the Heike monogatari.",
+  "source": {
+   "label": "Kotobank: 澄ます (Digital Daijisen; Nihon Kokugo Daijiten)",
+   "url": "https://kotobank.jp/word/%E6%BE%84%E3%81%BE%E3%81%99-543462"
+  },
+  "text": "耳を澄ます (mimi o sumasu)"
+ }
 }

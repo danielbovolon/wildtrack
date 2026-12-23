@@ -1,309 +1,293 @@
 {
- "key": "2026-11-17",
- "label": "Tue 17 Nov 2026",
- "range": "15 November – 17 November 2026",
- "generated": "2026-11-17T15:36:17+01:00",
- "auto": true,
- "seed": {
-  "kind": "photo",
-  "text": "30WarkworthManufPlate",
-  "note": "The manufacturers plate propped agaist the prime focus assembly inside the base at the end of the wave guide.",
-  "photo": {
-   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/30WarkworthManufPlate.JPG/1920px-30WarkworthManufPlate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:30WarkworthManufPlate.JPG",
-   "title": "30WarkworthManufPlate",
-   "alt": "The manufacturers plate propped agaist the prime focus assembly inside the base at the end of the wave guide.",
-   "credit": "Sdweston",
-   "licence": "CC BY-SA 3.0",
-   "category": "Radio telescopes"
-  },
-  "quoted": true,
-  "source": {
-   "label": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/File:30WarkworthManufPlate.JPG"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/30WarkworthManufPlate.JPG/1920px-30WarkworthManufPlate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:30WarkworthManufPlate.JPG",
-  "title": "30WarkworthManufPlate",
-  "alt": "The manufacturers plate propped agaist the prime focus assembly inside the base at the end of the wave guide.",
-  "credit": "Sdweston",
-  "licence": "CC BY-SA 3.0",
-  "category": "Radio telescopes"
- },
- "poem": {
-  "title": "Song on May Morning",
-  "author": "John Milton",
-  "lang": "English",
-  "text": "Now the bright morning Star, Dayes harbinger,\nComes dancing from the East, and leads with her\nThe Flowry May, who from her green lap throws\nThe yellow Cowslip, and the pale Primrose.\nHail bounteous May that dost inspire\nMirth and youth, and warm desire,\nWoods and Groves, are of thy dressing,\nHill and Dale, doth boast thy blessing.\nThus we salute thee with our early Song,\nAnd welcom thee, and wish thee long.",
-  "note": "Public-domain text from PoetryDB, which draws its poems from Project Gutenberg. Chosen automatically.",
-  "source": {
-   "label": "PoetryDB",
-   "url": "https://poetrydb.org/title/Song%20on%20May%20Morning/author,title,lines"
-  }
- },
- "listen": {
-  "artist": "Traditional (Sámi)",
-  "work": "Joik",
-  "why": "A joik or yoik is a traditional form of song in Sámi music performed by the Sámi people of Sápmi in Northern Europe. A performer of joik is called a joikaaja, a joiker or jojkare. Originally, joik referred to only one of several Sami singing styles, but in English the word is often used to refer to all types of traditional Sami singing.",
-  "url": "https://en.wikipedia.org/wiki/Joik",
-  "quoted": true
- },
  "crossover": {
-  "field": "Automotive sound",
-  "title": "Electric vehicle warning sounds",
-  "body": "Electric vehicle warning sounds are sounds designed to alert pedestrians to the presence of electric drive vehicles such as hybrid electric vehicles (HEVs), plug-in hybrid electric vehicles (PHEVs), and battery electric vehicles (BEVs) travelling at low speeds. Warning sound devices were deemed necessary by some government regulators because vehicles operating in all-electric mode produce less noise than traditional combustion engine vehicles and can make it difficult for pedestrians and cyclists to be aware of their presence. This is a particular problem for those with visual impairments. Warning sounds may be activated by the driver or turn on automatically at low speeds.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Electric_vehicle_warning_sounds",
-  "quoted": true
+  "body": "Schlieren photography was invented by the German physicist August Toepler in 1864 to study supersonic motion. The optical set-up makes visible small variations in the refractive index of air or liquid, which follow changes in density. In gas dynamics it is a standard way to photograph shock waves around bullets and supersonic or hypersonic vehicles, and it can also show the standing waves used in acoustic levitation, so pressure fields that are normally only heard become an image.",
+  "field": "Photography",
+  "source": "Wikipedia: Schlieren photography",
+  "title": "Schlieren photography",
+  "url": "https://en.wikipedia.org/wiki/Schlieren_photography"
  },
- "headline": "New across the crafts",
- "lead": "24 new stories from 11 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog and 6 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2026-11-17T07:40:00+01:00",
+ "headline": "Caruso as a deterrent, booms underground",
  "items": [
   {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Ryo Fujimoto, performing live in Tokyo, asks how to be in an age of violence",
-   "take": "The masterful artist Ryo Fujimoto works in electronics not just as a passive actor behind machines, but fully embodied in physicality, voice, and sometimes screams.",
-   "source": "CDM",
-   "url": "https://cdm.link/ryo-fujimoto-live-in-tokyo/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
+   "cat": "art",
    "date": "2026-11-17",
-   "title": "Forever 89 miniFM: an FM Synthesizer that is as immediate as a Minimoog",
-   "take": "Forever 89 miniFM is a new FM Synthesizer plugin that promises to be as immediate and hands-on as a 1970 Moog Minimoog. When you think of FM synthesizers—or FM synthesis in general—terms like “operators” and [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/forever-89-minifm-an-fm-synthesizer-that-is-as-immediate-as-a-minimoog.html"
+   "deep": "The title, 'everyone, quiet', comes from a choral moment in Puccini's Madama Butterfly. Gaillard heard an Enrico Caruso recording used as a deterrent in a car park in the San Fernando Valley, and the film, co-produced with Kunsthaus Bregenz, takes that situation as its starting point: classical music used not for listening but to make a space unwelcoming.\n\nFor sound designers this is a sharp case study in how the same recording changes meaning with its playback context, and in sound as a tool of spatial control. The show is a short trip from Bolzano, and the dedicated lift soundscape is a small example of site-specific sound inside an exhibition building.",
+   "free": false,
+   "signal": 3,
+   "source": "e-flux / Fondazione Prada",
+   "take": "Fondazione Prada will show Cyprien Gaillard's Tutti zitti at the Osservatorio in Milan's Galleria Vittorio Emanuele II from 3 December 2026 to 4 October 2027. The centrepiece is a new 35mm film, DETERRENT, which started from a Caruso recording played outside a 7-Eleven to move loiterers on. The show also includes a soundscape made for the Osservatorio's lift.",
+   "title": "Cyprien Gaillard's Tutti zitti: Caruso as crowd control",
+   "url": "https://www.e-flux.com/announcements/6788184/cyprien-gaillardtutti-zitti"
   },
   {
-   "cat": "tools",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Get UAD Vibe Analog Machines for $10, plus a FREE Plugin Boutique gift",
-   "take": "Universal Audio’s Vibe Analog Machines is available for $10 at Plugin Boutique, with a free gift included with the purchase. Plugin Boutique has reduced the price from $99 to $10 through November 30.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/17/uad-vibe-analog-machines/",
-   "free": true
-  },
-  {
-   "cat": "visual",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Modulo Offers Eight Switchable FX Racks & 16-Step Effect Sequencing",
-   "take": "W. A. Production’s Modulo is a sequencer-driven multi-effects plugin featuring 10 independent effect lanes, 16-step sequencing, eight switchable effect racks and tools for creating rhythmic, glitch-oriented and evolving audio processing.… Read More Modulo Offers Eight Switchable FX Racks & 16-Step…",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/17/modulo-offers-eight-switchable-fx-racks-16-step-effect-sequencing/"
-  },
-  {
-   "cat": "film",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "WaveMachine Labs ReSpace Removes And Replaces Reverb - Our Reaction",
-   "take": "WaveMachine Labs ReSpace claims to strip the recorded reverb from audio parts and replace it with one of 500 MoReVoX rooms. Find out more.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/wavemachine-labs-respace-removes-and-replaces-reverb-on-single-tracks-and-full-mixes"
-  },
-  {
-   "cat": "music",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Healing Sounds Picked By Sound Healer IKSRE (I Keep Seeing Rainbows Everywhere)",
-   "take": "Australian producer Phoebe Dubar speaks about her water-inspired latest record and shares her recs for relaxing sounds. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/big-ups/iksre-big-ups"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Panasonic LUMIX AU-SHX1 Announced – 6K Full-Frame Box Camera, OLPF, Blackmagic RAW Recording to SSD, ARRI LogC3 Pre-installed",
-   "take": "Panasonic has announced the LUMIX AU-SHX1, a compact box-style cinema camera that brings its LUMIX and professional AV lines together in one body.",
-   "source": "CineD",
-   "url": "https://www.cined.com/panasonic-lumix-au-shx1-announced-6k-full-frame-box-camera-olpf-blackmagic-raw-recording-to-ssd-arri-logc3-pre-installed/"
-  },
-  {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Edu Request - Tara Lee",
-   "take": "Derivative Username iasomie Full name Tara Lee Academic email tjlee@hku.hk Address 735 Run Run Shaw Tower, HKU City Hong Kong State / Province Hong Kong Country Hong Kong SAR Phone number +852 55268701 Educational Institution The University of Hong Kong Phone Number of Educational Institution +852…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-tara-lee/75746"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Gibson Billy Gibbons Pearly Gates Les Pauls: $20k Murphy Lab & USA Standard",
-   "take": "Gibson has announced two Billy Gibbons Pearly Gates Les Pauls. A high-end $20k version and a Standard USA model",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/gibson-billy-gibbons-pearly-gates-les-pauls/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Feedbacker: Rock Music for November by JR Moores",
-   "take": "Before rounding up some new rock releases – including a rancid new offering from \"false redneck\" Kid Rock – JR Moores praises the veteran Queen drummer, Roger Taylor Clutter, photo by Dan Kendall I realise this space would be better used to champion the kind of upcomin’, geetar abusin’, consensus…",
-   "source": "The Quietus",
-   "url": "https://thequietus.com/quietus-reviews/rock/roger-taylor-kid-rock-rangers-dabda-new-rock-music-review-november-2026/"
+   "cat": "sounddesign",
+   "date": "2026-11-12",
+   "deep": "The scene opens episode one, and the article links the choice to the show's theme of a man and a creature each protecting their young. Jenkins notes that sound designers rarely reveal their sources, which makes this a useful glimpse into the process.\n\nThe technique is old but still powerful: an emotionally loaded human source, transformed until it is no longer recognisable, carries feeling into an object sound. It is a reminder that the source of a designed sound can be chosen for its meaning as much as for its spectrum, and that listeners respond to that meaning even when they cannot name it.",
+   "free": true,
+   "signal": 3,
+   "source": "What's on Netflix",
+   "take": "Sound effects editor Tom Jenkins, sound designer on Baby Reindeer, built the groans of the sinking house in the opening of Netflix's Below from recordings of his newborn daughter crying. He pitched, modulated and processed them rather than using house or creature sounds. Paula Fairfield is the series' sound designer.",
+   "title": "A newborn's cries became a sinking house in Below",
+   "url": "https://www.whats-on-netflix.com/interviews/below-netflix-opening-scene-sound-design-secrets/"
   },
   {
    "cat": "games",
-   "signal": 1,
-   "auto": true,
+   "date": "2026-11-10",
+   "deep": "Breakthroughs sound different depending on what the miners hit, such as stone, gems, water or magma, and new music and interface sounds were added. The update shows how much information audio can carry in a dense simulation where the screen is crowded and the player tracks many events at once.\n\nFor game audio designers it is a compact example of state-driven ambience, depth-based crossfades and simple occlusion in middleware, applied to a game known for its text-based depth rather than its sound. It is also a reminder that ambience can work as a map: where you are, how deep, and what just happened.",
+   "free": true,
+   "signal": 3,
+   "source": "GamingOnLinux",
+   "take": "Bay 12 Games rebuilt the audio system of Dwarf Fortress's Fortress Mode and moved it to FMOD Studio. Each biome now has an ambience that changes with conditions, surface sound fades as players dig down, and mining sounds come from where miners work, muffled by stone. A separate UI volume slider was added.",
+   "title": "Dwarf Fortress rebuilds its audio in FMOD",
+   "url": "https://www.gamingonlinux.com/2026/11/dwarf-fortress-now-has-audio-for-the-fortress-mode/"
+  },
+  {
+   "cat": "nature",
    "date": "2026-11-16",
-   "title": "Shigeru Miyamoto selected as inaugural Legend Award inductee at DICE Awards",
-   "take": "Nintendo's early game director, creative fellow, and most famous face is named as the first Legend Award winner at the 30th annual D.I.C.E. awards.",
-   "source": "Game Developer",
-   "url": "https://www.gamedeveloper.com/console/shigeru-miyamoto-selected-as-inaugural-legend-award-inductee-at-d-i-c-e-awards"
+   "deep": "For the 2005 flights, up to 26 seismometers also picked up secondary booms spread over about 11,600 square miles; the 2022 flights produced none because of atmospheric conditions. The authors present it as a Southern California case study and suggest that seismic networks could one day stand in for microphones when measuring supersonic noise.\n\nThe work sits close to contact-mic and geophone practice: airborne sound leaving a trace in the ground, recorded by instruments built for earthquakes. With commercial supersonic flight over land banned in the US since 1973 and new aircraft in development, it also bears on how noise from future flights will be measured.",
+   "free": true,
+   "signal": 3,
+   "source": "Penn State News",
+   "take": "Penn State researchers led by Andy Nyblade used existing seismometer networks to map the ground shaking caused by sonic booms from 2005 and 2022 supersonic test flights near Edwards Air Force Base. Several stations recorded a primary boom carpet of about 3,000 square miles. The study is in the Journal of the Acoustical Society of America.",
+   "title": "Seismometers map sonic booms",
+   "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/existing-seismic-networks-can-record-sonic-booms-supersonic"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "HoRNet TrackUtility is FREE again until November 19",
-   "take": "HoRNet is offering TrackUtility, its gain, stereo, and metering utility plugin for macOS and Windows, for free again until November 19, 2026, with the code TRACKFREE. We covered the previous TrackUtility giveaway in March, so this is another chance to grab it if you missed that offer.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/17/hornet-trackutility-free-again/",
-   "free": true
+   "cat": "art",
+   "date": "2026-11-16",
+   "free": true,
+   "signal": 2,
+   "source": "Mi-Lorenteggio",
+   "take": "Triennale Milano presents Retrospective, a sound installation in which a voice reads about 2,000 titles of Monica Bonvicini's works from the 1990s to today. It runs only from 20 to 22 November, 10:30–18:00, in the Voce space, with free entry. It is part of SONDA, a series of sound installations curated by Carlo Antonelli and Damiano Gullì.",
+   "title": "Monica Bonvicini's Retrospective at Triennale Milano",
+   "url": "https://www.mi-lorenteggio.com/2026/11/16/triennale-milano-presenta-retrospective-installazione-sonora-di-monica-bonvicini-parte-del-ciclo-sonda/"
   },
   {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "The Experts’ Favourite New Plugins And Gear: November 2026",
-   "take": "Following October 2026’s roundup of brand new gear and plugins, we decided to expand on some of our top choices as well as throw in a few new ones.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/the-experts-favourite-new-plugins-and-gear-november-2026"
+   "cat": "access",
+   "date": "2026-11-16",
+   "free": true,
+   "signal": 2,
+   "source": "MIDI Association",
+   "take": "At ADC 2026 in London, MIDI Association president Tim Adnitt presented MIDI Assistive Text, a specification in development that uses MIDI 2.0 text messages so hardware can describe its controls to a computer or phone. The screen reader on that device then speaks them. A prototype with an Arcana Strum announced its controls as the user moved through them.",
+   "title": "MIDI Assistive Text lets hardware talk to screen readers",
+   "url": "https://midi.org/midi-assistive-text-takes-the-stage-at-adc-2026"
   },
   {
-   "cat": "space",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Decent Sampler makes custom instrument building easier with auto-sampler, preset editor & more",
-   "take": "Decent Sampler, the popular free sampler plugin, makes it easier to build your own instruments with an auto-sampler, preset editor, and more. In recent years, Decent Sampler has become an excellent free alternative to Native [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/decent-sampler-makes-custom-instrument-building-easier-with-auto-sampler-preset-editor-more.html"
+   "cat": "nature",
+   "date": "2026-11-16",
+   "free": true,
+   "signal": 2,
+   "source": "UT News",
+   "take": "A PLOS Biology study led from UT Austin had listeners learn to sort invented chirp-like sounds whose useful cue sat in one of two frequency bands. After learning, fMRI showed the brain still favoured that band even when it no longer mattered. Listeners who heard the same sounds without the task showed no shift.",
+   "title": "The brain keeps listening to the band it learned",
+   "url": "https://news.utexas.edu/2026/11/16/how-the-brain-learns-to-hear-what-matters-without-even-trying/"
   },
   {
    "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "discoDSP Updates OB-Xd and Retromulator With New Hardware-Inspired Features",
-   "take": "discoDSP has released OB-Xd 4, a major update modeled against a real Oberheim OB-X8, and Retromulator 2.4, which adds Nord Lead 2 and MiniD recreations, plus support for multi-core instrument racks.… Read More discoDSP Updates OB-Xd and Retromulator With New Hardware-Inspired Features",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/16/discodsp-updates-ob-xd-and-retromulator-with-new-hardware-inspired-features/"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-16",
-   "title": "The Best Metal on Bandcamp, November 2026",
-   "take": "Our guide to the month’s crucial heavy LPs. Read full story on the Bandcamp Daily .",
-   "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/best-metal/the-best-metal-on-bandcamp-november-2026"
+   "free": false,
+   "signal": 2,
+   "source": "Sound On Sound",
+   "take": "The 3D physics-based synth Anukari gets its first major update since its June launch. Version 1.1 adds strings, bars, plates, membranes, tubes and bells to its masses and springs, a mouthpiece for blowing into models, and more than 1,000 presets. The update is free for owners; new licences are £68 until 4 December.",
+   "title": "Anukari 1.1 adds strings, plates and bells",
+   "url": "https://www.soundonsound.com/news/anukari-11-now-available"
   },
   {
-   "cat": "visual",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Edu Request - Farizah Masturah",
-   "take": "Derivative Username paarii Full name Farizah Masturah Academic email farizah.masturah.ahmad@student.mmu.edu.my Address Multimedia University, Cyberjaya City Sepang State / Province Selangor Zip code 43900 Country Malaysia Phone number 60173354387 Educational Institution Multimedia University Phone…",
-   "source": "Derivative",
-   "url": "https://derivative.ca/educational-package/edu-request-farizah-masturah/75745"
-  },
-  {
-   "cat": "music",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Martin D-28 Robbie Robertson: A €26,999 Reimagining of Robbie’s 1951 Classic",
-   "take": "The D-28 Robbie Robertson honors 50 years of The Last Waltz, The Band's legendary farewell concert from 1976.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/martin-d-28-robbie-robertson-guitar/"
+   "cat": "stage",
+   "date": "2026-11-16",
+   "free": true,
+   "signal": 2,
+   "source": "CDM",
+   "take": "CDM shares a set by Kobe-based Ryo Fujimoto recorded at Super Dommune in Tokyo on 22 September, a work about war and violence made with voice, beatboxing, screams, electronics and visuals. After encountering violence in Israel–Palestine in 2015, he largely stepped away from big stages for almost ten years and rebuilt his practice around voice, silence and machines.",
+   "title": "Ryo Fujimoto's live ritual performance",
+   "url": "https://cdm.link/ryo-fujimoto-live-in-tokyo/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-16",
-   "title": "Nikon Z8 Firmware Mod NikonFirmwarePatch Adds 8.3K Open-Gate N-RAW, More ProRes Options and S-Log3",
-   "take": "NikonFirmwarePatch is a community firmware mod for the Nikon Z8 that adds 3:2 open-gate N-RAW recording in 8.3K, two more N-RAW quality levels, ProRes 422, LT and Proxy, lower H.265 bitrates, S-Log3 and Log3G10 recording, RAW pre-capture and in-camera pixel-shift merging.",
-   "source": "CineD",
-   "url": "https://www.cined.com/nikon-z8-firmware-mod-nikonfirmwarepatch-8-3k-open-gate-n-raw-prores-s-log3/"
-  },
-  {
-   "cat": "tools",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Online DAW Soundtrap Adds Arturia Virtual Instruments",
-   "take": "Online DAW Soundtrap has announced that it's joining forces with Arturia to bring Pigments and Efx MOTIONS plug-in to Soundtrap users.… Read More Online DAW Soundtrap Adds Arturia Virtual Instruments",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/16/online-daw-soundtrap-adds-arturia-virtual-instruments/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Drey Andersson Vitaleon brings the free Vital wavetable synth to the Akai MPC",
-   "take": "Drey Andersson has released Vitaleon, a fork of the popular free wavetable Synthesizer Vital for the Akai MPC. Vital is the top choice if you are looking for a free alternative to Serum and other [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/drey-andersson-vitaleon-brings-the-free-vital-wavetable-synth-to-the-akai-mpc.html",
-   "free": true
+   "free": true,
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "Peter Semiletov's free, open-source drum machine Drumlabooh reaches version 14 with a procedural synth engine alongside its sampler, which reads Hydrogen and SFZ kits. A new Live control adds small variations to one-shots. It runs as VST3 and LV2 on Linux and VST3 on Windows; KVR notes the new effects order changes how older projects sound.",
+   "title": "Drumlabooh 14 adds a procedural drum engine",
+   "url": "https://www.kvraudio.com/news/peter-semiletov-releases-drumlabooh-v14-0-0---hybrid-sampler-and-procedural-synth-drum-machine-and-new-kits-69837"
   },
   {
    "cat": "field",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Blackmagic Ambisonic Microphone Records 7th Order Ambisonics From 108 Capsules Over USB-C",
-   "take": "Blackmagic Design has announced the Blackmagic Ambisonic Microphone, a 7th-order ambisonic microphone with 108 MEMS microphone capsules and a built-in spatial encoder, connected and powered over a single USB-C cable.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/blackmagic-ambisonic-microphone-records-7th-order-ambisonics-from-108-capsules-over-usb-c"
+   "date": "2026-11-12",
+   "free": true,
+   "signal": 2,
+   "source": "Bioengineer.org",
+   "take": "A study in Ecology and Evolution measured 3,265 territorial songs from 120 males of six species near Białystok, Poland. The great reed warbler averaged 87.9 dB(A) at 1 m, peaking at 95.2 dB, while the other species averaged around 81–82 dB. Higher pitch, faster repetition, longer songs and singing soon after sunrise all predicted louder song.",
+   "title": "How loud do songbirds sing?",
+   "url": "https://bioengineer.org/song-structure-and-dawn-timing-drive-passerine-vocal-amplitude-in-field-study/"
   },
   {
    "cat": "tools",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-16",
-   "title": "Dystopian Waves releases RHETON Free and DBot, two FREE MIDI plugins",
-   "take": "Dystopian Waves has released RHETON Free and DBot MIDI Humanizer, two free MIDI plugins that turn block chords into performances and add variation to programmed parts. RHETON Free is the free version of the developer’s Generative Performance Engine.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/16/dystopian-waves-dbot/",
-   "free": true
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Audiomodern released Filterstep 2 for free. It has five sequencing modes, custom filter shapes, random and remix functions, and five effect engines including comb, crush and lo-fi that can sit before or after the filter. It runs on Windows and macOS.",
+   "title": "Audiomodern Filterstep 2, a free motion filter",
+   "url": "https://www.kvraudio.com/news/audiomodern-releases-free-filterstep-2-with-new-sequencing-modes-and-creative-effects-69851"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-11",
+   "free": true,
+   "signal": 1,
+   "source": "Inside Art",
+   "take": "Helena Uambembe's All that is beautiful plays from both ends of the main façade of Galleria Borghese in Rome, on the square outside, until 10 January 2027. It is part of Soundshapes, a touring project curated by Carolin Köchling and Julia Grosse.",
+   "title": "A sound work on the façade of Galleria Borghese",
+   "url": "https://insideart.eu/2026/11/11/la-galleria-borghese-diventa-uno-spazio-sonoro-con-helena-uambembe/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-11-16",
+   "free": false,
+   "signal": 1,
+   "source": "e-flux / Fondation Pernod Ricard",
+   "take": "Fondation Pernod Ricard shows Mira M. Yang's Ensemble from 24 November to 6 February, with an opening on 23 November. Sound sculptures driven by electricity and air sit alongside film, photographs and objects that reinterpret the dancer and singer Choi Seung-hee.",
+   "title": "Mira M. Yang's air-driven sound sculptures in Paris",
+   "url": "https://www.e-flux.com/announcements/6788119/mira-m-yangensemble"
+  },
+  {
+   "cat": "space",
+   "date": "2026-11-16",
+   "free": true,
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "The 350-seat Sir Jack Lyons Concert Hall at the University of York, hexagonal and highly reverberant, has new KV2 loudspeakers mounted under the lighting bars with a centre fill and mobile subs. The university rejected large enclosures and flown arrays to keep the room's look unchanged.",
+   "title": "Discreet PA for a reverberant hexagonal hall",
+   "url": "https://www.prosoundweb.com/kv2-audio-leads-sonic-upgrade-at-sir-jack-lyons-concert-hall-at-the-university-of-york-in-england/"
+  },
+  {
+   "cat": "access",
+   "date": "2026-11-10",
+   "free": true,
+   "signal": 1,
+   "source": "EurekAlert!",
+   "take": "University Hospitals Cleveland has implanted three patients with Cochlear's investigational Totally Implantable Cochlear Implant, which places microphone and battery under the skin. It is part of the 56-participant ELEVATE trial at 11 US sites. No fully implantable device is yet sold in the US.",
+   "title": "A fully implantable cochlear implant in Phase 3",
+   "url": "https://www.eurekalert.org/news-releases/1151326"
   },
   {
    "cat": "music",
+   "date": "2026-11-12",
+   "free": false,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Howlin’ Rain, “Watermelon”",
-   "take": "A covers record of lesser-known numbers and obscure artists as cohesively fulfilling as any of the bands originals. Read full story on the Bandcamp Daily .",
    "source": "Bandcamp Daily",
-   "url": "https://daily.bandcamp.com/album-of-the-day/howlin-rain-watermelon"
+   "take": "Bandcamp Daily reviews La Ola Nocturna on Les Disques Bongo Joe, a compilation of experimental songs and odd pop from 1980s Spain. It includes Zush & Tres mixing thrift-shop acoustic instruments with electronics, &Nil's drones and musique concrète, and El Aviador Dro's synth futurism.",
+   "title": "La Ola Nocturna: Spain's post-Franco underground",
+   "url": "https://daily.bandcamp.com/album-of-the-day/various-artists-la-ola-nocturna-experimental-songs-and-deviant-pop-from-the-spanish-80s-review"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-11-16",
+   "free": false,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Pittsburgh Modular's discontinued Voltage Research Laboratory, a West Coast semi-modular, is now an iPadOS app and AUv3. It has a wavefolding oscillator, two function generators, a filter that doubles as a low-pass gate, virtual patch cables and a granular processor. It costs $19.99 and is not yet available in the EU.",
+   "title": "Pittsburgh's West Coast lab returns on iPad",
+   "url": "https://synthanatomy.com/2026/11/lifeforms-voltage-lab-v-pittsburgh-modulars-west-coast-semi-modular-synth-as-a-plugin-ipados.html"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-16",
+   "free": true,
+   "signal": 1,
+   "source": "University of Salford",
+   "take": "A new EPSRC Centre for Doctoral Training led by the University of Salford with Bristol, Sheffield and Southampton offers four-year funded PhDs on sound, noise and sustainability, covering fees, stipend and research costs. Applicants from acoustics, engineering, psychology, computing and related fields can apply to up to three projects. Deadline: 10am GMT, 11 January 2027.",
+   "title": "Funded PhDs in Sustainable Sound Futures",
+   "url": "https://salford.ac.uk/news/applications-open-for-fully-funded-phds-to-shape-the-future-of-sound-noise-and-sustainability"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-09",
+   "free": true,
+   "signal": 1,
+   "source": "Residenze Artistiche",
+   "take": "Societas offers two stage residencies at Teatro Comandini in February and March 2027 for works or research made for the stage, including music and multidisciplinary work. Applications are a short written idea sent by email, with no CV. Deadline: 4 December 2026.",
+   "title": "Residenze Catalysi 2027 at Teatro Comandini",
+   "url": "https://www.residenzeartistiche.it/bandi/bando-residenze-catalysi-2027/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-11-16",
+   "free": true,
+   "signal": 1,
+   "source": "Sound and Music",
+   "take": "UK micro-grants of £250–£450 for music creators' own original music or sound, for applicants based in the UK for at least two years. Supported by Arts Council England and the Francis Chagrin Award. Registration deadline: 6 December 2026, 23:59 GMT.",
+   "title": "Sound and Music Essentials Fund, round five",
+   "url": "https://soundandmusic.org/opportunities/listing/essentials-fund-round-five/"
   }
- ]
+ ],
+ "key": "2026-11-17",
+ "label": "Tue 17 Nov 2026",
+ "lead": "Fondazione Prada announced Cyprien Gaillard's Milan show built around a Caruso recording used to drive loiterers from a car park. A Netflix sound editor explained how his newborn daughter's cries became the groans of a sinking house in Below. Dwarf Fortress moved its audio to FMOD with layered, state-driven ambience. Penn State researchers showed that existing seismometer networks can map sonic booms.",
+ "listen": {
+  "artist": "Karlheinz Stockhausen",
+  "url": "https://en.wikipedia.org/wiki/Gesang_der_J%C3%BCnglinge",
+  "why": "An electronic work realised at the Westdeutscher Rundfunk studio in Cologne, Work No. 8 in Stockhausen's catalogue. It combines the recorded voice of 12-year-old Josef Protschka singing a text drawn from the Book of Daniel, the story of three youths in the fiery furnace, with sine tones, electronic pulses and filtered white noise. It was made for five channels, later reduced to four, and lasts exactly 13 minutes 14 seconds.",
+  "work": "Gesang der Jünglinge",
+  "year": "1955–56"
+ },
+ "photo": {
+  "alt": "Symphony Hall in Boston seen from the south in morning sun: a red-brick building with a columned entrance portico on a city street.",
+  "credit": "Digfarenough",
+  "licence": "CC BY-SA 3.0 / GFDL",
+  "page": "https://commons.wikimedia.org/wiki/File:Boston_Symphony_Hall_from_the_south.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Boston_Symphony_Hall_from_the_south.jpg",
+  "title": "Symphony Hall, Boston, from the south"
+ },
+ "poem": {
+  "author": "Sara Teasdale",
+  "lang": "English",
+  "note": "First published in Harper's Monthly Magazine in July 1918, during the First World War. Teasdale died in 1933, and the poem is in the public domain; text as given on poets.org.",
+  "source": {
+   "label": "poets.org (Academy of American Poets)",
+   "url": "https://poets.org/poem/there-will-come-soft-rains"
+  },
+  "text": "There will come soft rains and the smell of the ground,\nAnd swallows circling with their shimmering sound;\n\nAnd frogs in the pools singing at night,\nAnd wild plum trees in tremulous white,\n\nRobins will wear their feathery fire\nWhistling their whims on a low fence-wire;\n\nAnd not one will know of the war, not one\nWill care at last when it is done.\n\nNot one would mind, neither bird nor tree\nIf mankind perished utterly;\n\nAnd Spring herself, when she woke at dawn,\nWould scarcely know that we were gone.",
+  "title": "There Will Come Soft Rains (War Time)",
+  "year": "1918"
+ },
+ "radar": [
+  {
+   "date": "2026-11-20",
+   "note": "Three days only, 20–22 November, free entry.",
+   "title": "Bonvicini's Retrospective, Triennale Milano",
+   "url": "https://www.mi-lorenteggio.com/2026/11/16/triennale-milano-presenta-retrospective-installazione-sonora-di-monica-bonvicini-parte-del-ciclo-sonda/"
+  },
+  {
+   "date": "2026-11-23",
+   "note": "Opening evening at Fondation Pernod Ricard, 6–8:30pm.",
+   "title": "Mira M. Yang: Ensemble opens, Paris",
+   "url": "https://www.e-flux.com/announcements/6788119/mira-m-yangensemble"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "At the Osservatorio Fondazione Prada until 4 October 2027.",
+   "title": "Cyprien Gaillard: Tutti zitti opens, Milan",
+   "url": "https://www.e-flux.com/announcements/6788184/cyprien-gaillardtutti-zitti"
+  },
+  {
+   "date": "2026-12-04",
+   "note": "Two stage residencies at Teatro Comandini.",
+   "title": "Deadline: Residenze Catalysi 2027",
+   "url": "https://www.residenzeartistiche.it/bandi/bando-residenze-catalysi-2027/"
+  }
+ ],
+ "range": "10–17 Nov 2026",
+ "seed": {
+  "kind": "concept",
+  "note": "Reverberation time is the time it takes for sound in an enclosed space to fade after the source stops. It is defined as the time for the sound pressure level to fall by 60 dB once a test signal is abruptly cut off, which is why it is written T60 or RT60.\n\nThe measure comes from Wallace Clement Sabine, a Harvard physicist. In 1895 he was asked to fix the acoustics of the Fogg Lecture Hall and measured decay times with an organ pipe and a stopwatch, comparing it with the nearby Sanders Theater. In the late 1890s he arrived empirically at a formula linking a room's T60 to its volume and its total absorption, measured in sabins, the unit named after him. The Sabine equation tends to over-predict reverberation in small, highly absorbent rooms; Carl Eyring proposed a revised formula in 1930.",
+  "source": {
+   "label": "Wikipedia: Reverberation; Wallace Clement Sabine",
+   "url": "https://en.wikipedia.org/wiki/Reverberation"
+  },
+  "text": "Reverberation time (T60)"
+ }
 }
