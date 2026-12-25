@@ -1,0 +1,265 @@
+{
+ "crossover": {
+  "body": "In the Alpine valley of Fiemme, in Trentino, the retired forest ranger Marcello Mazzucchi chose spruce trees for instrument makers. He looked for straight, cylindrical trunks without low branches, tapped them, and called himself a tree listener. He then drilled a hand borer into the trunk, listened to the knock it made at each growth ring, and drew out a core the size of a pencil. Before a tree was cut he checked that saplings nearby would gain from the light.",
+  "field": "Forestry",
+  "source": "NPR",
+  "title": "Listening for violin wood in a spruce forest",
+  "url": "https://www.npr.org/sections/deceptivecadence/2014/12/05/368718313/in-the-italian-alps-stradivaris-trees-live-on"
+ },
+ "generated": "2026-12-25T06:45:27+01:00",
+ "headline": "Old machines and old recordings, replayed",
+ "items": [
+  {
+   "cat": "tools",
+   "date": "2026-12-24",
+   "deep": "SpectrumWorx was made by Little Endian and was open-sourced in 2024. The new version runs as CLAP, VST3, AU or a standalone program on Windows, macOS and Linux, with a redrawn interface, up to 100 undo steps and 288 factory presets. A discontinued commercial tool can now be used, studied and maintained in public.\n\nSurge XT gains a wavetable editor that is scripted in Lua, so a timbre can be written as a short program. It also adds a convolution effect, a delay called Floaty Delay, Xpander filters, a stronger formula modulator, microtuning and accessibility work, and 551 patches. It now needs Windows 10 or macOS 10.15. OB-Xf 1.1 adds full MPE, tuning over MTS-ESP and a patch mutator that varies the current sound.",
+   "free": true,
+   "signal": 3,
+   "source": "KVR Audio",
+   "take": "The Surge Synth Team has released three open-source updates together. SpectrumWorx 3.0 is a spectral multi-effect that was sold commercially until its development stopped in 2016. Surge XT 1.4 is the synth's first feature release in three years, and OB-Xf reaches version 1.1. All three are free under the GPL3 licence.",
+   "title": "SpectrumWorx returns free, with Surge XT 1.4",
+   "url": "https://www.kvraudio.com/news/surge-synth-team-updates-surge-xt-and-ob-xf-and-re-releases-spectrumworx-70731"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-22",
+   "deep": "The article describes the Warsaw studio as the first institution for electroacoustic music of its kind in Eastern Europe. The exhibition includes loans from Muzeum Sztuki in Łódź and the Museum of Modern Art in Warsaw, next to new commissions, and it ranges over drawing, sound, video, installation and performance. It closes a three-year collaboration between the Seoul Museum of Art and partners in Northern and Eastern Europe.\n\nTwo parts are useful beyond the show itself. The Live Studio puts the working process on display, so visitors see how a piece is made as well as the result. The Chronicle of Korean Sound Communities is an archive of sound culture in the country from 1954 to the present. Together they set two histories side by side that are rarely told in the same room: a state radio studio in Warsaw and the scenes that grew in Korea over the same decades.",
+   "free": false,
+   "signal": 3,
+   "source": "K-ARTNOW",
+   "take": "Sound Always Alive runs at the Buk-Seoul Museum of Art until 21 March 2027. It has more than 110 works by 19 artists and collectives from Korea, Poland, Germany and elsewhere. The focus is the Polish Radio Experimental Studio, founded in 1957. Seven artists will each spend three days working in the gallery in front of visitors.",
+   "title": "Seoul shows the Polish Radio Experimental Studio as a living practice",
+   "url": "https://k-artnow.com/posts.php?co_id=1797570058"
+  },
+  {
+   "cat": "field",
+   "date": "2026-12-22",
+   "deep": "Black-Brown met Lentfer while filming a different story, about a sauna built on a remote Alaskan island, where Lentfer was a carpenter. The recordist has archived his whales, wolves and birds on his own website and teaches an immersive course for college students. His favourite voice is the sandhill crane.\n\nThe film also has a family story. Lentfer's mother has dementia, and when he plays her recordings of loons she recognises the birds. That gives the documentary its subject: what a recording holds, and for whom. Only one sequence, of birds in slow motion, was shot digitally. Portraits of field recordists seldom reach awards lists, and this one treats recording as daily attention to a place over many years, with the equipment in the background.",
+   "free": true,
+   "signal": 3,
+   "source": "Deadline, via Yahoo",
+   "take": "Hank Lentfer is an author and recordist who lives in a cabin by a stream in Gustavus, Alaska. Taliesin Black-Brown's documentary about him is on the Oscar shortlist. It was shot almost entirely on film and can be watched through New York Times Op-Docs, including on YouTube.",
+   "title": "Listen, a short film about an Alaskan sound recordist",
+   "url": "https://yahoo.com/entertainment/movies/articles/oscar-shortlisted-listen-sound-recordist-181753133.html"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-24",
+   "free": true,
+   "signal": 2,
+   "source": "Krotos Studio",
+   "take": "Leslie Bloome performs every sound of the staged radio play in front of the audience until 3 January. The table holds a telephone bell, a car horn, a door with several locks, a canvas wind machine and lasagna noodles for breaking ice. Other companies use corn flakes or cornstarch in a leather pouch for snow. The post is from a sound software company.",
+   "title": "Live foley for It's a Wonderful Life on Broadway",
+   "url": "https://krotos.studio/blog/its-a-wonderful-life-radio-play-sound-effects"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-20",
+   "free": true,
+   "signal": 2,
+   "source": "arXiv abstract",
+   "take": "A preprint combines acoustic reciprocity with simulated sound propagation to map the area in which a recorder can detect a bird. Arthur Guibard and colleagues tested it on rock ptarmigan in the French Alps. The area changes with conditions and background noise, so knowing it makes counts from different recorders easier to compare. This summary is based on the abstract.",
+   "title": "Mapping what a recorder can hear in the Alps",
+   "url": "https://arcxiv.org/abs/2612.33693"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-22",
+   "free": true,
+   "signal": 2,
+   "source": "Raincoast Conservation Foundation",
+   "take": "Raincoast finished its first full season pairing aerial film of killer whales with simultaneous underwater recordings off Vancouver Island. The aim is to link calls to behaviour and find out which noise does most harm. Teams in Iceland and Norway are adopting the method. The source is the organisation's own report.",
+   "title": "Drones and hydrophones to learn what orca calls are for",
+   "url": "https://www.raincoast.org/2026/12/learning-to-listen/"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-22",
+   "free": true,
+   "signal": 2,
+   "source": "The Conversation, via Cobb Courier",
+   "take": "Rachel Scarboro of Georgia Tech reviews the game's accessibility. It has button and aim assists, high-contrast shaders and adjustable subtitles. It does not describe the player's surroundings for blind players. She sets it beside Real Sound: Kaze no Regret, an audio-only game from 1997, and The Last of Us Part II.",
+   "title": "Where GTA VI's audio description stops",
+   "url": "https://cobbcountycourier.com/2026/12/grand-theft-auto-vis-commitment-to-deaf-low-vision-and-physically-disabled-gamers-sends-a-message-to-all-game-developers"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-22",
+   "free": true,
+   "signal": 2,
+   "source": "Hackaday",
+   "take": "The maker StrelkoMania built an instrument from a fruit fly printed in clear resin at 80 times life size. Eleven body regions each have a sound and a light, made by stacking sine waves on a microcontroller. It has buttons and MIDI in and out. The layout follows the fly's nervous system; the article does not say that neural data drives the sound.",
+   "title": "A giant fruit fly plays eleven sounds",
+   "url": "https://hackaday.com/2026/12/22/a-singing-fruit-fly/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-24",
+   "free": true,
+   "signal": 2,
+   "source": "CDM",
+   "take": "The Computer History Museum in California marks 20 years of singing along with its working PDP-1. Peter Samson, who helps maintain the machine, wrote the carol code in the 1960s. CDM also looks at a 1964 record of holiday tunes played by a Honeywell 800, and at a NASA tracking station whose UNIVAC played carols off duty.",
+   "title": "Carols from a 1960s computer",
+   "url": "https://cdm.link/vintage-60s-computer-holidays-caroling-with-a-honeywell-800-pdp-1/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-23",
+   "free": true,
+   "signal": 2,
+   "source": "Avant Music News",
+   "take": "Ira Hadžić's Successive Instants has eight gong improvisations, each recorded in one take, and is due on 15 January. The Swiss group öz ürügülü plays two of its 2024 concerts at the same time on LLIIVVEE. On Planetarium, 48 musicians in 11 ensembles improvise, each group answering the end of the previous recording.",
+   "title": "Three records built on a rule",
+   "url": "https://avantmusicnews.com/2026/12/23/release-notes-the-bridge-sessions-locrian-oz-urugulu-ira-hadzic-richard-pinhas/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-12-23",
+   "free": true,
+   "signal": 2,
+   "source": "The Conversation",
+   "take": "Siobhan McHugh's list pays attention to form. Death of an Artist has no narrator and is built as a montage, with friends and family reading letters. Reaching Out draws on years of recorded phone calls. Falling Tree is chosen for its poetic, sound-based storytelling, and The Memory Tapes for its use of an oral history archive.",
+   "title": "A scholar's ten podcasts of the year",
+   "url": "https://theconversation.com/fangirls-cold-war-and-australias-audio-archives-the-10-best-podcasts-of-2026-297815"
+  },
+  {
+   "cat": "space",
+   "date": "2026-12-23",
+   "free": true,
+   "signal": 1,
+   "source": "designboom",
+   "take": "Snøhetta and Batlleiroig won the competition for Liceu Mar at Port Vell, from 55 entries. The programme includes an International Centre for New Opera and a regular dance season. The building takes up 10 to 15 percent of the site. The article names no acoustician.",
+   "title": "Barcelona chooses a second house for the Liceu",
+   "url": "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-24",
+   "free": false,
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "Skratch Logic's 4HP module reads timecode records without a computer and turns turntable movement into control voltage. Recorded voltages can be scrubbed, rewound and scratched. It costs €392. The first batch is sold out, and the next is due in late January.",
+   "title": "DVS.1 brings timecode vinyl to Eurorack",
+   "url": "https://www.gearnews.com/chromaphon-x-kaleidoscope-synth-journal/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-12-23",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Klevgrand and Martin Molin of Wintergatan have made Speldosa, a virtual music box. Molin sampled his own instrument using an acoustic guitar as the resonator. One of the four versions plays the samples backwards. It is free until 6 January with an account, and normally costs $9.99.",
+   "title": "A music box sampled through a guitar",
+   "url": "https://bedroomproducersblog.com/2026/12/23/klevgrand-wintergatans-speldosa/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-12-22",
+   "free": true,
+   "signal": 1,
+   "source": "Voice Over Herald",
+   "take": "Sean Pratt misread one philosopher's name 75 times and had to re-record each sentence. He now works with a researcher on large nonfiction books. For Dune, Scott Brick recorded phone calls with Frank Herbert's son. The piece lists free tools such as Forvo and the Library of Congress guide Say How?",
+   "title": "How audiobook narrators get names right",
+   "url": "https://www.voiceoverherald.com/audiobook-narrators-pronunciation-research/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-21",
+   "free": true,
+   "signal": 1,
+   "source": "EurekAlert",
+   "take": "Males of the human-biting Aedes aegypti respond to sounds around 400 to 500 Hz. A Nagoya University team found that males of Malaya genurostris, which does not bite people, showed no clear response from 200 to 500 Hz. Their antennae still vibrate most at 290 Hz, so the ear is tuned even without that behaviour.",
+   "title": "A mosquito that ignores the usual tones",
+   "url": "https://www.eurekalert.org/news-releases/1157089"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 2,
+   "source": "Neue Musik in St. Ruprecht",
+   "take": "The 2027/28 season is titled ström ungen / stör ungen, on flow and disturbance. It asks for concerts at the edge of perception, or ones that disrupt. The Ruprechtskirche has a stereo PA, no organ and no lighting, and small line-ups are preferred. Applications are a two-page PDF in German or English. Budgets depend on grants.",
+   "title": "Neue Musik in St. Ruprecht, Vienna, deadline 24 January",
+   "url": "https://nmr.klingt.org/calls"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 1,
+   "source": "Akademie der Künste",
+   "take": "The Akademie der Künste offers stays of up to two weeks between 1 April and 30 June. Studio 1 has 24 loudspeakers on a truss, and there is a two-channel studio and a recording room. Eight to ten people are chosen. Travel and lodging can sometimes be reimbursed.",
+   "title": "Berlin electroacoustic studio residency, deadline 31 January",
+   "url": "https://adk.de/en/studio-for-electroacoustic-music"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 1,
+   "source": "Haus für Medienkunst Oldenburg",
+   "take": "Haus für Medienkunst Oldenburg awards three grants of €12,500 for July to December 2027. Recipients spend at least one month in the city. Artists can apply alone or as groups; students cannot.",
+   "title": "Oldenburg media art grants, deadline 25 February",
+   "url": "https://hausmedienkunst.de/en/about-us/grants/"
+  }
+ ],
+ "key": "2026-12-25",
+ "label": "Fri 25 Dec 2026",
+ "lead": "SpectrumWorx, a spectral effect abandoned in 2016, is back as free software alongside a large Surge XT update. A museum in Seoul has built a sound art exhibition around the Polish Radio Experimental Studio. A short film about the Alaskan recordist Hank Lentfer is on the Oscar shortlist. In California, a restored PDP-1 is again accompanying carols with code from the 1960s.",
+ "listen": {
+  "artist": "Meredith Monk",
+  "url": "https://en.wikipedia.org/wiki/Dolmen_Music",
+  "why": "Monk's first album for ECM, recorded in New York in 1980 and Ludwigsburg in 1981. The 24-minute title piece is for six voices, with cello and percussion played by two of the singers, Robert Een and Julius Eastman. Collin Walcott plays percussion and violin on the other tracks.",
+  "work": "Dolmen Music",
+  "year": "1981"
+ },
+ "photo": {
+  "alt": "St Margaret's Church in Sterzing (Vipiteno), a baroque church built in 1678–1681, photographed in August 2009.",
+  "credit": "Piergiuliano Chesi, via Wikimedia Commons",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vipiteno_St._Margaret_Church_12.JPG",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Vipiteno_St._Margaret_Church_12.JPG/1920px-Vipiteno_St._Margaret_Church_12.JPG",
+  "title": "St Margaret's Church, Sterzing (Vipiteno), South Tyrol"
+ },
+ "poem": {
+  "author": "Giovanni Pascoli",
+  "lang": "Italian",
+  "note": "The last four of ten stanzas, on the shepherds' pipes heard before dawn. First printed in a magazine in 1902 and collected in Canti di Castelvecchio in 1903; in the public domain.",
+  "source": {
+   "label": "Liber Liber: Canti di Castelvecchio (PDF)",
+   "url": "https://linux.studenti.polito.it/static_resources/liberliber/biblioteca/p/pascoli/canti_di_castelvecchio/pdf/canti__p.pdf"
+  },
+  "text": "O ciaramelle degli anni primi,\nd'avanti il giorno, d'avanti il vero,\nor che le stelle son là sublimi,\nconscie del nostro breve mistero;\n\nche non ancora si pensa al pane,\nche non ancora s'accende il fuoco;\nprima del grido delle campane\nfateci dunque piangere un poco.\n\nNon più di nulla, sì di qualcosa,\ndi tante cose! Ma il cuor lo vuole,\nquel pianto grande che poi riposa,\nquel gran dolore che poi non duole;\n\nsopra le nuove pene sue vere\nvuol quei singulti senza ragione:\nsul suo martòro, sul suo piacere,\nvuol quelle antiche lagrime buone!",
+  "title": "Le ciaramelle (stanzas 7–10)",
+  "work": "Canti di Castelvecchio",
+  "year": "1902"
+ },
+ "radar": [
+  {
+   "date": "2027-01-15",
+   "note": "Khrystyna Kirik and Emma Rubikaitė-Milašiūtė work with low-frequency vibration at the threshold of hearing.",
+   "title": "Biophilic Visions, Amare, The Hague",
+   "url": "https://www.rewirefestival.nl/event/khrystyna-kirik--emma-rubikaite-milasiute-biophilic-visions"
+  },
+  {
+   "date": "2027-01-18",
+   "note": "Sara Persico and Kangding Ray at Auditorium San Fedele; on 8 February the film Sirāt is shown through the acousmonium.",
+   "title": "INNER_SPACES, Milan",
+   "url": "https://www.innerspaces.it/"
+  },
+  {
+   "date": "2027-01-29",
+   "note": "A concert at Hamburger Bahnhof within the Ryuichi Sakamoto exhibition, which runs until 20 June.",
+   "title": "Alva Noto and Christian Fennesz, Berlin",
+   "url": "https://www.smb.museum/en/exhibitions/detail/ryuichi-sakamoto/"
+  }
+ ],
+ "range": "20–25 December 2026",
+ "seed": {
+  "kind": "word",
+  "lang": "German (Tyrol)",
+  "note": "A 'devotion yodel': a yodel without a text, sung as part of a Christmas Mass. It is documented at the Christmas Mass in Sterzing (Vipiteno), South Tyrol, in 1830, where it followed a shepherds' song. The folklorist Friedrich Haider dated its present form to the late 18th or early 19th century and reported other versions from the nearby Pflersch and Pfitsch valleys.\n\nIt was largely forgotten and then taken up again in the 20th century, and is now usually sung in three voices. It is also known as the Sterzinger Andachtsjodler or Mettenjodler.",
+  "source": {
+   "label": "Wikipedia: Andachtsjodler",
+   "url": "https://en.wikipedia.org/wiki/Andachtsjodler"
+  },
+  "text": "Andachtsjodler"
+ }
+}
