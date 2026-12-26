@@ -1,0 +1,282 @@
+{
+ "crossover": {
+  "body": "In spring 1944 Maurice Ewing and J. Worzel left Woods Hole on the Saluda with a deep hydrophone, while a second ship set off four-pound charges up to 900 miles away. They heard pulses that built to a climax and then stopped sharply. Sound had been trapped at the depth where its speed is lowest, bending back each time it strayed. The Navy planned to locate survivors at sea this way, and the name SOFAR means sound fixing and ranging. Later, unexplained signals on its listening arrays turned out to be blue and fin whales.",
+  "field": "Oceanography",
+  "source": "Discovery of Sound in the Sea",
+  "title": "The deep layer that carries sound for hundreds of miles",
+  "url": "https://dosits.org/science/movement/sofar-channel/history-of-the-sofar-channel/"
+ },
+ "generated": "2026-12-26T06:48:06+01:00",
+ "headline": "A year folded into one recording",
+ "items": [
+  {
+   "cat": "field",
+   "date": "2026-12-24",
+   "deep": "The order is roughly that of the calendar, so the weather does much of the structuring. Ice comes early, with recordings from London and from the Hudson in New York. Summer brings the total solar eclipse at Hafnarfjörður in Iceland on 12 August, recorded by Kalli Anderson during a festival. A week earlier Jason Gessner was in Halberstadt for the 17th sound change of John Cage's organ piece, the subject of today's seed.\n\nThe entries are mostly small events: a fence in the wind, a flock in Greece, a badger eating peanuts. What holds them together is the editing. Many recordists end a year with a folder of unrelated files, and this is one worked example of how such a folder can become a single listening piece. The page does not list equipment, and it does not say who made the mix.",
+   "free": true,
+   "signal": 3,
+   "source": "Field Recordings",
+   "take": "The Field Recordings podcast has woven the year into one continuous piece. It opens on a frozen pool in London on 4 January and ends with evening bells in Rouvenac, a French village, on 23 December. Every recording is listed with its place, date and recordist.",
+   "title": "The Sound of 2026, in 40 field recordings",
+   "url": "https://fieldrecordings.xyz/2026/12/24/the-sound-of-2026/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-19",
+   "deep": "Thomas Knowles, Lucy Hawkes and Matthew Witt tested it off Dawlish in Devon, for about 69 hours in November 2024 and 61 hours in spring 2025. The hydrophone alone cost £1,200, about two thirds of the total. The buoy computes levels in seven third-octave bands, and each hourly report fits into fewer than 340 bytes. It sent 114 messages.\n\nThe problems are the instructive part. Errors in the onboard processing made the transmitted levels invalid, so all results were recalculated from the stored recordings. The autumn recording stopped when a 9 V battery failed. In spring, waves moved the buoy and the knocks clipped the signal. With the clipped segments removed, the difference between day and night at 63 Hz fell from 16.3 to 7.0 dB. Part of what looked like a daily rhythm in the soundscape was probably the buoy itself.",
+   "free": true,
+   "signal": 3,
+   "source": "Journal of Marine Science and Engineering",
+   "take": "Three researchers at the University of Exeter built a low-cost acoustic buoy around a Raspberry Pi and a hydrophone. It measures underwater sound and sends hourly summaries by satellite. The open-access paper gives the parts, the costs and a frank account of what went wrong.",
+   "title": "A listening buoy for £1,765, with its faults described",
+   "url": "https://www.mdpi.com/2077-1312/14/24/2481"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-24",
+   "deep": "Wallace calls the videos his scores, in quotation marks of his own. They have not been transcribed. The album was recorded to two-inch tape at Figure 8 in Brooklyn over two days in February 2025, with Michael Coleman engineering and Joan Arnau Pàmies as co-producer. It is out on Protomaterial Records.\n\nHe also limits his materials. At concerts he uses only the objects that fit into his backpack, and anything else stays at home. The two habits belong together. A preparation is hard to describe on a stave, because the result depends on where an object sits, how firmly, and how the string is played. A video keeps the position and the gesture along with the sound. The fixed set of objects means that the same vocabulary is available each evening, on whatever piano the venue has.",
+   "free": true,
+   "signal": 3,
+   "source": "The Tonearm",
+   "take": "The pianist's album Peregrine holds ten short pieces for prepared piano. He wrote no notation. He filmed his rehearsals, recorded short reminders to himself, and watched the videos again before the session.",
+   "title": "Eli Wallace scores a prepared piano with his phone",
+   "url": "https://www.thetonearm.com/every-object-accounted-for-eli-wallace-at-the-prepared-piano/"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-23",
+   "free": true,
+   "signal": 2,
+   "source": "RogerEbert.com",
+   "take": "In Wicker, a basket maker weaves a husband, played by Alexander Skarsgård, for a fisherwoman. Sound designer Andy Neil joined when editing began, well before the usual foley stage. He recorded crunching baskets and seaweed. In an earlier interview the directors said the sound starts stiff and softens as the character learns.",
+   "title": "Wicker: the squeak of a woven husband",
+   "url": "https://www.rogerebert.com/features/the-great-craft-of-2026-part-two"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-23",
+   "free": true,
+   "signal": 2,
+   "source": "National Audubon Society",
+   "take": "Recorders in 21 reserves in Colombia, Peru and Bolivia are helping to decide where birds need protection. Neural networks flag likely calls, then experts check every one. In one example the software ranked six clips as a White-mantled Barbet. The top four were wrong, and the two at the bottom were right.",
+   "title": "562 recorders, and why people still listen",
+   "url": "https://www.audubon.org/news/science-of-sound-how-humans-and-ai-work-together-support-bird-conservation-across-conserva"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-22",
+   "free": true,
+   "signal": 2,
+   "source": "Audubon magazine",
+   "take": "A year-end review from Audubon describes a study of more than 116,000 songs from 3,160 species. It found eight basic motifs, among them ultrafast trills and harmonic stacks. Bigger birds, and those singing over distance or in dense jungle, tend to use simpler sounds. We read the review, not the study.",
+   "title": "Songbirds share eight building blocks",
+   "url": "https://www.audubon.org/magazine/big-bird-stories-discoveries-2026"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-19",
+   "free": false,
+   "signal": 2,
+   "source": "Artribune (in Italian)",
+   "take": "Alessandra Eramo shows Ektefra, a radio work made for Deutschlandfunk Kultur, until 31 January. It imagines Taranto after its environmental catastrophe, using her voice, residents' testimonies and more than ten years of recordings. Drawings and graphic scores are on show, and a listening station plays the original testimonies.",
+   "title": "A radio piece opens up into an exhibition in Taranto",
+   "url": "https://www.artribune.com/mostre-evento-arte/alessandra-eramo-dalla-cenere-e-dal-mare/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-12-24",
+   "free": true,
+   "signal": 2,
+   "source": "Falling Tree",
+   "take": "The production company's list includes a radio séance at the BBC's Maida Vale studios, with haunted air conditioners and Delia Derbyshire's tape work. It also has a 1975 Radio Zagreb feature with subtitles. The post adds that Short Cuts returns in the new year with 12 episodes, after three times the usual number of pitches.",
+   "title": "Falling Tree's twelve documentaries of the year",
+   "url": "https://fallingtree.substack.com/p/12-docs-of-christmas"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-21",
+   "free": true,
+   "signal": 2,
+   "source": "LSi Online",
+   "take": "Phil Ward traces the job to 1992, when L-Acoustics introduced V-DOSC and began to certify users. He talks to engineers from Britannia Row, 22live, Helsinki Pro Audio and d&b audiotechnik about flying, aiming and tuning loudspeakers. The role is now often separate from mixing, and qualified people are in demand.",
+   "title": "What a system tech does",
+   "url": "https://www.lsionline.com/featured-articles/the-art-of-system-teching/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-23",
+   "free": false,
+   "signal": 2,
+   "source": "Synth Anatomy",
+   "take": "A beta firmware turns this FM synth into a box with six slots and a choice of engines. They include a DX7 type that imports SysEx, a virtual analogue, a drum machine and a WAV sampler. A template engine is provided for people who want to write their own. Voices rise from 16 to 20.",
+   "title": "The preenFM3 becomes several synths",
+   "url": "https://synthanatomy.com/2026/12/ixox-preenfm3-firmware-2-0-from-an-fm-synth-to-a-multi-layer-multi-engine-open-powerhouse.html"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-25",
+   "free": true,
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "One knob turns clear repeats into overlapping fragments of the same sound, and Hold loops them as a pad. The grain engine and reverb adapt Émilie Gillet's code for Mutable Instruments Beads. It runs on Windows and macOS, with a Linux beta. The builds are unsigned, so Windows may show a warning.",
+   "title": "DustGlass, a free delay that breaks into grains",
+   "url": "https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/"
+  },
+  {
+   "cat": "visual",
+   "date": "2026-12-23",
+   "free": true,
+   "signal": 2,
+   "source": "Derivative",
+   "take": "Calaveritas del Mictlán projects a wall of skulls that follow visitors, tracked by a LiDAR sensor at floor level. When two people approach, the crowd divides its attention. When they leave, each skull returns slowly to rest. The artist's post explains the calibration tool; it does not mention sound.",
+   "title": "Hundreds of skulls that turn to look at you",
+   "url": "https://derivative.ca/community-post/calaveritas-del-mictl%C3%A1n-%E2%80%94-when-dead-look-back/75944"
+  },
+  {
+   "cat": "space",
+   "date": "2026-12-25",
+   "free": true,
+   "signal": 1,
+   "source": "Chaoszine",
+   "take": "A 16-minute film from the European Space Agency says goodbye to the Cluster mission. Shane Embury of Napalm Death and the artist Klaus Nielsen turned its measurements into sound, and the film shows them improvising with it at a geoscience congress in Vienna.",
+   "title": "Cluster satellite data, played live",
+   "url": "https://chaoszine.net/napalm-death-shane-embury-cluster-esa-documentary/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-21",
+   "free": true,
+   "signal": 1,
+   "source": "CDM",
+   "take": "Andri Søren Haflidason shows that Ableton's controller registers hands hovering above it. The display in his video seems to be an internal Ableton tool. Peter Kirn would like the data opened to Max for Live; players cannot use it yet.",
+   "title": "Push 3 notices hands before they touch it",
+   "url": "https://cdm.link/push-3-the-truth-is-out-there/"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-22",
+   "free": true,
+   "signal": 1,
+   "source": "Knox Game Design",
+   "take": "A 26-minute episode explains how to play notes on the console's pulse and triangle channels, work out the timer values for pitch, and use the noise channel for buzzers. The demos run on real hardware.",
+   "title": "Sound on the NES, in assembly",
+   "url": "https://www.knoxgamedesign.org/2858/nes-audio-knox-game-design-december-2026/"
+  },
+  {
+   "cat": "sounddesign",
+   "date": "2026-12-21",
+   "free": true,
+   "signal": 1,
+   "source": "Field & Foley",
+   "take": "Jamie Lee, whose credits include Little Kitty, Big City, talks about Sori Sori Sound, a collective of three run by women in game audio. This note is based on the episode description.",
+   "title": "Three game sound designers form a collective",
+   "url": "https://field-and-foley.captivate.fm/episode/jamie-lee"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-24",
+   "free": false,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "A diode ring modulator feeds a wavefolder, and a second ring modulator sends the result back to the input. The 6HP module also processes control voltages. It costs €150.",
+   "title": "RINGFOLD puts ring modulation inside the feedback loop",
+   "url": "https://www.synthtopia.com/content/2026/12/24/artifact-instruments-ringfold-combines-ring-modulation-wavefolding-and-feedback/"
+  },
+  {
+   "cat": "calls",
+   "free": true,
+   "signal": 2,
+   "source": "BEK",
+   "take": "Two to six weeks between March and June 2027 in the sound studio, video studio or electronics lab, with access day and night. It is open to professional artists. BEK does not pay for travel, housing or project costs. Deadline: 3 January 2027, 23:59.",
+   "title": "BEK Bergen, studio residencies: 3 January",
+   "url": "https://bek.no/en/open-call-studio-residencies-at-bek-spring-2027/"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 1,
+   "source": "NIME",
+   "take": "The conference on new musical instruments takes papers, performances and installations under the theme Sensorial Symbiosis, for 21–25 June. Titles and abstracts are due on 24 January 2027, final submissions on 31 January.",
+   "title": "NIME 2027 in Paris: 24 January",
+   "url": "https://nime2027.org/call"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 1,
+   "source": "Murate Art District",
+   "take": "Residencies from 8 February to 27 March 2027 for artists and collectives in contemporary art. Up to €3,000 is available, for one project or shared among several. Deadline: 22 January 2027, 23:00.",
+   "title": "Murate Art District, Florence: 22 January",
+   "url": "https://www.murateartdistrict.it/en/bando-per-residenze-dartista-2027/"
+  }
+ ],
+ "key": "2026-12-26",
+ "label": "Sat 26 Dec 2026",
+ "lead": "The Field Recordings podcast has joined 40 recordings from 2026 into one piece, from January ice to December bells. Researchers in Exeter publish a cheap underwater listening buoy and explain how its own movement distorted the results. Eli Wallace uses phone videos as scores for prepared piano. In the film Wicker, baskets and seaweed give a woven husband his sound.",
+ "listen": {
+  "artist": "Else Marie Pade",
+  "url": "https://edition-s.dk/news/new-else-marie-lade-release-symphonie-magnetophonique",
+  "why": "A day and a night in Copenhagen, told with cars, footsteps, cooking, a typewriter, the radio news and the bells of City Hall. Many of the sounds were altered electronically. Pade made it for magnetic tape with the Danish Radio technician Sven Drehn-Knudsen. It was released again in June 2023.",
+  "work": "Symphonie Magnétophonique",
+  "year": "1958–1959"
+ },
+ "photo": {
+  "alt": "The small organ built for John Cage's ORGAN²/ASLSP in the church of St Burchardi in Halberstadt, Germany.",
+  "credit": "Clemensfranz, via Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Cage_Orgel_Kloster_St._Burchardi_Halberstadt.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/John_Cage_Orgel_Kloster_St._Burchardi_Halberstadt.jpg/1920px-John_Cage_Orgel_Kloster_St._Burchardi_Halberstadt.jpg",
+  "title": "The organ for John Cage's ORGAN²/ASLSP, St Burchardi, Halberstadt"
+ },
+ "poem": {
+  "author": "Gérard de Nerval",
+  "lang": "French",
+  "note": "The complete poem. An old tune takes the listener back two hundred years. Nerval died in 1855, so the text is in the public domain. Punctuation differs between editions.",
+  "source": {
+   "label": "La culture générale: Fantaisie",
+   "url": "https://www.laculturegenerale.com/?p=9400"
+  },
+  "text": "Il est un air pour qui je donnerais\nTout Rossini, tout Mozart et tout Weber ;\nUn air très-vieux, languissant et funèbre,\nQui pour moi seul a des charmes secrets.\n\nOr, chaque fois que je viens à l’entendre,\nDe deux cents ans mon âme rajeunit :\nC’est sous Louis treize… et je crois voir s’étendre\nUn coteau vert que le couchant jaunit,\n\nPuis un château de brique à coins de pierre,\nAux vitraux teints de rougeâtres couleurs,\nCeint de grands parcs, avec une rivière\nBaignant ses pieds, qui coule entre des fleurs.\n\nPuis une dame, à sa haute fenêtre,\nBlonde aux yeux noirs, en ses habits anciens…\nQue, dans une autre existence peut-être,\nJ’ai déjà vue ! — et dont je me souviens !",
+  "title": "Fantaisie",
+  "work": "Odelettes",
+  "year": "1853"
+ },
+ "radar": [
+  {
+   "date": "2027-01-08",
+   "note": "Riccardo Laforesta, Clara Levy, Mariam Rezaei and John Richards, in two sessions at 20:00 and 22:30.",
+   "title": "Live Electronics, Le Centquatre, Paris",
+   "url": "https://75.agendaculturel.fr/concert/live-electronics.html"
+  },
+  {
+   "date": "2027-04-08",
+   "note": "Until 11 April, with a focus on Christina Kubisch and William Basinski at the Grote Kerk.",
+   "title": "Rewire 2027, The Hague",
+   "url": "https://www.rewirefestival.nl/news/announcing-the-first-artists-and-projects-for-rewire-2027"
+  },
+  {
+   "date": "2027-10-05",
+   "note": "The e' falls silent and the chord returns to seven notes.",
+   "title": "Next sound change, Halberstadt",
+   "url": "https://www.evangelisch.de/inhalte/257840/05-08-2026/john-cages-orgelstuck-beim-letzten-ton-sind-wir-alle-lange-tot"
+  }
+ ],
+ "range": "19–26 December 2026",
+ "seed": {
+  "kind": "photo",
+  "note": "ASLSP stands for 'as slow as possible'. Cage wrote the organ version in 1987. The performance in the church of St Burchardi began on 5 September 2001 with a rest, and the first pipes sounded on 5 February 2003. It is planned to end in 2640. The length of 639 years counts from 1361, when the large organ of Halberstadt Cathedral was completed, to the year 2000.\n\nSandbags hold the pedals down and bellows supply constant air. On 5 August 2026 an a' was added, which made a chord of eight notes. The next change is due on 5 October 2027.",
+  "photo": {
+   "alt": "The small organ built for John Cage's ORGAN²/ASLSP in the church of St Burchardi in Halberstadt, Germany.",
+   "credit": "Clemensfranz, via Wikimedia Commons",
+   "licence": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Cage_Orgel_Kloster_St._Burchardi_Halberstadt.jpg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/John_Cage_Orgel_Kloster_St._Burchardi_Halberstadt.jpg/1920px-John_Cage_Orgel_Kloster_St._Burchardi_Halberstadt.jpg",
+   "title": "The organ for John Cage's ORGAN²/ASLSP, St Burchardi, Halberstadt"
+  },
+  "source": {
+   "label": "Wikipedia: As Slow as Possible",
+   "url": "https://en.wikipedia.org/wiki/As_Slow_as_Possible"
+  },
+  "text": "The organ playing John Cage's ORGAN²/ASLSP, Halberstadt"
+ }
+}
