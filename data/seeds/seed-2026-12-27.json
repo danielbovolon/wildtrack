@@ -1,0 +1,265 @@
+{
+ "crossover": {
+  "body": "Roasters judge coffee partly by ear, because the beans crack twice as they heat. Preston Wilson, an acoustician at the University of Texas at Austin who usually studies underwater sound, recorded a small batch in a drum roaster. The first crack came after about 400 to 600 seconds. It was louder and deeper, like popcorn. The second began at about 620 seconds and was softer and faster, like puffed rice in milk. He proposed that a microphone could follow these differences and control the roast automatically.",
+  "field": "Coffee roasting",
+  "source": "Science News",
+  "title": "First crack, second crack",
+  "url": "https://www.sciencenews.org/article/coffee-beans-sing-distinct-tune"
+ },
+ "generated": "2026-12-27T06:46:35+01:00",
+ "headline": "Venice plays its own tides",
+ "items": [
+  {
+   "cat": "art",
+   "date": "2026-12-23",
+   "deep": "Filippo Gregoretti, Hiroaki Kitano and Vittorio Loreto made the work from an idea by Umberto Vattani. It is generative, so the sound is built as it plays. The sounds of the lagoon and of the MOSE flood barrier are worked into it. The article describes the building itself as the source, with the walls of the tower resonating. It is played eight times a day, at 9:00, 10:00, 11:00, 11:54, 15:00, 16:00, 17:00 and 18:00.\n\nMany data pieces could be played anywhere. This one is tied to its place twice, because the tides were measured at the point where the sound is now heard, and the listener stands beside the same water. The article appears in Exibart's prize section and does not explain the mapping in detail, or name the loudspeakers. It is the first chapter of a planned series.",
+   "free": true,
+   "signal": 3,
+   "source": "Exibart (in Italian)",
+   "take": "Ulysses' Gates sounds from the tower of Punta della Dogana in Venice until 1 January. Tide readings taken there over more than a hundred years give the piece its harmony, and the movement of the water steers it. It can be heard free from outside the museum, for five minutes at a time.",
+   "title": "A century of Venetian tides, played from a tower",
+   "url": "https://www.exibart.com/exibart-prize/ulysses-gates-la-laguna-di-venezia-prende-voce-dal-torrino-di-punta-della-dogana/"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-24",
+   "deep": "Ford says the film opens on black, with night, weather and wind. There are no crickets, because this is 14th-century England. She cuts with a library of tones and drones by Alan Splet, David Lynch's sound designer. Her assistants built temporary soundscapes, which the sound team later replaced. In one scene the noise of digging stops, and the silence makes the children look round. That moment was not in the script; it was found in the edit.\n\nSound designers Michael Fentum and Damian Volpe recorded Taylor-Johnson howling and growling in ADR. Consultant Alan Jackson built them a tool nicknamed the Wolfinator, similar to a vocoder with about 128 overlapping bands, which adds wolf timbre to a voice. A second oscillator follows the performance below its pitch. Details of the processing come from a 15 December article by Symbolic Sound, the maker of Kyma.",
+   "free": true,
+   "signal": 3,
+   "source": "Art of the Cut, Boris FX",
+   "take": "Two accounts explain the voice of the werewolf in Robert Eggers' new film. Editor Louise Ford describes how sound shaped the cut from the first black frames. The sound team's own account shows how Aaron Taylor-Johnson's howls were processed in Kyma.",
+   "title": "Werwulf's howls start with the actor",
+   "url": "https://borisfx.com/blog/aotc/art-of-the-cut-werwulf/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-24",
+   "deep": "The sessions took place at Caribou Studios in Colorado, with George Duke, Chester Thompson and Ruth Underwood. The mixers work only with objects and use the bed for the LFE channel alone. They avoid automated panners and draw every movement by hand, including the synthesizer that circles overhead in Inca Roads. Sofa #1 is the only song that Zappa mixed in quad himself. It keeps his layout, placed inside a 5.1 format with a little LFE added.\n\nThe article also describes a hidden cost of such projects. Streaming services play the Atmos and stereo versions side by side, so both must have exactly the same length. Tape machines never run at quite the same speed, and Gobel says that matching the timing can take up to 100 hours for an album. The spatial decisions here come largely from microphones placed fifty years ago.",
+   "free": true,
+   "signal": 3,
+   "source": "Mix",
+   "take": "Karma Auger and Erich Gobel have mixed One Size Fits All in Dolby Atmos with producer Joe Travers. In 1974 Frank Zappa had piano, drums and tuned percussion recorded in quad, with a surround release in mind. The mixers fixed those tracks to the four corners of the room.",
+   "title": "Zappa's quad tracks find their corners in Atmos",
+   "url": "https://www.mixonline.com/recording/music-production/bringing-zappas-one-size-fits-all-to-immersive-audio"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-24",
+   "free": true,
+   "signal": 2,
+   "source": "Svenska Yle (in Swedish)",
+   "take": "Up to 400 ships a day pass through the strait. Researchers from Aarhus University attached microphones to 23 pilot whales and found that they raise some contact calls against the noise. The long-range calls that reunite the group after deep dives are already at maximum, so they carry less far. The study appeared in May.",
+   "title": "Pilot whales near Gibraltar have run out of volume",
+   "url": "https://yle.fi/a/7-10107441"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-22",
+   "free": true,
+   "signal": 2,
+   "source": "NASA APOD",
+   "take": "NASA features a short video of 8,000 stars seen by ESA's Gaia, with their motion amplified more than 100,000 times. The 100 brightest are heard. Brighter stars are lower in pitch, position sets the panning and colour sets the timbre. Faster stars are louder in a sustained chord. Valentin Reichel made the sonification.",
+   "title": "One hundred stars as a choir",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-24",
+   "free": true,
+   "signal": 2,
+   "source": "Hackaday",
+   "take": "Ryan of Mostly Automated plays Carol of the Bells on a Bambu P2S. Each note is one move of the print head, and the speed of the move sets the pitch. High and low notes needed different acceleration ramps. It uses only G-code, and the demo recording was cleaned up and mixed.",
+   "title": "A 3D printer tuned by speed",
+   "url": "https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-20",
+   "free": true,
+   "signal": 2,
+   "source": "nachtkritik.de (in German)",
+   "take": "Łukasz Twarkowski's new work at the Münchner Kammerspiele has no text and no story. It moves from ballet exercises in sepia light, through a laundromat, to a techno rave. Julek Ploski's music begins quietly, with a twanging string or synthetic voice, and hardens during the pauses between chapters.",
+   "title": "Limina, a show without words in Munich",
+   "url": "https://nachtkritik.de/nachtkritiken/deutschland/bayern/muenchen/muenchner-kammerspiele/limina-lukasz-twarkowski-verdrillt-mithilfe-der-ki-zeiten-und-koerper"
+  },
+  {
+   "cat": "space",
+   "date": "2026-12-22",
+   "free": true,
+   "signal": 2,
+   "source": "Buildings (MDPI)",
+   "take": "Fifty-nine listeners rated 36 recordings from stations and airports in China and Singapore. Lower levels, more tonal sound and a larger share of natural sounds and music went with pleasantness. Fluctuation went with eventfulness, while level added little there. Playback was over headphones and not calibrated, and the listeners were all students.",
+   "title": "What makes a transport hub sound pleasant",
+   "url": "https://www.mdpi.com/2075-5309/17/1/8"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-24",
+   "free": true,
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "Noah-Benedikt Hahn has sampled his restored grand piano and released it free. There are more than 1,300 samples, including hammer releases and the sound of the sustain pedal. Upper notes have a fourth string that vibrates in sympathy. It runs on Windows, and on Macs with Apple Silicon.",
+   "title": "An 1894 Blüthner, with its pedal noise",
+   "url": "https://bedroomproducersblog.com/2026/12/24/1894-salon-grand-piano/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-25",
+   "free": false,
+   "signal": 2,
+   "source": "Avant Music News",
+   "take": "Andrea De Carlo and Jeremy Young recorded in Turin, starting from improvisations with tape loops and modular synthesizers. Oscillators, field recordings and two guest voices were added. The same roundup lists Sopraterra's second album, due on 5 February, which reworks medieval and Renaissance music with distorted strings.",
+   "title": "Archi Magnetici, tape loops against a modular",
+   "url": "https://avantmusicnews.com/2026/12/25/release-notes-andrea-de-carlo-jeremy-young-hedez-quinn-dickens-anthene-sopraterra-javier-red/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-21",
+   "free": false,
+   "signal": 2,
+   "source": "The Quietus",
+   "take": "An-Ting and the physicist Ian Gallagher take Underwater to six British venues from 11 February. It combines recordings from Bali, Taiwan, Norfolk and Hawaii with voice, spatial audio and LED projection. An album follows in the same month.",
+   "title": "Reefs, seals and sea urchins on tour",
+   "url": "https://www.thequietus.com/news/an-ting-ian-gallagher-heave-beneath-the-waves-for-underwater/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-25",
+   "free": true,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "The software generates textures and glides without end on a TrimUI Brick, in tunings from 5 to 100 notes per octave. A graphic score runs on the screen. It is free after trying the browser version.",
+   "title": "Stochos turns a small game console into an instrument",
+   "url": "https://www.synthtopia.com/content/2026/12/25/stochos-turns-the-trimui-brick-into-a-generative-music-instrument/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-24",
+   "free": true,
+   "signal": 1,
+   "source": "CDM",
+   "take": "CDM looks at Yamaha's electronic organs through Christmas performances. They include Max Takano playing Sakamoto in Toronto in 1993, and a 1958 carol record made on the first prototype.",
+   "title": "The Electone, an orchestra for one player",
+   "url": "https://cdm.link/a-very-electone-xmas/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-12-21",
+   "free": true,
+   "signal": 1,
+   "source": "Voice Over Herald",
+   "take": "Media24's Die Losskakel is an Afrikaans series with generated characters. The software struggled with the pronunciation, so people dubbed the voices. The report could not say who they were.",
+   "title": "An AI drama that needed human voices",
+   "url": "https://www.voiceoverherald.com/media24-die-losskakel-ai-microdrama-afrikaans-voices-dubbed/"
+  },
+  {
+   "cat": "access",
+   "date": "2026-12-23",
+   "free": false,
+   "signal": 1,
+   "source": "Telegraph & Argus, via Yahoo",
+   "take": "Two interpreters appear in costume and play with the actors in Aladdin in Halifax, England, on 29 and 30 December. A relaxed performance on 3 January has fewer loud effects and no flashing lights.",
+   "title": "Sign language interpreters join the cast",
+   "url": "https://uk.news.yahoo.com/sign-language-interpreters-become-part-050000447.html"
+  },
+  {
+   "cat": "space",
+   "date": "2026-12-22",
+   "free": true,
+   "signal": 1,
+   "source": "FOH Online",
+   "take": "Meyer Sound's active acoustics system began at Zellerbach Hall in Berkeley. At National Sawdust in Brooklyn, room acoustics and spatial playback now share one processor platform. This is a company review of its year.",
+   "title": "Twenty years of Constellation",
+   "url": "https://fohonline.com/featured/meyer-sound-marks-2026-with-innovation-and-enduring-partnerships/"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 2,
+   "source": "SMACH",
+   "take": "The open-air biennale in the Dolomites chooses ten works on the theme Beyond the Blossom, about the edelweiss. Each receives €2,500, which must also cover production and transport. Entry costs €20 for one proposal. The call does not say whether sound works are welcome. Deadline: 28 February 2027.",
+   "title": "SMACH 2027, Val Badia: 28 February",
+   "url": "https://www.smach.it/open-call"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 1,
+   "source": "Stereolux (in French)",
+   "take": "A residency from 2 to 18 June 2027 on digital technology and ecology, open to any medium. It offers €7,000 for fee and production, plus lodging. Deadline: 8 January 2027, 23:59.",
+   "title": "Stereolux, Nantes: 8 January",
+   "url": "https://stereolux.org/magazine/appel-candidatures"
+  },
+  {
+   "cat": "calls",
+   "free": true,
+   "signal": 1,
+   "source": "Dyski",
+   "take": "Dyski pairs strangers to make a piece together by 1 February. It is free, open to anyone over 18, and AI may not be used in any part of the work. Sign-up closes on 3 January 2027.",
+   "title": "Sound Maps Duets, online: 3 January",
+   "url": "https://soundmaps.dyski.co/"
+  }
+ ],
+ "key": "2026-12-27",
+ "label": "Sun 27 Dec 2026",
+ "lead": "A tower in Venice is broadcasting a piece built from a century of tide readings, until 1 January. Two accounts of Robert Eggers' Werwulf show how an actor's voice became a wolf's. Zappa's quad recordings from 1974 have been mixed for Atmos. Near Gibraltar, pilot whales can no longer call louder than the ships.",
+ "listen": {
+  "artist": "Eduard Artemyev, Sofia Gubaidulina, Alfred Schnittke, Edison Denisov, Oleg Buloshkin",
+  "url": "https://theartsdesk.com/new-music/music-reissues-weekly-musical-offering-works-soviet-era-ans-synthesiser",
+  "why": "Six pieces made on the ANS synthesizer, first issued together by Melodiya in 1990. Composers drew on a glass plate covered with a dark, sticky layer, and light passing through the scratches became sound. The instrument offers 720 tones, spaced a sixth of a semitone apart. Artemyev has two pieces here, Mosaic and Twelve Looks at the World of Sound.",
+  "work": "Musical Offering (Музыкальное приношение)",
+  "year": "1990"
+ },
+ "photo": {
+  "alt": "The ANS, a photoelectronic synthesizer built by Evgeny Murzin, on display at the Glinka Museum in Moscow.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:ANS_Synthesiser,_Glinka_Museum.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/ANS_Synthesiser,_Glinka_Museum.jpg",
+  "title": "The ANS synthesizer, Glinka Museum, Moscow"
+ },
+ "poem": {
+  "author": "John Clare",
+  "lang": "English",
+  "note": "The complete text: a list of eight sounds. Cat-ice is thin ice with no water under it, and a puddock is a kite. Clare died in 1864, so his work is in the public domain. The spelling 'oak-toop' is as printed in the source.",
+  "source": {
+   "label": "The Reader: Pleasant Sounds",
+   "url": "http://www.thereader.org.uk/featured-poem-pleasant-sounds-by-john-clare/"
+  },
+  "text": "The rustling of leaves under the feet in woods and under hedges;\nThe crumpling of cat-ice and snow down wood-rides, narrow lanes, and every street causeway;\nRustling through a wood or rather rushing, while the wind halloos in the oak-toop like thunder;\nThe rustle of birds’ wings startled from their nests or flying unseen into the bushes;\nThe whizzing of larger birds overhead in a wood, such as crows, puddocks, buzzards;\nThe trample of robins and woodlarks on the brown leaves, and the patter of squirrels on the green moss;\nThe fall of an acorn on the ground, the pattering of nuts on the hazel branches as they fall from ripeness;\nThe flirt of the groundlark’s wing from the stubbles – how sweet such pictures on dewy mornings, when the dew flashes from its brown feathers.",
+  "title": "Pleasant Sounds",
+  "year": "19th century"
+ },
+ "radar": [
+  {
+   "date": "2027-01-01",
+   "note": "Five-minute broadcasts from the Punta della Dogana tower, eight times a day.",
+   "title": "Last day of Ulysses' Gates, Venice",
+   "url": "https://www.exibart.com/exibart-prize/ulysses-gates-la-laguna-di-venezia-prende-voce-dal-torrino-di-punta-della-dogana/"
+  },
+  {
+   "date": "2027-01-29",
+   "note": "Listening sessions, workshops and a spatial set by Halina Rice at Arnolfini.",
+   "title": "Immersive Audio Network Festival, Bristol",
+   "url": "https://www.immersiveaudionetwork.com/festival-2027"
+  },
+  {
+   "date": "2027-01-30",
+   "note": "Roque Rivas's music for Gordon Matta-Clark's 1975 film, with IRCAM electronics; free, booking required.",
+   "title": "Conical Intersect and Constellations sonores, Paris",
+   "url": "https://www.ircam.fr/en/events/conical-intersect-constellations-sonores"
+  }
+ ],
+ "range": "20–27 December 2026",
+ "seed": {
+  "by": "Andrei Tarkovsky",
+  "kind": "quote",
+  "note": "This is the end of a longer sentence. 'Them' refers to the sounds of this world, which Tarkovsky calls beautiful in themselves. The book collects his thoughts on cinema; the page number is for the 1989 University of Texas Press edition, as cited by Florian Hollerweger.\n\nTarkovsky did use music. Eduard Artemyev composed for Solaris, Mirror and Stalker, and used the ANS, an optical synthesizer, for Solaris. In the railcar scene of Stalker, real sounds change gradually into electronic ones.",
+  "source": {
+   "label": "East European Film Bulletin: The Music of Sound",
+   "url": "https://eefb.org/?p=7798"
+  },
+  "text": "…if only we could learn to listen to them properly, cinema would have no need of music at all.",
+  "work": "Sculpting in Time, translated by Kitty Hunter-Blair, p. 162",
+  "year": "1989"
+ }
+}
