@@ -1,0 +1,256 @@
+{
+ "crossover": {
+  "body": "After its eruptions in 2015, the crater of Cotopaxi in Ecuador became a cylinder about 300 metres deep. Sensors recorded a tone of about 0.2 hertz, far below hearing, that took about 90 seconds to die away. The pattern came back 37 times between September 2015 and April 2016. Researchers called the signals tornillos, or screws, after the shape of the waveform. Jeffrey Johnson and colleagues explained them as air moving up and down in the crater, as in an organ pipe. A change in the tone could show that the crater itself has changed.",
+  "field": "Volcanology",
+  "source": "Science News",
+  "title": "Cotopaxi, a pipe 300 metres deep",
+  "url": "https://www.sciencenews.org/article/cotopaxi-volcano-ecuador-infrasound?tgt=nr"
+ },
+ "generated": "2026-12-28T06:46:39+01:00",
+ "headline": "Five notes the piano lacks",
+ "items": [
+  {
+   "cat": "music",
+   "date": "2026-12-27",
+   "deep": "The electronic part is made of sine waves, glissandi and combination tones. The piece has twelve blocks of material and lasts about an hour. The performer introduces the blocks, decides how often each one returns and sets how they relate, so no two performances are the same. The composer was born in Tehran in 1982, and the work grew out of doctoral research at the Norwegian Academy of Music from 2019 to 2023.\n\nThe interview begins with much rougher material. As a teenager he pulled the tape out of cassettes, distorted it with magnets and recorded over it on a double deck, with no background in tape music. He ruined quite a few tapes. The later work solves a practical problem: a piano has twelve keys to the octave, and the scale has seventeen notes. Loudspeakers supply the pitches that the instrument cannot reach.",
+   "free": true,
+   "signal": 3,
+   "source": "A Closer Listen",
+   "take": "Idin Samimi Mofakham talks about Abjad Dream, for piano and electronics. It uses the 17-tone scale of the medieval theorist Safi al-Din al-Urmawi. The piano is retuned to Pythagorean tuning and plays twelve of the pitches. The other five exist only in the electronics.",
+   "title": "Seventeen pitches, twelve of them on the piano",
+   "url": "https://acloserlisten.com/2026/12/27/piano-and-electronics-an-interview-with-idin-samimi-mofakham/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-23",
+   "deep": "The team left automatic recorders at all three sites in May and June 2022 to log calling times. It had already recorded 119 males at close range in July 2021. Dominant frequency, call length, body size and age did not differ between the sites. Only the bottom edge of the spectrum moved, and for one of the three call types the result was marginal. The authors read this as a way of avoiding masking by aircraft noise.\n\nThey are careful about the limits. There was only one noisy site, so differences in habitat could explain part of the result, and the recordings and age data come from different years. For anyone who records soundscapes, the finding concerns time as much as pitch. A chorus can sound normal in the evening and still have lost its last hour. A short visit would miss that, while a recorder left running shows it.",
+   "free": true,
+   "signal": 3,
+   "source": "Ecology and Evolution",
+   "take": "Researchers compared spot-legged treefrogs at Haikou airport, on the Chinese island of Hainan, with two quieter sites. All began calling at the same time in the evening. The airport frogs stopped about an hour earlier in the morning. The lowest frequencies of their calls were also higher.",
+   "title": "Treefrogs at an airport stop calling an hour early",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13897089"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-25",
+   "deep": "Kruppa began the project in 2016. He worked from bootlegs and from Blu-ray editions sold in different countries. Their surround channels are not mixed identically, and the small differences let him isolate music that is otherwise covered by effects and dialogue. For the new version he returned to ten tracks with recent demixing tools to remove what was left. The workprint set has 46 tracks and a written guide.\n\nThe interest here is the method. It treats several releases of one film as sources to be compared, much as an editor compares manuscripts. It also corrects cues that bootlegs had named or attributed wrongly. The workprint shows a stage of film music that audiences seldom hear, when temporary cues still hold the place of music that has not been written. Synthtopia does not host the audio, and the article is a commentary.",
+   "free": false,
+   "signal": 3,
+   "source": "Synthtopia",
+   "take": "Jason Kruppa has reconstructed the music of the 1982 workprint that was shown to test audiences before release. It covers alternate edits, Vangelis cues found only there and temporary music by others. He has also revised his reconstruction of the full score. Both are unofficial and not authorised by the rights holders.",
+   "title": "A fan traces the Blade Runner music through surround mixes",
+   "url": "https://www.synthtopia.com/content/2026/12/25/a-christmas-miracle-the-complete-blade-runner-soundtrack/"
+  },
+  {
+   "cat": "space",
+   "date": "2026-12-22",
+   "free": true,
+   "signal": 2,
+   "source": "LSi Online",
+   "take": "A former factory beside Aston Villa's stadium is now a venue for 3,500 people. Hard surfaces and a wide room harmed clarity. Vanguardia specified acoustic treatment and the audio design. The main loudspeakers move between two heights, and each of four operating modes recalls its own tuning.",
+   "title": "One warehouse, four acoustic modes",
+   "url": "https://www.lsionline.com/news/solotech-installs-l-acoustics-l-series-in-new-aston-villa-live-venue/"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-23",
+   "free": true,
+   "signal": 2,
+   "source": "LSi Online",
+   "take": "For a Rick Astley show on 9 December, systems engineer Oli Crump had to combine loudspeaker elements that did not share the same phase response. He used all-pass filters, which change phase and leave the frequency response alone. The report is centred on the DirectOut processor he used.",
+   "title": "Matching phase at the Royal Albert Hall",
+   "url": "https://www.lsionline.com/news/directout-prodigy-mp-anchors-rick-astleys-swinging-christmas/"
+  },
+  {
+   "cat": "field",
+   "date": "2026-12-21",
+   "free": true,
+   "signal": 2,
+   "source": "Alice Boyd",
+   "take": "Alice Boyd's solo show recreates recordings that Martyn Stewart made about fifty years ago. It mixes them with songs and new recordings to show how British soundscapes have changed, through loss and through species returning. Her first album draws on the same archive and is due in spring 2027.",
+   "title": "Fifty-year-old wildlife recordings, performed again",
+   "url": "https://aliceboydmusic.substack.com/p/2026-a-year-on-the-road-and-an-album"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-26",
+   "free": true,
+   "signal": 2,
+   "source": "Avant Music News",
+   "take": "A review of Lawrence English's The Rest Is My Ghost, released on Room40 in August. The guests include Chris Abrahams, Tony Buck, Mats Gustafsson and the choir The Australian Voices. They appear in small groups and are mixed low into the drones. The opening track sets single drum strikes against a quiet haze.",
+   "title": "Fifteen guests, hidden in the mix",
+   "url": "https://avantmusicnews.com/2026/12/26/amn-reviews-lawrence-english-the-rest-is-my-ghost-2026-room40/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-27",
+   "free": true,
+   "signal": 2,
+   "source": "Synth Anatomy",
+   "take": "Firmware 1.1 for the Eurorack groovebox adds a granular engine with grains up to 800 milliseconds, a wavetable oscillator and a four-operator FM voice. There are five new effects, including a frequency shifter. The update is free for owners, and the firmware is now on GitHub as open source.",
+   "title": "Befaco opens the code of its ARK",
+   "url": "https://synthanatomy.com/2026/12/befaco-ark-a-eurorack-groovebox-with-synths-samples-and-sequencing.html"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-27",
+   "free": true,
+   "signal": 2,
+   "source": "Synthtopia",
+   "take": "The open-source environment has more than 190 modules, hosts plugins and can be scripted in Python while it runs. Version 1.3 adds dot, rhythm and Euclidean sequencers and a recorder for control movements. It runs on macOS, Windows and Linux.",
+   "title": "Bespoke 1.3, a free modular studio",
+   "url": "https://www.synthtopia.com/content/2026/12/27/free-bespoke-virtual-modular-synthesizer-for-linux-mac-windows/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-12-25",
+   "free": true,
+   "signal": 2,
+   "source": "Voice Over Herald",
+   "take": "A reading of published terms on one day. SoundCloud asks for consent before training generative AI on a user's voice or music. Bandcamp asks for permission for music, but spoken word is unclear. Riverside's terms cover training, and only business customers can opt out. The author read the pages and did not test any accounts.",
+   "title": "What upload platforms say about AI training",
+   "url": "https://www.voiceoverherald.com/upload-platforms-ai-training-terms-voice-actors-we-checked/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-27",
+   "free": true,
+   "signal": 1,
+   "source": "Avant Music News",
+   "take": "In the new Point of Departure, Marc Medwin argues that the band used technology as timbre, to build environments. His examples run from tape loops to gated reverb. The issue also has a conversation between Edgard Varèse and Gunther Schuller.",
+   "title": "King Crimson and the timbre of technology",
+   "url": "https://avantmusicnews.com/2026/12/27/point-of-departure-issue-97/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-28",
+   "free": true,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "A developer called Klaine has released PRO-8000, with two layers, MPE and a larger modulation matrix. It became possible after the maker published technical files in October. It is experimental and used at the owner's risk.",
+   "title": "New firmware splits the Behringer Pro-800 in two",
+   "url": "https://synthanatomy.com/2026/12/behringer-pro-800-is-open-source-and-custom-pro-8000-multi-timbral-mpe-firmware.html"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-23",
+   "free": true,
+   "signal": 1,
+   "source": "arXiv abstract",
+   "take": "A preprint by Zhengyang Ma describes a system that listens to audio before and after an unknown effect and writes DSP code that imitates it. It combines a language model with a parameter search. This note is based on the abstract.",
+   "title": "From recordings to editable effects code",
+   "url": "https://arcxiv.org/abs/2612.38842"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-23",
+   "free": false,
+   "signal": 1,
+   "source": "AMPS",
+   "take": "The AMPS podcast speaks to production sound mixer Paul Paragon and supervising sound editor Karen Baker Landers about the film. This note is based on the episode description.",
+   "title": "Ebenezer, from set to final sound",
+   "url": "https://www.amps.net/podcasts"
+  },
+  {
+   "cat": "visual",
+   "date": "2026-12-25",
+   "free": true,
+   "signal": 1,
+   "source": "designboom",
+   "take": "Studio Koen Steger and Atelier Hendriksen hung a canopy of lit inflatable spheres for the GLOW 2026 festival. The light is synchronised with a soundscape, which the article does not describe.",
+   "title": "Two hundred bubbles over a square in Eindhoven",
+   "url": "https://www.designboom.com/art/200-illuminated-bubbles-inflatable-canopy-suspended-eindhoven-square-bubbelbath/"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 2,
+   "source": "Münchener Biennale",
+   "take": "A call for one music theatre work of 40 to 60 minutes, built on vertical movement and climbing. It is open to professional artists or teams of up to five from any country. Up to €25,000 is available for production and performances. The premiere is in May 2028. Deadline: 10 January 2027.",
+   "title": "Münchener Biennale, HOCH / UP: 10 January",
+   "url": "https://muenchener-biennale.de/en/open-call"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 1,
+   "source": "neimënster",
+   "take": "One to three weeks between June and December 2027 for professional artists in any genre. The grant is €200 per artist per day, up to €4,000 per project. Artists from the Grande Region and projects led by women have priority. The call closes on 15 January 2027.",
+   "title": "neimënster, Luxembourg, music residencies: 15 January",
+   "url": "https://www.neimenster.lu/en/calls/appel-a-candidature-residences-musiques-3/"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 1,
+   "source": "Providenza",
+   "take": "A three-week residency in June or autumn 2027 with €500 a week, private accommodation and up to €400 for travel. There is no fee to apply. Deadline: 5 February 2027, 23:59.",
+   "title": "Providenza, Corsica: 5 February",
+   "url": "https://providenza.cc/events/open-call-main-residency-2027/"
+  }
+ ],
+ "key": "2026-12-28",
+ "label": "Mon 28 Dec 2026",
+ "lead": "Idin Samimi Mofakham retunes a piano to a medieval scale and gives the missing notes to electronics. Treefrogs beside a Chinese airport end their chorus an hour before their neighbours. A fan has used differences between surround mixes to rebuild the music of the Blade Runner workprint. Befaco has opened the firmware of its ARK.",
+ "listen": {
+  "artist": "Federico Mompou",
+  "url": "https://en.wikipedia.org/wiki/Federico_Mompou",
+  "why": "Four books of very short piano pieces with little development. The title, silent music, comes from the poem by John of the Cross printed here. Mompou's grandfather was a bell maker, and imitations of bells appear often in his music. He recorded the work himself in 1974.",
+  "work": "Música callada",
+  "year": "1959–1967"
+ },
+ "photo": {
+  "alt": "A brass Helmholtz resonator from about 1900.",
+  "credit": "via Wikimedia Commons",
+  "licence": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Helmholtz_resonator.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Helmholtz_resonator.jpg",
+  "title": "A brass Helmholtz resonator, about 1900"
+ },
+ "poem": {
+  "author": "San Juan de la Cruz (John of the Cross)",
+  "lang": "Spanish",
+  "note": "Two stanzas of a longer poem, in the old spelling of the source. It was written during his imprisonment in Toledo, according to the introduction to the English edition (ccel.org). Both texts are in the public domain.",
+  "source": {
+   "label": "Universitat Pompeu Fabra: Cántico espiritual",
+   "url": "https://www.upf.edu/es/web/cercca/cantico"
+  },
+  "text": "Mi Amado, las montañas,\nlos valles solitarios nemorosos,\nlas ínsulas extrañas,\nlos ríos sonorosos,\nel silvo de los ayres amorosos,\n\nla noche sosegada\nen par de los levantes del aurora,\nla música callada,\nla soledad sonora,\nla cena que recrea y enamora.",
+  "title": "Cántico espiritual (stanzas XIV–XV)",
+  "translation": "My Beloved is the mountains,\nThe solitary wooded valleys,\nThe strange islands,\nThe roaring torrents,\nThe whisper of the amorous gales;\n\nThe tranquil night\nAt the approaches of the dawn,\nThe silent music,\nThe murmuring solitude,\nThe supper which revives, and enkindles love.",
+  "translator": "David Lewis (second edition, 1889)",
+  "work": "Cántico espiritual",
+  "year": "written 1577–1578"
+ },
+ "radar": [
+  {
+   "date": "2027-01-05",
+   "note": "A free concert on a loudspeaker orchestra at the CRR 93 conservatory, 19:00.",
+   "title": "L'expérience de l'acousmonium, Aubervilliers",
+   "url": "https://93.agendaculturel.fr/concert/aubervilliers/l-experience-de-l-acousmonium.html"
+  },
+  {
+   "date": "2027-01-07",
+   "note": "Entries, including Music, Sound & Performance, are open until 3 March.",
+   "title": "Prix Ars Electronica opens",
+   "url": "https://ars.electronica.art/prix/en/opencall/"
+  },
+  {
+   "date": "2027-01-20",
+   "note": "New music until 24 January at Radialsystem and other venues, with a Sciarrino portrait on 23 January.",
+   "title": "Ultraschall Berlin",
+   "url": "https://www.radialsystem.de/de/veranstaltungen/ultraschall-berlin-2027/"
+  }
+ ],
+ "range": "21–28 December 2026",
+ "seed": {
+  "kind": "concept",
+  "note": "The resonance of air in a cavity with a small opening, as when someone blows across the top of a bottle. The air in the neck moves in and out, and the air inside acts as a spring. The volume of the cavity and the size of the neck set the frequency.\n\nHermann von Helmholtz described resonators of this kind in On the Sensations of Tone (1863). Each one picks out a single frequency from a complex sound, so a set of different sizes could be used to analyse a timbre by ear. The same principle works in the ocarina, the bass-reflex loudspeaker and the throbbing of air at an open car window.",
+  "source": {
+   "label": "Wikipedia: Helmholtz resonance",
+   "url": "https://en.wikipedia.org/wiki/Helmholtz_resonance"
+  },
+  "text": "Helmholtz resonance"
+ }
+}
