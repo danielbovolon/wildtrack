@@ -6,7 +6,7 @@
   "title": "The toot and the quack of queen bees",
   "url": "https://www.ntu.ac.uk/news/articles/2020/06/queen-bees-toot-to-instruct-colony-to-keep-them-safe"
  },
- "generated": "2026-12-30T06:47:12+01:00",
+ "generated": "2026-12-30T06:48:22+01:00",
  "headline": "Patches written into the score",
  "items": [
   {
@@ -263,6 +263,13 @@
  "seed": {
   "kind": "photo",
   "note": "A 15-metre horn antenna at Bell Labs, built in 1959 for NASA's Project Echo, which bounced radio signals off large balloons in orbit. In 1964 Arno Penzias and Robert Wilson used it and found a faint noise, like static in a radio. It came from every direction and did not change.\n\nThey pointed the antenna at New York to rule out the city, checked their equipment and removed the pigeons that lived in the horn. The noise stayed. It was the cosmic microwave background, radiation left over from the early universe. They shared the Nobel Prize in Physics in 1978.",
+  "photo": {
+   "alt": "The large horn antenna at Bell Labs in Holmdel, New Jersey, in 1962.",
+   "credit": "NASA, via Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Horn_Antenna-in_Holmdel,_New_Jersey.jpeg",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Horn_Antenna-in_Holmdel,_New_Jersey.jpeg",
+   "title": "Horn antenna in Holmdel, New Jersey"
+  },
   "source": {
    "label": "American Physical Society: This Month in Physics History",
    "url": "https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background"
