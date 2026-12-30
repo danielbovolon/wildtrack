@@ -1,0 +1,272 @@
+{
+ "crossover": {
+  "body": "A free queen bee makes a sound called tooting. Rival queens, still held in their cells by the workers, answer with a quack. In 2020 a team led by Martin Bencsik at Nottingham Trent University placed accelerometers in hives and followed these vibrations through the swarming season. They read tooting as a sign that the colony has a free queen. When the quacking stops, no rivals are left and the colony should not swarm again. About ten days of monitoring could predict swarming with high accuracy. Charles Butler had already written the sounds of rival queens in musical notation in 1609.",
+  "field": "Beekeeping",
+  "source": "Nottingham Trent University",
+  "title": "The toot and the quack of queen bees",
+  "url": "https://www.ntu.ac.uk/news/articles/2020/06/queen-bees-toot-to-instruct-colony-to-keep-them-safe"
+ },
+ "generated": "2026-12-30T06:47:12+01:00",
+ "headline": "Patches written into the score",
+ "items": [
+  {
+   "cat": "music",
+   "date": "2026-12-29",
+   "deep": "The Music Easel is a compact Buchla synthesizer with a row of touch strips. In this group several people played the same kind of instrument, with trumpet, violin and occasional guitar. They followed a clock-like pulse. Everyone wrote scores and improvised within them.\n\nAllen Strange's Moon + Moon shows how they notated electronic sound. The graphic score has a passage on a bass staff with pitches and lengths, a short bass line and a line that gives the level of activity. It also includes a patch diagram and instructions for the synthesizer, so the timbre is part of the written piece. Stephen Ruppenthal, who joined in 1976 on trumpet, looks after the archive. A larger box set is possible, but the work is slow. The approach is still useful for anyone who writes for a live electronics group.",
+   "free": true,
+   "signal": 3,
+   "source": "The Tonearm",
+   "take": "The Electric Weasel Ensemble was formed in the 1970s around Don Buchla and Allen and Pat Strange. Its members played Buchla Music Easels as a consort. A first archival album with four live tracks is out on Important Records, and The Tonearm looks at the group's scores and methods.",
+   "title": "A band of Buchla synthesizers that wrote its patches down",
+   "url": "https://www.thetonearm.com/patch-cords-and-graphic-scores-the-electric-weasel-ensemble/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-29",
+   "deep": "Collapse offers three codecs, SBC, AAC and LC3, and each one loses quality in its own way. A distance control sets how weak the link is. The device keeps two kinds of damage apart. The encoder changes the tone, through bandwidth, bit depth and warble. The receiver changes the timing, through dropouts, stutters and reconnections. That makes it useful for a failing phone or headphone in a film, and for live processing.\n\nMicro Macro records into a buffer of 64 seconds and repeats short sections of it. In one mode the player controls speed and position. In the other, random changes happen on each clock pulse. It is related to the Qu-Bit Data Bender, a Eurorack module. All three need Max for Live, and Neulinger's downloads ask for an email address.",
+   "free": true,
+   "signal": 3,
+   "source": "Create Digital Music",
+   "take": "Create Digital Music presents three free Max for Live devices. Collapse, by Thomas Neulinger, models a Bluetooth link that breaks up as the listener walks away. Micro Macro plays and corrupts a buffer. Probee 2, by s8jfou, makes triggers by chance from notes or audio peaks.",
+   "title": "Bluetooth failure as a playable effect",
+   "url": "https://cdm.link/data-glitches-free-max-for-live-creations-music/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-29",
+   "deep": "Each recorder is about the size of a palm, in a weatherproof housing that shields the microphone from sun, rain and animals. It records for 24 hours and then sleeps for 48 to save energy. Someone has to visit it about every three months. Software cuts the audio into three-second pieces, turns them into spectrograms and suggests species. Researchers check random samples and retrain the model when it does badly.\n\nAbout 90 per cent of the Pantanal is private land. Some ranchers worry that recordings could expose their property or lead to restrictions. Some have refused, and one had a device removed after agreeing. The team is moving sites as a result. Trust and access therefore shape the final sound record as much as the equipment does. Larissa Sugai of the Cornell Lab of Ornithology leads the project.",
+   "free": true,
+   "signal": 3,
+   "source": "Mongabay",
+   "take": "Researchers from Cornell and a university in Mato Grosso do Sul are placing recorders across the Pantanal in Brazil. The plan is about 360 devices at 120 sites. The network is still being installed, so there are no results yet.",
+   "title": "Listening to a wetland from 120 places",
+   "url": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/"
+  },
+  {
+   "cat": "art",
+   "date": "2026-12-29",
+   "free": true,
+   "signal": 2,
+   "source": "Artribune",
+   "take": "Forget My Fate, a video work by Alessandro Cipriani and Damiano Petrucci, is shown today at the Avvistamenti festival in Puglia. It breaks up Purcell's aria and distorts its harmonies electronically, while a voice tries to put the fragments together. The subject is memory and AI, and no generative AI was used. The article is in Italian.",
+   "title": "Dido's Lament as a damaged memory",
+   "url": "https://www.artribune.com/progettazione/new-media/2026/12/forget-my-fate-opera-videoarte-intelligenza-artificiale/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-29",
+   "free": true,
+   "signal": 2,
+   "source": "Kodami / Fanpage",
+   "take": "A study published in 2025 placed a hydrophone about one kilometre from a midnight show in Cape Town. Single explosions could be picked out through boat noise. Before the show 95 per cent of the fur seals were resting. Ten minutes after it, only about a quarter were asleep again. The article is in Italian.",
+   "title": "New Year fireworks, heard from three metres underwater",
+   "url": "https://www.fanpage.it/kodami/i-botti-di-capodanno-si-sentono-anche-sottacqua-cosa-succede-agli-animali-marini/"
+  },
+  {
+   "cat": "field",
+   "date": "2026-12-27",
+   "free": true,
+   "signal": 2,
+   "source": "Preprint, abstract page",
+   "take": "A preprint from Imperial College London tested MP3, Opus and two neural codecs on recordings of frogs, lemurs and birds. All of them made species harder to detect by software. MP3 and Opus did better at high bitrates, and neural codecs at 8 kbps or less. Tropical recordings suffered most. This note is based on the abstract.",
+   "title": "What codecs remove from a soundscape",
+   "url": "https://research.draconitic.com/paper/eaan6w66wmqjk"
+  },
+  {
+   "cat": "field",
+   "date": "2026-12-23",
+   "free": true,
+   "signal": 2,
+   "source": "Entangled Listening",
+   "take": "Steve Williams writes about a conversation with Konstantine Vlasis, a composer and audio researcher in Iceland. Vlasis compares his work to a doctor listening to a body, and asks what a healthy glacier would sound like. The page includes an excerpt from his piece 2124.",
+   "title": "Listening with a glacier, not to it",
+   "url": "https://entangledlistening.substack.com/p/listening-with-glaciers"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-28",
+   "free": true,
+   "signal": 2,
+   "source": "Free Jazz Collective",
+   "take": "A review of A Technology of Feeling by the drummer Regan Bowering. The label text describes drums, amplifiers and microphones joined in one feedback system. Side A is built from fragments of sessions in London and New York. Side B was recorded live in an old water pump station in Boston, with its natural reverb.",
+   "title": "Drums inside a feedback loop",
+   "url": "https://www.freejazzblog.org/2026/12/regan-bowering-technology-of-feeling.html"
+  },
+  {
+   "cat": "film",
+   "date": "2026-12-24",
+   "free": true,
+   "signal": 2,
+   "source": "Mix",
+   "take": "Mix has republished a 2009 article on Christmas on Mars, the band's own science fiction film. Wayne Coyne says that music and sound effects were closely linked. One effect came from distortion programs that ended up sounding like a broken refrigerator. The score has no conventional songs or rock instruments.",
+   "title": "The Flaming Lips made score and effects together",
+   "url": "https://www.mixonline.com/sfp/sfp-christmas-mars-369225"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-29",
+   "free": false,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "An update on the desktop instrument by Error Instruments and This Is Not Rocket Science. Six touch strips play physical models, and a granular sampler works on them or on a built-in microphone. There is no release date yet.",
+   "title": "SmartLab joins touched strings and grains",
+   "url": "https://synthanatomy.com/2026/12/error-instruments-tinrs-smartlab-physical-modeling-meets-granular-synthesis.html"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-28",
+   "free": false,
+   "signal": 1,
+   "source": "rekkerd.org",
+   "take": "A plugin that simulates gongs, tam-tams and plates in real time. It has eight objects, seven metals and five gestures, from mallet to bow. It costs $9, for Windows and macOS.",
+   "title": "Lamiera, a synthesizer of metal sheets",
+   "url": "https://rekkerd.org/creature-from-the-black-releases-lamiera-metal-sheet-synthesizer/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-29",
+   "free": true,
+   "signal": 1,
+   "source": "A Closer Listen",
+   "take": "Thy Long Sleep, by the duo JUN, is about 45 minutes of distortion and white noise. The reviewer hears pipe organ chords buried inside it and a wordless voice in one track.",
+   "title": "Clipping as a material",
+   "url": "https://acloserlisten.com/2026/12/29/jun-thy-long-sleep/"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-28",
+   "free": true,
+   "signal": 1,
+   "source": "Hackaday",
+   "take": "A history of hiss, tape types and the Dolby systems. HX Pro adjusts the bias while recording and needs no decoder. Dolby stopped licensing its tape systems in the 2010s, which matters for transfers of old cassettes.",
+   "title": "How noise reduction worked around tape",
+   "url": "https://hackaday.com/2026/12/28/the-noise-reduction-systems-that-addressed-audio-tapes-flaws/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-12-29",
+   "free": true,
+   "signal": 1,
+   "source": "Voice Over Herald",
+   "take": "Punch and roll means going back a few seconds and recording over the slip. Fluff and repeat leaves the cut to an editor. Narrators explain why they prefer one or the other.",
+   "title": "Two ways to fix a narrator's mistake",
+   "url": "https://www.voiceoverherald.com/punch-and-roll-audiobook-narrators-fix-mistakes/"
+  },
+  {
+   "cat": "space",
+   "date": "2026-12-29",
+   "free": true,
+   "signal": 1,
+   "source": "FRONT of HOUSE",
+   "take": "Wake Forest University set clear targets for its new stadium system. It had to reach 103 dBA, stay within 3 dBA either way across the seats and keep direct sound at least 6 dB above the reverberation. The report is centred on JBL products.",
+   "title": "Three numbers for a stadium",
+   "url": "https://fohonline.com/featured/jbl-brings-a-new-game-day-sound-to-wake-forest-university/"
+  },
+  {
+   "cat": "visual",
+   "date": "2026-12-28",
+   "free": true,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "Professor Therenyan is a small automaton that performs beside a human player. The pitch and volume of a Moog Theremini reach it as MIDI and move its paws. Mitsushi Abe showed it at Maker Faire Tokyo.",
+   "title": "A mechanical cat that follows a theremin",
+   "url": "https://www.synthtopia.com/content/2026/12/28/professor-therenyan-the-theremin-playing-cat-automaton-performs-silent-night/"
+  },
+  {
+   "cat": "calls",
+   "free": true,
+   "signal": 2,
+   "source": "RIFS Potsdam",
+   "take": "Four to six months from mid-2027 at a research institute for sustainability. It is open to international artists in any field, including music, and to collectives. Support is €2,500 a month, travel money and up to €5,000 for housing. Good English is required. Deadline: 7 February 2027.",
+   "title": "RIFS artist fellowship, Potsdam: 7 February",
+   "url": "https://www.rifs-potsdam.de/en/node/12558"
+  },
+  {
+   "cat": "calls",
+   "free": true,
+   "signal": 1,
+   "source": "Akademie Schloss Solitude",
+   "take": "Eight online residencies of eight weeks from 25 February 2027, with C-LAB Taipei. The theme is manuals for uncertain times. Artists from all disciplines can apply without a fee, and each residency pays €2,400. Deadline: 15 January 2027, 14:00 CET.",
+   "title": "Akademie Schloss Solitude, web residencies: 15 January",
+   "url": "https://application.akademie-solitude.de/fellowship-information/web-residencies"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 1,
+   "source": "xCoAx",
+   "take": "A conference on computation and aesthetics on 7–9 July 2027, open to papers, artworks and performances. Accepted authors pay €400, or €200 without an academic post. Deadline: 31 January 2027, anywhere on Earth.",
+   "title": "xCoAx 2027, Évora: 31 January",
+   "url": "https://xcoax.org/"
+  },
+  {
+   "cat": "calls",
+   "free": true,
+   "signal": 1,
+   "source": "Orpheus Institute",
+   "take": "The online journal of the Orpheus Institute asks who owns musical heritage. It accepts sound, video, code and text, generally up to 6,000 words. Deadline: 1 February 2027.",
+   "title": "ECHO #9, Owning the Archive: 1 February",
+   "url": "https://echo.orpheusinstituut.be/current-call"
+  }
+ ],
+ "key": "2026-12-30",
+ "label": "Wed 30 Dec 2026",
+ "lead": "An archival album brings back the Electric Weasel Ensemble, a group of Buchla players who put patch diagrams into their scores. A free device turns a failing Bluetooth link into an effect. In Brazil, 360 recorders are being placed across the Pantanal wetland. A new preprint measures what audio codecs take away from natural soundscapes.",
+ "listen": {
+  "artist": "Terry Riley, Kronos Quartet",
+  "url": "https://www.nonesuch.com/albums/sun-rings",
+  "why": "A piece in ten movements for string quartet, choir and sounds from space. The sounds come from plasma-wave recordings by NASA spacecraft, including Voyager 1 and 2, collected by the physicist Don Gurnett at the University of Iowa. The first recording came out on Nonesuch in 2019.",
+  "work": "Sun Rings",
+  "year": "2002"
+ },
+ "photo": {
+  "alt": "The large horn antenna at Bell Labs in Holmdel, New Jersey, in 1962.",
+  "credit": "NASA, via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Horn_Antenna-in_Holmdel,_New_Jersey.jpeg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Horn_Antenna-in_Holmdel,_New_Jersey.jpeg",
+  "title": "Horn antenna in Holmdel, New Jersey"
+ },
+ "poem": {
+  "author": "Joseph Addison",
+  "lang": "English",
+  "note": "The complete poem of three stanzas, first printed in The Spectator in London in 1712. It is in the public domain.",
+  "source": {
+   "label": "Representative Poetry Online, University of Toronto",
+   "url": "https://rpo.library.utoronto.ca/content/ode"
+  },
+  "text": "The spacious firmament on high,\nWith all the blue ethereal sky,\nAnd spangled heav'ns, a shining frame,\nTheir great original proclaim:\nTh' unwearied Sun, from day to day,\nDoes his Creator's power display,\nAnd publishes to every land\nThe work of an Almighty Hand.\n\nSoon as the evening shades prevail,\nThe Moon takes up the wondrous tale,\nAnd nightly to the list'ning Earth\nRepeats the story of her birth:\nWhilst all the stars that round her burn,\nAnd all the planets, in their turn,\nConfirm the tidings as they roll,\nAnd spread the truth from pole to pole.\n\nWhat though, in solemn silence, all\nMove round the dark terrestrial ball?\nWhat though nor real voice nor sound\nAmid their radiant orbs be found?\nIn Reason's ear they all rejoice,\nAnd utter forth a glorious voice,\nFor ever singing, as they shine,\n\"The Hand that made us is Divine.\"",
+  "title": "Ode (The spacious firmament on high)",
+  "work": "The Spectator",
+  "year": "1712"
+ },
+ "radar": [
+  {
+   "date": "2027-01-10",
+   "note": "Ten sound works by Alexander Tillegreen answer pieces by Rodin, Munch, Bacon and others at the Kunsthalle.",
+   "title": "Last day: Stücke für Werke, Mannheim",
+   "url": "https://www.art-in.de/ausstellung.php?id=10285"
+  },
+  {
+   "date": "2027-01-11",
+   "note": "A free concert by students of the new music master at the Hochschule für Musik, 19:30.",
+   "title": "Contemporary music at Klaus Linder Saal, Basel",
+   "url": "https://www.sonicspacebasel.ch/en/events-news.html"
+  },
+  {
+   "date": "2027-02-05",
+   "note": "The exhibition opens at 19:00 and runs from 6 February to 8 August.",
+   "title": "School of Listening, ZKM Karlsruhe",
+   "url": "https://zkm.de/en/2027/02/school-of-listening"
+  }
+ ],
+ "range": "23–30 December 2026",
+ "seed": {
+  "kind": "photo",
+  "note": "A 15-metre horn antenna at Bell Labs, built in 1959 for NASA's Project Echo, which bounced radio signals off large balloons in orbit. In 1964 Arno Penzias and Robert Wilson used it and found a faint noise, like static in a radio. It came from every direction and did not change.\n\nThey pointed the antenna at New York to rule out the city, checked their equipment and removed the pigeons that lived in the horn. The noise stayed. It was the cosmic microwave background, radiation left over from the early universe. They shared the Nobel Prize in Physics in 1978.",
+  "source": {
+   "label": "American Physical Society: This Month in Physics History",
+   "url": "https://www.aps.org/apsnews/2002/07/discovery-cosmic-microwave-background"
+  },
+  "text": "The horn antenna at Holmdel, New Jersey, June 1962"
+ }
+}
