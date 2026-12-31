@@ -1,0 +1,198 @@
+{
+ "key": "2026-12-31",
+ "label": "Thu 31 Dec 2026",
+ "range": "29 December – 31 December 2026",
+ "generated": "2026-12-31T14:14:11+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "word",
+  "text": "rintocco",
+  "lang": "Italian",
+  "note": "Italian noun. Wiktionary gives: (1) toll (of a bell)",
+  "quoted": true,
+  "source": {
+   "label": "Wiktionary: rintocco",
+   "url": "https://en.wiktionary.org/wiki/rintocco#Italian"
+  }
+ },
+ "photo": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/500px_photo_%28120798661%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:500px_photo_(120798661).jpeg",
+  "title": "Untitled",
+  "alt": "500px provided description: Untitled [#Landscape ,#Water ,#Kerala ,#India ,#White ,#Waterfalls ,#River ,#Brown ,#Mist ,#Monsoon ,#Athirapalli Falls]",
+  "credit": "Mahesh Venkateswaran",
+  "licence": "CC BY 3.0",
+  "category": "Waterfalls"
+ },
+ "listen": {
+  "artist": "Ron Grainer and Delia Derbyshire",
+  "work": "Doctor Who theme",
+  "why": "The Doctor Who theme music is the theme song of the science fiction programme Doctor Who. It was written by the Australian composer Ron Grainer and realised by Delia Derbyshire at the BBC Radiophonic Workshop in 1963, and was the first electronic music signature tune for television. It has been adapted and covered many times.",
+  "url": "https://en.wikipedia.org/wiki/Doctor_Who_theme_music",
+  "quoted": true,
+  "year": "1963"
+ },
+ "crossover": {
+  "field": "Animation",
+  "title": "Mickey Mousing",
+  "body": "In animation and film, \"Mickey Mousing\" is a film technique that syncs the accompanying music with the actions on screen, \"Matching movement to music\", or \"The exact segmentation of the music analogue to the picture.\" The term comes from the early and mid-production Walt Disney films, where the music almost completely works to mimic the animated motions of the characters. Mickey Mousing may use music to \"reinforce an action by mimicking its rhythm exactly. Frequently used in the 1930s and 1940s, especially by Max Steiner, it is somewhat out of favor today, at least in serious films, because of overuse. However, it can still be effective if used imaginatively\".",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mickey_Mousing",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "15 new stories from 7 sources over the last 48 hours, including CDM, Synthtopia, Synth Anatomy, Bedroom Producers Blog, Gearnews and 2 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Soundtoys’ Crystallizer is so much more than crystal echoes: sound guide",
+   "take": "It's a pitch-shifting granular reverse echo synthesizer. Or it's the bride of classic 80s effect \"Crystal Echoes\" -- Terminator 2 to the Eventide H3000's Terminator. Or it's a Soundtoys plug-in you tuned out.",
+   "source": "CDM",
+   "url": "https://cdm.link/soundtoys-crystallizer-sound-guide/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Chimera Adds Five Sound Engines And A Generative Sequencer To The PreenFM3",
+   "take": "Chimera is free alternative firmware for the preenFM3, adding five sound engines, six multitimbral Parts, a generative sequencer, effects and a browser-based editor.… Read More Chimera Adds Five Sound Engines And A Generative Sequencer To The PreenFM3",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/31/chimera-adds-five-sound-engines-and-a-generative-sequencer-to-the-preenfm3/"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "Plugin Alliance’s five-minute survey gets you $25 off Battalion, Kirchhoff-EQ, and more",
+   "take": "A $25 Plugin Alliance voucher brings the price of Unfiltered Audio’s Battalion drum machine or Three-Body Technology’s Kirchhoff-EQ down to $24.99 before tax, according to BPB readers. Thanks to Christian H for sharing the tip in our Deals & Freebies thread!",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/30/plugin-alliance-five-minute-survey/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "Arturia Spark 2.5: the final update for the drum machine with the modular heart",
+   "take": "Arturia has surprisingly released Spark 2.5, a final update for its drum machine plugin with native Apple Silicon support, VST3, and more. The V Collection is Arturia’s instrument bundle, which is constantly growing. It features [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/arturia-spark-2-5-the-final-update-for-the-drum-machine-with-the-modular-heart.html"
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Peavey Nashville 400 Preamp: Legacy Preamp Series Expands",
+   "take": "The Peavey Nashville 400 is the lates model in the Legacy Preamp Series and is based on the Nashville 400/112 amp",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/peavey-nashville-400-preamp/"
+  },
+  {
+   "cat": "tools",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "The Morris Worm Source Code Surfaces",
+   "take": "These days, a malicious piece of software isn’t earth-shattering news. But in 1988, [Robert Morris] made big news. His self-replicating “worm” was made for less-than-nefarious purposes. It was to measure …read more",
+   "source": "Hackaday",
+   "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/"
+  },
+  {
+   "cat": "film",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "Shooting Documentaries Alone – Lukas Wunschik on Sound, Risk, and Crew Size",
+   "take": "Shrinking budgets and more powerful technology are changing documentary work. Cinematographer Lukas Wunschik regularly travels the world with a minimal crew, without an assistant or a sound recordist.",
+   "source": "CineD",
+   "url": "https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size/"
+  },
+  {
+   "cat": "music",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-29",
+   "title": "The best for last: 2026 in music",
+   "take": "We're ready to sit down and download or physically hold an album, and listen start to finish, and then a second time. It's time again to check in with David Abravanel for his year-end picks. It's the list of music we'd imagine would be on more lists of music, but somehow isn't. So you get it here.",
+   "source": "CDM",
+   "url": "https://cdm.link/the-best-for-last-2026-in-music/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "STECKFELD Brings Modular Synthesis To TrimUI And Anbernic Handhelds",
+   "take": "STECKFELD turns compatible Knulli gaming handhelds into patchable modular synths, with 47 modules, sample slicing, performance effects, MIDI support and a scrolling 18-slot patch field.… Read More STECKFELD Brings Modular Synthesis To TrimUI And Anbernic Handhelds",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/30/steckfeld-brings-modular-synthesis-to-trimui-and-anbernic-handhelds/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "Venus Theory releases forms:tines FREE Edition for Decent Sampler",
+   "take": "Developer Venus Theory has released the free edition of forms:tines for Decent Sampler. Venus Theory’s Forms series has been around long enough that we can safely make a few assumptions with each new addition.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/30/venus-theory-releases-formstines-free-edition-for-decent-sampler/",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "Behringer JT-4000 Micro gets an unofficial SDK for custom synth engines",
+   "take": "Helge Sverre has created an unofficial SDK for the Behringer JT-4000 Micro Synthesizer that allows you to create custom synth engines. 2026 was the year of custom firmware for hardware synthesizers. Leading the pack is [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/behringer-jt-4000-micro-gets-an-unofficial-sdk-for-custom-synth-engines.html"
+  },
+  {
+   "cat": "tools",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "My Highlights of 2026: Stratocasters, community firmwares, and analog experiences",
+   "take": "My highlights of 2026: more NAM, fantastic shows, and analog experiences. What were yours?",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/my-highlights-of-2026-guitar/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "The Usual Suspects Opens BlueGiant, Goldfinger Synth Emulators To Public Beta",
+   "take": "The Usual Suspects has opened public beta downloads for BlueGiant and Goldfinger, free hardware-level emulators of the Novation Supernova II and Waldorf Q that run their original firmware.… Read More The Usual Suspects Opens BlueGiant, Goldfinger Synth Emulators To Public Beta",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/30/usual-suspects-bluegiant-goldfinger-synth-emulators-public-beta/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "AudioKit Pro Super 808 Drums: a TR-808 emulation for iOS and macOS",
+   "take": "AudioKit Pro Super 808 Drums brings a fun, high-quality TR-808 emulation to your iPhone and iPad for on-the-go use, with a macOS version included as a bonus. Matthew Fecher, the developer behind the excellent AudioKit [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/audiokit-pro-super-808-drums-a-tr-808-emulation-for-ios-and-macos.html"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "The Best Combo Amp for Every Budget: Orange, Marshall & More",
+   "take": "The best combo amp for 2027 is one that lets you practice at home, jam in the rehearsal room, and play gigs. Check out these 8 picks!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-combo-amp-for-every-budget-guitar-1/"
+  }
+ ]
+}
