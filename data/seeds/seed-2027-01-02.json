@@ -1,117 +1,293 @@
 {
- "key": "2027-01-02",
- "label": "Sat 2 Jan 2027",
- "range": "31 December – 2 January 2027",
- "generated": "2027-01-02T13:22:31+01:00",
- "auto": true,
- "seed": {
-  "kind": "concept",
-  "text": "Yodeling",
-  "note": "Yodeling is a form of singing which involves repeated and rapid changes of pitch between the low-pitch chest register and the high-pitch head register or falsetto. The English word yodel is derived from the German word jodeln, meaning \"to utter the syllable jo\". This vocal technique is used in many cultures worldwide. Recent scientific research concerning yodeling and non-Western cultures suggests that music and speech may have evolved from a common prosodic precursor.",
-  "quoted": true,
-  "source": {
-   "label": "Wikipedia: Yodeling",
-   "url": "https://en.wikipedia.org/wiki/Yodeling"
-  }
- },
- "photo": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/30WarkworthManufPlate.JPG/1920px-30WarkworthManufPlate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "page": "https://commons.wikimedia.org/wiki/File:30WarkworthManufPlate.JPG",
-  "title": "30WarkworthManufPlate",
-  "alt": "The manufacturers plate propped agaist the prime focus assembly inside the base at the end of the wave guide.",
-  "credit": "Sdweston",
-  "licence": "CC BY-SA 3.0",
-  "category": "Radio telescopes"
- },
- "listen": {
-  "artist": "Traditional (Sámi)",
-  "work": "Joik",
-  "why": "A joik or yoik is a traditional form of song in Sámi music performed by the Sámi people of Sápmi in Northern Europe. A performer of joik is called a joikaaja, a joiker or jojkare. Originally, joik referred to only one of several Sami singing styles, but in English the word is often used to refer to all types of traditional Sami singing.",
-  "url": "https://en.wikipedia.org/wiki/Joik",
-  "quoted": true
- },
  "crossover": {
-  "field": "Museum and exhibition design",
-  "title": "The audio tour",
-  "body": "An audio tour or audio guide provides a recorded spoken commentary, normally through a handheld device, to a visitor attraction such as a museum or an exhibition. They are also available for self-guided tours of outdoor locations, or as a part of an organised tour. It provides background, context, and information on the things being viewed. Audio guides are often in multilingual versions and can be made available in different ways.",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Audio_tour",
-  "quoted": true
+  "body": "Scroop is the textile term for the rustle of taffeta. It is also called frou-frou. Silk contains sericin, a protein made by the silkworm that gives the fibre high friction. An acid finish hardens the threads and makes the sound stronger, and it can also be given to rayon and other imitations. In the 1890s the swish of a skirt was thought desirable. In the 1920s strings of beads took over from rustling silk. Taffeta linings brought the sound back after Dior's New Look of 1947.",
+  "field": "Fashion",
+  "source": "Cornell University: Sounding Fashion",
+  "title": "Scroop, the sound of silk",
+  "url": "https://blogs.cornell.edu/soundingfashion/basic-page/presence"
  },
- "headline": "New across the crafts",
- "lead": "7 new stories from 4 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Gearnews. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "generated": "2027-01-02T16:09:56+01:00",
+ "headline": "One echo places a gunshot",
  "items": [
   {
+   "cat": "art",
+   "date": "2027-01-01",
+   "deep": "The news site Bianet describes the method. Earshot studied about two and a half hours of recordings from three cameras at a shop 67 metres away. It found a sound of four milliseconds, followed by an echo 154 milliseconds later. The analysts combined that delay with a 3D model of the streets. They placed the source within two to eight metres of where Dink was shot. They also ruled out a slamming door, a backfiring car, building work and digital distortion.\n\nThe limits matter. Only one probable shot was found, and renovation noise in the shop may have hidden others. The analysis does not identify a second person. These are the findings of Earshot and not of a court. The method is ordinary room acoustics. One reflection and a known geometry are enough to locate a source, even in poor audio.",
+   "free": true,
+   "signal": 3,
+   "source": "Hyperallergic",
+   "take": "Turkish prosecutors have reopened the investigation into the killing of the journalist Hrant Dink in 2007. New expert reports came from Forensic Architecture and Earshot, the audio group founded by the artist Lawrence Abu Hamdan. Earshot says a gunshot-like sound on security recordings could not have come from the convicted gunman.",
+   "title": "An echo in shop-camera audio helps reopen a murder case",
+   "url": "https://hyperallergic.com/after-artists-investigation-turkey-reopens-decades-old-case-of-murdered-journalist/"
+  },
+  {
    "cat": "music",
-   "signal": 2,
-   "auto": true,
+   "date": "2026-12-31",
+   "deep": "Arandel borrowed methods from Delia Derbyshire and the BBC Radiophonic Workshop and played the toy piano for the record. The first single began as an improvisation on a positive organ. Older files could not always be rebuilt, because the exact steps were lost, so much of the early material stayed as it was.\n\nThe string and wind parts needed professional arrangers, because Arandel could not notate them. In the studio, Arandel directed the players, including Quatuor Emana, with images and feelings instead of technical terms. Rules have shaped the earlier records too. In D, from 2010, took its model from the Dogme 95 film movement and banned outside samples and MIDI. InBach was recorded largely on instruments from the Musée de la Musique in Paris, including Stroh violins and the ondioline.",
+   "free": true,
+   "signal": 3,
+   "source": "The Tonearm",
+   "take": "The French producer Arandel talks about Cosmogonies du Silence, due on InFiné on 22 January. The music was made on a four-track recorder owned since the age of 18, often with the tape running backwards or at another speed. Work began in 2016, stopped around 2018 and started again in 2022.",
+   "title": "Ten years of tape, whispers and silence",
+   "url": "https://www.thetonearm.com/the-crowded-silences-of-arandel/"
+  },
+  {
+   "cat": "nature",
    "date": "2027-01-02",
-   "title": "Sound code skill-up: a sprawling new free Csound website",
-   "take": "No tool is interwoven with the history of computer music and DSP like Csound and its predecessor MUSIC by Max Mathews. Dr. B's Csound Instrument Library brings together a mind-boggling number of tutorials, compositions, and sound examples.",
-   "source": "CDM",
-   "url": "https://cdm.link/new-free-csound-website/",
-   "free": true
+   "deep": "Each tag recorded sound, depth and movement for between 5.5 and 40.5 hours before it came off. One recording therefore holds the noise that reached the animal and the animal's own echolocation. A rapid buzz marks each attempt to catch a fish, so the team could count hunting by ear. They studied 629 hours of sound with 378 loud passes.\n\nA typical porpoise met about 11 loud ships a day. The estimated loss is 4.6 per cent of its daily energy, with a wide range from 0.2 to 8.4 per cent. The loudest group had only 20 passes, too few to show a clear change. The long-term effect is an estimate and was not observed. For recordists, the study shows what a microphone can tell when it moves with the listener.",
+   "free": true,
+   "signal": 3,
+   "source": "Earth.com",
+   "take": "Researchers put sound-recording tags on 28 wild harbour porpoises in the western Baltic between 2012 and 2023. When a loud ship passed, the animals made about 20 per cent fewer attempts to catch fish. The effect appeared even though these waters are always busy.",
+   "title": "What a porpoise hears when a ship goes by",
+   "url": "https://www.earth.com/animals/harbor-porpoises-in-busy-shipping-waters-hunt-less-when-a-loud-ship-goes-by/"
   },
   {
    "cat": "film",
+   "date": "2026-12-30",
+   "free": true,
    "signal": 2,
-   "auto": true,
-   "date": "2027-01-02",
-   "title": "SeekCut 2 - An Updated Free macOS Video Edit Logging Tool",
-   "take": "Designed for sound editors and re-recording mixers, SeekCut automatically detects video edits and exports precise MIDI marker files for import directly into Pro Tools. No guesswork, no banging on the + and – keys trying to find every cut.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/seekcut-2-an-updated-free-macos-video-edit-logging-tool",
-   "free": true
+   "source": "Tonebenders",
+   "take": "A new Tonebenders episode was recorded in front of an audience at SoundDay LA. Supervising sound editors Ben Meechan and Luke Gentry and picture editor Christopher Murrie-Green discuss the stop-motion film. The topics are weight and power for the puppets, large battles and the work between picture, music and sound. This note is based on the episode page.",
+   "title": "Giving weight to the puppets of Wildwood",
+   "url": "https://tonebenderspodcast.com/394-wildwood-live-from-soundday-la/"
   },
   {
-   "cat": "synthesis",
+   "cat": "sounddesign",
+   "date": "2026-12-29",
+   "free": false,
    "signal": 2,
-   "auto": true,
-   "date": "2027-01-02",
-   "title": "midiphy LoopA v3 Combines MIDI, MPE And Polyphonic CV Sequencing",
-   "take": "midiphy’s LoopA v3 is a 38HP Eurorack sequencer for MIDI, MPE and polyphonic CV, featuring 64 tracks, a 15-minute ghost recorder, expression editing and extensive connectivity.… Read More midiphy LoopA v3 Combines MIDI, MPE And Polyphonic CV Sequencing",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2027/01/01/midiphy-loopa-v3-combines-midi-mpe-and-polyphonic-cv-sequencing/"
+   "source": "A Sound Effect",
+   "take": "A round-up of twenty new sound libraries. The maker of Designed Thunder spent years chasing dry thunder in Montenegro and then synthesised 120 strikes and rumbles. Another library records the electromagnetic fields of Christmas lights with a coil pickup. A third samples a Himalayan frame drum from the 1940s.",
+   "title": "Dry thunder, built from nothing",
+   "url": "https://www.asoundeffect.com/20-new-sound-effects-libraries-vintage-f1-retro-arcade/"
   },
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
+   "cat": "nature",
    "date": "2027-01-02",
-   "title": "The Best-Selling Studio Headphones of 2026",
-   "take": "We look at the best-selling studio headphones this year, including options that are trusted by thousands of musicians for recording and music production.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/best-selling-studio-headphones/"
+   "free": true,
+   "signal": 2,
+   "source": "ITV News",
+   "take": "The British Geological Survey has turned data from 570 observatories into Geomagnetic Radio. Calm periods sound mellow and storms bring more dissonant chords. One track covers the solar eclipse of August 1999. The data comes through a new interface that other developers can use. The report does not explain how the data is mapped to sound.",
+   "title": "The Earth's magnetic field as a radio station",
+   "url": "https://www.itv.com/news/2027-01-01/secret-soundtrack-of-earths-geomagnetic-field-turned-into-radio-station"
   },
   {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
-   "date": "2027-01-02",
-   "title": "MiniXpander Puts Five Classic Synths In A USB-C Stick",
-   "take": "The MiniXpander packs five virtual instruments based on classic synthesizers and a drum machine into a multitimbral USB-C module, with multichannel MIDI and stereo audio output.… Read More MiniXpander Puts Five Classic Synths In A USB-C Stick",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2027/01/01/minixpander-five-synths-usb-c-stick/"
-  },
-  {
-   "cat": "synthesis",
-   "signal": 2,
-   "auto": true,
+   "cat": "music",
    "date": "2027-01-01",
-   "title": "How to Learn Guitar More Effectively in 2027",
-   "take": "Understanding how to learn guitar more effectively is vital for making progress. Here's how to push past the beginner barrier.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/how-to-learn-guitar-more-effectively-in-2027/"
+   "free": true,
+   "signal": 2,
+   "source": "A Closer Listen",
+   "take": "Olga Anna Markowska and Maja Miro recorded Les Nuits Sans Sommeil in St Mary's Basilica in Gdańsk. The subject is its astronomical clock, built by Hans Düringer. They use cello, historical flutes, chimes, church bells and electronics.",
+   "title": "Eight movements for a medieval clock",
+   "url": "https://acloserlisten.com/2027/01/01/olga-anna-markowska-maja-miro-les-nuits-sans-sommeil/"
+  },
+  {
+   "cat": "music",
+   "date": "2027-01-01",
+   "free": true,
+   "signal": 2,
+   "source": "Exibart",
+   "take": "Eleonora Bordonaro performed in Messina with the Giudei di San Fratello, the masked brass players of a Sicilian town. The town had no local songs, so Bordonaro wrote new ones on fragments of their fanfares. The words are in Gallo-Italic, a language of medieval origin that is still spoken there. The article is in Italian.",
+   "title": "New songs from the fanfares of Holy Week",
+   "url": "https://www.exibart.com/musica/la-lingua-dei-giudei-di-san-fratello-diventa-musica-i-primi-atti-performativi-del-mira-di-messina/"
+  },
+  {
+   "cat": "music",
+   "date": "2026-12-31",
+   "free": true,
+   "signal": 2,
+   "source": "Good Experimental Music",
+   "take": "Marc Masters reviews ten experimental records of December. On Process, the duo Copper Sounds put rocks, fossils, ceramics and etched copper on spinning turntables, with contact microphones and springs above them. Jon Byler Dann plays two long pieces on a 36-inch gong with contact microphones.",
+   "title": "Rocks and fossils on four turntables",
+   "url": "https://www.goodexperimentalmusic.com/good-experimental-music-december-2026/"
+  },
+  {
+   "cat": "radio",
+   "date": "2026-12-30",
+   "free": true,
+   "signal": 2,
+   "source": "Voice Over Herald",
+   "take": "Allison Smith records the stock prompts of the phone system Asterisk. Every number, month and letter is read separately so that software can join them. Numbers are recorded with rising, falling and neutral endings. The studio settings never change, so new prompts match old ones.",
+   "title": "The voice that speaks in pieces",
+   "url": "https://www.voiceoverherald.com/allison-smith-voice-of-asterisk-ivr-profile/"
+  },
+  {
+   "cat": "stage",
+   "date": "2026-12-29",
+   "free": true,
+   "signal": 1,
+   "source": "Exibart",
+   "take": "In a Naples rewrite of Julius Caesar, All You Need Is Love plays in a loop under a monologue. It cuts each time the word love is sung. The sound design is by Tommy Grieco. The article is in Italian.",
+   "title": "A Beatles loop that stops on one word",
+   "url": "https://www.exibart.com/teatro/julius-caesar-una-riscrittura-shakespeariana-per-interrogarsi-sui-limiti-dellumano/"
+  },
+  {
+   "cat": "field",
+   "date": "2026-12-31",
+   "free": true,
+   "signal": 1,
+   "source": "A Closer Listen",
+   "take": "The Slovenian artist Petra Kapš has released Tsuyu on cassette. It uses recordings from the Triglav and Skuta glaciers, Vesuvius and the Phlegraean Fields. It began as an exhibition piece.",
+   "title": "One side volcano, one side glacier",
+   "url": "https://acloserlisten.com/2026/12/31/petra-kaps-tsuyu/"
+  },
+  {
+   "cat": "field",
+   "date": "2027-01-01",
+   "free": true,
+   "signal": 1,
+   "source": "Field Recordings",
+   "take": "Joe Harvey-Whyte recorded New Year bell ringing on a Sony cassette recorder. The tenor bell tolls twelve times. Eight ringers then play down the scale and begin to swap places.",
+   "title": "Midnight bells in Hackney, on cassette",
+   "url": "https://fieldrecordings.xyz/2027/01/01/ringing-in-the-new-year-hackney-uk-around-midnight-on-new-years-eve-by-joe-harvey-whyte/"
+  },
+  {
+   "cat": "nature",
+   "date": "2026-12-29",
+   "free": true,
+   "signal": 1,
+   "source": "Research Matters",
+   "take": "Six captive marmosets were recorded before and after they lived in pairs. The order of their calls became more alike, but only when they called to others. The sound of the calls did not.",
+   "title": "Marmoset pairs share an order, not a tone",
+   "url": "https://researchmatters.in/news/newly-paired-marmosets-arrange-their-calls-alike-to-only-non-partners"
+  },
+  {
+   "cat": "radio",
+   "date": "2027-01-01",
+   "free": true,
+   "signal": 1,
+   "source": "Krotos",
+   "take": "A law in force since 1 January says that ads may not be louder than the content around them. It covers music, podcast and video services. It compares average loudness and sets no fixed level.",
+   "title": "California limits the loudness of streaming ads",
+   "url": "https://krotos.studio/blog/california-sb-96-loud-ads-streaming"
+  },
+  {
+   "cat": "tools",
+   "date": "2026-12-29",
+   "free": true,
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "In a list of favourite products, Nathaniel Reichman picks the IAMF support that Chrome added in September. Clients can now hear immersive audio from YouTube in the browser.",
+   "title": "Immersive mixes in a normal browser",
+   "url": "https://www.production-expert.com/production-expert-1/audio-pros-products-of-2026-consoles-mics-eq-and-chrome"
   },
   {
    "cat": "synthesis",
+   "date": "2026-12-30",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2027-01-02",
-   "title": "Fig Sequencer Is An Eight-Track MIDI Performance Sequencer For iOS",
-   "take": "Fig Sequencer is an eight-track MIDI performance sequencer for iPhone and iPad, with AUv3 support, polymetric patterns, 110 scales, Launchpad integration and tools for arranging complete performances.… Read More Fig Sequencer Is An Eight-Track MIDI Performance Sequencer For iOS",
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2027/01/01/fig-sequencer-is-an-eight-track-midi-performance-sequencer-for-ios/"
+   "take": "Panel Designer is a free public beta by GeoSonicHaze. It can start from a photo or PDF, shows the panel in 3D and exports files for ordering. It has mainly been tested in Chrome on a computer.",
+   "title": "Design a Eurorack panel in the browser",
+   "url": "https://www.synthtopia.com/content/2026/12/30/panel-designer-offers-free-browser-based-tool-for-custom-eurorack-panels/"
+  },
+  {
+   "cat": "synthesis",
+   "date": "2026-12-31",
+   "free": true,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "Micky Dolenz bought an early Moog modular and played it on the band's fourth album in 1967. The article corrects the claim that it was the first pop record with a Moog.",
+   "title": "The Monkees and their Moog",
+   "url": "https://www.synthtopia.com/content/2026/12/31/the-monkees-moog-modular-synthesizer-brought-electronic-sounds-to-the-mainstream/"
+  },
+  {
+   "cat": "calls",
+   "date": "2026-12-31",
+   "free": true,
+   "signal": 2,
+   "source": "Disquiet",
+   "take": "This week's open project asks for a sound diary of the year. It joins at least twelve of your own recordings, about five seconds each, in the order of the months. There are no gaps and no overlaps. Anyone can take part. Deadline: Monday 4 January 2027, 23:59 local time.",
+   "title": "Disquiet Junto, one minute of 2026: 4 January",
+   "url": "https://disquiet.com/2026/12/31/disquiet-junto-project-0783-in-a-minute/"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 1,
+   "source": "Royal Musical Association",
+   "take": "The Royal Musical Association will play audio and audiovisual works of up to 15 minutes in a listening space on 1–3 September 2027. Send 250 words and a link to the recording. Deadline: 31 January 2027, 18:00 GMT.",
+   "title": "Sound works for the RMA conference, York: 31 January",
+   "url": "https://www.rma.ac.uk/2026/11/27/call-for-proposals-royal-musical-association-annual-conference-2027-university-of-york-1-3-september-2027/"
+  },
+  {
+   "cat": "calls",
+   "free": false,
+   "signal": 1,
+   "source": "Gjon Mili IVAF",
+   "take": "Three artists will work in Dhërmi on 1–25 May 2027. Sound and audiovisual work is accepted. Support is a €1,000 fee, €40 a day and accommodation. Applying costs $25. Deadline: 10 February 2027.",
+   "title": "Gjon Mili Residency, Albania: 10 February",
+   "url": "https://gjonmili-ivaf.com/residency/"
   }
- ]
+ ],
+ "key": "2027-01-02",
+ "label": "Sat 2 Jan 2027",
+ "lead": "An audio group founded by an artist used a single echo to locate a probable gunshot, and Turkey has reopened the case. Arandel describes ten years of work with a four-track tape recorder. Tags on wild porpoises recorded how loud ships interrupt their hunting. A Naples theatre, a Gdańsk clock and a Sicilian Holy Week also made news in sound.",
+ "listen": {
+  "artist": "Lawrence Abu Hamdan",
+  "url": "https://www.vdrome.org/?p=1034",
+  "why": "A video of almost 22 minutes that stages a fictional trial about a real case, the killing of two teenagers in the West Bank in 2014. It is set in a shooting range, and spectrograms hang where the targets would be. Abu Hamdan had made the audio analysis of the gunshots for the real case.",
+  "work": "Rubber Coated Steel",
+  "year": "2016"
+ },
+ "photo": {
+  "alt": "The astronomical clock in St Mary's Church in Gdańsk, Poland.",
+  "credit": "via Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Gdańsk,_Church_of_St._Mary,_astronomical_clock.JPG",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Gdańsk,_Church_of_St._Mary,_astronomical_clock.JPG",
+  "title": "The astronomical clock in St Mary's Church, Gdańsk"
+ },
+ "poem": {
+  "author": "Henry Wadsworth Longfellow",
+  "lang": "English",
+  "note": "The complete poem. Longfellow noted that he wrote it on 16 October 1845 as an improvisation. It is in the public domain.",
+  "source": {
+   "label": "Representative Poetry Online, University of Toronto",
+   "url": "https://rpo.library.utoronto.ca/content/arrow-and-song"
+  },
+  "text": "I shot an arrow into the air,\nIt fell to earth, I knew not where;\nFor, so swiftly it flew, the sight\nCould not follow it in its flight.\n\nI breathed a song into the air,\nIt fell to earth, I knew not where;\nFor who has sight so keen and strong,\nThat it can follow the flight of song?\n\nLong, long afterward, in an oak\nI found the arrow, still unbroke;\nAnd the song, from beginning to end,\nI found again in the heart of a friend.",
+  "title": "The Arrow and the Song",
+  "work": "The Belfry of Bruges and Other Poems",
+  "year": "1845"
+ },
+ "radar": [
+  {
+   "date": "2027-01-12",
+   "note": "Antonio Gaggiano and Rachel C. Walker play Lauro, Walker, Azzan and Nemtsov at 20:00, with a livestream.",
+   "title": "Percussion and live electronics, Berlin and online",
+   "url": "https://www.field-notes.berlin/kalender/sampling-aktuelle-werke-fur-percussion-und-live-elektronik"
+  },
+  {
+   "date": "2027-01-17",
+   "note": "Svetlana Maras, Impero della Luce and ELAK students live from the Radiokulturhaus, 20:00–22:00.",
+   "title": "Art's Birthday, Vienna and Ö1",
+   "url": "https://oe1.orf.at/programm/20270117/855509/1-000-064-Geburtstag-der-Kunst"
+  },
+  {
+   "date": "2027-01-27",
+   "note": "The festival of radio and listening runs until 31 January.",
+   "title": "Longueur d'ondes, Brest",
+   "url": "https://www.longueur-ondes.fr/festival/edition-2027"
+  },
+  {
+   "note": "A sound installation in the church, with organ, trombone, choir and field recordings.",
+   "title": "Annika Kahrs, Chorus, Nikolaikirche, Berlin",
+   "url": "https://www.berlin.museum/en/exhibition/chorus",
+   "when": "Until 18 April 2027"
+  }
+ ],
+ "range": "29 December 2026 – 2 January 2027",
+ "seed": {
+  "by": "Charles Babbage",
+  "kind": "quote",
+  "note": "Babbage, the English mathematician who designed the Difference Engine, wrote this in a chapter on the permanent effect of words and actions. Every action has an equal reaction, so no motion is ever lost. A spoken word moves the particles of the air, and they go on carrying its trace.\n\nHe argued that a being with perfect knowledge could read those movements and recover every word ever spoken. The book appeared about forty years before Edison's phonograph.",
+  "source": {
+   "label": "The Victorian Web: The Ninth Bridgewater Treatise, chapter IX",
+   "url": "https://victorianweb.org/science/science_texts/bridgewater/b9.htm"
+  },
+  "text": "The air itself is one vast library, on whose pages are for ever written all that man has ever said or woman whispered.",
+  "work": "The Ninth Bridgewater Treatise, second edition, chapter IX",
+  "year": "1838"
+ }
 }
