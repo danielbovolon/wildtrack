@@ -1,0 +1,117 @@
+{
+ "key": "2027-01-02",
+ "label": "Sat 2 Jan 2027",
+ "range": "31 December – 2 January 2027",
+ "generated": "2027-01-02T13:22:31+01:00",
+ "auto": true,
+ "seed": {
+  "kind": "concept",
+  "text": "Yodeling",
+  "note": "Yodeling is a form of singing which involves repeated and rapid changes of pitch between the low-pitch chest register and the high-pitch head register or falsetto. The English word yodel is derived from the German word jodeln, meaning \"to utter the syllable jo\". This vocal technique is used in many cultures worldwide. Recent scientific research concerning yodeling and non-Western cultures suggests that music and speech may have evolved from a common prosodic precursor.",
+  "quoted": true,
+  "source": {
+   "label": "Wikipedia: Yodeling",
+   "url": "https://en.wikipedia.org/wiki/Yodeling"
+  }
+ },
+ "photo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/30WarkworthManufPlate.JPG/1920px-30WarkworthManufPlate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:30WarkworthManufPlate.JPG",
+  "title": "30WarkworthManufPlate",
+  "alt": "The manufacturers plate propped agaist the prime focus assembly inside the base at the end of the wave guide.",
+  "credit": "Sdweston",
+  "licence": "CC BY-SA 3.0",
+  "category": "Radio telescopes"
+ },
+ "listen": {
+  "artist": "Traditional (Sámi)",
+  "work": "Joik",
+  "why": "A joik or yoik is a traditional form of song in Sámi music performed by the Sámi people of Sápmi in Northern Europe. A performer of joik is called a joikaaja, a joiker or jojkare. Originally, joik referred to only one of several Sami singing styles, but in English the word is often used to refer to all types of traditional Sami singing.",
+  "url": "https://en.wikipedia.org/wiki/Joik",
+  "quoted": true
+ },
+ "crossover": {
+  "field": "Museum and exhibition design",
+  "title": "The audio tour",
+  "body": "An audio tour or audio guide provides a recorded spoken commentary, normally through a handheld device, to a visitor attraction such as a museum or an exhibition. They are also available for self-guided tours of outdoor locations, or as a part of an organised tour. It provides background, context, and information on the things being viewed. Audio guides are often in multilingual versions and can be made available in different ways.",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Audio_tour",
+  "quoted": true
+ },
+ "headline": "New across the crafts",
+ "lead": "7 new stories from 4 sources over the last 48 hours, including Production Expert, CDM, Synthtopia, Gearnews. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "music",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "Sound code skill-up: a sprawling new free Csound website",
+   "take": "No tool is interwoven with the history of computer music and DSP like Csound and its predecessor MUSIC by Max Mathews. Dr. B's Csound Instrument Library brings together a mind-boggling number of tutorials, compositions, and sound examples.",
+   "source": "CDM",
+   "url": "https://cdm.link/new-free-csound-website/",
+   "free": true
+  },
+  {
+   "cat": "film",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "SeekCut 2 - An Updated Free macOS Video Edit Logging Tool",
+   "take": "Designed for sound editors and re-recording mixers, SeekCut automatically detects video edits and exports precise MIDI marker files for import directly into Pro Tools. No guesswork, no banging on the + and – keys trying to find every cut.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/seekcut-2-an-updated-free-macos-video-edit-logging-tool",
+   "free": true
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "midiphy LoopA v3 Combines MIDI, MPE And Polyphonic CV Sequencing",
+   "take": "midiphy’s LoopA v3 is a 38HP Eurorack sequencer for MIDI, MPE and polyphonic CV, featuring 64 tracks, a 15-minute ghost recorder, expression editing and extensive connectivity.… Read More midiphy LoopA v3 Combines MIDI, MPE And Polyphonic CV Sequencing",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2027/01/01/midiphy-loopa-v3-combines-midi-mpe-and-polyphonic-cv-sequencing/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "The Best-Selling Studio Headphones of 2026",
+   "take": "We look at the best-selling studio headphones this year, including options that are trusted by thousands of musicians for recording and music production.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-selling-studio-headphones/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "MiniXpander Puts Five Classic Synths In A USB-C Stick",
+   "take": "The MiniXpander packs five virtual instruments based on classic synthesizers and a drum machine into a multitimbral USB-C module, with multichannel MIDI and stereo audio output.… Read More MiniXpander Puts Five Classic Synths In A USB-C Stick",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2027/01/01/minixpander-five-synths-usb-c-stick/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-01",
+   "title": "How to Learn Guitar More Effectively in 2027",
+   "take": "Understanding how to learn guitar more effectively is vital for making progress. Here's how to push past the beginner barrier.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/how-to-learn-guitar-more-effectively-in-2027/"
+  },
+  {
+   "cat": "synthesis",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "Fig Sequencer Is An Eight-Track MIDI Performance Sequencer For iOS",
+   "take": "Fig Sequencer is an eight-track MIDI performance sequencer for iPhone and iPad, with AUv3 support, polymetric patterns, 110 scales, Launchpad integration and tools for arranging complete performances.… Read More Fig Sequencer Is An Eight-Track MIDI Performance Sequencer For iOS",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2027/01/01/fig-sequencer-is-an-eight-track-midi-performance-sequencer-for-ios/"
+  }
+ ]
+}
